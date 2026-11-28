@@ -1,0 +1,113 @@
+{
+ "seed": 943,
+ "asset_id": "bioreactor",
+ "name_en": "bioreactor",
+ "name_zh": "发酵罐",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000943",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "69dd7e2aebe4e9dfb79eb6375fc1b847330e4e481acb2892ba1c880fb34649f5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2452,
+   -0.1387,
+   0.8
+  ],
+  "main_yaw": -1.1402,
+  "main_scale": 0.10001,
+  "bg": [
+   {
+    "id": "sand_replacement_cylinder",
+    "x": -0.3665,
+    "y": -0.233,
+    "z": 0.8,
+    "yaw": 2.0501,
+    "scale": 0.62222
+   },
+   {
+    "id": "focused_ultrasound_therapy_system",
+    "x": -0.1547,
+    "y": 0.2358,
+    "z": 0.8,
+    "yaw": -1.462,
+    "scale": 0.07348
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.44822,
+   0.57995,
+   1.47024
+  ],
+  "quat": [
+   0.24242,
+   0.12184,
+   0.43222,
+   0.85999
+  ],
+  "fovy": 46.401,
+  "azimuth": 1.0213,
+  "elevation": 0.3547,
+  "distance": 0.825
+ },
+ "obj_src": [
+  0.118,
+  -0.0681,
+  0.835
+ ],
+ "obj_dst": [
+  0.0039,
+  -0.1123,
+  0.835
+ ],
+ "obj_travel": 0.1223,
+ "obj_final": [
+  0.00397,
+  -0.11228,
+  0.83493
+ ],
+ "obj_start": [
+  0.11801,
+  -0.0681,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00911,
+ "finite": true,
+ "state_min": -0.33474,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 7e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

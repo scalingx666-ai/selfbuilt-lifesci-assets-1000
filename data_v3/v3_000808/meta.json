@@ -1,0 +1,113 @@
+{
+ "seed": 808,
+ "asset_id": "airflow_hood",
+ "name_en": "airflow_hood",
+ "name_zh": "风量罩",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000808",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cf3fe0f899d21be6add81f0447ce1a5bc9960f23a7c3f6a2a17f1818520e0d26",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.239,
+   -0.0712,
+   0.8
+  ],
+  "main_yaw": -0.9096,
+  "main_scale": 0.17571,
+  "bg": [
+   {
+    "id": "immunofluorescence_analyzer",
+    "x": -0.155,
+    "y": 0.1747,
+    "z": 0.8,
+    "yaw": -1.3317,
+    "scale": 0.07351
+   },
+   {
+    "id": "aliquoting_system",
+    "x": -0.3571,
+    "y": 0.1983,
+    "z": 0.8,
+    "yaw": -2.0839,
+    "scale": 0.17228
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45796,
+   0.41281,
+   1.45823
+  ],
+  "quat": [
+   0.37706,
+   0.16051,
+   0.35727,
+   0.83929
+  ],
+  "fovy": 53.161,
+  "azimuth": 0.7263,
+  "elevation": 0.5109,
+  "distance": 0.6714
+ },
+ "obj_src": [
+  0.0612,
+  0.0499,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0417,
+  0.1168,
+  0.835
+ ],
+ "obj_travel": 0.12135,
+ "obj_final": [
+  -0.04063,
+  0.11592,
+  0.83493
+ ],
+ "obj_start": [
+  0.0612,
+  0.04991,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.04831,
+ "finite": true,
+ "state_min": -1.52059,
+ "state_max": 0.14723,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00138,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

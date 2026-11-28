@@ -1,0 +1,113 @@
+{
+ "seed": 878,
+ "asset_id": "cold_storage_monitoring_system",
+ "name_en": "cold_storage_monitoring_system",
+ "name_zh": "阴凉库温湿度监控",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000878",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c22c74e8cb8a7d4832d0da194a96801a576ccb8f4298b785cbfeede05e0b5d87",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3564,
+   0.1587,
+   0.8
+  ],
+  "main_yaw": -0.6708,
+  "main_scale": 0.14251,
+  "bg": [
+   {
+    "id": "negative_pressure_airlock",
+    "x": -0.2856,
+    "y": -0.0589,
+    "z": 0.8,
+    "yaw": 1.1949,
+    "scale": 0.03521
+   },
+   {
+    "id": "ultrapure_water_system",
+    "x": -0.3041,
+    "y": -0.2361,
+    "z": 0.8,
+    "yaw": -1.4219,
+    "scale": 0.08849
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63596,
+   0.67709,
+   1.61182
+  ],
+  "quat": [
+   0.35433,
+   0.17081,
+   0.39924,
+   0.82818
+  ],
+  "fovy": 46.936,
+  "azimuth": 0.7622,
+  "elevation": 0.395,
+  "distance": 0.9755
+ },
+ "obj_src": [
+  0.0435,
+  0.0423,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0481,
+  0.0204,
+  0.835
+ ],
+ "obj_travel": 0.09075,
+ "obj_final": [
+  -0.04439,
+  0.0197,
+  0.83493
+ ],
+ "obj_start": [
+  0.04349,
+  0.04231,
+  0.83493
+ ],
+ "obj_lift": 0.09998,
+ "max_obj_step": 0.02201,
+ "max_track": 0.04523,
+ "finite": true,
+ "state_min": -1.42429,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02235,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00377,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 840,
+ "asset_id": "anesthesia_monitor",
+ "name_en": "anesthesia_monitor",
+ "name_zh": "麻醉监护仪",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000840",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1cc1e57104e001e0ad2b9882320d0c508a666718cc5d10faf1c1b911e12bae06",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2246,
+   0.2078,
+   0.8
+  ],
+  "main_yaw": -1.4276,
+  "main_scale": 0.46489,
+  "bg": [
+   {
+    "id": "video_laryngoscope",
+    "x": -0.3486,
+    "y": -0.0563,
+    "z": 0.794,
+    "yaw": 2.3188,
+    "scale": 0.59977
+   },
+   {
+    "id": "solid_phase_extraction_system",
+    "x": -0.1928,
+    "y": -0.031,
+    "z": 0.8,
+    "yaw": -2.9265,
+    "scale": 0.15007
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.26294,
+   -0.55263,
+   1.68037
+  ],
+  "quat": [
+   0.92938,
+   0.31654,
+   0.06121,
+   0.17972
+  ],
+  "fovy": 47.487,
+  "azimuth": -1.1888,
+  "elevation": 0.699,
+  "distance": 0.8004
+ },
+ "obj_src": [
+  0.0981,
+  -0.0576,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0354,
+  -0.0868,
+  0.835
+ ],
+ "obj_travel": 0.13755,
+ "obj_final": [
+  -0.03652,
+  -0.08587,
+  0.83494
+ ],
+ "obj_start": [
+  0.09809,
+  -0.0576,
+  0.83493
+ ],
+ "obj_lift": 0.1228,
+ "max_obj_step": 0.02827,
+ "max_track": 0.03208,
+ "finite": true,
+ "state_min": -3.09951,
+ "state_max": 1.93574,
+ "eef_max_step": 0.03074,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00146,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00444,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

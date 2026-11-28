@@ -1,0 +1,116 @@
+{
+ "seed": 924,
+ "asset_id": "withstand_voltage_tester",
+ "name_en": "withstand_voltage_tester",
+ "name_zh": "耐压测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000924",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1c8f5c90fa14f65743d0125f650b6b8ea2c8314b3fe8ab9e057ded552cdc58e3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.375,
+   0.1482,
+   0.8
+  ],
+  "main_yaw": -0.0329,
+  "main_scale": 0.38421,
+  "bg": [
+   {
+    "id": "ion_chromatograph",
+    "x": -0.1648,
+    "y": 0.1272,
+    "z": 0.8,
+    "yaw": 1.182,
+    "scale": 0.071
+   },
+   {
+    "id": "stable_isotope_ratio_ms",
+    "x": -0.1802,
+    "y": -0.2118,
+    "z": 0.8,
+    "yaw": 1.8416,
+    "scale": 0.06798
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.11107,
+   -0.6331,
+   1.58295
+  ],
+  "quat": [
+   0.92927,
+   0.36064,
+   -0.02891,
+   -0.0745
+  ],
+  "fovy": 55.3,
+  "azimuth": -1.7308,
+  "elevation": 0.5921,
+  "distance": 0.7819
+ },
+ "obj_src": [
+  0.0901,
+  -0.0779,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0459,
+  -0.0205,
+  0.835
+ ],
+ "obj_travel": 0.14396,
+ "obj_final": [
+  -0.04249,
+  -0.02187,
+  0.83493
+ ],
+ "obj_start": [
+  0.09012,
+  -0.07789,
+  0.83494
+ ],
+ "obj_lift": 0.10154,
+ "max_obj_step": 0.02252,
+ "max_track": 0.02934,
+ "finite": true,
+ "state_min": -2.85699,
+ "state_max": 2.33011,
+ "eef_max_step": 0.02596,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00368,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00362,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 827,
+ "asset_id": "blood_smear_preparer",
+ "name_en": "blood_smear_preparer",
+ "name_zh": "血液涂片机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000827",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f71100a3bbc9e3d2beade0255fa0f3a54536ae95affe3b6930f24f2b0bafe1a0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2663,
+   -0.0106,
+   0.8
+  ],
+  "main_yaw": 0.1432,
+  "main_scale": 0.37742,
+  "bg": [
+   {
+    "id": "ultrasound_diagnostic_system",
+    "x": -0.3226,
+    "y": 0.1986,
+    "z": 0.8,
+    "yaw": 2.9927,
+    "scale": 0.09351
+   },
+   {
+    "id": "chemiluminescence_detector",
+    "x": -0.1358,
+    "y": 0.2054,
+    "z": 0.8,
+    "yaw": -0.0475,
+    "scale": 0.19042
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.04856,
+   -0.6775,
+   1.58523
+  ],
+  "quat": [
+   0.93611,
+   0.35009,
+   0.01179,
+   0.03153
+  ],
+  "fovy": 48.692,
+  "azimuth": -1.5035,
+  "elevation": 0.6233,
+  "distance": 0.7708
+ },
+ "obj_src": [
+  0.0418,
+  -0.1148,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0497,
+  -0.1282,
+  0.835
+ ],
+ "obj_travel": 0.0963,
+ "obj_final": [
+  -0.05364,
+  -0.12772,
+  0.83495
+ ],
+ "obj_start": [
+  0.04179,
+  -0.1148,
+  0.83493
+ ],
+ "obj_lift": 0.1444,
+ "max_obj_step": 0.03578,
+ "max_track": 0.03508,
+ "finite": true,
+ "state_min": -3.09952,
+ "state_max": 1.57679,
+ "eef_max_step": 0.03589,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00397,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

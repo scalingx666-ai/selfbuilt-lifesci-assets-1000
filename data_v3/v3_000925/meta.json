@@ -1,0 +1,115 @@
+{
+ "seed": 925,
+ "asset_id": "radiotherapy_ct",
+ "name_en": "radiotherapy_ct",
+ "name_zh": "放射治疗专用 CT",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000925",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9fa1ed73d31dd2d5d9925d6d3d26cc55c65793a95c99827f220ffc85a602ebdf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2798,
+   0.0318,
+   0.8
+  ],
+  "main_yaw": 3.0686,
+  "main_scale": 0.19688,
+  "bg": [
+   {
+    "id": "auto_immunohistochemistry_stainer",
+    "x": -0.3719,
+    "y": -0.1128,
+    "z": 0.8,
+    "yaw": 1.4478,
+    "scale": 0.06182
+   },
+   {
+    "id": "biacore_spr_analyzer",
+    "x": -0.162,
+    "y": 0.136,
+    "z": 0.8,
+    "yaw": -0.5389,
+    "scale": 0.07516
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.03665,
+   0.50663,
+   1.59905
+  ],
+  "quat": [
+   -0.06337,
+   -0.02132,
+   0.31822,
+   0.94565
+  ],
+  "fovy": 55.244,
+  "azimuth": 1.7046,
+  "elevation": 0.7084,
+  "distance": 0.7036
+ },
+ "obj_src": [
+  0.1057,
+  -0.08,
+  0.835
+ ],
+ "obj_dst": [
+  0.0127,
+  -0.003,
+  0.835
+ ],
+ "obj_travel": 0.11859,
+ "obj_final": [
+  0.01555,
+  -0.00294,
+  0.83495
+ ],
+ "obj_start": [
+  0.1057,
+  -0.07999,
+  0.83493
+ ],
+ "obj_lift": 0.09635,
+ "max_obj_step": 0.02101,
+ "max_track": 0.03163,
+ "finite": true,
+ "state_min": -3.09997,
+ "state_max": 2.35839,
+ "eef_max_step": 0.02435,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00285,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00312,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

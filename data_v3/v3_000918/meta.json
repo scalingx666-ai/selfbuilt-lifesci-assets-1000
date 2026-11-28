@@ -1,0 +1,113 @@
+{
+ "seed": 918,
+ "asset_id": "dissection_table",
+ "name_en": "dissection_table",
+ "name_zh": "解剖台",
+ "archetype": "bed",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000918",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "29845860cf1668c5714917bb036150ab1ebc8f6c542f7e2995f0c1633c34df65",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3783,
+   -0.1595,
+   0.8
+  ],
+  "main_yaw": 0.0125,
+  "main_scale": 0.21918,
+  "bg": [
+   {
+    "id": "xenon_aging_chamber",
+    "x": -0.2126,
+    "y": 0.1103,
+    "z": 0.8,
+    "yaw": 2.115,
+    "scale": 0.17289
+   },
+   {
+    "id": "mortar_mixer",
+    "x": -0.398,
+    "y": 0.1841,
+    "z": 0.8,
+    "yaw": -1.6073,
+    "scale": 0.33942
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81744,
+   -0.39355,
+   1.97105
+  ],
+  "quat": [
+   0.77884,
+   0.27584,
+   -0.18806,
+   -0.53099
+  ],
+  "fovy": 43.256,
+  "azimuth": -2.7676,
+  "elevation": 0.6679,
+  "distance": 1.1101
+ },
+ "obj_src": [
+  0.092,
+  -0.0311,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0384,
+  -0.1099,
+  0.835
+ ],
+ "obj_travel": 0.14858,
+ "obj_final": [
+  -0.03416,
+  -0.10958,
+  0.83493
+ ],
+ "obj_start": [
+  0.09199,
+  -0.03109,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.03315,
+ "finite": true,
+ "state_min": -0.35065,
+ "state_max": 1.0437,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00425,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 832,
+ "asset_id": "gradient_diffusion_disk",
+ "name_en": "gradient_diffusion_disk",
+ "name_zh": "梯度扩散法药敏试纸",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000832",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "384e06899d418ab77b4b725a473c44e49a7059ee35ab81cc40db124750183087",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.35,
+   0.0106,
+   0.8
+  ],
+  "main_yaw": 0.1846,
+  "main_scale": 0.84904,
+  "bg": [
+   {
+    "id": "particulate_matter_sampler",
+    "x": -0.1424,
+    "y": 0.1319,
+    "z": 0.8,
+    "yaw": -0.288,
+    "scale": 0.08284
+   },
+   {
+    "id": "constant_humidity_chamber",
+    "x": -0.3957,
+    "y": -0.2157,
+    "z": 0.8,
+    "yaw": 0.2529,
+    "scale": 0.16682
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.497,
+   -0.56989,
+   1.77952
+  ],
+  "quat": [
+   0.88626,
+   0.32407,
+   -0.11365,
+   -0.31081
+  ],
+  "fovy": 43.671,
+  "azimuth": -2.2454,
+  "elevation": 0.6419,
+  "distance": 0.9785
+ },
+ "obj_src": [
+  0.0605,
+  0.0844,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0405,
+  0.0664,
+  0.835
+ ],
+ "obj_travel": 0.10267,
+ "obj_final": [
+  -0.04014,
+  0.064,
+  0.83495
+ ],
+ "obj_start": [
+  0.06048,
+  0.0844,
+  0.83493
+ ],
+ "obj_lift": 0.0981,
+ "max_obj_step": 0.02257,
+ "max_track": 0.02943,
+ "finite": true,
+ "state_min": -3.09989,
+ "state_max": 0.02865,
+ "eef_max_step": 0.02527,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00243,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

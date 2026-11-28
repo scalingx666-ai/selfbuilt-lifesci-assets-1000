@@ -1,0 +1,115 @@
+{
+ "seed": 835,
+ "asset_id": "simulation_localizer",
+ "name_en": "simulation_localizer",
+ "name_zh": "模拟定位机",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000835",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "32c7378f08e58340286fe2961c4e9427d13336eabb5351fea49e62ee53266189",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3127,
+   -0.1478,
+   0.8
+  ],
+  "main_yaw": 1.2453,
+  "main_scale": 0.12977,
+  "bg": [
+   {
+    "id": "guardrail_testing_system",
+    "x": -0.2596,
+    "y": -0.0017,
+    "z": 0.8,
+    "yaw": 1.7211,
+    "scale": 0.07598
+   },
+   {
+    "id": "iv_catheter",
+    "x": -0.3887,
+    "y": 0.1962,
+    "z": 0.7921,
+    "yaw": -0.3022,
+    "scale": 0.79475
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.22759,
+   -1.09519,
+   1.55193
+  ],
+  "quat": [
+   0.86953,
+   0.48165,
+   -0.05292,
+   -0.09553
+  ],
+  "fovy": 40.626,
+  "azimuth": -1.7896,
+  "elevation": 0.2579,
+  "distance": 1.0858
+ },
+ "obj_src": [
+  0.0561,
+  -0.1283,
+  0.835
+ ],
+ "obj_dst": [
+  -0.042,
+  -0.0545,
+  0.835
+ ],
+ "obj_travel": 0.1216,
+ "obj_final": [
+  -0.04271,
+  -0.05744,
+  0.83503
+ ],
+ "obj_start": [
+  0.05611,
+  -0.1283,
+  0.83493
+ ],
+ "obj_lift": 0.10233,
+ "max_obj_step": 0.02537,
+ "max_track": 0.02918,
+ "finite": true,
+ "state_min": -3.09947,
+ "state_max": 0.54369,
+ "eef_max_step": 0.02606,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00302,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0049,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

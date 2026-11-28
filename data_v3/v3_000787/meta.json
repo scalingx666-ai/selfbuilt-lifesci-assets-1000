@@ -1,0 +1,114 @@
+{
+ "seed": 787,
+ "asset_id": "fatigue_testing_machine",
+ "name_en": "fatigue_testing_machine",
+ "name_zh": "疲劳试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000787",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0a5b96d9eb2e3697e3170494e4da406dda26b73713de8df29efd718b1f83a14e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2595,
+   0.1279,
+   0.8
+  ],
+  "main_yaw": -0.3339,
+  "main_scale": 0.11307,
+  "bg": [
+   {
+    "id": "gradient_diffusion_disk",
+    "x": -0.2171,
+    "y": -0.2033,
+    "z": 0.8,
+    "yaw": 1.2329,
+    "scale": 0.47567
+   },
+   {
+    "id": "torque_tester",
+    "x": -0.363,
+    "y": -0.0356,
+    "z": 0.8,
+    "yaw": 0.5691,
+    "scale": 0.26392
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46036,
+   -0.59025,
+   1.38602
+  ],
+  "quat": [
+   0.82983,
+   0.4457,
+   -0.15887,
+   -0.29579
+  ],
+  "fovy": 48.463,
+  "azimuth": -2.2556,
+  "elevation": 0.2889,
+  "distance": 0.7734
+ },
+ "obj_src": [
+  0.0432,
+  -0.0585,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0495,
+  -0.1372,
+  0.835
+ ],
+ "obj_travel": 0.11974,
+ "obj_final": [
+  -0.04936,
+  -0.13448,
+  0.835
+ ],
+ "obj_start": [
+  0.0432,
+  -0.05851,
+  0.83493
+ ],
+ "obj_lift": 0.11848,
+ "max_obj_step": 0.02748,
+ "max_track": 0.0337,
+ "finite": true,
+ "state_min": -2.22622,
+ "state_max": 3.09993,
+ "eef_max_step": 0.03122,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00272,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

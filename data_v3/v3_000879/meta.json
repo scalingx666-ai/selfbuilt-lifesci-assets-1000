@@ -1,0 +1,116 @@
+{
+ "seed": 879,
+ "asset_id": "spin_column_dna_extractor",
+ "name_en": "spin_column_dna_extractor",
+ "name_zh": "柱式基因组 DNA 提取仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000879",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "486b70d163437b42295c0cdbcec0807f987c0e29f2c2675b2b160e4c707dbe10",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1847,
+   -0.1816,
+   0.8
+  ],
+  "main_yaw": 0.7784,
+  "main_scale": 0.31144,
+  "bg": [
+   {
+    "id": "cryo_electron_microscope",
+    "x": -0.1437,
+    "y": 0.1531,
+    "z": 0.8,
+    "yaw": 0.3432,
+    "scale": 0.07316
+   },
+   {
+    "id": "micro_balance",
+    "x": -0.3541,
+    "y": -0.0164,
+    "z": 0.8,
+    "yaw": 3.1035,
+    "scale": 0.48573
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.62803,
+   -0.172,
+   1.67063
+  ],
+  "quat": [
+   0.72236,
+   0.26361,
+   -0.21916,
+   -0.60056
+  ],
+  "fovy": 38.309,
+  "azimuth": -2.958,
+  "elevation": 0.6436,
+  "distance": 0.8466
+ },
+ "obj_src": [
+  0.0801,
+  0.0372,
+  0.835
+ ],
+ "obj_dst": [
+  -0.044,
+  -0.0209,
+  0.835
+ ],
+ "obj_travel": 0.1341,
+ "obj_final": [
+  -0.0408,
+  -0.02081,
+  0.83493
+ ],
+ "obj_start": [
+  0.08009,
+  0.03721,
+  0.83493
+ ],
+ "obj_lift": 0.10136,
+ "max_obj_step": 0.02259,
+ "max_track": 0.02895,
+ "finite": true,
+ "state_min": -1.70278,
+ "state_max": 2.83148,
+ "eef_max_step": 0.02624,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0032,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00368,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

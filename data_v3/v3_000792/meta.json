@@ -1,0 +1,114 @@
+{
+ "seed": 792,
+ "asset_id": "deflection_measuring_device",
+ "name_en": "deflection_measuring_device",
+ "name_zh": "挠度检测仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000792",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1ed9d1debe28472460b743a9bd50f34f8f7e0c37a5731f1aa7b36b67dc5280d8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2415,
+   0.1631,
+   0.8
+  ],
+  "main_yaw": 0.3891,
+  "main_scale": 0.2535,
+  "bg": [
+   {
+    "id": "indirect_calorimetry_system",
+    "x": -0.2571,
+    "y": -0.1195,
+    "z": 0.8,
+    "yaw": -1.5511,
+    "scale": 0.06154
+   },
+   {
+    "id": "automated_sample_storage_system",
+    "x": -0.3977,
+    "y": -0.1152,
+    "z": 0.8,
+    "yaw": -1.5391,
+    "scale": 0.06386
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.55868,
+   0.08404,
+   1.55314
+  ],
+  "quat": [
+   0.63006,
+   0.22456,
+   0.24956,
+   0.70022
+  ],
+  "fovy": 50.986,
+  "azimuth": 0.1054,
+  "elevation": 0.6628,
+  "distance": 0.6947
+ },
+ "obj_src": [
+  0.0463,
+  -0.024,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0482,
+  -0.0486,
+  0.835
+ ],
+ "obj_travel": 0.10134,
+ "obj_final": [
+  -0.0523,
+  -0.04735,
+  0.83512
+ ],
+ "obj_start": [
+  0.04632,
+  -0.02398,
+  0.83494
+ ],
+ "obj_lift": 0.1212,
+ "max_obj_step": 0.02905,
+ "max_track": 0.02955,
+ "finite": true,
+ "state_min": -3.09998,
+ "state_max": 1.69836,
+ "eef_max_step": 0.03043,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00428,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00525,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

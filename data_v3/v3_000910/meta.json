@@ -1,0 +1,115 @@
+{
+ "seed": 910,
+ "asset_id": "thickness_gauge",
+ "name_en": "thickness_gauge",
+ "name_zh": "测厚仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000910",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ae02635460842a558110f0924b8328e9f5c6845215c0f101d90d4d300d248ba3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3721,
+   -0.1453,
+   0.7904
+  ],
+  "main_yaw": 1.2947,
+  "main_scale": 0.95589,
+  "bg": [
+   {
+    "id": "molecular_diagnostic_analyzer",
+    "x": -0.1723,
+    "y": 0.1563,
+    "z": 0.8,
+    "yaw": -2.3059,
+    "scale": 0.23709
+   },
+   {
+    "id": "bioinformatics_workstation",
+    "x": -0.3547,
+    "y": 0.1245,
+    "z": 0.8,
+    "yaw": 3.0177,
+    "scale": 0.19399
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.14676,
+   0.2821,
+   1.63629
+  ],
+  "quat": [
+   0.53251,
+   0.29567,
+   0.385,
+   0.69339
+  ],
+  "fovy": 39.876,
+  "azimuth": 0.261,
+  "elevation": 0.2554,
+  "distance": 1.234
+ },
+ "obj_src": [
+  0.0724,
+  -0.02,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0273,
+  0.0551,
+  0.835
+ ],
+ "obj_travel": 0.12838,
+ "obj_final": [
+  -0.03032,
+  0.05703,
+  0.83497
+ ],
+ "obj_start": [
+  0.07239,
+  -0.02,
+  0.83493
+ ],
+ "obj_lift": 0.13834,
+ "max_obj_step": 0.03089,
+ "max_track": 0.04618,
+ "finite": true,
+ "state_min": -2.37422,
+ "state_max": 3.09976,
+ "eef_max_step": 0.03573,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00358,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0044,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

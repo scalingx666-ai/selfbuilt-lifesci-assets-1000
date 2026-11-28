@@ -1,0 +1,113 @@
+{
+ "seed": 906,
+ "asset_id": "frozen_section_microtome",
+ "name_en": "frozen_section_microtome",
+ "name_zh": "冰冻切片机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000906",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e5b19509edd192d18848c50cf830063375e8c339813916585784a1342d16625c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2844,
+   0.1028,
+   0.8
+  ],
+  "main_yaw": -2.6536,
+  "main_scale": 0.11513,
+  "bg": [
+   {
+    "id": "tissue_culture_processor",
+    "x": -0.299,
+    "y": -0.1108,
+    "z": 0.8,
+    "yaw": 0.3616,
+    "scale": 0.22328
+   },
+   {
+    "id": "lead_apron",
+    "x": -0.1739,
+    "y": -0.1975,
+    "z": 0.8,
+    "yaw": 1.9343,
+    "scale": 0.33573
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.39679,
+   -0.45436,
+   1.59554
+  ],
+  "quat": [
+   0.87415,
+   0.36287,
+   -0.12375,
+   -0.29811
+  ],
+  "fovy": 46.471,
+  "azimuth": -2.2281,
+  "elevation": 0.5334,
+  "distance": 0.7796
+ },
+ "obj_src": [
+  0.1316,
+  0.109,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0086,
+  0.0966,
+  0.835
+ ],
+ "obj_travel": 0.14121,
+ "obj_final": [
+  -0.00914,
+  0.09749,
+  0.83493
+ ],
+ "obj_start": [
+  0.13159,
+  0.10901,
+  0.83493
+ ],
+ "obj_lift": 0.06389,
+ "max_obj_step": 0.02075,
+ "max_track": 0.02787,
+ "finite": true,
+ "state_min": -2.28688,
+ "state_max": 2.40932,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00104,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

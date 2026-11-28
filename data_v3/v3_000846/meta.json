@@ -1,0 +1,113 @@
+{
+ "seed": 846,
+ "asset_id": "drying_cabinet",
+ "name_en": "drying_cabinet",
+ "name_zh": "干燥柜",
+ "archetype": "dryer",
+ "robot_kind": "arm_scara",
+ "path": "v3_000846",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c8a5fb6270206d1b0930d943fa2ac7ebc449e4d0e2010aaa9eb80f68286d93ce",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.281,
+   -0.1223,
+   0.8
+  ],
+  "main_yaw": 0.2389,
+  "main_scale": 0.28237,
+  "bg": [
+   {
+    "id": "analyzer_pure_water_unit",
+    "x": -0.3022,
+    "y": 0.1438,
+    "z": 0.8,
+    "yaw": -0.2706,
+    "scale": 0.09272
+   },
+   {
+    "id": "granulator",
+    "x": -0.3872,
+    "y": 0.2148,
+    "z": 0.8,
+    "yaw": 2.6812,
+    "scale": 0.06641
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.41142,
+   -0.37585,
+   1.57788
+  ],
+  "quat": [
+   0.85074,
+   0.31414,
+   0.14597,
+   0.3953
+  ],
+  "fovy": 49.155,
+  "azimuth": -0.7008,
+  "elevation": 0.6339,
+  "distance": 0.6916
+ },
+ "obj_src": [
+  0.0499,
+  0.0161,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0417,
+  0.0401,
+  0.835
+ ],
+ "obj_travel": 0.09477,
+ "obj_final": [
+  -0.04177,
+  0.04019,
+  0.83493
+ ],
+ "obj_start": [
+  0.04989,
+  0.01611,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02224,
+ "finite": true,
+ "state_min": -2.55729,
+ "state_max": 0.30504,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00011,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

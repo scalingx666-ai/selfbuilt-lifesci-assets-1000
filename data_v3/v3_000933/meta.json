@@ -1,0 +1,113 @@
+{
+ "seed": 933,
+ "asset_id": "urine_culture_quantitative_analyzer",
+ "name_en": "urine_culture_quantitative_analyzer",
+ "name_zh": "尿培养定量分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000933",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fe1a7b80781c6f7af2ef3352efd11751ea9d15518ba60b4844eebb031bea6973",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3139,
+   0.1607,
+   0.8
+  ],
+  "main_yaw": -0.5204,
+  "main_scale": 0.29786,
+  "bg": [
+   {
+    "id": "fluidized_bed_dryer_2",
+    "x": -0.3528,
+    "y": -0.1813,
+    "z": 0.8,
+    "yaw": 1.3962,
+    "scale": 0.16111
+   },
+   {
+    "id": "flue_gas_analyzer",
+    "x": -0.1617,
+    "y": 0.123,
+    "z": 0.8,
+    "yaw": -0.67,
+    "scale": 0.06714
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.51152,
+   0.23856,
+   1.59857
+  ],
+  "quat": [
+   0.55571,
+   0.18048,
+   0.25069,
+   0.77186
+  ],
+  "fovy": 53.688,
+  "azimuth": 0.3228,
+  "elevation": 0.7356,
+  "distance": 0.7216
+ },
+ "obj_src": [
+  0.0674,
+  0.0825,
+  0.835
+ ],
+ "obj_dst": [
+  -0.037,
+  0.0321,
+  0.835
+ ],
+ "obj_travel": 0.11084,
+ "obj_final": [
+  -0.03142,
+  0.03234,
+  0.83494
+ ],
+ "obj_start": [
+  0.06742,
+  0.0825,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.0307,
+ "max_track": 0.02978,
+ "finite": true,
+ "state_min": -0.35055,
+ "state_max": 0.94082,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00559,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

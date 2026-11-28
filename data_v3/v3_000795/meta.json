@@ -1,0 +1,115 @@
+{
+ "seed": 795,
+ "asset_id": "anaerobic_gas_generator",
+ "name_en": "anaerobic_gas_generator",
+ "name_zh": "厌氧气体发生器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000795",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "788a8a695ad4157c8c8fa267cd6ef351eadc6be6151abafaff8c7bb2c5908fe9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2997,
+   -0.0965,
+   0.8
+  ],
+  "main_yaw": -2.0561,
+  "main_scale": 0.35697,
+  "bg": [
+   {
+    "id": "co2_inhalation_cabinet",
+    "x": -0.3084,
+    "y": 0.2118,
+    "z": 0.8,
+    "yaw": -2.825,
+    "scale": 0.13058
+   },
+   {
+    "id": "endotracheal_intubator",
+    "x": -0.1409,
+    "y": 0.2026,
+    "z": 0.8,
+    "yaw": 1.1814,
+    "scale": 0.19234
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.2738,
+   0.49784,
+   1.59212
+  ],
+  "quat": [
+   0.2221,
+   0.08017,
+   0.32994,
+   0.91399
+  ],
+  "fovy": 52.152,
+  "azimuth": 1.094,
+  "elevation": 0.6525,
+  "distance": 0.7515
+ },
+ "obj_src": [
+  0.0463,
+  -0.0158,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0475,
+  -0.0267,
+  0.835
+ ],
+ "obj_travel": 0.09651,
+ "obj_final": [
+  -0.04913,
+  -0.0302,
+  0.83512
+ ],
+ "obj_start": [
+  0.04629,
+  -0.01579,
+  0.83493
+ ],
+ "obj_lift": 0.09979,
+ "max_obj_step": 0.02334,
+ "max_track": 0.03082,
+ "finite": true,
+ "state_min": -3.09973,
+ "state_max": 0.8166,
+ "eef_max_step": 0.02631,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00386,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00446,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

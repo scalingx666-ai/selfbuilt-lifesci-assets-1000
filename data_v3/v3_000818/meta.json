@@ -1,0 +1,113 @@
+{
+ "seed": 818,
+ "asset_id": "pesticide_residue_analyzer",
+ "name_en": "pesticide_residue_analyzer",
+ "name_zh": "农残残留检测设备",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000818",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "05606e8e5ab92e97de6e6238426240c7b04e4d834bcc63f0220f5b776d7632e3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3355,
+   0.1496,
+   0.8
+  ],
+  "main_yaw": -2.1775,
+  "main_scale": 0.10742,
+  "bg": [
+   {
+    "id": "diaphragm_vacuum_pump",
+    "x": -0.3223,
+    "y": -0.0431,
+    "z": 0.8,
+    "yaw": 0.9877,
+    "scale": 0.332
+   },
+   {
+    "id": "fat_analyzer_soxhlet",
+    "x": -0.1576,
+    "y": -0.2002,
+    "z": 0.8,
+    "yaw": 2.1605,
+    "scale": 0.26805
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81469,
+   0.52493,
+   1.89529
+  ],
+  "quat": [
+   -0.48609,
+   -0.1923,
+   0.31361,
+   0.79271
+  ],
+  "fovy": 43.103,
+  "azimuth": 2.6709,
+  "elevation": 0.5756,
+  "distance": 1.1185
+ },
+ "obj_src": [
+  0.1304,
+  0.1286,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0085,
+  0.1195,
+  0.835
+ ],
+ "obj_travel": 0.13809,
+ "obj_final": [
+  -0.00741,
+  0.11947,
+  0.83495
+ ],
+ "obj_start": [
+  0.13038,
+  0.12861,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03066,
+ "max_track": 0.01111,
+ "finite": true,
+ "state_min": -0.34902,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03111,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00109,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

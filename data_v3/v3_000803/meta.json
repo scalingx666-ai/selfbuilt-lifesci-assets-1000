@@ -1,0 +1,113 @@
+{
+ "seed": 803,
+ "asset_id": "argon_beam_coagulator",
+ "name_en": "argon_beam_coagulator",
+ "name_zh": "氩气刀",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000803",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8cc6d757f2d60bb0cbc6ed037c72f9c5bd7e67a18a39beaf899ecb1f7fe65fe8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2975,
+   0.0815,
+   0.8
+  ],
+  "main_yaw": 0.0484,
+  "main_scale": 0.39933,
+  "bg": [
+   {
+    "id": "atomic_absorption_spectrophotometer",
+    "x": -0.1737,
+    "y": -0.164,
+    "z": 0.8,
+    "yaw": 0.6206,
+    "scale": 0.09164
+   },
+   {
+    "id": "heat_transfer_coefficient_meter",
+    "x": -0.318,
+    "y": -0.2274,
+    "z": 0.8,
+    "yaw": 2.721,
+    "scale": 0.22214
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.13353,
+   0.58703,
+   1.55673
+  ],
+  "quat": [
+   -0.13398,
+   -0.0513,
+   0.35389,
+   0.92422
+  ],
+  "fovy": 53.553,
+  "azimuth": 1.8587,
+  "elevation": 0.6035,
+  "distance": 0.7543
+ },
+ "obj_src": [
+  0.1331,
+  -0.0342,
+  0.835
+ ],
+ "obj_dst": [
+  0.0357,
+  -0.0811,
+  0.835
+ ],
+ "obj_travel": 0.10791,
+ "obj_final": [
+  0.0359,
+  -0.08107,
+  0.83493
+ ],
+ "obj_start": [
+  0.13311,
+  -0.03422,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00778,
+ "finite": true,
+ "state_min": -0.30167,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0002,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

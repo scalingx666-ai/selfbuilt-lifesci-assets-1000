@@ -1,0 +1,113 @@
+{
+ "seed": 893,
+ "asset_id": "laparoscopy_system",
+ "name_en": "laparoscopy_system",
+ "name_zh": "腹腔镜系统",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000893",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "57fbd6c910aabacf70427c18bd24fd4f1bfeca69a35997abae2a17e881ef841f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1968,
+   0.1811,
+   0.8
+  ],
+  "main_yaw": 0.1805,
+  "main_scale": 0.10421,
+  "bg": [
+   {
+    "id": "capsule_filling_machine",
+    "x": -0.2199,
+    "y": -0.2362,
+    "z": 0.8,
+    "yaw": 1.5589,
+    "scale": 0.25634
+   },
+   {
+    "id": "heat_transfer_coefficient_meter",
+    "x": -0.3335,
+    "y": 0.123,
+    "z": 0.8,
+    "yaw": -0.1514,
+    "scale": 0.19646
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61298,
+   0.07,
+   1.4926
+  ],
+  "quat": [
+   0.61691,
+   0.26927,
+   -0.29584,
+   -0.67779
+  ],
+  "fovy": 51.412,
+  "azimuth": 3.0476,
+  "elevation": 0.4881,
+  "distance": 0.7297
+ },
+ "obj_src": [
+  0.0525,
+  -0.0751,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0411,
+  -0.0679,
+  0.835
+ ],
+ "obj_travel": 0.08867,
+ "obj_final": [
+  -0.03589,
+  -0.06831,
+  0.83493
+ ],
+ "obj_start": [
+  0.05251,
+  -0.07511,
+  0.83493
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02203,
+ "max_track": 0.03573,
+ "finite": true,
+ "state_min": -1.12833,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02236,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00522,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

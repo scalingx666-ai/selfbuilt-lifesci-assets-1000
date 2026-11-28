@@ -1,0 +1,113 @@
+{
+ "seed": 913,
+ "asset_id": "soil_sampler",
+ "name_en": "soil_sampler",
+ "name_zh": "土壤采样器",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000913",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "12103495a23ac19ed932807a2e513f03464f32c5369619cb875a55db4b300fc8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3698,
+   0.1468,
+   0.8
+  ],
+  "main_yaw": -2.2243,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "ihc_autostainer",
+    "x": -0.251,
+    "y": -0.1518,
+    "z": 0.8,
+    "yaw": 1.0645,
+    "scale": 0.08904
+   },
+   {
+    "id": "chlamydia_naat_system",
+    "x": -0.2448,
+    "y": 0.1769,
+    "z": 0.8,
+    "yaw": -1.7344,
+    "scale": 0.20057
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.7477,
+   0.02224,
+   1.87799
+  ],
+  "quat": [
+   0.68126,
+   0.23553,
+   -0.22648,
+   -0.65508
+  ],
+  "fovy": 46.981,
+  "azimuth": -3.1024,
+  "elevation": 0.6872,
+  "distance": 0.9986
+ },
+ "obj_src": [
+  0.1488,
+  0.0423,
+  0.835
+ ],
+ "obj_dst": [
+  0.0157,
+  0.0208,
+  0.835
+ ],
+ "obj_travel": 0.13432,
+ "obj_final": [
+  0.01622,
+  0.02082,
+  0.83493
+ ],
+ "obj_start": [
+  0.14881,
+  0.0423,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.01064,
+ "finite": true,
+ "state_min": -0.32438,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00052,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

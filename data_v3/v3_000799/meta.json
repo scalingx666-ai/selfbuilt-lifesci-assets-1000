@@ -1,0 +1,116 @@
+{
+ "seed": 799,
+ "asset_id": "haze_meter",
+ "name_en": "haze_meter",
+ "name_zh": "透射比雾度计",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000799",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "22174b0b8ecfc851aaac04f0b591f6b5e420a1bf709a389449679b776cace8dd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1995,
+   -0.1668,
+   0.8
+  ],
+  "main_yaw": 1.0672,
+  "main_scale": 0.11601,
+  "bg": [
+   {
+    "id": "ash_content_analyzer",
+    "x": -0.3003,
+    "y": 0.0049,
+    "z": 0.8,
+    "yaw": -1.8696,
+    "scale": 0.16283
+   },
+   {
+    "id": "fan_filter_unit",
+    "x": -0.392,
+    "y": -0.2289,
+    "z": 0.8,
+    "yaw": 0.1224,
+    "scale": 0.07406
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.58426,
+   0.1437,
+   1.39845
+  ],
+  "quat": [
+   0.51128,
+   0.23467,
+   0.34488,
+   0.75138
+  ],
+  "fovy": 55.62,
+  "azimuth": 0.3758,
+  "elevation": 0.4416,
+  "distance": 0.6476
+ },
+ "obj_src": [
+  0.0759,
+  -0.0582,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0179,
+  -0.0826,
+  0.835
+ ],
+ "obj_travel": 0.09274,
+ "obj_final": [
+  -0.01396,
+  -0.08123,
+  0.83493
+ ],
+ "obj_start": [
+  0.07588,
+  -0.0582,
+  0.83494
+ ],
+ "obj_lift": 0.10224,
+ "max_obj_step": 0.02303,
+ "max_track": 0.02888,
+ "finite": true,
+ "state_min": -2.52591,
+ "state_max": 2.29835,
+ "eef_max_step": 0.02559,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00417,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00413,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

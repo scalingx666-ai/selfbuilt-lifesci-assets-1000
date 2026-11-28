@@ -1,0 +1,113 @@
+{
+ "seed": 856,
+ "asset_id": "non_invasive_ventilator",
+ "name_en": "non_invasive_ventilator",
+ "name_zh": "无创通气机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000856",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cfb43c3f712f1d15e4cecb68406ab21f849380b57949738aa2d65a9941bda751",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.291,
+   0.1494,
+   0.8
+  ],
+  "main_yaw": -2.4242,
+  "main_scale": 0.09037,
+  "bg": [
+   {
+    "id": "uv_weathering_chamber",
+    "x": -0.2404,
+    "y": -0.15,
+    "z": 0.8,
+    "yaw": 0.2826,
+    "scale": 0.1949
+   },
+   {
+    "id": "point_of_care_ultrasound",
+    "x": -0.1707,
+    "y": -0.0027,
+    "z": 0.8,
+    "yaw": -0.0956,
+    "scale": 0.06088
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68671,
+   0.38846,
+   1.6245
+  ],
+  "quat": [
+   0.47481,
+   0.21196,
+   0.3482,
+   0.77999
+  ],
+  "fovy": 43.848,
+  "azimuth": 0.4772,
+  "elevation": 0.4675,
+  "distance": 0.8721
+ },
+ "obj_src": [
+  0.0908,
+  -0.0476,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0344,
+  0.0218,
+  0.835
+ ],
+ "obj_travel": 0.14286,
+ "obj_final": [
+  -0.03408,
+  0.02177,
+  0.83493
+ ],
+ "obj_start": [
+  0.09081,
+  -0.04761,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.0207,
+ "max_track": 0.03398,
+ "finite": true,
+ "state_min": -2.44458,
+ "state_max": 0.24505,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00032,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

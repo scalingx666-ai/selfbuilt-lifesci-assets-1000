@@ -1,0 +1,113 @@
+{
+ "seed": 928,
+ "asset_id": "ion_chromatograph",
+ "name_en": "ion_chromatograph",
+ "name_zh": "离子色谱仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000928",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "44bf955595febf69b0b8c2a2f8a6ef3b03f7ae1e28a7bd3874f616be3033d78c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3586,
+   0.1887,
+   0.8
+  ],
+  "main_yaw": -1.2728,
+  "main_scale": 0.10728,
+  "bg": [
+   {
+    "id": "slide_sealer_2",
+    "x": -0.1616,
+    "y": 0.2316,
+    "z": 0.8,
+    "yaw": -2.2876,
+    "scale": 0.19332
+   },
+   {
+    "id": "friction_coefficient_tester",
+    "x": -0.2381,
+    "y": -0.0016,
+    "z": 0.8,
+    "yaw": -1.2663,
+    "scale": 0.2484
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74404,
+   -0.60848,
+   1.46336
+  ],
+  "quat": [
+   0.78739,
+   0.44911,
+   -0.20922,
+   -0.36681
+  ],
+  "fovy": 46.413,
+  "azimuth": -2.4427,
+  "elevation": 0.2281,
+  "distance": 0.9865
+ },
+ "obj_src": [
+  0.0611,
+  -0.0348,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0358,
+  -0.1148,
+  0.835
+ ],
+ "obj_travel": 0.12301,
+ "obj_final": [
+  -0.03255,
+  -0.11456,
+  0.83493
+ ],
+ "obj_start": [
+  0.06109,
+  -0.03479,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03071,
+ "max_track": 0.03149,
+ "finite": true,
+ "state_min": -0.3505,
+ "state_max": 0.99065,
+ "eef_max_step": 0.03117,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00326,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

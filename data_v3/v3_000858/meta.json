@@ -1,0 +1,113 @@
+{
+ "seed": 858,
+ "asset_id": "isothermal_amplifier",
+ "name_en": "isothermal_amplifier",
+ "name_zh": "恒温扩增仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000858",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0fdc70c6c9526324aa5af120eef025e13b3939ec2e13537f157ab72e0e99e993",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3457,
+   0.0941,
+   0.8
+  ],
+  "main_yaw": 0.9662,
+  "main_scale": 0.35931,
+  "bg": [
+   {
+    "id": "antiglobulin_test_system",
+    "x": -0.3326,
+    "y": -0.2181,
+    "z": 0.8,
+    "yaw": -0.6096,
+    "scale": 0.18667
+   },
+   {
+    "id": "servo_fatigue_testing_machine",
+    "x": -0.2254,
+    "y": -0.0546,
+    "z": 0.8,
+    "yaw": 2.411,
+    "scale": 0.09791
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7933,
+   0.36091,
+   2.03339
+  ],
+  "quat": [
+   0.48838,
+   0.16006,
+   0.26716,
+   0.81516
+  ],
+  "fovy": 42.837,
+  "azimuth": 0.4913,
+  "elevation": 0.7287,
+  "distance": 1.1473
+ },
+ "obj_src": [
+  0.1473,
+  -0.1179,
+  0.835
+ ],
+ "obj_dst": [
+  0.0528,
+  -0.1476,
+  0.835
+ ],
+ "obj_travel": 0.09872,
+ "obj_final": [
+  0.05312,
+  -0.14752,
+  0.83494
+ ],
+ "obj_start": [
+  0.1473,
+  -0.11792,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00754,
+ "finite": true,
+ "state_min": -0.28434,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00033,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

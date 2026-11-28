@@ -1,0 +1,114 @@
+{
+ "seed": 897,
+ "asset_id": "automated_sample_storage_system",
+ "name_en": "automated_sample_storage_system",
+ "name_zh": "自动化样本存储系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000897",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3670b92181f5c52a2202c88d69ef38c78a8318f5980591142c67ae42fa818728",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2553,
+   -0.1502,
+   0.8
+  ],
+  "main_yaw": -1.3453,
+  "main_scale": 0.09578,
+  "bg": [
+   {
+    "id": "bioinformatics_workstation",
+    "x": -0.258,
+    "y": 0.1616,
+    "z": 0.8,
+    "yaw": 2.3702,
+    "scale": 0.18959
+   },
+   {
+    "id": "rinsing_machine",
+    "x": -0.3692,
+    "y": 0.0451,
+    "z": 0.8,
+    "yaw": 2.2682,
+    "scale": 0.12545
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81052,
+   -0.35464,
+   1.44963
+  ],
+  "quat": [
+   0.71601,
+   0.38225,
+   0.2751,
+   0.5153
+  ],
+  "fovy": 44.186,
+  "azimuth": -0.3232,
+  "elevation": 0.295,
+  "distance": 0.8656
+ },
+ "obj_src": [
+  0.0829,
+  -0.1052,
+  0.835
+ ],
+ "obj_dst": [
+  -0.027,
+  -0.0926,
+  0.835
+ ],
+ "obj_travel": 0.11144,
+ "obj_final": [
+  -0.02756,
+  -0.09032,
+  0.83498
+ ],
+ "obj_start": [
+  0.08289,
+  -0.1052,
+  0.83493
+ ],
+ "obj_lift": 0.09699,
+ "max_obj_step": 0.02158,
+ "max_track": 0.03213,
+ "finite": true,
+ "state_min": -2.36857,
+ "state_max": 3.0999,
+ "eef_max_step": 0.02509,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00235,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

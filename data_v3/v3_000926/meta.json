@@ -1,0 +1,113 @@
+{
+ "seed": 926,
+ "asset_id": "standard_light_source_box",
+ "name_en": "standard_light_source_box",
+ "name_zh": "标准光源箱",
+ "archetype": "optical",
+ "robot_kind": "arm_scara",
+ "path": "v3_000926",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a7ad514e64b5339cf9f7852ae7c4b992d3815bb6014dab83e00a6564b4e720ea",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3709,
+   -0.1552,
+   0.8
+  ],
+  "main_yaw": 0.462,
+  "main_scale": 0.10233,
+  "bg": [
+   {
+    "id": "allergen_specific_ige_analyzer",
+    "x": -0.3063,
+    "y": 0.0395,
+    "z": 0.8,
+    "yaw": -2.8786,
+    "scale": 0.21006
+   },
+   {
+    "id": "rotary_culturer",
+    "x": -0.2029,
+    "y": -0.1031,
+    "z": 0.8,
+    "yaw": 0.1911,
+    "scale": 0.14666
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78505,
+   -0.07728,
+   1.94701
+  ],
+  "quat": [
+   0.66261,
+   0.22834,
+   0.2324,
+   0.67439
+  ],
+  "fovy": 41.762,
+  "azimuth": 0.0176,
+  "elevation": 0.6897,
+  "distance": 1.0349
+ },
+ "obj_src": [
+  0.1036,
+  -0.1262,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0003,
+  -0.084,
+  0.835
+ ],
+ "obj_travel": 0.11163,
+ "obj_final": [
+  9e-05,
+  -0.08444,
+  0.83494
+ ],
+ "obj_start": [
+  0.10361,
+  -0.12621,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.0207,
+ "max_track": 0.02223,
+ "finite": true,
+ "state_min": -1.93581,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00059,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

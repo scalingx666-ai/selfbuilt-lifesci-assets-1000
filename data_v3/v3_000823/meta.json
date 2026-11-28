@@ -1,0 +1,113 @@
+{
+ "seed": 823,
+ "asset_id": "bioinformatics_workstation",
+ "name_en": "bioinformatics_workstation",
+ "name_zh": "生物信息分析工作站",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000823",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "745404cee3e75b1b32ff881038ff53b2c65cf31b201673b1a6dc08f5a87918b1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2846,
+   -0.1018,
+   0.8
+  ],
+  "main_yaw": 2.4839,
+  "main_scale": 0.31171,
+  "bg": [
+   {
+    "id": "smoke_sampler",
+    "x": -0.3805,
+    "y": 0.1987,
+    "z": 0.8,
+    "yaw": -3.033,
+    "scale": 0.62222
+   },
+   {
+    "id": "simulation_localizer",
+    "x": -0.2278,
+    "y": 0.0874,
+    "z": 0.8,
+    "yaw": -0.9465,
+    "scale": 0.07432
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.35538,
+   -0.51935,
+   1.55873
+  ],
+  "quat": [
+   0.89205,
+   0.35328,
+   0.10378,
+   0.26204
+  ],
+  "fovy": 52.216,
+  "azimuth": -0.9994,
+  "elevation": 0.5746,
+  "distance": 0.7624
+ },
+ "obj_src": [
+  0.0617,
+  0.095,
+  0.835
+ ],
+ "obj_dst": [
+  -0.04,
+  0.0825,
+  0.835
+ ],
+ "obj_travel": 0.09805,
+ "obj_final": [
+  -0.03559,
+  0.08289,
+  0.83493
+ ],
+ "obj_start": [
+  0.06171,
+  0.09501,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.03071,
+ "max_track": 0.03505,
+ "finite": true,
+ "state_min": -0.3505,
+ "state_max": 1.10767,
+ "eef_max_step": 0.03117,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00443,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

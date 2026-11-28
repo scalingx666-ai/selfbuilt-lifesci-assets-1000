@@ -1,0 +1,113 @@
+{
+ "seed": 828,
+ "asset_id": "von_frey_aesthesiometer",
+ "name_en": "von_frey_aesthesiometer",
+ "name_zh": "von Frey 测痛仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000828",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fba562999e9bbc7c540b3cec694da9acb4b91f03c6764d6a8f7c9df9bf980ac9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3798,
+   0.1682,
+   0.7853
+  ],
+  "main_yaw": -1.991,
+  "main_scale": 1.47399,
+  "bg": [
+   {
+    "id": "asphalt_mixing_plant",
+    "x": -0.208,
+    "y": -0.1206,
+    "z": 0.8,
+    "yaw": -2.0124,
+    "scale": 0.0646
+   },
+   {
+    "id": "dental_treatment_chair",
+    "x": -0.3607,
+    "y": -0.2015,
+    "z": 0.8,
+    "yaw": 1.635,
+    "scale": 0.0568
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.04257,
+   0.99044,
+   1.49025
+  ],
+  "quat": [
+   0.00818,
+   0.00442,
+   0.47537,
+   0.87974
+  ],
+  "fovy": 54.486,
+  "azimuth": 1.5522,
+  "elevation": 0.2829,
+  "distance": 0.952
+ },
+ "obj_src": [
+  0.1497,
+  0.0685,
+  0.835
+ ],
+ "obj_dst": [
+  0.0324,
+  0.0689,
+  0.835
+ ],
+ "obj_travel": 0.11721,
+ "obj_final": [
+  0.03248,
+  0.0689,
+  0.83493
+ ],
+ "obj_start": [
+  0.14969,
+  0.06849,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00937,
+ "finite": true,
+ "state_min": -0.30648,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 8e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

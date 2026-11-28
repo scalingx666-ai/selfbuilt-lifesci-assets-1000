@@ -1,0 +1,113 @@
+{
+ "seed": 801,
+ "asset_id": "gel_permeation_chromatography_system",
+ "name_en": "gel_permeation_chromatography_system",
+ "name_zh": "凝胶渗透色谱系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000801",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "673bda5fbb1faa3b7c13a107fdaa43511bff93116e4567c5b0b4ce4375285456",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3277,
+   -0.0312,
+   0.8
+  ],
+  "main_yaw": -1.2571,
+  "main_scale": 0.12476,
+  "bg": [
+   {
+    "id": "pcr_product_sequencer",
+    "x": -0.2578,
+    "y": 0.1916,
+    "z": 0.8,
+    "yaw": -0.9473,
+    "scale": 0.07459
+   },
+   {
+    "id": "molecular_diagnostic_analyzer",
+    "x": -0.3239,
+    "y": -0.2006,
+    "z": 0.8,
+    "yaw": -2.5094,
+    "scale": 0.214
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.42909,
+   0.53905,
+   1.81101
+  ],
+  "quat": [
+   -0.31372,
+   -0.10323,
+   0.29502,
+   0.8966
+  ],
+  "fovy": 44.165,
+  "azimuth": 2.244,
+  "elevation": 0.7257,
+  "distance": 0.8729
+ },
+ "obj_src": [
+  0.0707,
+  0.1035,
+  0.835
+ ],
+ "obj_dst": [
+  -0.046,
+  0.0419,
+  0.835
+ ],
+ "obj_travel": 0.13228,
+ "obj_final": [
+  -0.04685,
+  0.04286,
+  0.83494
+ ],
+ "obj_start": [
+  0.0707,
+  0.10352,
+  0.83494
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.0207,
+ "max_track": 0.02043,
+ "finite": true,
+ "state_min": -2.65162,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00128,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

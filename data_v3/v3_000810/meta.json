@@ -1,0 +1,115 @@
+{
+ "seed": 810,
+ "asset_id": "forced_air_drying_oven",
+ "name_en": "forced_air_drying_oven",
+ "name_zh": "鼓风干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000810",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e781bd2f79cc687c98274d713b6aa76d5e94a694f1f964e90d42e923547be596",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2612,
+   -0.1855,
+   0.8
+  ],
+  "main_yaw": -1.1876,
+  "main_scale": 0.34929,
+  "bg": [
+   {
+    "id": "ultracentrifuge",
+    "x": -0.1809,
+    "y": 0.1709,
+    "z": 0.8,
+    "yaw": 2.9463,
+    "scale": 0.40897
+   },
+   {
+    "id": "torque_tester",
+    "x": -0.3706,
+    "y": 0.0703,
+    "z": 0.8,
+    "yaw": -1.6038,
+    "scale": 0.20378
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.10027,
+   0.60251,
+   1.72455
+  ],
+  "quat": [
+   0.06108,
+   0.02054,
+   0.31807,
+   0.94588
+  ],
+  "fovy": 49.768,
+  "azimuth": 1.4418,
+  "elevation": 0.7089,
+  "distance": 0.8372
+ },
+ "obj_src": [
+  0.0806,
+  0.0069,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0452,
+  0.0272,
+  0.835
+ ],
+ "obj_travel": 0.12827,
+ "obj_final": [
+  -0.0471,
+  0.01909,
+  0.83499
+ ],
+ "obj_start": [
+  0.08059,
+  0.00691,
+  0.83493
+ ],
+ "obj_lift": 0.1233,
+ "max_obj_step": 0.02868,
+ "max_track": 0.03219,
+ "finite": true,
+ "state_min": -3.09922,
+ "state_max": 3.09948,
+ "eef_max_step": 0.03109,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00833,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00463,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

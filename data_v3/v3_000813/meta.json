@@ -1,0 +1,113 @@
+{
+ "seed": 813,
+ "asset_id": "penetration_resistance_device",
+ "name_en": "penetration_resistance_device",
+ "name_zh": "贯入阻力仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000813",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "92d85d66b33dc9e33b32545c090de08b5b7cc8b368789767124a30f317b3d95e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3611,
+   -0.0748,
+   0.8
+  ],
+  "main_yaw": 0.0712,
+  "main_scale": 0.35438,
+  "bg": [
+   {
+    "id": "genome_sequencer",
+    "x": -0.1625,
+    "y": -0.1442,
+    "z": 0.8,
+    "yaw": 2.1522,
+    "scale": 0.07784
+   },
+   {
+    "id": "water_storage_tank",
+    "x": -0.1776,
+    "y": 0.1326,
+    "z": 0.8,
+    "yaw": 0.2922,
+    "scale": 0.11295
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73995,
+   0.2822,
+   1.57469
+  ],
+  "quat": [
+   0.53213,
+   0.23613,
+   -0.32979,
+   -0.74318
+  ],
+  "fovy": 51.663,
+  "azimuth": 2.8136,
+  "elevation": 0.473,
+  "distance": 0.8745
+ },
+ "obj_src": [
+  0.0719,
+  0.0858,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0225,
+  0.1145,
+  0.835
+ ],
+ "obj_travel": 0.09565,
+ "obj_final": [
+  -0.01933,
+  0.11453,
+  0.83494
+ ],
+ "obj_start": [
+  0.0719,
+  0.08578,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00729,
+ "finite": true,
+ "state_min": -0.35057,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00317,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

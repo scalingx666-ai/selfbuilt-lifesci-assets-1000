@@ -1,0 +1,114 @@
+{
+ "seed": 942,
+ "asset_id": "airtight_door",
+ "name_en": "airtight_door",
+ "name_zh": "气密门",
+ "archetype": "door_panel",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000942",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f6dd85680c806de236cdf4ed4d9418fa6a16b5dd24b90e8c7bd0cd9d192423e3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2446,
+   -0.1599,
+   0.8
+  ],
+  "main_yaw": 0.244,
+  "main_scale": 0.10122,
+  "bg": [
+   {
+    "id": "mammography_system",
+    "x": -0.3325,
+    "y": 0.1846,
+    "z": 0.8,
+    "yaw": 1.1574,
+    "scale": 0.10085
+   },
+   {
+    "id": "digital_radiography_system",
+    "x": -0.345,
+    "y": 0.0032,
+    "z": 0.8,
+    "yaw": 0.7748,
+    "scale": 0.10479
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.73218,
+   -0.32325,
+   1.33876
+  ],
+  "quat": [
+   0.70332,
+   0.40082,
+   0.29069,
+   0.51009
+  ],
+  "fovy": 47.478,
+  "azimuth": -0.3158,
+  "elevation": 0.229,
+  "distance": 0.7691
+ },
+ "obj_src": [
+  0.0597,
+  -0.0969,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0344,
+  -0.1016,
+  0.835
+ ],
+ "obj_travel": 0.09854,
+ "obj_final": [
+  -0.03878,
+  -0.10043,
+  0.83509
+ ],
+ "obj_start": [
+  0.05969,
+  -0.09689,
+  0.83493
+ ],
+ "obj_lift": 0.12124,
+ "max_obj_step": 0.02908,
+ "max_track": 0.02956,
+ "finite": true,
+ "state_min": -3.09997,
+ "state_max": 1.69272,
+ "eef_max_step": 0.03032,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00454,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00525,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

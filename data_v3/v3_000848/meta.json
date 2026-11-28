@@ -1,0 +1,113 @@
+{
+ "seed": 848,
+ "asset_id": "atp_bioluminescence_detector",
+ "name_en": "atp_bioluminescence_detector",
+ "name_zh": "ATP 生物荧光检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000848",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fc387075e88d28ca784b989a26c1c7a7686b1b9868a2951279ff55a95ccdc933",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3721,
+   -0.1531,
+   0.8
+  ],
+  "main_yaw": -1.0058,
+  "main_scale": 0.35673,
+  "bg": [
+   {
+    "id": "ish_autostainer",
+    "x": -0.2747,
+    "y": 0.1545,
+    "z": 0.8,
+    "yaw": -2.8061,
+    "scale": 0.06339
+   },
+   {
+    "id": "vacuum_pump",
+    "x": -0.1385,
+    "y": -0.1986,
+    "z": 0.8,
+    "yaw": -0.6848,
+    "scale": 0.28048
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03852,
+   0.94275,
+   1.82826
+  ],
+  "quat": [
+   0.02393,
+   0.00971,
+   0.3759,
+   0.9263
+  ],
+  "fovy": 45.691,
+  "azimuth": 1.5191,
+  "elevation": 0.5534,
+  "distance": 1.1002
+ },
+ "obj_src": [
+  0.0721,
+  0.1165,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0392,
+  0.0685,
+  0.835
+ ],
+ "obj_travel": 0.11889,
+ "obj_final": [
+  -0.03649,
+  0.06807,
+  0.83494
+ ],
+ "obj_start": [
+  0.07209,
+  0.11651,
+  0.83493
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02201,
+ "max_track": 0.03621,
+ "finite": true,
+ "state_min": -1.13866,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02234,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00275,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

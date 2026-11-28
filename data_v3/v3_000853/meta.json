@@ -1,0 +1,113 @@
+{
+ "seed": 853,
+ "asset_id": "slide_sealer",
+ "name_en": "slide_sealer",
+ "name_zh": "封片机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000853",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6491763f33bb82170eab658573d1811d0e606d20f598f22cb588fb9019de942b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2416,
+   -0.2005,
+   0.8
+  ],
+  "main_yaw": -1.5038,
+  "main_scale": 0.36751,
+  "bg": [
+   {
+    "id": "automated_dispensing_machine",
+    "x": -0.2885,
+    "y": 0.1062,
+    "z": 0.8,
+    "yaw": 3.103,
+    "scale": 0.06656
+   },
+   {
+    "id": "gas_detector",
+    "x": -0.1944,
+    "y": 0.2236,
+    "z": 0.7937,
+    "yaw": -2.4438,
+    "scale": 0.62852
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.40936,
+   0.57042,
+   1.34704
+  ],
+  "quat": [
+   -0.26814,
+   -0.14566,
+   0.45459,
+   0.8368
+  ],
+  "fovy": 46.708,
+  "azimuth": 2.191,
+  "elevation": 0.2775,
+  "distance": 0.7723
+ },
+ "obj_src": [
+  0.0628,
+  -0.0119,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0319,
+  0.0763,
+  0.835
+ ],
+ "obj_travel": 0.12632,
+ "obj_final": [
+  -0.02743,
+  0.07652,
+  0.83494
+ ],
+ "obj_start": [
+  0.06279,
+  -0.0119,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03068,
+ "max_track": 0.02431,
+ "finite": true,
+ "state_min": -0.3505,
+ "state_max": 0.76683,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00448,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

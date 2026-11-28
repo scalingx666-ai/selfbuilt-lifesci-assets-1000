@@ -1,0 +1,113 @@
+{
+ "seed": 826,
+ "asset_id": "glassware_washer",
+ "name_en": "glassware_washer",
+ "name_zh": "玻璃器皿洗涤机",
+ "archetype": "washer",
+ "robot_kind": "arm_scara",
+ "path": "v3_000826",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5b85de781ea382ff394a95f8704811a3ca630205d09c641be8fa8bdc82236bcd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3659,
+   0.0149,
+   0.8
+  ],
+  "main_yaw": 1.4687,
+  "main_scale": 0.15643,
+  "bg": [
+   {
+    "id": "inverted_microscope",
+    "x": -0.1671,
+    "y": 0.0983,
+    "z": 0.8,
+    "yaw": -2.8029,
+    "scale": 0.23183
+   },
+   {
+    "id": "medical_gas_terminal",
+    "x": -0.2324,
+    "y": -0.1185,
+    "z": 0.8,
+    "yaw": -2.4654,
+    "scale": 0.08498
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50138,
+   -0.68232,
+   1.40152
+  ],
+  "quat": [
+   0.82459,
+   0.46708,
+   -0.15732,
+   -0.27773
+  ],
+  "fovy": 50.143,
+  "azimuth": -2.2205,
+  "elevation": 0.2352,
+  "distance": 0.8152
+ },
+ "obj_src": [
+  0.1014,
+  -0.1292,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0375,
+  -0.09,
+  0.835
+ ],
+ "obj_travel": 0.15579,
+ "obj_final": [
+  -0.04364,
+  -0.07236,
+  0.83494
+ ],
+ "obj_start": [
+  0.10141,
+  -0.12918,
+  0.83494
+ ],
+ "obj_lift": 0.06403,
+ "max_obj_step": 0.04661,
+ "max_track": 0.15866,
+ "finite": true,
+ "state_min": -3.06674,
+ "state_max": 3.099,
+ "eef_max_step": 0.04009,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01868,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

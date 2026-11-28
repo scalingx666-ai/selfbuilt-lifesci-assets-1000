@@ -1,0 +1,113 @@
+{
+ "seed": 861,
+ "asset_id": "road_roughness_profilometer",
+ "name_en": "road_roughness_profilometer",
+ "name_zh": "路面平整度仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000861",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e2ceb17429873a85e4338ea25aa5c6a234e3ce3b8ddf0c8a6f46c1277ab3c845",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3732,
+   0.0188,
+   0.8
+  ],
+  "main_yaw": -1.3765,
+  "main_scale": 0.12159,
+  "bg": [
+   {
+    "id": "tissue_embedding_station",
+    "x": -0.1928,
+    "y": 0.0997,
+    "z": 0.8,
+    "yaw": -3.0048,
+    "scale": 0.07292
+   },
+   {
+    "id": "capsule_machine",
+    "x": -0.2502,
+    "y": -0.0207,
+    "z": 0.8,
+    "yaw": -1.2451,
+    "scale": 0.05928
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72863,
+   -0.28463,
+   1.47927
+  ],
+  "quat": [
+   0.73018,
+   0.36741,
+   -0.25893,
+   -0.51459
+  ],
+  "fovy": 51.324,
+  "azimuth": -2.7986,
+  "elevation": 0.3535,
+  "distance": 0.7943
+ },
+ "obj_src": [
+  0.083,
+  -0.1089,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0321,
+  -0.046,
+  0.835
+ ],
+ "obj_travel": 0.13074,
+ "obj_final": [
+  -0.03214,
+  -0.04697,
+  0.83493
+ ],
+ "obj_start": [
+  0.08301,
+  -0.1089,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02424,
+ "finite": true,
+ "state_min": -2.35265,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00097,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

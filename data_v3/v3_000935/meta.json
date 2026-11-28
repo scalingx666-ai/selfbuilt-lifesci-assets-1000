@@ -1,0 +1,115 @@
+{
+ "seed": 935,
+ "asset_id": "sound_insulation_test_system",
+ "name_en": "sound_insulation_test_system",
+ "name_zh": "隔声性能测试系统",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000935",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f2efdcd4196a8bc3e7c07abe22205f8e7b9e762866c0713a098fa4aa7afafcc1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3209,
+   -0.0149,
+   0.8
+  ],
+  "main_yaw": -1.1125,
+  "main_scale": 0.16655,
+  "bg": [
+   {
+    "id": "surgical_microscope",
+    "x": -0.1738,
+    "y": -0.146,
+    "z": 0.8,
+    "yaw": 1.961,
+    "scale": 0.3319
+   },
+   {
+    "id": "chlamydia_naat_system",
+    "x": -0.1997,
+    "y": 0.1691,
+    "z": 0.8,
+    "yaw": -0.0971,
+    "scale": 0.19709
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.59766,
+   -0.43101,
+   1.42221
+  ],
+  "quat": [
+   0.78216,
+   0.39558,
+   -0.21726,
+   -0.42957
+  ],
+  "fovy": 53.412,
+  "azimuth": -2.5753,
+  "elevation": 0.3485,
+  "distance": 0.7624
+ },
+ "obj_src": [
+  0.0887,
+  -0.0436,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0397,
+  -0.1269,
+  0.835
+ ],
+ "obj_travel": 0.15138,
+ "obj_final": [
+  -0.03765,
+  -0.12696,
+  0.83502
+ ],
+ "obj_start": [
+  0.08872,
+  -0.0436,
+  0.83493
+ ],
+ "obj_lift": 0.09864,
+ "max_obj_step": 0.02184,
+ "max_track": 0.03123,
+ "finite": true,
+ "state_min": -3.09996,
+ "state_max": 1.18891,
+ "eef_max_step": 0.02618,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00205,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00278,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 905,
+ "asset_id": "eyewash_station",
+ "name_en": "eyewash_station",
+ "name_zh": "洗眼器",
+ "archetype": "safety_fixture",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000905",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2162e4a0ba2508d538e75aeef953330f4437ae9c5e618632120b5c0b4e6788d9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3274,
+   -0.2014,
+   0.8
+  ],
+  "main_yaw": 1.5613,
+  "main_scale": 0.15672,
+  "bg": [
+   {
+    "id": "asphalt_softening_point_apparatus",
+    "x": -0.2362,
+    "y": 0.0485,
+    "z": 0.8,
+    "yaw": -2.1318,
+    "scale": 0.15259
+   },
+   {
+    "id": "turbidimeter",
+    "x": -0.1594,
+    "y": 0.1961,
+    "z": 0.8,
+    "yaw": 3.0962,
+    "scale": 0.19156
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.7123,
+   0.02234,
+   1.74705
+  ],
+  "quat": [
+   0.60372,
+   0.22385,
+   -0.26599,
+   -0.7174
+  ],
+  "fovy": 50.388,
+  "azimuth": 2.9699,
+  "elevation": 0.6305,
+  "distance": 0.9069
+ },
+ "obj_src": [
+  0.0966,
+  -0.0999,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0313,
+  -0.0765,
+  0.835
+ ],
+ "obj_travel": 0.12826,
+ "obj_final": [
+  -0.03013,
+  -0.08019,
+  0.83495
+ ],
+ "obj_start": [
+  0.09661,
+  -0.09989,
+  0.83493
+ ],
+ "obj_lift": 0.10072,
+ "max_obj_step": 0.02321,
+ "max_track": 0.02733,
+ "finite": true,
+ "state_min": -3.10091,
+ "state_max": 0.47823,
+ "eef_max_step": 0.02555,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00387,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00431,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

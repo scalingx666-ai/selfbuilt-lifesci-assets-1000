@@ -1,0 +1,115 @@
+{
+ "seed": 865,
+ "asset_id": "step_down_test_apparatus",
+ "name_en": "step_down_test_apparatus",
+ "name_zh": "跳台实验装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000865",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "17d517e988fd672c11fa86a39d06f4641967873f7deb4167c90f9b8c07023f5d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2119,
+   -0.0381,
+   0.8
+  ],
+  "main_yaw": 1.2831,
+  "main_scale": 0.25978,
+  "bg": [
+   {
+    "id": "fire_coating_thickness_gauge",
+    "x": -0.3538,
+    "y": 0.2317,
+    "z": 0.8,
+    "yaw": -2.6501,
+    "scale": 0.62222
+   },
+   {
+    "id": "vaporizer_anesthesia_machine",
+    "x": -0.1975,
+    "y": 0.2302,
+    "z": 0.8,
+    "yaw": 1.3196,
+    "scale": 0.05961
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.63831,
+   -0.22696,
+   1.7525
+  ],
+  "quat": [
+   0.74866,
+   0.27419,
+   -0.20758,
+   -0.56677
+  ],
+  "fovy": 39.281,
+  "azimuth": -2.8668,
+  "elevation": 0.6406,
+  "distance": 0.9048
+ },
+ "obj_src": [
+  0.1319,
+  -0.0875,
+  0.835
+ ],
+ "obj_dst": [
+  0.0195,
+  -0.0012,
+  0.835
+ ],
+ "obj_travel": 0.13973,
+ "obj_final": [
+  0.02104,
+  -0.00246,
+  0.83496
+ ],
+ "obj_start": [
+  0.13191,
+  -0.0875,
+  0.83493
+ ],
+ "obj_lift": 0.10121,
+ "max_obj_step": 0.02254,
+ "max_track": 0.02849,
+ "finite": true,
+ "state_min": -3.09978,
+ "state_max": 2.14497,
+ "eef_max_step": 0.0243,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00199,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00363,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

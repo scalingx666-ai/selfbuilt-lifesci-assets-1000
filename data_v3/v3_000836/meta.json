@@ -1,0 +1,113 @@
+{
+ "seed": 836,
+ "asset_id": "flash_point_tester",
+ "name_en": "flash_point_tester",
+ "name_zh": "闪点测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000836",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "58dbf71967b0c34351dcd0e2d8cdbad912a0442bf34ad005facff1e338542fb2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2983,
+   0.0045,
+   0.8
+  ],
+  "main_yaw": 0.205,
+  "main_scale": 0.34302,
+  "bg": [
+   {
+    "id": "laminar_flow_hood",
+    "x": -0.2048,
+    "y": -0.213,
+    "z": 0.8,
+    "yaw": 0.8953,
+    "scale": 0.0936
+   },
+   {
+    "id": "microplate_reader",
+    "x": -0.3341,
+    "y": 0.196,
+    "z": 0.8,
+    "yaw": 2.9407,
+    "scale": 0.16252
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.28767,
+   0.52731,
+   1.43094
+  ],
+  "quat": [
+   0.22636,
+   0.10498,
+   0.40741,
+   0.8785
+  ],
+  "fovy": 52.55,
+  "azimuth": 1.0664,
+  "elevation": 0.4319,
+  "distance": 0.7004
+ },
+ "obj_src": [
+  0.0477,
+  -0.0246,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0433,
+  -0.0983,
+  0.835
+ ],
+ "obj_travel": 0.11741,
+ "obj_final": [
+  -0.04395,
+  -0.09798,
+  0.83493
+ ],
+ "obj_start": [
+  0.04771,
+  -0.02461,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02424,
+ "finite": true,
+ "state_min": -2.12031,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00073,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

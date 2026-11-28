@@ -1,0 +1,114 @@
+{
+ "seed": 927,
+ "asset_id": "cytotoxicity_analyzer",
+ "name_en": "cytotoxicity_analyzer",
+ "name_zh": "细胞毒性分析仪器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000927",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9eccfeba7167bf01c4e0b9437c40f4cf736d3cfac4e435b84aefacae0b876ad0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3169,
+   -0.1385,
+   0.8
+  ],
+  "main_yaw": -2.7197,
+  "main_scale": 0.39607,
+  "bg": [
+   {
+    "id": "plant_sampling_tools",
+    "x": -0.3789,
+    "y": 0.2227,
+    "z": 0.8,
+    "yaw": -0.0139,
+    "scale": 0.53936
+   },
+   {
+    "id": "inverted_biological_microscope",
+    "x": -0.1542,
+    "y": 0.1766,
+    "z": 0.8,
+    "yaw": 1.4127,
+    "scale": 0.31261
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.08341,
+   0.79119,
+   1.94226
+  ],
+  "quat": [
+   0.03886,
+   0.01308,
+   0.31869,
+   0.94697
+  ],
+  "fovy": 43.76,
+  "azimuth": 1.4888,
+  "elevation": 0.7083,
+  "distance": 1.0653
+ },
+ "obj_src": [
+  0.0925,
+  0.0794,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0071,
+  0.0463,
+  0.835
+ ],
+ "obj_travel": 0.11079,
+ "obj_final": [
+  -0.01304,
+  0.04573,
+  0.83494
+ ],
+ "obj_start": [
+  0.09251,
+  0.0794,
+  0.83493
+ ],
+ "obj_lift": 0.14079,
+ "max_obj_step": 0.03233,
+ "max_track": 0.04576,
+ "finite": true,
+ "state_min": -3.09968,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03451,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00597,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 831,
+ "asset_id": "humidity_logger",
+ "name_en": "humidity_logger",
+ "name_zh": "湿度监测仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_000831",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a214a9f7f3ba1874de8464bd84cc758526f2d5ba86b1852b9e511bd7bdac4b19",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3774,
+   0.1526,
+   0.7837
+  ],
+  "main_yaw": -1.5705,
+  "main_scale": 1.6274,
+  "bg": [
+   {
+    "id": "qc_beads",
+    "x": -0.3313,
+    "y": -0.2195,
+    "z": 0.8,
+    "yaw": -0.3727,
+    "scale": 0.98439
+   },
+   {
+    "id": "interferon_gamma_release_assay_analyzer",
+    "x": -0.2063,
+    "y": -0.0345,
+    "z": 0.8,
+    "yaw": 0.7483,
+    "scale": 0.22395
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74134,
+   0.47076,
+   1.45297
+  ],
+  "quat": [
+   -0.41636,
+   -0.23117,
+   0.42685,
+   0.76877
+  ],
+  "fovy": 51.84,
+  "azimuth": 2.5635,
+  "elevation": 0.2555,
+  "distance": 0.8807
+ },
+ "obj_src": [
+  0.0727,
+  -0.0962,
+  0.835
+ ],
+ "obj_dst": [
+  -0.021,
+  -0.0358,
+  0.835
+ ],
+ "obj_travel": 0.10348,
+ "obj_final": [
+  -0.00501,
+  -0.02789,
+  0.83493
+ ],
+ "obj_start": [
+  0.07272,
+  -0.0962,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.04038,
+ "max_track": 0.27193,
+ "finite": true,
+ "state_min": -2.63641,
+ "state_max": 1.94213,
+ "eef_max_step": 0.03264,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01784,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

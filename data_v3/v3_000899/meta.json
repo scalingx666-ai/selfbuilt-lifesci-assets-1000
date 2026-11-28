@@ -1,0 +1,116 @@
+{
+ "seed": 899,
+ "asset_id": "water_storage_tank",
+ "name_en": "water_storage_tank",
+ "name_zh": "水储罐",
+ "archetype": "gas_cylinder",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000899",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3b32e0494bb463016ef47fdf786b27fe96f384cfb11e01596a270f1a4407a068",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1768,
+   0.0079,
+   0.8
+  ],
+  "main_yaw": -0.9426,
+  "main_scale": 0.16943,
+  "bg": [
+   {
+    "id": "eddy_current_flaw_detector",
+    "x": -0.399,
+    "y": -0.0033,
+    "z": 0.8,
+    "yaw": -0.1881,
+    "scale": 0.21516
+   },
+   {
+    "id": "nucleic_acid_quantifier",
+    "x": -0.3181,
+    "y": 0.1795,
+    "z": 0.8,
+    "yaw": 2.9947,
+    "scale": 0.18283
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.76248,
+   0.21755,
+   1.39747
+  ],
+  "quat": [
+   0.50925,
+   0.28999,
+   -0.40097,
+   -0.70413
+  ],
+  "fovy": 39.93,
+  "azimuth": 2.8231,
+  "elevation": 0.2297,
+  "distance": 0.8697
+ },
+ "obj_src": [
+  0.0834,
+  -0.0858,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0394,
+  -0.0826,
+  0.835
+ ],
+ "obj_travel": 0.11847,
+ "obj_final": [
+  -0.03501,
+  -0.08151,
+  0.83493
+ ],
+ "obj_start": [
+  0.08338,
+  -0.08579,
+  0.83493
+ ],
+ "obj_lift": 0.12251,
+ "max_obj_step": 0.0278,
+ "max_track": 0.03416,
+ "finite": true,
+ "state_min": -2.69574,
+ "state_max": 2.1803,
+ "eef_max_step": 0.03159,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00452,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00348,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

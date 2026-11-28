@@ -1,0 +1,115 @@
+{
+ "seed": 805,
+ "asset_id": "genome_sequencer",
+ "name_en": "genome_sequencer",
+ "name_zh": "基因组测序仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000805",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e4dfa38ce7e1addc944a1fa7832f1d725e0e56df9c3133f194859e901d6ddf35",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.341,
+   -0.0474,
+   0.8
+  ],
+  "main_yaw": -2.5045,
+  "main_scale": 0.11677,
+  "bg": [
+   {
+    "id": "cold_chain_transport_box",
+    "x": -0.182,
+    "y": 0.2395,
+    "z": 0.8,
+    "yaw": 2.2761,
+    "scale": 0.24739
+   },
+   {
+    "id": "aliquoting_system",
+    "x": -0.3496,
+    "y": 0.1642,
+    "z": 0.8,
+    "yaw": -2.3661,
+    "scale": 0.18999
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.28,
+   -0.55172,
+   1.73449
+  ],
+  "quat": [
+   0.92013,
+   0.29405,
+   -0.07873,
+   -0.24636
+  ],
+  "fovy": 52.68,
+  "azimuth": -2.094,
+  "elevation": 0.7478,
+  "distance": 0.815
+ },
+ "obj_src": [
+  0.1139,
+  -0.0579,
+  0.835
+ ],
+ "obj_dst": [
+  0.0015,
+  -0.0491,
+  0.835
+ ],
+ "obj_travel": 0.11237,
+ "obj_final": [
+  0.00182,
+  -0.04966,
+  0.83497
+ ],
+ "obj_start": [
+  0.11389,
+  -0.05789,
+  0.83493
+ ],
+ "obj_lift": 0.12164,
+ "max_obj_step": 0.02764,
+ "max_track": 0.03217,
+ "finite": true,
+ "state_min": -3.09939,
+ "state_max": 2.01617,
+ "eef_max_step": 0.03018,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00064,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00448,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

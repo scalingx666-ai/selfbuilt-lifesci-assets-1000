@@ -1,0 +1,115 @@
+{
+ "seed": 850,
+ "asset_id": "coating_thickness_gauge",
+ "name_en": "coating_thickness_gauge",
+ "name_zh": "涂层测厚仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000850",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c14e02b3714779d926fc7335ed6f36deac7a143328ea2ad88d1530f3e27dd721",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3093,
+   0.0168,
+   0.8
+  ],
+  "main_yaw": -0.807,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "chromatography_system",
+    "x": -0.1738,
+    "y": -0.1314,
+    "z": 0.8,
+    "yaw": 3.0892,
+    "scale": 0.07204
+   },
+   {
+    "id": "metabolic_cage",
+    "x": -0.1954,
+    "y": -0.0011,
+    "z": 0.8,
+    "yaw": 2.2532,
+    "scale": 0.31135
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.40257,
+   -0.36706,
+   1.60132
+  ],
+  "quat": [
+   0.871,
+   0.31008,
+   -0.1278,
+   -0.35898
+  ],
+  "fovy": 53.241,
+  "azimuth": -2.3527,
+  "elevation": 0.6638,
+  "distance": 0.7311
+ },
+ "obj_src": [
+  0.0653,
+  0.0332,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0432,
+  0.0756,
+  0.835
+ ],
+ "obj_travel": 0.11766,
+ "obj_final": [
+  -0.04322,
+  0.07864,
+  0.83498
+ ],
+ "obj_start": [
+  0.06531,
+  0.03319,
+  0.83493
+ ],
+ "obj_lift": 0.101,
+ "max_obj_step": 0.02388,
+ "max_track": 0.02781,
+ "finite": true,
+ "state_min": -3.1007,
+ "state_max": 3.07971,
+ "eef_max_step": 0.02578,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00304,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00513,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

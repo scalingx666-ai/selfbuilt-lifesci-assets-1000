@@ -1,0 +1,113 @@
+{
+ "seed": 923,
+ "asset_id": "image_processing_workstation",
+ "name_en": "image_processing_workstation",
+ "name_zh": "图像处理工作站",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000923",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "66fcdd38073e4dc616b2bea125931a67c9fdf5871a2f721cfe8067b4bc06ce40",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2808,
+   -0.1077,
+   0.8
+  ],
+  "main_yaw": 2.455,
+  "main_scale": 0.43123,
+  "bg": [
+   {
+    "id": "food_additive_detector",
+    "x": -0.2608,
+    "y": 0.1702,
+    "z": 0.8,
+    "yaw": 0.9181,
+    "scale": 0.28011
+   },
+   {
+    "id": "spray_dryer",
+    "x": -0.3938,
+    "y": 0.051,
+    "z": 0.8,
+    "yaw": -3.1079,
+    "scale": 0.08241
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.35158,
+   -0.97099,
+   1.49871
+  ],
+  "quat": [
+   0.8613,
+   0.47404,
+   0.08817,
+   0.1602
+  ],
+  "fovy": 40.01,
+  "azimuth": -1.203,
+  "elevation": 0.2643,
+  "distance": 0.9943
+ },
+ "obj_src": [
+  0.0544,
+  -0.056,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0476,
+  -0.138,
+  0.835
+ ],
+ "obj_travel": 0.12762,
+ "obj_final": [
+  -0.0428,
+  -0.13866,
+  0.83493
+ ],
+ "obj_start": [
+  0.05441,
+  -0.05599,
+  0.83493
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02202,
+ "max_track": 0.04337,
+ "finite": true,
+ "state_min": -1.36942,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02235,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00484,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

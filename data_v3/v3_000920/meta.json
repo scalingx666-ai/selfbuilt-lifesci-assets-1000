@@ -1,0 +1,115 @@
+{
+ "seed": 920,
+ "asset_id": "capsule_filling_machine",
+ "name_en": "capsule_filling_machine",
+ "name_zh": "胶囊填充机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000920",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2218063fe1fc5c453c77fdaac82f74f7e152e3d6920e45205133cad29f7c9c68",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2763,
+   0.1326,
+   0.8
+  ],
+  "main_yaw": -1.0339,
+  "main_scale": 0.36772,
+  "bg": [
+   {
+    "id": "automatic_cell_counter",
+    "x": -0.3954,
+    "y": -0.0965,
+    "z": 0.8,
+    "yaw": 2.0323,
+    "scale": 0.26386
+   },
+   {
+    "id": "hemodialysis_machine",
+    "x": -0.2175,
+    "y": -0.1933,
+    "z": 0.8,
+    "yaw": 0.425,
+    "scale": 0.07225
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.24344,
+   -0.57985,
+   1.31608
+  ],
+  "quat": [
+   0.87312,
+   0.46482,
+   0.06906,
+   0.12973
+  ],
+  "fovy": 54.408,
+  "azimuth": -1.2758,
+  "elevation": 0.2978,
+  "distance": 0.6979
+ },
+ "obj_src": [
+  0.1458,
+  0.1047,
+  0.835
+ ],
+ "obj_dst": [
+  0.0283,
+  0.0408,
+  0.835
+ ],
+ "obj_travel": 0.13462,
+ "obj_final": [
+  0.02814,
+  0.03926,
+  0.83498
+ ],
+ "obj_start": [
+  0.14579,
+  0.10469,
+  0.83493
+ ],
+ "obj_lift": 0.12299,
+ "max_obj_step": 0.02845,
+ "max_track": 0.03223,
+ "finite": true,
+ "state_min": 0.00813,
+ "state_max": 3.0996,
+ "eef_max_step": 0.02963,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00155,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00446,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

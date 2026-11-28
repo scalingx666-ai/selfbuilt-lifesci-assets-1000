@@ -1,0 +1,113 @@
+{
+ "seed": 868,
+ "asset_id": "lead_apron",
+ "name_en": "lead_apron",
+ "name_zh": "铅衣",
+ "archetype": "soft_gear",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000868",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e70b80f70a47ee577771557711256db809cded3187bf3b7200a9743240496b56",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2978,
+   0.0151,
+   0.8
+  ],
+  "main_yaw": 0.4613,
+  "main_scale": 0.5036,
+  "bg": [
+   {
+    "id": "fluorescence_microplate_reader",
+    "x": -0.3893,
+    "y": -0.2156,
+    "z": 0.8,
+    "yaw": 2.378,
+    "scale": 0.2042
+   },
+   {
+    "id": "rebar_scanner",
+    "x": -0.1904,
+    "y": -0.2278,
+    "z": 0.8,
+    "yaw": 1.771,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81799,
+   -0.47592,
+   1.89556
+  ],
+  "quat": [
+   0.80466,
+   0.31392,
+   0.18317,
+   0.4695
+  ],
+  "fovy": 39.16,
+  "azimuth": -0.5144,
+  "elevation": 0.5876,
+  "distance": 1.1064
+ },
+ "obj_src": [
+  0.0823,
+  -0.0352,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0192,
+  -0.0712,
+  0.835
+ ],
+ "obj_travel": 0.10787,
+ "obj_final": [
+  -0.01939,
+  -0.07122,
+  0.83494
+ ],
+ "obj_start": [
+  0.08229,
+  -0.0352,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.0081,
+ "finite": true,
+ "state_min": -0.35065,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00019,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 847,
+ "asset_id": "heated_water_bath",
+ "name_en": "heated_water_bath",
+ "name_zh": "加热搅拌水浴",
+ "archetype": "bath",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000847",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1a0632889865509bfcce09c3fbaf11bd8ab04dbbfddc20b938fe82ca671e7b96",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3647,
+   -0.0466,
+   0.8
+  ],
+  "main_yaw": 1.7293,
+  "main_scale": 0.59562,
+  "bg": [
+   {
+    "id": "withstand_voltage_tester",
+    "x": -0.1538,
+    "y": -0.1807,
+    "z": 0.8,
+    "yaw": 1.8043,
+    "scale": 0.18649
+   },
+   {
+    "id": "phase_contrast_microscope",
+    "x": -0.3788,
+    "y": 0.2327,
+    "z": 0.8,
+    "yaw": -0.8085,
+    "scale": 0.21855
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.61693,
+   -0.45994,
+   1.49106
+  ],
+  "quat": [
+   0.81359,
+   0.39711,
+   0.18629,
+   0.38167
+  ],
+  "fovy": 52.505,
+  "azimuth": -0.6935,
+  "elevation": 0.3831,
+  "distance": 0.8549
+ },
+ "obj_src": [
+  0.0969,
+  0.1156,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0037,
+  0.1084,
+  0.835
+ ],
+ "obj_travel": 0.10506,
+ "obj_final": [
+  -0.00785,
+  0.10751,
+  0.83504
+ ],
+ "obj_start": [
+  0.0969,
+  0.11562,
+  0.83494
+ ],
+ "obj_lift": 0.13704,
+ "max_obj_step": 0.03022,
+ "max_track": 0.04627,
+ "finite": true,
+ "state_min": -3.1002,
+ "state_max": 0.03101,
+ "eef_max_step": 0.03446,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00424,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00532,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

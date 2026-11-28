@@ -1,0 +1,113 @@
+{
+ "seed": 888,
+ "asset_id": "dental_cadcam_furnace",
+ "name_en": "dental_cadcam_furnace",
+ "name_zh": "CAD/CAM 烤瓷炉",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000888",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "774bfb4524366801d3fd78e7ae0ab360b4371e0a01f072a5fdac3ba2f30c8474",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3732,
+   -0.0581,
+   0.8
+  ],
+  "main_yaw": -2.9688,
+  "main_scale": 0.27587,
+  "bg": [
+   {
+    "id": "acidity_meter",
+    "x": -0.2367,
+    "y": -0.2398,
+    "z": 0.7929,
+    "yaw": -0.8732,
+    "scale": 0.71122
+   },
+   {
+    "id": "anemometer",
+    "x": -0.2483,
+    "y": 0.204,
+    "z": 0.7907,
+    "yaw": -0.1258,
+    "scale": 0.92502
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76803,
+   -0.0423,
+   1.75726
+  ],
+  "quat": [
+   0.66697,
+   0.24672,
+   0.24391,
+   0.65939
+  ],
+  "fovy": 50.715,
+  "azimuth": -0.0114,
+  "elevation": 0.6324,
+  "distance": 0.946
+ },
+ "obj_src": [
+  0.1057,
+  -0.0406,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0123,
+  -0.0356,
+  0.835
+ ],
+ "obj_travel": 0.11792,
+ "obj_final": [
+  -0.01212,
+  -0.03561,
+  0.83493
+ ],
+ "obj_start": [
+  0.1057,
+  -0.04059,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00944,
+ "finite": true,
+ "state_min": -0.34979,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00018,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 900,
+ "asset_id": "liquid_nitrogen_dewar",
+ "name_en": "liquid_nitrogen_dewar",
+ "name_zh": "液氮罐",
+ "archetype": "liquid_nitrogen_dewar",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000900",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "24f478491158966dee55fb0aa59973970d4b973b00b9c8d98e46976fc41949e0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1894,
+   -0.1418,
+   0.8
+  ],
+  "main_yaw": -2.862,
+  "main_scale": 0.29355,
+  "bg": [
+   {
+    "id": "vaporizer_anesthesia_machine",
+    "x": -0.3482,
+    "y": 0.0033,
+    "z": 0.8,
+    "yaw": 1.9362,
+    "scale": 0.05961
+   },
+   {
+    "id": "digital_radiography_system",
+    "x": -0.3467,
+    "y": -0.2068,
+    "z": 0.8,
+    "yaw": -1.6867,
+    "scale": 0.11077
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.22637,
+   -0.57921,
+   1.59299
+  ],
+  "quat": [
+   0.90695,
+   0.32903,
+   -0.0897,
+   -0.24725
+  ],
+  "fovy": 49.678,
+  "azimuth": -2.1031,
+  "elevation": 0.6484,
+  "distance": 0.7317
+ },
+ "obj_src": [
+  0.1409,
+  -0.0945,
+  0.835
+ ],
+ "obj_dst": [
+  0.027,
+  -0.0893,
+  0.835
+ ],
+ "obj_travel": 0.11197,
+ "obj_final": [
+  0.02906,
+  -0.08911,
+  0.83495
+ ],
+ "obj_start": [
+  0.1409,
+  -0.09448,
+  0.83493
+ ],
+ "obj_lift": 0.09741,
+ "max_obj_step": 0.02125,
+ "max_track": 0.03111,
+ "finite": true,
+ "state_min": -2.3271,
+ "state_max": 3.10012,
+ "eef_max_step": 0.02452,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00207,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00332,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

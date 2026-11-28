@@ -1,0 +1,114 @@
+{
+ "seed": 937,
+ "asset_id": "vacuum_oven",
+ "name_en": "vacuum_oven",
+ "name_zh": "真空干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000937",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fb29931b9740c0a1802ca4112a04b6625a0892a7e5eb2dd14d6ee861e5ee3ea9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2318,
+   0.2016,
+   0.8
+  ],
+  "main_yaw": -2.4521,
+  "main_scale": 0.38065,
+  "bg": [
+   {
+    "id": "cold_chain_transport_box",
+    "x": -0.145,
+    "y": -0.2228,
+    "z": 0.8,
+    "yaw": -0.815,
+    "scale": 0.29341
+   },
+   {
+    "id": "airflow_hood",
+    "x": -0.2868,
+    "y": -0.0903,
+    "z": 0.8,
+    "yaw": 1.8695,
+    "scale": 0.11714
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.18693,
+   -0.85915,
+   1.46311
+  ],
+  "quat": [
+   0.86418,
+   0.48702,
+   -0.06212,
+   -0.11022
+  ],
+  "fovy": 40.717,
+  "azimuth": -1.8245,
+  "elevation": 0.2403,
+  "distance": 0.9842
+ },
+ "obj_src": [
+  0.1333,
+  0.0162,
+  0.835
+ ],
+ "obj_dst": [
+  0.0106,
+  -0.0015,
+  0.835
+ ],
+ "obj_travel": 0.12435,
+ "obj_final": [
+  0.00992,
+  0.00083,
+  0.83494
+ ],
+ "obj_start": [
+  0.13331,
+  0.01621,
+  0.83493
+ ],
+ "obj_lift": 0.11959,
+ "max_obj_step": 0.02578,
+ "max_track": 0.03268,
+ "finite": true,
+ "state_min": -3.09966,
+ "state_max": 2.14578,
+ "eef_max_step": 0.02939,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00242,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

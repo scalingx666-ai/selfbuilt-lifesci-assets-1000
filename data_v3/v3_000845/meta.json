@@ -1,0 +1,115 @@
+{
+ "seed": 845,
+ "asset_id": "visible_light_transmittance_meter",
+ "name_en": "visible_light_transmittance_meter",
+ "name_zh": "可见光透射比遮阳系数检测仪",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000845",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "debbd9bee822875217fb8022ac0cee6b183f2970634b3cfe44c4693ac1f9fc3b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1748,
+   -0.2098,
+   0.8
+  ],
+  "main_yaw": -0.0944,
+  "main_scale": 0.14175,
+  "bg": [
+   {
+    "id": "hand_dryer",
+    "x": -0.2422,
+    "y": 0.2012,
+    "z": 0.8,
+    "yaw": 0.5277,
+    "scale": 0.14052
+   },
+   {
+    "id": "magnetic_bead_separation_system",
+    "x": -0.353,
+    "y": -0.1497,
+    "z": 0.8,
+    "yaw": 1.1952,
+    "scale": 0.2351
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57797,
+   0.16787,
+   1.52471
+  ],
+  "quat": [
+   0.54518,
+   0.20721,
+   0.2886,
+   0.75931
+  ],
+  "fovy": 55.423,
+  "azimuth": 0.3254,
+  "elevation": 0.6097,
+  "distance": 0.6825
+ },
+ "obj_src": [
+  0.0858,
+  0.1117,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0197,
+  0.0594,
+  0.835
+ ],
+ "obj_travel": 0.11914,
+ "obj_final": [
+  -0.02116,
+  0.05924,
+  0.83506
+ ],
+ "obj_start": [
+  0.0858,
+  0.11172,
+  0.83493
+ ],
+ "obj_lift": 0.09874,
+ "max_obj_step": 0.02269,
+ "max_track": 0.03072,
+ "finite": true,
+ "state_min": -2.29057,
+ "state_max": 3.10045,
+ "eef_max_step": 0.02537,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00147,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00408,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

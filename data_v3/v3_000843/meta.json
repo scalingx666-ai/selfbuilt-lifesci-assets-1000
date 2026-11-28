@@ -1,0 +1,113 @@
+{
+ "seed": 843,
+ "asset_id": "ana_immunofluorescence_workstation",
+ "name_en": "ana_immunofluorescence_workstation",
+ "name_zh": "ANA 荧光免疫组化工作站",
+ "archetype": "microscope",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000843",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bf99e103a98e745b0e5eab878433b70c2177bafc73b00718a512968df018619f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.377,
+   -0.1594,
+   0.8
+  ],
+  "main_yaw": -2.1283,
+  "main_scale": 0.33323,
+  "bg": [
+   {
+    "id": "electrophoresis_tank",
+    "x": -0.2706,
+    "y": 0.2135,
+    "z": 0.8,
+    "yaw": 1.5004,
+    "scale": 0.18489
+   },
+   {
+    "id": "nmr_spectrometer",
+    "x": -0.2273,
+    "y": -0.1925,
+    "z": 0.8,
+    "yaw": 2.2703,
+    "scale": 0.05798
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85557,
+   0.65977,
+   1.54532
+  ],
+  "quat": [
+   0.36918,
+   0.21165,
+   0.45008,
+   0.78507
+  ],
+  "fovy": 42.841,
+  "azimuth": 0.6917,
+  "elevation": 0.2228,
+  "distance": 1.1389
+ },
+ "obj_src": [
+  0.0961,
+  -0.0603,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0187,
+  0.025,
+  0.835
+ ],
+ "obj_travel": 0.14318,
+ "obj_final": [
+  -0.01889,
+  0.02498,
+  0.83493
+ ],
+ "obj_start": [
+  0.09611,
+  -0.0603,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00915,
+ "finite": true,
+ "state_min": -0.35076,
+ "state_max": 0.13929,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0002,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

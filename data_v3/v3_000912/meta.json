@@ -1,0 +1,114 @@
+{
+ "seed": 912,
+ "asset_id": "specimen_weighing_station",
+ "name_en": "specimen_weighing_station",
+ "name_zh": "标本称重工作站",
+ "archetype": "cart",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000912",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "361a144ca594a016c6f36126dca3b6b0a197c99d52ddab9b52f6d559f32ec53d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3462,
+   0.0568,
+   0.8
+  ],
+  "main_yaw": -1.6962,
+  "main_scale": 0.21438,
+  "bg": [
+   {
+    "id": "metabolic_analyzer",
+    "x": -0.1734,
+    "y": -0.0453,
+    "z": 0.8,
+    "yaw": -0.5244,
+    "scale": 0.05666
+   },
+   {
+    "id": "hazardous_cabinet",
+    "x": -0.1771,
+    "y": 0.1681,
+    "z": 0.8,
+    "yaw": 3.0432,
+    "scale": 0.08155
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.61072,
+   0.41473,
+   1.682
+  ],
+  "quat": [
+   0.44696,
+   0.1739,
+   0.31817,
+   0.81777
+  ],
+  "fovy": 50.755,
+  "azimuth": 0.5704,
+  "elevation": 0.5899,
+  "distance": 0.8797
+ },
+ "obj_src": [
+  0.0663,
+  -0.0229,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0385,
+  0.0041,
+  0.835
+ ],
+ "obj_travel": 0.10727,
+ "obj_final": [
+  -0.03808,
+  0.00185,
+  0.83494
+ ],
+ "obj_start": [
+  0.0663,
+  -0.0229,
+  0.83493
+ ],
+ "obj_lift": 0.09782,
+ "max_obj_step": 0.02223,
+ "max_track": 0.03105,
+ "finite": true,
+ "state_min": -3.09971,
+ "state_max": 0.27104,
+ "eef_max_step": 0.02513,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00229,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

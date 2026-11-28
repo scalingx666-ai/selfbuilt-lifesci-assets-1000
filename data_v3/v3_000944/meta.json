@@ -1,0 +1,116 @@
+{
+ "seed": 944,
+ "asset_id": "ms_vacuum_pump",
+ "name_en": "ms_vacuum_pump",
+ "name_zh": "质谱真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000944",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "080c81605eb79057139adcec6bcafe4838b4b76890fd1b0c1c9770839b6ceb8e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2412,
+   0.1765,
+   0.8
+  ],
+  "main_yaw": 0.7562,
+  "main_scale": 0.40861,
+  "bg": [
+   {
+    "id": "centrifuge",
+    "x": -0.2534,
+    "y": -0.2246,
+    "z": 0.8,
+    "yaw": -1.5872,
+    "scale": 0.38095
+   },
+   {
+    "id": "portable_ecg",
+    "x": -0.379,
+    "y": -0.0163,
+    "z": 0.7907,
+    "yaw": 1.9801,
+    "scale": 0.93379
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.13923,
+   -0.7293,
+   1.37692
+  ],
+  "quat": [
+   0.86631,
+   0.48797,
+   -0.05241,
+   -0.09304
+  ],
+  "fovy": 40.962,
+  "azimuth": -1.7848,
+  "elevation": 0.2409,
+  "distance": 0.8525
+ },
+ "obj_src": [
+  0.1067,
+  0.035,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0192,
+  0.0886,
+  0.835
+ ],
+ "obj_travel": 0.13674,
+ "obj_final": [
+  -0.02089,
+  0.08418,
+  0.83493
+ ],
+ "obj_start": [
+  0.1067,
+  0.03499,
+  0.83494
+ ],
+ "obj_lift": 0.12078,
+ "max_obj_step": 0.02821,
+ "max_track": 0.03206,
+ "finite": true,
+ "state_min": -2.39792,
+ "state_max": 0.08221,
+ "eef_max_step": 0.03093,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00474,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00434,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

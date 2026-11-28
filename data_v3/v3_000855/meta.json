@@ -1,0 +1,115 @@
+{
+ "seed": 855,
+ "asset_id": "carbohydrate_analyzer",
+ "name_en": "carbohydrate_analyzer",
+ "name_zh": "碳水化合物测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000855",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cea93af2cc7bc5c8fd24aabc6d95378ede985401774fc7f10b448359c5c287d5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.323,
+   -0.1663,
+   0.8
+  ],
+  "main_yaw": 0.97,
+  "main_scale": 0.40772,
+  "bg": [
+   {
+    "id": "hazardous_cabinet",
+    "x": -0.2089,
+    "y": 0.0301,
+    "z": 0.8,
+    "yaw": 0.2998,
+    "scale": 0.08155
+   },
+   {
+    "id": "vacuum_oven",
+    "x": -0.1927,
+    "y": 0.2107,
+    "z": 0.8,
+    "yaw": 3.1195,
+    "scale": 0.17255
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.44622,
+   0.31296,
+   1.64357
+  ],
+  "quat": [
+   0.38284,
+   0.13195,
+   0.29794,
+   0.86444
+  ],
+  "fovy": 53.122,
+  "azimuth": 0.737,
+  "elevation": 0.6896,
+  "distance": 0.7752
+ },
+ "obj_src": [
+  0.067,
+  -0.0766,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0306,
+  -0.072,
+  0.835
+ ],
+ "obj_travel": 0.1016,
+ "obj_final": [
+  -0.03438,
+  -0.06948,
+  0.83497
+ ],
+ "obj_start": [
+  0.06696,
+  -0.07661,
+  0.83493
+ ],
+ "obj_lift": 0.1169,
+ "max_obj_step": 0.02664,
+ "max_track": 0.03647,
+ "finite": true,
+ "state_min": -2.30885,
+ "state_max": 3.09964,
+ "eef_max_step": 0.03092,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00455,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00352,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

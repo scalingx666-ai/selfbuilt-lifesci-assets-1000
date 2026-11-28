@@ -1,0 +1,113 @@
+{
+ "seed": 833,
+ "asset_id": "transmission_electron_microscope",
+ "name_en": "transmission_electron_microscope",
+ "name_zh": "透射电镜",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000833",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "098dbb6f91ff91f51cf907353956a5ab4a3fb9e8327662ffaf6595cf870e404a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3005,
+   -0.1033,
+   0.8
+  ],
+  "main_yaw": -0.8491,
+  "main_scale": 0.13201,
+  "bg": [
+   {
+    "id": "sand_replacement_cylinder",
+    "x": -0.2776,
+    "y": 0.2131,
+    "z": 0.8,
+    "yaw": 0.368,
+    "scale": 0.62222
+   },
+   {
+    "id": "vacuum_concentrator",
+    "x": -0.3669,
+    "y": 0.0743,
+    "z": 0.8,
+    "yaw": -1.8686,
+    "scale": 0.13641
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.21966,
+   -0.69789,
+   1.62575
+  ],
+  "quat": [
+   0.90746,
+   0.38499,
+   -0.06569,
+   -0.15484
+  ],
+  "fovy": 49.277,
+  "azimuth": -1.9088,
+  "elevation": 0.5139,
+  "distance": 0.8683
+ },
+ "obj_src": [
+  0.1222,
+  0.1248,
+  0.835
+ ],
+ "obj_dst": [
+  0.0026,
+  0.0404,
+  0.835
+ ],
+ "obj_travel": 0.14619,
+ "obj_final": [
+  0.00274,
+  0.04052,
+  0.83493
+ ],
+ "obj_start": [
+  0.12219,
+  0.1248,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00958,
+ "finite": true,
+ "state_min": -0.33647,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00019,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

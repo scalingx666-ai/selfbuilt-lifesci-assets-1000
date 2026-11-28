@@ -1,0 +1,115 @@
+{
+ "seed": 895,
+ "asset_id": "single_cell_sequencing_platform",
+ "name_en": "single_cell_sequencing_platform",
+ "name_zh": "单细胞测序平台",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000895",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c6635fb82f0015f4f47ae8287ccdb5aeb944edb480148b59803e653c735de7b2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.217,
+   0.0937,
+   0.8
+  ],
+  "main_yaw": -0.6547,
+  "main_scale": 0.10062,
+  "bg": [
+   {
+    "id": "ms_vacuum_pump",
+    "x": -0.321,
+    "y": -0.2262,
+    "z": 0.8,
+    "yaw": -2.7712,
+    "scale": 0.27453
+   },
+   {
+    "id": "chemiluminescence_detector",
+    "x": -0.3348,
+    "y": 0.2287,
+    "z": 0.8,
+    "yaw": -0.1221,
+    "scale": 0.14402
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.09288,
+   -0.79318,
+   1.44287
+  ],
+  "quat": [
+   0.87868,
+   0.47135,
+   -0.03583,
+   -0.0668
+  ],
+  "fovy": 42.781,
+  "azimuth": -1.7225,
+  "elevation": 0.2902,
+  "distance": 0.8613
+ },
+ "obj_src": [
+  0.078,
+  -0.0334,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0335,
+  -0.0052,
+  0.835
+ ],
+ "obj_travel": 0.11836,
+ "obj_final": [
+  -0.03683,
+  -0.00468,
+  0.83504
+ ],
+ "obj_start": [
+  0.07799,
+  -0.0334,
+  0.83493
+ ],
+ "obj_lift": 0.13767,
+ "max_obj_step": 0.03091,
+ "max_track": 0.04496,
+ "finite": true,
+ "state_min": -2.35527,
+ "state_max": 3.10043,
+ "eef_max_step": 0.03597,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00337,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00447,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

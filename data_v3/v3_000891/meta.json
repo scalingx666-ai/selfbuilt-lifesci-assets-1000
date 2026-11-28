@@ -1,0 +1,113 @@
+{
+ "seed": 891,
+ "asset_id": "degasser",
+ "name_en": "degasser",
+ "name_zh": "脱气机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000891",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ab23f8316f624b123f1ebcd1d404a590e4a3dd6e9d8ea84e0c8415544bd779fc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.365,
+   0.2073,
+   0.8
+  ],
+  "main_yaw": -1.8534,
+  "main_scale": 0.42428,
+  "bg": [
+   {
+    "id": "microaerophilic_incubator",
+    "x": -0.2318,
+    "y": 0.0135,
+    "z": 0.8,
+    "yaw": 0.5817,
+    "scale": 0.13606
+   },
+   {
+    "id": "labeler_2",
+    "x": -0.3442,
+    "y": -0.1864,
+    "z": 0.8,
+    "yaw": -2.758,
+    "scale": 0.23368
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.30231,
+   0.64754,
+   1.69924
+  ],
+  "quat": [
+   -0.19698,
+   -0.07049,
+   0.32947,
+   0.9207
+  ],
+  "fovy": 49.385,
+  "azimuth": 1.9923,
+  "elevation": 0.6596,
+  "distance": 0.8199
+ },
+ "obj_src": [
+  0.0504,
+  0.0132,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0492,
+  0.0048,
+  0.835
+ ],
+ "obj_travel": 0.10014,
+ "obj_final": [
+  -0.04939,
+  0.0047,
+  0.83493
+ ],
+ "obj_start": [
+  0.05039,
+  0.01321,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.0207,
+ "max_track": 0.02431,
+ "finite": true,
+ "state_min": -0.4484,
+ "state_max": 2.41765,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00021,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

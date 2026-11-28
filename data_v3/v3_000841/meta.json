@@ -1,0 +1,113 @@
+{
+ "seed": 841,
+ "asset_id": "air_change_rate_meter",
+ "name_en": "air_change_rate_meter",
+ "name_zh": "换气次数检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "path": "v3_000841",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b523a7c04bf02af94a7fdbdc15f4f92da2540419a8940d824b6eccff3a680eff",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2617,
+   0.0573,
+   0.8
+  ],
+  "main_yaw": -1.9093,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "raman_spectrometer",
+    "x": -0.3672,
+    "y": -0.1195,
+    "z": 0.8,
+    "yaw": -2.6716,
+    "scale": 0.07237
+   },
+   {
+    "id": "concrete_curing_chamber",
+    "x": -0.1947,
+    "y": 0.1962,
+    "z": 0.8,
+    "yaw": -0.5027,
+    "scale": 0.25256
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.58918,
+   -0.12493,
+   1.31943
+  ],
+  "quat": [
+   0.70247,
+   0.38093,
+   0.28658,
+   0.52849
+  ],
+  "fovy": 52.772,
+  "azimuth": -0.2808,
+  "elevation": 0.2793,
+  "distance": 0.6284
+ },
+ "obj_src": [
+  0.1063,
+  0.0767,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0244,
+  0.0359,
+  0.835
+ ],
+ "obj_travel": 0.13881,
+ "obj_final": [
+  -0.01851,
+  0.01595,
+  0.83494
+ ],
+ "obj_start": [
+  0.10631,
+  0.07669,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.04382,
+ "max_track": 0.29002,
+ "finite": true,
+ "state_min": -2.65827,
+ "state_max": 2.38424,
+ "eef_max_step": 0.03457,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0208,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

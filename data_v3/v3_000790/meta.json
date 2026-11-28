@@ -1,0 +1,115 @@
+{
+ "seed": 790,
+ "asset_id": "erythrocyte_sedimentation_analyzer",
+ "name_en": "erythrocyte_sedimentation_analyzer",
+ "name_zh": "血沉分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000790",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8f8d9f5c8a715c3745532f954a379b8cf36b88d8aa2ead3f3bfc8c504faf0c0d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3164,
+   -0.1107,
+   0.8
+  ],
+  "main_yaw": 2.4636,
+  "main_scale": 0.35131,
+  "bg": [
+   {
+    "id": "co2_incubator",
+    "x": -0.3374,
+    "y": 0.1946,
+    "z": 0.8,
+    "yaw": 2.7389,
+    "scale": 0.13241
+   },
+   {
+    "id": "torque_tester",
+    "x": -0.1817,
+    "y": 0.1025,
+    "z": 0.8,
+    "yaw": 1.1266,
+    "scale": 0.25951
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13294,
+   -1.00418,
+   1.92366
+  ],
+  "quat": [
+   0.93232,
+   0.35766,
+   0.01916,
+   0.04995
+  ],
+  "fovy": 38.32,
+  "azimuth": -1.4637,
+  "elevation": 0.6019,
+  "distance": 1.1439
+ },
+ "obj_src": [
+  0.1384,
+  -0.1089,
+  0.835
+ ],
+ "obj_dst": [
+  0.0068,
+  -0.0568,
+  0.835
+ ],
+ "obj_travel": 0.14028,
+ "obj_final": [
+  0.00809,
+  -0.05694,
+  0.83495
+ ],
+ "obj_start": [
+  0.13838,
+  -0.10891,
+  0.83493
+ ],
+ "obj_lift": 0.10075,
+ "max_obj_step": 0.02243,
+ "max_track": 0.02904,
+ "finite": true,
+ "state_min": -3.09993,
+ "state_max": 1.98901,
+ "eef_max_step": 0.02485,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00129,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00376,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

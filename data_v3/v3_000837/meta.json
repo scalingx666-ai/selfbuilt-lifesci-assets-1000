@@ -1,0 +1,114 @@
+{
+ "seed": 837,
+ "asset_id": "cell_counting_viability_analyzer",
+ "name_en": "cell_counting_viability_analyzer",
+ "name_zh": "细胞计数与活率检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000837",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a2d44711a7060f141f320636a1cd6a6da4aaf8f5614358f9da46ca7554aad0b2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3202,
+   0.1894,
+   0.8
+  ],
+  "main_yaw": -3.1083,
+  "main_scale": 0.30868,
+  "bg": [
+   {
+    "id": "non_invasive_ventilator",
+    "x": -0.3007,
+    "y": -0.1117,
+    "z": 0.8,
+    "yaw": -1.0106,
+    "scale": 0.06025
+   },
+   {
+    "id": "focused_ultrasound_therapy_system",
+    "x": -0.1376,
+    "y": -0.2191,
+    "z": 0.8,
+    "yaw": -0.9943,
+    "scale": 0.07348
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66184,
+   -0.419,
+   1.98958
+  ],
+  "quat": [
+   0.84324,
+   0.2715,
+   0.14219,
+   0.44162
+  ],
+  "fovy": 40.503,
+  "azimuth": -0.6059,
+  "elevation": 0.7422,
+  "distance": 1.0901
+ },
+ "obj_src": [
+  0.0671,
+  -0.0124,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0411,
+  0.0033,
+  0.835
+ ],
+ "obj_travel": 0.11623,
+ "obj_final": [
+  -0.04764,
+  0.00622,
+  0.83506
+ ],
+ "obj_start": [
+  0.06709,
+  -0.01238,
+  0.83493
+ ],
+ "obj_lift": 0.13906,
+ "max_obj_step": 0.031,
+ "max_track": 0.04721,
+ "finite": true,
+ "state_min": -2.39001,
+ "state_max": 3.10007,
+ "eef_max_step": 0.03553,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00716,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

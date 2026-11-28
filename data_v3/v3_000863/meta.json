@@ -1,0 +1,113 @@
+{
+ "seed": 863,
+ "asset_id": "pcr_thermal_cycler",
+ "name_en": "pcr_thermal_cycler",
+ "name_zh": "PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000863",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c4c5f25191853ce9670c69f106c381aa6a4a2d306258083d5ec19f96b1dde1cd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2564,
+   -0.0812,
+   0.8
+  ],
+  "main_yaw": 0.8582,
+  "main_scale": 0.36681,
+  "bg": [
+   {
+    "id": "medical_low_temperature_freezer",
+    "x": -0.1842,
+    "y": 0.1673,
+    "z": 0.8,
+    "yaw": -2.2729,
+    "scale": 0.10504
+   },
+   {
+    "id": "electrophoresis_transfer_box",
+    "x": -0.3395,
+    "y": 0.1763,
+    "z": 0.8,
+    "yaw": -3.139,
+    "scale": 0.18768
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.36753,
+   0.87266,
+   1.50966
+  ],
+  "quat": [
+   -0.19455,
+   -0.1047,
+   0.46218,
+   0.85882
+  ],
+  "fovy": 39.073,
+  "azimuth": 2.0163,
+  "elevation": 0.287,
+  "distance": 1.0222
+ },
+ "obj_src": [
+  0.1409,
+  0.0326,
+  0.835
+ ],
+ "obj_dst": [
+  0.0354,
+  0.0005,
+  0.835
+ ],
+ "obj_travel": 0.10991,
+ "obj_final": [
+  0.03576,
+  0.00054,
+  0.83493
+ ],
+ "obj_start": [
+  0.1409,
+  0.0326,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00842,
+ "finite": true,
+ "state_min": -0.30258,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00037,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

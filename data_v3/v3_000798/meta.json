@@ -1,0 +1,113 @@
+{
+ "seed": 798,
+ "asset_id": "personal_dosimeter",
+ "name_en": "personal_dosimeter",
+ "name_zh": "个人剂量监测仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000798",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "124463854e62f8572a6686a126bc7e3f214c669e160e8bd1f370f5a0a83e1e9b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3311,
+   -0.1414,
+   0.7892
+  ],
+  "main_yaw": 0.6358,
+  "main_scale": 1.07919,
+  "bg": [
+   {
+    "id": "auto_sampler",
+    "x": -0.1862,
+    "y": 0.238,
+    "z": 0.8,
+    "yaw": -0.2935,
+    "scale": 0.20365
+   },
+   {
+    "id": "column_oven",
+    "x": -0.3093,
+    "y": 0.1185,
+    "z": 0.8,
+    "yaw": 0.2604,
+    "scale": 0.1339
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43329,
+   -0.79521,
+   1.81574
+  ],
+  "quat": [
+   0.89958,
+   0.37126,
+   0.08776,
+   0.21264
+  ],
+  "fovy": 47.109,
+  "azimuth": -1.1066,
+  "elevation": 0.5386,
+  "distance": 1.0702
+ },
+ "obj_src": [
+  0.1327,
+  0.1219,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0137,
+  0.1245,
+  0.835
+ ],
+ "obj_travel": 0.14622,
+ "obj_final": [
+  -0.0135,
+  0.12452,
+  0.83493
+ ],
+ "obj_start": [
+  0.1327,
+  0.12192,
+  0.83494
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02231,
+ "max_track": 0.01171,
+ "finite": true,
+ "state_min": -0.35123,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02236,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0002,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

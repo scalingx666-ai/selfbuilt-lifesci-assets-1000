@@ -1,0 +1,113 @@
+{
+ "seed": 873,
+ "asset_id": "endurance_testing_machine",
+ "name_en": "endurance_testing_machine",
+ "name_zh": "持久试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000873",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "08db78becff250910075ad883fde48de4ebb282eda72d5a697e2a2da075ce0fb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2435,
+   0.1017,
+   0.8
+  ],
+  "main_yaw": -2.5939,
+  "main_scale": 0.12986,
+  "bg": [
+   {
+    "id": "elisa_plate_washer",
+    "x": -0.242,
+    "y": -0.0907,
+    "z": 0.8,
+    "yaw": -2.4916,
+    "scale": 0.12513
+   },
+   {
+    "id": "medical_low_temperature_freezer",
+    "x": -0.2906,
+    "y": 0.2399,
+    "z": 0.8,
+    "yaw": 0.2772,
+    "scale": 0.10504
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.11121,
+   0.6508,
+   1.3175
+  ],
+  "quat": [
+   0.06549,
+   0.03553,
+   0.47555,
+   0.87653
+  ],
+  "fovy": 54.788,
+  "azimuth": 1.4217,
+  "elevation": 0.2788,
+  "distance": 0.6758
+ },
+ "obj_src": [
+  0.0477,
+  -0.0237,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0455,
+  -0.0446,
+  0.835
+ ],
+ "obj_travel": 0.09478,
+ "obj_final": [
+  -0.04488,
+  -0.04394,
+  0.83493
+ ],
+ "obj_start": [
+  0.04771,
+  -0.02368,
+  0.83494
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02205,
+ "max_track": 0.04563,
+ "finite": true,
+ "state_min": -0.35047,
+ "state_max": 1.43711,
+ "eef_max_step": 0.02238,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00091,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 877,
+ "asset_id": "sediment_thickness_profiler",
+ "name_en": "sediment_thickness_profiler",
+ "name_zh": "沉积物厚度检测设备",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000877",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ffc0075f6e1738c9557c65d6403ade1d6c845de46092ff734ed31cfcd7be3cf7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3735,
+   -0.0513,
+   0.8
+  ],
+  "main_yaw": 0.7153,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "dust_monitor",
+    "x": -0.1446,
+    "y": -0.1116,
+    "z": 0.8,
+    "yaw": -0.7031,
+    "scale": 0.62222
+   },
+   {
+    "id": "fan_filter_unit",
+    "x": -0.3754,
+    "y": 0.1124,
+    "z": 0.8,
+    "yaw": -1.9366,
+    "scale": 0.07632
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.21145,
+   0.70214,
+   1.64278
+  ],
+  "quat": [
+   0.13622,
+   0.05848,
+   0.39012,
+   0.90875
+  ],
+  "fovy": 50.034,
+  "azimuth": 1.2732,
+  "elevation": 0.5033,
+  "distance": 0.8985
+ },
+ "obj_src": [
+  0.0435,
+  -0.0841,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0473,
+  -0.0585,
+  0.835
+ ],
+ "obj_travel": 0.09609,
+ "obj_final": [
+  -0.04979,
+  -0.06112,
+  0.83494
+ ],
+ "obj_start": [
+  0.04351,
+  -0.08411,
+  0.83493
+ ],
+ "obj_lift": 0.14623,
+ "max_obj_step": 0.0341,
+ "max_track": 0.03848,
+ "finite": true,
+ "state_min": -3.09955,
+ "state_max": 0.29092,
+ "eef_max_step": 0.03595,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00361,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00523,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
