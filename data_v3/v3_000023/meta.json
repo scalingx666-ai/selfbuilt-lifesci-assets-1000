@@ -1,0 +1,113 @@
+{
+ "seed": 23,
+ "asset_id": "gel_documentation_system",
+ "name_en": "gel_documentation_system",
+ "name_zh": "凝胶成像分析系统",
+ "archetype": "optical",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000023",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "11537329b4253d0fae08b5e626c4eb91ad4f384c550d3e7b9b0fe9ad59f187c3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.353,
+   -0.1622,
+   0.8
+  ],
+  "main_yaw": 0.8888,
+  "main_scale": 0.13553,
+  "bg": [
+   {
+    "id": "flow_cell_loader",
+    "x": -0.3411,
+    "y": 0.104,
+    "z": 0.8,
+    "yaw": -1.8738,
+    "scale": 0.26762
+   },
+   {
+    "id": "steel_tape",
+    "x": -0.1701,
+    "y": 0.2107,
+    "z": 0.7931,
+    "yaw": 0.2643,
+    "scale": 0.69238
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.65088,
+   0.13322,
+   1.65245
+  ],
+  "quat": [
+   0.58884,
+   0.22246,
+   -0.27462,
+   -0.72689
+  ],
+  "fovy": 55.451,
+  "azimuth": 2.9325,
+  "elevation": 0.6148,
+  "distance": 0.8173
+ },
+ "obj_src": [
+  0.0802,
+  0.0654,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0184,
+  0.0754,
+  0.835
+ ],
+ "obj_travel": 0.09924,
+ "obj_final": [
+  -0.01854,
+  0.07542,
+  0.83493
+ ],
+ "obj_start": [
+  0.08019,
+  0.0654,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.03072,
+ "max_track": 0.00787,
+ "finite": true,
+ "state_min": -0.35062,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03118,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

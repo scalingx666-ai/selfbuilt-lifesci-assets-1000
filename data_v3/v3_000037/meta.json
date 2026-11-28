@@ -1,0 +1,114 @@
+{
+ "seed": 37,
+ "asset_id": "xenon_aging_chamber",
+ "name_en": "xenon_aging_chamber",
+ "name_zh": "氙灯老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000037",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7539dcd834e3294d2602a33d70897005bcd0483e10873c8ccd4907e247f384bf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3655,
+   0.0852,
+   0.8
+  ],
+  "main_yaw": 1.0158,
+  "main_scale": 0.31927,
+  "bg": [
+   {
+    "id": "antiglobulin_test_system",
+    "x": -0.3826,
+    "y": -0.1518,
+    "z": 0.8,
+    "yaw": 3.0198,
+    "scale": 0.19761
+   },
+   {
+    "id": "auto_pathology_slide_stainer",
+    "x": -0.2112,
+    "y": -0.1226,
+    "z": 0.8,
+    "yaw": 2.1904,
+    "scale": 0.06459
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.58841,
+   -0.59316,
+   1.92153
+  ],
+  "quat": [
+   0.86853,
+   0.30549,
+   -0.1295,
+   -0.36819
+  ],
+  "fovy": 47.467,
+  "azimuth": -2.3727,
+  "elevation": 0.6735,
+  "distance": 1.0543
+ },
+ "obj_src": [
+  0.1126,
+  -0.0848,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0317,
+  -0.1305,
+  0.835
+ ],
+ "obj_travel": 0.1523,
+ "obj_final": [
+  -0.03327,
+  -0.12868,
+  0.83494
+ ],
+ "obj_start": [
+  0.11258,
+  -0.0848,
+  0.83494
+ ],
+ "obj_lift": 0.09891,
+ "max_obj_step": 0.02134,
+ "max_track": 0.03254,
+ "finite": true,
+ "state_min": -2.38322,
+ "state_max": 3.09971,
+ "eef_max_step": 0.02605,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0024,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 123,
+ "asset_id": "atp_bioluminescence_detector",
+ "name_en": "atp_bioluminescence_detector",
+ "name_zh": "ATP 生物荧光检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000123",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0bdb9bfa491360edacbeb424e05061dfd1f327b75c8cc1b6e18cf3e3147568cf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3337,
+   -0.1326,
+   0.8
+  ],
+  "main_yaw": -2.8034,
+  "main_scale": 0.37073,
+  "bg": [
+   {
+    "id": "ish_autostainer",
+    "x": -0.3253,
+    "y": 0.1535,
+    "z": 0.8,
+    "yaw": 2.66,
+    "scale": 0.06339
+   },
+   {
+    "id": "chemiluminescence_detector",
+    "x": -0.1998,
+    "y": 0.0624,
+    "z": 0.8,
+    "yaw": -1.7985,
+    "scale": 0.19187
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.07812,
+   -0.96094,
+   1.48246
+  ],
+  "quat": [
+   0.88319,
+   0.46542,
+   -0.027,
+   -0.05123
+  ],
+  "fovy": 46.96,
+  "azimuth": -1.6867,
+  "elevation": 0.3079,
+  "distance": 0.9442
+ },
+ "obj_src": [
+  0.1377,
+  -0.0697,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0003,
+  -0.0664,
+  0.835
+ ],
+ "obj_travel": 0.1369,
+ "obj_final": [
+  0.00085,
+  -0.06638,
+  0.83495
+ ],
+ "obj_start": [
+  0.1377,
+  -0.06969,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03067,
+ "max_track": 0.01104,
+ "finite": true,
+ "state_min": -0.34075,
+ "state_max": 0.13914,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00115,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

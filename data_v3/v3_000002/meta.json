@@ -1,0 +1,114 @@
+{
+ "seed": 2,
+ "asset_id": "ion_trap_mass_spectrometer",
+ "name_en": "ion_trap_mass_spectrometer",
+ "name_zh": "离子阱质谱",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000002",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fba440b3cc64b5c4201b679fe72887e4cfa3e77065f63a3bd5e995876b6782a1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.209,
+   -0.1714,
+   0.8
+  ],
+  "main_yaw": -1.2661,
+  "main_scale": 0.08781,
+  "bg": [
+   {
+    "id": "fluorescence_microscope",
+    "x": -0.3851,
+    "y": -0.108,
+    "z": 0.8,
+    "yaw": -1.961,
+    "scale": 0.26561
+   },
+   {
+    "id": "tension_tester",
+    "x": -0.2858,
+    "y": 0.0639,
+    "z": 0.8,
+    "yaw": 1.0637,
+    "scale": 0.10012
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63119,
+   0.00234,
+   1.62163
+  ],
+  "quat": [
+   0.64511,
+   0.22158,
+   0.23755,
+   0.6916
+  ],
+  "fovy": 51.96,
+  "azimuth": 0.0695,
+  "elevation": 0.6923,
+  "distance": 0.7352
+ },
+ "obj_src": [
+  0.1445,
+  0.0476,
+  0.835
+ ],
+ "obj_dst": [
+  0.031,
+  -0.0087,
+  0.835
+ ],
+ "obj_travel": 0.12619,
+ "obj_final": [
+  0.0283,
+  -0.00161,
+  0.83494
+ ],
+ "obj_start": [
+  0.14449,
+  0.04761,
+  0.83493
+ ],
+ "obj_lift": 0.14157,
+ "max_obj_step": 0.03072,
+ "max_track": 0.03982,
+ "finite": true,
+ "state_min": -3.0997,
+ "state_max": 3.10098,
+ "eef_max_step": 0.03388,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00759,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

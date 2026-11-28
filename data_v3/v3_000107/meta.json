@@ -1,0 +1,114 @@
+{
+ "seed": 107,
+ "asset_id": "gradient_diffusion_disk",
+ "name_en": "gradient_diffusion_disk",
+ "name_zh": "梯度扩散法药敏试纸",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000107",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f8456df597bdc6f93159d6b13999b091274b12a9b05e308ee793dc6df0afe5b0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2744,
+   0.0986,
+   0.8
+  ],
+  "main_yaw": -0.1402,
+  "main_scale": 0.77275,
+  "bg": [
+   {
+    "id": "sampling_bottles_case",
+    "x": -0.1328,
+    "y": -0.1597,
+    "z": 0.8,
+    "yaw": -0.5303,
+    "scale": 0.37202
+   },
+   {
+    "id": "lyophilizing_concentrator",
+    "x": -0.3403,
+    "y": -0.2201,
+    "z": 0.8,
+    "yaw": -1.7005,
+    "scale": 0.18032
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10124,
+   0.78479,
+   1.39304
+  ],
+  "quat": [
+   -0.08865,
+   -0.04503,
+   0.45065,
+   0.88714
+  ],
+  "fovy": 46.433,
+  "azimuth": 1.77,
+  "elevation": 0.3442,
+  "distance": 0.7894
+ },
+ "obj_src": [
+  0.1332,
+  0.0998,
+  0.835
+ ],
+ "obj_dst": [
+  0.0244,
+  0.026,
+  0.835
+ ],
+ "obj_travel": 0.13709,
+ "obj_final": [
+  0.01867,
+  0.02446,
+  0.83508
+ ],
+ "obj_start": [
+  0.13319,
+  0.09981,
+  0.83493
+ ],
+ "obj_lift": 0.09863,
+ "max_obj_step": 0.02217,
+ "max_track": 0.02501,
+ "finite": true,
+ "state_min": 0.00823,
+ "state_max": 3.10004,
+ "eef_max_step": 0.02415,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00593,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00526,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 143,
+ "asset_id": "lead_apron",
+ "name_en": "lead_apron",
+ "name_zh": "铅衣",
+ "archetype": "soft_gear",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000143",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0f32a6d43c55727f53a713150e9798fd13d811c8593422f8664642be9497a2a8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2738,
+   0.0648,
+   0.8
+  ],
+  "main_yaw": 2.9958,
+  "main_scale": 0.5036,
+  "bg": [
+   {
+    "id": "balance_function_analyzer",
+    "x": -0.1991,
+    "y": -0.0875,
+    "z": 0.8,
+    "yaw": -0.1927,
+    "scale": 0.06054
+   },
+   {
+    "id": "beams_ deflectometer",
+    "x": -0.287,
+    "y": -0.2164,
+    "z": 0.8,
+    "yaw": 2.1026,
+    "scale": 0.13047
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.14611,
+   -0.9477,
+   1.88538
+  ],
+  "quat": [
+   0.92816,
+   0.36761,
+   0.02145,
+   0.05415
+  ],
+  "fovy": 39.927,
+  "azimuth": -1.4542,
+  "elevation": 0.5746,
+  "distance": 1.1085
+ },
+ "obj_src": [
+  0.1172,
+  -0.0981,
+  0.835
+ ],
+ "obj_dst": [
+  0.0082,
+  -0.0609,
+  0.835
+ ],
+ "obj_travel": 0.11516,
+ "obj_final": [
+  0.00821,
+  -0.06088,
+  0.83493
+ ],
+ "obj_start": [
+  0.11719,
+  -0.09809,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.0087,
+ "finite": true,
+ "state_min": -0.33005,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 2e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

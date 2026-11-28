@@ -1,0 +1,113 @@
+{
+ "seed": 18,
+ "asset_id": "polarimeter",
+ "name_en": "polarimeter",
+ "name_zh": "旋光仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000018",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a7d2a319aeafd3509ab3672c48f458a45e23aea9a8923780d11ef0edb058b079",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.321,
+   -0.1753,
+   0.8
+  ],
+  "main_yaw": 1.3661,
+  "main_scale": 0.27875,
+  "bg": [
+   {
+    "id": "micrometer",
+    "x": -0.3153,
+    "y": 0.1134,
+    "z": 0.7924,
+    "yaw": -2.3725,
+    "scale": 0.76269
+   },
+   {
+    "id": "torque_wrench",
+    "x": -0.1458,
+    "y": 0.2117,
+    "z": 0.7923,
+    "yaw": -1.6296,
+    "scale": 0.76696
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.73634,
+   -0.46289,
+   1.77988
+  ],
+  "quat": [
+   0.81748,
+   0.31824,
+   0.17415,
+   0.44735
+  ],
+  "fovy": 47.582,
+  "azimuth": -0.5694,
+  "elevation": 0.5894,
+  "distance": 1.0064
+ },
+ "obj_src": [
+  0.1385,
+  0.0572,
+  0.835
+ ],
+ "obj_dst": [
+  0.0094,
+  0.0706,
+  0.835
+ ],
+ "obj_travel": 0.12928,
+ "obj_final": [
+  0.00991,
+  0.0706,
+  0.83493
+ ],
+ "obj_start": [
+  0.1385,
+  0.05721,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.01032,
+ "finite": true,
+ "state_min": -0.33038,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00051,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

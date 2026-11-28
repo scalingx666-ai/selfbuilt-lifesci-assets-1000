@@ -1,0 +1,113 @@
+{
+ "seed": 138,
+ "asset_id": "pcr_thermal_cycler",
+ "name_en": "pcr_thermal_cycler",
+ "name_zh": "PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000138",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ad89ff8badb38e5078fe547306b61dc254bb77c4ddb287828babac7b5eec661c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2623,
+   0.1841,
+   0.8
+  ],
+  "main_yaw": 1.7934,
+  "main_scale": 0.34723,
+  "bg": [
+   {
+    "id": "implant_device_tester",
+    "x": -0.3544,
+    "y": -0.2012,
+    "z": 0.8,
+    "yaw": 0.9404,
+    "scale": 0.08464
+   },
+   {
+    "id": "rinsing_machine",
+    "x": -0.3325,
+    "y": -0.0567,
+    "z": 0.8,
+    "yaw": -1.9392,
+    "scale": 0.13981
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.15136,
+   0.59029,
+   1.50878
+  ],
+  "quat": [
+   -0.14951,
+   -0.05391,
+   0.3349,
+   0.92875
+  ],
+  "fovy": 54.263,
+  "azimuth": 1.89,
+  "elevation": 0.6534,
+  "distance": 0.6757
+ },
+ "obj_src": [
+  0.0727,
+  0.081,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0423,
+  0.0582,
+  0.835
+ ],
+ "obj_travel": 0.1115,
+ "obj_final": [
+  -0.03652,
+  0.05863,
+  0.83493
+ ],
+ "obj_start": [
+  0.0727,
+  0.08102,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03068,
+ "max_track": 0.03596,
+ "finite": true,
+ "state_min": -0.3506,
+ "state_max": 1.13585,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00579,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

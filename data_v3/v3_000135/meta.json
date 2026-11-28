@@ -1,0 +1,115 @@
+{
+ "seed": 135,
+ "asset_id": "automated_pcr_prep_workstation",
+ "name_en": "automated_pcr_prep_workstation",
+ "name_zh": "自动化 PCR 前处理工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000135",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9081e6a8422364e4e06445011c08b3c8c362f00b1a6fcb93aa6cb23b70288593",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1908,
+   0.2046,
+   0.8
+  ],
+  "main_yaw": -1.3776,
+  "main_scale": 0.30005,
+  "bg": [
+   {
+    "id": "mycoplasma_pcr_system",
+    "x": -0.2499,
+    "y": -0.1611,
+    "z": 0.8,
+    "yaw": 0.556,
+    "scale": 0.19039
+   },
+   {
+    "id": "autoclave",
+    "x": -0.3801,
+    "y": -0.0053,
+    "z": 0.8,
+    "yaw": 0.3745,
+    "scale": 0.16333
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.54819,
+   0.20386,
+   1.45439
+  ],
+  "quat": [
+   0.55287,
+   0.21392,
+   0.29061,
+   0.75108
+  ],
+  "fovy": 52.444,
+  "azimuth": 0.3017,
+  "elevation": 0.5946,
+  "distance": 0.6489
+ },
+ "obj_src": [
+  0.065,
+  -0.0168,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0345,
+  -0.0549,
+  0.835
+ ],
+ "obj_travel": 0.10541,
+ "obj_final": [
+  -0.03274,
+  -0.05626,
+  0.83498
+ ],
+ "obj_start": [
+  0.06501,
+  -0.01681,
+  0.83493
+ ],
+ "obj_lift": 0.09901,
+ "max_obj_step": 0.02286,
+ "max_track": 0.03176,
+ "finite": true,
+ "state_min": -3.09934,
+ "state_max": 0.43103,
+ "eef_max_step": 0.02585,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00222,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00373,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 66,
+ "asset_id": "surgical_lamp",
+ "name_en": "surgical_lamp",
+ "name_zh": "手术灯",
+ "archetype": "lamp",
+ "robot_kind": "arm_scara",
+ "path": "v3_000066",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "34e77717898dbc3561a6db3a52a7db67134fff904c4acb16d0db93c592d1d29d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3647,
+   0.0522,
+   0.8
+  ],
+  "main_yaw": 1.2115,
+  "main_scale": 0.13427,
+  "bg": [
+   {
+    "id": "ozone_therapy_unit",
+    "x": -0.2025,
+    "y": -0.1298,
+    "z": 0.8,
+    "yaw": -2.2743,
+    "scale": 0.24785
+   },
+   {
+    "id": "stainless_steel_pump",
+    "x": -0.2204,
+    "y": 0.2098,
+    "z": 0.8015,
+    "yaw": -2.5595,
+    "scale": 0.19477
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.04085,
+   0.66558,
+   1.77771
+  ],
+  "quat": [
+   -0.01848,
+   -0.00603,
+   0.31035,
+   0.95042
+  ],
+  "fovy": 52.973,
+  "azimuth": 1.6097,
+  "elevation": 0.7315,
+  "distance": 0.8364
+ },
+ "obj_src": [
+  0.0934,
+  0.0649,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0103,
+  0.0574,
+  0.835
+ ],
+ "obj_travel": 0.10378,
+ "obj_final": [
+  -0.01011,
+  0.05739,
+  0.83493
+ ],
+ "obj_start": [
+  0.0934,
+  0.06489,
+  0.83493
+ ],
+ "obj_lift": 0.06407,
+ "max_obj_step": 0.02064,
+ "max_track": 0.15385,
+ "finite": true,
+ "state_min": -0.22547,
+ "state_max": 2.4308,
+ "eef_max_step": 0.02061,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00019,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

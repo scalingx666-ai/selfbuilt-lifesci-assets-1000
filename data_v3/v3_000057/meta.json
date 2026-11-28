@@ -1,0 +1,114 @@
+{
+ "seed": 57,
+ "asset_id": "dexa_bone_densitometer",
+ "name_en": "dexa_bone_densitometer",
+ "name_zh": "骨密度仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000057",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f9c0c33896ee59d5ec65175e9b5c296554e36d505bcd4bb58420c09a1b3637ed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2033,
+   -0.0671,
+   0.8
+  ],
+  "main_yaw": -0.1991,
+  "main_scale": 0.09152,
+  "bg": [
+   {
+    "id": "liver_function_module",
+    "x": -0.3494,
+    "y": -0.0084,
+    "z": 0.8,
+    "yaw": -1.0237,
+    "scale": 0.08932
+   },
+   {
+    "id": "raman_spectrometer",
+    "x": -0.2515,
+    "y": 0.0696,
+    "z": 0.8,
+    "yaw": 2.8978,
+    "scale": 0.07237
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46984,
+   0.15385,
+   1.49584
+  ],
+  "quat": [
+   0.53826,
+   0.20405,
+   -0.28986,
+   -0.7646
+  ],
+  "fovy": 55.22,
+  "azimuth": 2.7976,
+  "elevation": 0.6119,
+  "distance": 0.6499
+ },
+ "obj_src": [
+  0.0677,
+  -0.0056,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0404,
+  -0.0605,
+  0.835
+ ],
+ "obj_travel": 0.12448,
+ "obj_final": [
+  -0.04249,
+  -0.0635,
+  0.83497
+ ],
+ "obj_start": [
+  0.0677,
+  -0.0056,
+  0.83493
+ ],
+ "obj_lift": 0.13936,
+ "max_obj_step": 0.03067,
+ "max_track": 0.04556,
+ "finite": true,
+ "state_min": -3.10007,
+ "state_max": 0.26386,
+ "eef_max_step": 0.03655,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00366,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00533,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 42,
+ "asset_id": "rapid_test_reader",
+ "name_en": "rapid_test_reader",
+ "name_zh": "快速检测试剂盒读卡仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000042",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3df1d1cea092d858381a0645ba9e4f700c093fb2eba135b8d87119f247330c35",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1997,
+   0.0829,
+   0.7869
+  ],
+  "main_yaw": -0.384,
+  "main_scale": 1.30849,
+  "bg": [
+   {
+    "id": "cryostat",
+    "x": -0.1878,
+    "y": -0.1785,
+    "z": 0.8,
+    "yaw": 1.6408,
+    "scale": 0.06065
+   },
+   {
+    "id": "cold_chain_transport_box",
+    "x": -0.3828,
+    "y": 0.1573,
+    "z": 0.8,
+    "yaw": 0.343,
+    "scale": 0.26114
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.2868,
+   -0.4398,
+   1.52022
+  ],
+  "quat": [
+   0.88905,
+   0.3491,
+   -0.10825,
+   -0.27568
+  ],
+  "fovy": 51.406,
+  "azimuth": -2.1722,
+  "elevation": 0.582,
+  "distance": 0.6986
+ },
+ "obj_src": [
+  0.0874,
+  0.0671,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0143,
+  0.0611,
+  0.835
+ ],
+ "obj_travel": 0.1036,
+ "obj_final": [
+  -0.01617,
+  0.06418,
+  0.83499
+ ],
+ "obj_start": [
+  0.08739,
+  0.06709,
+  0.83493
+ ],
+ "obj_lift": 0.1392,
+ "max_obj_step": 0.0312,
+ "max_track": 0.04471,
+ "finite": true,
+ "state_min": -2.33349,
+ "state_max": 3.09989,
+ "eef_max_step": 0.03513,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0036,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

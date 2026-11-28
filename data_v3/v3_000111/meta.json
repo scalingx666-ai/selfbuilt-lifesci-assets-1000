@@ -1,0 +1,113 @@
+{
+ "seed": 111,
+ "asset_id": "flash_point_tester",
+ "name_en": "flash_point_tester",
+ "name_zh": "闪点测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000111",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "29fa46fa6a0f77e0c8301e320300d5cb6f2c46dcf67784ba164d2e59a2c4b9e9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2737,
+   0.0664,
+   0.8
+  ],
+  "main_yaw": -2.0778,
+  "main_scale": 0.35077,
+  "bg": [
+   {
+    "id": "dehydrator",
+    "x": -0.1523,
+    "y": -0.119,
+    "z": 0.8,
+    "yaw": 2.618,
+    "scale": 0.06607
+   },
+   {
+    "id": "digital_subtraction_angiography",
+    "x": -0.3523,
+    "y": -0.1835,
+    "z": 0.8,
+    "yaw": -2.6229,
+    "scale": 0.08165
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.1382,
+   0.70822,
+   1.65814
+  ],
+  "quat": [
+   0.10029,
+   0.03965,
+   0.36554,
+   0.92453
+  ],
+  "fovy": 41.152,
+  "azimuth": 1.3547,
+  "elevation": 0.5761,
+  "distance": 0.8551
+ },
+ "obj_src": [
+  0.0441,
+  -0.0052,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0477,
+  -0.03,
+  0.835
+ ],
+ "obj_travel": 0.09521,
+ "obj_final": [
+  -0.0478,
+  -0.03007,
+  0.83493
+ ],
+ "obj_start": [
+  0.0441,
+  -0.0052,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.0225,
+ "finite": true,
+ "state_min": -0.30488,
+ "state_max": 2.53992,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00013,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

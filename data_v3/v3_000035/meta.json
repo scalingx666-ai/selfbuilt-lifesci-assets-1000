@@ -1,0 +1,115 @@
+{
+ "seed": 35,
+ "asset_id": "aging_test_chamber",
+ "name_en": "aging_test_chamber",
+ "name_zh": "老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000035",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "55d62fd49ff328aacb7da72e6a06f07244312a64594e9b3c754e4365a23fb496",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1836,
+   0.1877,
+   0.8
+  ],
+  "main_yaw": -0.2608,
+  "main_scale": 0.25319,
+  "bg": [
+   {
+    "id": "lead_apron",
+    "x": -0.1805,
+    "y": -0.1619,
+    "z": 0.8,
+    "yaw": 2.5407,
+    "scale": 0.26392
+   },
+   {
+    "id": "cold_chain_logger",
+    "x": -0.3997,
+    "y": -0.2191,
+    "z": 0.7919,
+    "yaw": -0.8928,
+    "scale": 0.81318
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10287,
+   -0.65718,
+   1.53912
+  ],
+  "quat": [
+   0.91423,
+   0.38427,
+   -0.0498,
+   -0.11849
+  ],
+  "fovy": 49.704,
+  "azimuth": -1.8286,
+  "elevation": 0.5223,
+  "distance": 0.7893
+ },
+ "obj_src": [
+  0.1475,
+  -0.0901,
+  0.835
+ ],
+ "obj_dst": [
+  0.0222,
+  -0.0703,
+  0.835
+ ],
+ "obj_travel": 0.12728,
+ "obj_final": [
+  0.0219,
+  -0.06947,
+  0.83497
+ ],
+ "obj_start": [
+  0.14749,
+  -0.0901,
+  0.83493
+ ],
+ "obj_lift": 0.10142,
+ "max_obj_step": 0.0224,
+ "max_track": 0.02812,
+ "finite": true,
+ "state_min": -3.09945,
+ "state_max": 2.12488,
+ "eef_max_step": 0.02475,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00089,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00445,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

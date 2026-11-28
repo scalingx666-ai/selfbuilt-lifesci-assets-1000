@@ -1,0 +1,116 @@
+{
+ "seed": 29,
+ "asset_id": "animal_room_cleanliness_monitor",
+ "name_en": "animal_room_cleanliness_monitor",
+ "name_zh": "动物房洁净度监测系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000029",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "886211e7b099125f569e5adb88897c8ba862177708dd83689bac22114e84aec7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.271,
+   -0.0986,
+   0.8
+  ],
+  "main_yaw": 0.0397,
+  "main_scale": 0.10507,
+  "bg": [
+   {
+    "id": "pesticide_residue_analyzer",
+    "x": -0.1872,
+    "y": 0.0564,
+    "z": 0.8,
+    "yaw": -1.6449,
+    "scale": 0.06673
+   },
+   {
+    "id": "library_cleanup_system",
+    "x": -0.3264,
+    "y": 0.1252,
+    "z": 0.8,
+    "yaw": -0.0413,
+    "scale": 0.2207
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.52757,
+   -0.47076,
+   1.53311
+  ],
+  "quat": [
+   0.84434,
+   0.3552,
+   0.15556,
+   0.36978
+  ],
+  "fovy": 51.185,
+  "azimuth": -0.7452,
+  "elevation": 0.5215,
+  "distance": 0.7523
+ },
+ "obj_src": [
+  0.1452,
+  0.0283,
+  0.835
+ ],
+ "obj_dst": [
+  0.0184,
+  -0.0201,
+  0.835
+ ],
+ "obj_travel": 0.13176,
+ "obj_final": [
+  0.02222,
+  -0.01902,
+  0.83494
+ ],
+ "obj_start": [
+  0.14519,
+  0.02829,
+  0.83493
+ ],
+ "obj_lift": 0.10109,
+ "max_obj_step": 0.02209,
+ "max_track": 0.02828,
+ "finite": true,
+ "state_min": -2.62116,
+ "state_max": 2.77515,
+ "eef_max_step": 0.02507,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00397,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00342,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

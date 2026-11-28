@@ -1,0 +1,115 @@
+{
+ "seed": 25,
+ "asset_id": "traffic_sign_inspection_system",
+ "name_en": "traffic_sign_inspection_system",
+ "name_zh": "交通标志标牌检测设备",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000025",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8ca0a4cc6ea5d11597fe7ba9d34c9a8ff87a4e7213050123739da93a78e888fb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3345,
+   -0.0554,
+   0.8
+  ],
+  "main_yaw": -3.1396,
+  "main_scale": 0.20746,
+  "bg": [
+   {
+    "id": "multichannel_pipette",
+    "x": -0.1875,
+    "y": -0.1818,
+    "z": 0.7946,
+    "yaw": 3.0842,
+    "scale": 0.53986
+   },
+   {
+    "id": "biosafety_cabinet",
+    "x": -0.218,
+    "y": 0.1281,
+    "z": 0.8,
+    "yaw": 1.3872,
+    "scale": 0.07997
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83636,
+   -0.30403,
+   1.90134
+  ],
+  "quat": [
+   0.76487,
+   0.29252,
+   -0.20502,
+   -0.53608
+  ],
+  "fovy": 41.767,
+  "azimuth": -2.7934,
+  "elevation": 0.6045,
+  "distance": 1.0958
+ },
+ "obj_src": [
+  0.0932,
+  0.0053,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0141,
+  0.026,
+  0.835
+ ],
+ "obj_travel": 0.10775,
+ "obj_final": [
+  -0.01328,
+  0.02191,
+  0.83493
+ ],
+ "obj_start": [
+  0.09319,
+  0.0053,
+  0.83493
+ ],
+ "obj_lift": 0.09954,
+ "max_obj_step": 0.02278,
+ "max_track": 0.02746,
+ "finite": true,
+ "state_min": -3.10069,
+ "state_max": 0.35413,
+ "eef_max_step": 0.02513,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00417,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00318,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

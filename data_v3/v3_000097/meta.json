@@ -1,0 +1,114 @@
+{
+ "seed": 97,
+ "asset_id": "liquid_based_cytology_system",
+ "name_en": "liquid_based_cytology_system",
+ "name_zh": "液基薄层细胞学制片系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000097",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1e35619d365402e3e85486b144ac8cd6a32b1c6d13d9d59a80489842b7e3a562",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2709,
+   0.201,
+   0.8
+  ],
+  "main_yaw": -0.4253,
+  "main_scale": 0.11844,
+  "bg": [
+   {
+    "id": "adhesion_pull_off_tester",
+    "x": -0.3868,
+    "y": -0.072,
+    "z": 0.8,
+    "yaw": -2.9322,
+    "scale": 0.09339
+   },
+   {
+    "id": "western_blot_transfer_system",
+    "x": -0.1974,
+    "y": -0.0813,
+    "z": 0.8,
+    "yaw": 0.7823,
+    "scale": 0.20539
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68072,
+   -0.23967,
+   1.35893
+  ],
+  "quat": [
+   0.74403,
+   0.41479,
+   0.25506,
+   0.45751
+  ],
+  "fovy": 52.726,
+  "azimuth": -0.4682,
+  "elevation": 0.2513,
+  "distance": 0.7749
+ },
+ "obj_src": [
+  0.059,
+  0.0665,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0443,
+  0.1252,
+  0.835
+ ],
+ "obj_travel": 0.11753,
+ "obj_final": [
+  -0.0442,
+  0.12273,
+  0.83494
+ ],
+ "obj_start": [
+  0.059,
+  0.06649,
+  0.83493
+ ],
+ "obj_lift": 0.09886,
+ "max_obj_step": 0.0225,
+ "max_track": 0.02982,
+ "finite": true,
+ "state_min": -3.09987,
+ "state_max": 0.02865,
+ "eef_max_step": 0.02582,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00247,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

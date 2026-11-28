@@ -1,0 +1,115 @@
+{
+ "seed": 45,
+ "asset_id": "tube_sorter",
+ "name_en": "tube_sorter",
+ "name_zh": "试管分拣机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000045",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1657b05612ecb9f6bc07248253757a489b9b9546e5340b6842ed4f79b890f717",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2196,
+   0.1309,
+   0.8
+  ],
+  "main_yaw": 0.179,
+  "main_scale": 0.09698,
+  "bg": [
+   {
+    "id": "kjeldahl_nitrogen_analyzer",
+    "x": -0.3873,
+    "y": -0.2137,
+    "z": 0.8,
+    "yaw": 0.8158,
+    "scale": 0.19508
+   },
+   {
+    "id": "liquid_nitrogen_monitoring_system",
+    "x": -0.3881,
+    "y": 0.0961,
+    "z": 0.8,
+    "yaw": 1.2711,
+    "scale": 0.08144
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10254,
+   0.68833,
+   1.3859
+  ],
+  "quat": [
+   -0.07727,
+   -0.04053,
+   0.46275,
+   0.88219
+  ],
+  "fovy": 50.775,
+  "azimuth": 1.7455,
+  "elevation": 0.3125,
+  "distance": 0.7467
+ },
+ "obj_src": [
+  0.0514,
+  -0.034,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0479,
+  -0.1048,
+  0.835
+ ],
+ "obj_travel": 0.12081,
+ "obj_final": [
+  -0.04669,
+  -0.10452,
+  0.83493
+ ],
+ "obj_start": [
+  0.0514,
+  -0.03399,
+  0.83493
+ ],
+ "obj_lift": 0.10157,
+ "max_obj_step": 0.02352,
+ "max_track": 0.02971,
+ "finite": true,
+ "state_min": -2.16458,
+ "state_max": 3.0997,
+ "eef_max_step": 0.02614,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00125,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00304,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

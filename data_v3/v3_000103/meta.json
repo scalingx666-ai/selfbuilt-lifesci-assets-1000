@@ -1,0 +1,113 @@
+{
+ "seed": 103,
+ "asset_id": "von_frey_aesthesiometer",
+ "name_en": "von_frey_aesthesiometer",
+ "name_zh": "von Frey 测痛仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000103",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7bb5c359a80b8e232f9732a00eb99f27736218dac7bc909d738f4e08915964c0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3418,
+   0.1513,
+   0.7853
+  ],
+  "main_yaw": -1.7322,
+  "main_scale": 1.47399,
+  "bg": [
+   {
+    "id": "remote_monitoring_alarm_system",
+    "x": -0.3316,
+    "y": -0.2132,
+    "z": 0.8,
+    "yaw": -2.4391,
+    "scale": 0.06742
+   },
+   {
+    "id": "slide_sealer_2",
+    "x": -0.2386,
+    "y": -0.0758,
+    "z": 0.8,
+    "yaw": 1.1432,
+    "scale": 0.22439
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64726,
+   -0.77915,
+   1.75573
+  ],
+  "quat": [
+   0.85149,
+   0.41312,
+   -0.14097,
+   -0.29055
+  ],
+  "fovy": 40.001,
+  "azimuth": -2.2285,
+  "elevation": 0.3889,
+  "distance": 1.1855
+ },
+ "obj_src": [
+  0.1385,
+  0.0792,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0035,
+  0.1256,
+  0.835
+ ],
+ "obj_travel": 0.14783,
+ "obj_final": [
+  -0.0019,
+  0.12554,
+  0.83496
+ ],
+ "obj_start": [
+  0.13849,
+  0.07921,
+  0.83494
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03067,
+ "max_track": 0.01137,
+ "finite": true,
+ "state_min": -0.34427,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0016,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

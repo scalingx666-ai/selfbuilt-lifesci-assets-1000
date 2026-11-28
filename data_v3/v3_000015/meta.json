@@ -1,0 +1,115 @@
+{
+ "seed": 15,
+ "asset_id": "hand_grip_dynamometer",
+ "name_en": "hand_grip_dynamometer",
+ "name_zh": "握力计",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000015",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "abaf8c9b570ef1398cb2fdd7552eb08740b51ee82fda9d9ebe021ef323086bec",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3077,
+   -0.1912,
+   0.7883
+  ],
+  "main_yaw": 1.9843,
+  "main_scale": 1.16602,
+  "bg": [
+   {
+    "id": "iv_catheter",
+    "x": -0.189,
+    "y": 0.165,
+    "z": 0.7937,
+    "yaw": 2.9904,
+    "scale": 0.62744
+   },
+   {
+    "id": "pathogen_quant_reader",
+    "x": -0.3951,
+    "y": 0.1868,
+    "z": 0.8,
+    "yaw": 2.7748,
+    "scale": 0.17309
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.40934,
+   -0.86096,
+   1.53892
+  ],
+  "quat": [
+   0.86743,
+   0.4345,
+   -0.10857,
+   -0.21676
+  ],
+  "fovy": 41.632,
+  "azimuth": -2.0605,
+  "elevation": 0.358,
+  "distance": 0.9236
+ },
+ "obj_src": [
+  0.0463,
+  -0.0697,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0483,
+  -0.1153,
+  0.835
+ ],
+ "obj_travel": 0.10498,
+ "obj_final": [
+  -0.0481,
+  -0.11558,
+  0.83497
+ ],
+ "obj_start": [
+  0.04631,
+  -0.06969,
+  0.83493
+ ],
+ "obj_lift": 0.1021,
+ "max_obj_step": 0.02402,
+ "max_track": 0.03092,
+ "finite": true,
+ "state_min": -3.09977,
+ "state_max": 0.34208,
+ "eef_max_step": 0.02637,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00034,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00446,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

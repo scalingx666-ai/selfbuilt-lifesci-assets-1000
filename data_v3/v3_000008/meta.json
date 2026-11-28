@@ -1,0 +1,113 @@
+{
+ "seed": 8,
+ "asset_id": "sample_dilution_workstation",
+ "name_en": "sample_dilution_workstation",
+ "name_zh": "样本稀释工作站",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000008",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6ab34408f43cc330b64abd836fc187d0e67f87625998fe2d501d7a950e43609c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3131,
+   0.1212,
+   0.8
+  ],
+  "main_yaw": 3.0617,
+  "main_scale": 0.27955,
+  "bg": [
+   {
+    "id": "mortar_segregation_measuring_device",
+    "x": -0.2994,
+    "y": -0.1887,
+    "z": 0.8,
+    "yaw": -0.3903,
+    "scale": 0.22897
+   },
+   {
+    "id": "uv_irradiance_meter",
+    "x": -0.1929,
+    "y": -0.0535,
+    "z": 0.7932,
+    "yaw": 0.2779,
+    "scale": 0.6818
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25632,
+   0.67007,
+   1.51546
+  ],
+  "quat": [
+   -0.16089,
+   -0.07339,
+   0.40849,
+   0.89547
+  ],
+  "fovy": 47.732,
+  "azimuth": 1.9263,
+  "elevation": 0.4473,
+  "distance": 0.827
+ },
+ "obj_src": [
+  0.0629,
+  -0.1256,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0369,
+  -0.1112,
+  0.835
+ ],
+ "obj_travel": 0.09759,
+ "obj_final": [
+  -0.03367,
+  -0.11154,
+  0.83493
+ ],
+ "obj_start": [
+  0.0629,
+  -0.12562,
+  0.83494
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.0307,
+ "max_track": 0.03263,
+ "finite": true,
+ "state_min": -1.03215,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00325,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

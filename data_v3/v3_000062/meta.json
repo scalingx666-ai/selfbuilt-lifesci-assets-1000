@@ -1,0 +1,114 @@
+{
+ "seed": 62,
+ "asset_id": "fatigue_testing_machine",
+ "name_en": "fatigue_testing_machine",
+ "name_zh": "疲劳试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000062",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fcf44438c7203cc2169a19b8625c9d915bd011bf3a0de8d7a913799a461e2fdf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2161,
+   -0.0891,
+   0.8
+  ],
+  "main_yaw": 1.5568,
+  "main_scale": 0.11307,
+  "bg": [
+   {
+    "id": "genome_sequencer",
+    "x": -0.164,
+    "y": 0.1568,
+    "z": 0.8,
+    "yaw": 0.0857,
+    "scale": 0.07784
+   },
+   {
+    "id": "asphalt_mixing_plant",
+    "x": -0.3943,
+    "y": -0.1367,
+    "z": 0.8,
+    "yaw": 2.0547,
+    "scale": 0.0646
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.63664,
+   0.26206,
+   1.7879
+  ],
+  "quat": [
+   0.52603,
+   0.184,
+   -0.27415,
+   -0.78376
+  ],
+  "fovy": 41.208,
+  "azimuth": 2.753,
+  "elevation": 0.6779,
+  "distance": 0.9138
+ },
+ "obj_src": [
+  0.0542,
+  0.0948,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0499,
+  0.005,
+  0.835
+ ],
+ "obj_travel": 0.13267,
+ "obj_final": [
+  -0.04522,
+  0.00697,
+  0.83507
+ ],
+ "obj_start": [
+  0.0542,
+  0.09482,
+  0.83494
+ ],
+ "obj_lift": 0.12088,
+ "max_obj_step": 0.02872,
+ "max_track": 0.03273,
+ "finite": true,
+ "state_min": -2.14394,
+ "state_max": 3.09969,
+ "eef_max_step": 0.03133,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00508,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

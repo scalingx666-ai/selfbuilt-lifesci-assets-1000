@@ -1,0 +1,115 @@
+{
+ "seed": 150,
+ "asset_id": "electrophoresis_tank",
+ "name_en": "electrophoresis_tank",
+ "name_zh": "电泳槽",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000150",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8b62a72b3856bb2fd447622ec6dbe44bbc391c60b0c457c8489ef436f263b4f6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2152,
+   -0.0696,
+   0.8
+  ],
+  "main_yaw": 2.7067,
+  "main_scale": 0.25569,
+  "bg": [
+   {
+    "id": "sediment_thickness_profiler",
+    "x": -0.371,
+    "y": -0.0917,
+    "z": 0.8,
+    "yaw": 2.0398,
+    "scale": 0.62222
+   },
+   {
+    "id": "anemometer",
+    "x": -0.2352,
+    "y": 0.1999,
+    "z": 0.7901,
+    "yaw": 0.5911,
+    "scale": 0.991
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50731,
+   0.05652,
+   1.46186
+  ],
+  "quat": [
+   0.60361,
+   0.23623,
+   -0.27752,
+   -0.7091
+  ],
+  "fovy": 48.527,
+  "azimuth": 2.9812,
+  "elevation": 0.5848,
+  "distance": 0.6644
+ },
+ "obj_src": [
+  0.1056,
+  -0.0319,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0321,
+  -0.0342,
+  0.835
+ ],
+ "obj_travel": 0.13523,
+ "obj_final": [
+  -0.02959,
+  -0.03536,
+  0.83504
+ ],
+ "obj_start": [
+  0.10559,
+  -0.03189,
+  0.83494
+ ],
+ "obj_lift": 0.14041,
+ "max_obj_step": 0.0315,
+ "max_track": 0.03654,
+ "finite": true,
+ "state_min": -3.09958,
+ "state_max": 2.04926,
+ "eef_max_step": 0.03563,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00276,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0034,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

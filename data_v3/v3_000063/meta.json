@@ -1,0 +1,113 @@
+{
+ "seed": 63,
+ "asset_id": "total_organic_carbon_analyzer",
+ "name_en": "total_organic_carbon_analyzer",
+ "name_zh": "TOC 检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000063",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "09cbcd41c41b283193b0abb4101b57ea9ed8c462f8b04a9be077f909e3b037a6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3387,
+   0.0022,
+   0.8
+  ],
+  "main_yaw": 3.093,
+  "main_scale": 0.30496,
+  "bg": [
+   {
+    "id": "mycoplasma_pcr_system",
+    "x": -0.2633,
+    "y": -0.2026,
+    "z": 0.8,
+    "yaw": -1.1177,
+    "scale": 0.18954
+   },
+   {
+    "id": "molecular_interaction_reader",
+    "x": -0.1851,
+    "y": 0.167,
+    "z": 0.8,
+    "yaw": -0.0839,
+    "scale": 0.26337
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81606,
+   -0.42841,
+   1.60274
+  ],
+  "quat": [
+   0.7704,
+   0.37133,
+   0.22502,
+   0.46686
+  ],
+  "fovy": 39.202,
+  "azimuth": -0.4812,
+  "elevation": 0.3952,
+  "distance": 0.9997
+ },
+ "obj_src": [
+  0.0623,
+  0.0337,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0309,
+  -0.0415,
+  0.835
+ ],
+ "obj_travel": 0.11662,
+ "obj_final": [
+  -0.02665,
+  -0.0417,
+  0.83493
+ ],
+ "obj_start": [
+  0.06231,
+  0.03371,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.03071,
+ "max_track": 0.02308,
+ "finite": true,
+ "state_min": -0.72738,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00425,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

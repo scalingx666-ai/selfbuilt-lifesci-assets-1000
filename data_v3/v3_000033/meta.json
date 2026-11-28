@@ -1,0 +1,113 @@
+{
+ "seed": 33,
+ "asset_id": "total_colony_counter",
+ "name_en": "total_colony_counter",
+ "name_zh": "菌落总数计数器",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000033",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d51b48259b219d4ab73658e4b97b4b572e5c946a4e9299ca54c89c36faac1368",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3046,
+   0.1077,
+   0.8
+  ],
+  "main_yaw": 0.5578,
+  "main_scale": 0.34463,
+  "bg": [
+   {
+    "id": "dehydrator",
+    "x": -0.3346,
+    "y": -0.2162,
+    "z": 0.8,
+    "yaw": 0.1012,
+    "scale": 0.06678
+   },
+   {
+    "id": "sampling_bottles_case",
+    "x": -0.1936,
+    "y": -0.1476,
+    "z": 0.8,
+    "yaw": 1.2108,
+    "scale": 0.37728
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30755,
+   1.03083,
+   1.52102
+  ],
+  "quat": [
+   0.11522,
+   0.06329,
+   0.47728,
+   0.86886
+  ],
+  "fovy": 39.373,
+  "azimuth": 1.3071,
+  "elevation": 0.2663,
+  "distance": 1.0642
+ },
+ "obj_src": [
+  0.1463,
+  0.01,
+  0.835
+ ],
+ "obj_dst": [
+  0.0181,
+  0.0408,
+  0.835
+ ],
+ "obj_travel": 0.1315,
+ "obj_final": [
+  0.01848,
+  0.04079,
+  0.83493
+ ],
+ "obj_start": [
+  0.14633,
+  0.01,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.01022,
+ "finite": true,
+ "state_min": -0.32159,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00038,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

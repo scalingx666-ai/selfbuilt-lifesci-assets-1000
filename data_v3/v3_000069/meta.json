@@ -1,0 +1,116 @@
+{
+ "seed": 69,
+ "asset_id": "gas_regulator",
+ "name_en": "gas_regulator",
+ "name_zh": "气体减压器",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000069",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "00a8e1711855a91f9f81951ecf2d19d314a222d9d628650e192b521a60e29c67",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1984,
+   0.0986,
+   0.8
+  ],
+  "main_yaw": 0.1687,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "capsule_machine",
+    "x": -0.2819,
+    "y": -0.2359,
+    "z": 0.8,
+    "yaw": 0.2804,
+    "scale": 0.05928
+   },
+   {
+    "id": "co2_inhalation_cabinet",
+    "x": -0.2094,
+    "y": 0.2218,
+    "z": 0.8,
+    "yaw": 1.799,
+    "scale": 0.13058
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.1348,
+   0.90668,
+   1.47585
+  ],
+  "quat": [
+   0.04441,
+   0.02464,
+   0.48455,
+   0.87329
+  ],
+  "fovy": 38.328,
+  "azimuth": 1.4692,
+  "elevation": 0.2561,
+  "distance": 0.9627
+ },
+ "obj_src": [
+  0.1027,
+  -0.127,
+  0.835
+ ],
+ "obj_dst": [
+  -0.043,
+  -0.069,
+  0.835
+ ],
+ "obj_travel": 0.15378,
+ "obj_final": [
+  -0.0401,
+  -0.06992,
+  0.83494
+ ],
+ "obj_start": [
+  0.10269,
+  -0.12701,
+  0.83493
+ ],
+ "obj_lift": 0.10317,
+ "max_obj_step": 0.02396,
+ "max_track": 0.0291,
+ "finite": true,
+ "state_min": -2.04535,
+ "state_max": 2.01991,
+ "eef_max_step": 0.02662,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00304,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0036,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

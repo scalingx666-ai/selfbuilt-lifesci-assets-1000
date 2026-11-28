@@ -1,0 +1,113 @@
+{
+ "seed": 51,
+ "asset_id": "marshall_compaction_hammer",
+ "name_en": "marshall_compaction_hammer",
+ "name_zh": "马歇尔击实仪",
+ "archetype": "pump",
+ "robot_kind": "arm_scara",
+ "path": "v3_000051",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0cb9bde178aa072a08b8545612aedcf7b9a64758893656f7ffb4326ac9e184f8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3265,
+   -0.1165,
+   0.8
+  ],
+  "main_yaw": -1.2118,
+  "main_scale": 0.63007,
+  "bg": [
+   {
+    "id": "shock_wave_therapy_unit",
+    "x": -0.1545,
+    "y": 0.1397,
+    "z": 0.8,
+    "yaw": -0.0513,
+    "scale": 0.0587
+   },
+   {
+    "id": "stereotactic_radiotherapy_system",
+    "x": -0.2912,
+    "y": 0.2359,
+    "z": 0.8,
+    "yaw": 1.5645,
+    "scale": 0.06363
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83877,
+   0.31539,
+   1.71028
+  ],
+  "quat": [
+   0.50174,
+   0.22496,
+   -0.34172,
+   -0.76215
+  ],
+  "fovy": 41.214,
+  "azimuth": 2.7352,
+  "elevation": 0.4634,
+  "distance": 1.0004
+ },
+ "obj_src": [
+  0.0785,
+  -0.0358,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0341,
+  -0.0011,
+  0.835
+ ],
+ "obj_travel": 0.11757,
+ "obj_final": [
+  -0.03395,
+  -0.0015,
+  0.83494
+ ],
+ "obj_start": [
+  0.07851,
+  -0.0358,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02207,
+ "finite": true,
+ "state_min": -2.37743,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00043,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

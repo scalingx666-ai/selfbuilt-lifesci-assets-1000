@@ -1,0 +1,113 @@
+{
+ "seed": 28,
+ "asset_id": "elisa_analyzer",
+ "name_en": "elisa_analyzer",
+ "name_zh": "酶联免疫分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000028",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "86a6dc9b58dc592ded1d1d4b5bd7781ef83ac899fbfdc3435eebe7620db9a14f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2192,
+   -0.1965,
+   0.8
+  ],
+  "main_yaw": 2.4184,
+  "main_scale": 0.15382,
+  "bg": [
+   {
+    "id": "laminar_flow_hood",
+    "x": -0.3111,
+    "y": 0.1527,
+    "z": 0.8,
+    "yaw": 1.7915,
+    "scale": 0.07571
+   },
+   {
+    "id": "magnetic_stirrer",
+    "x": -0.134,
+    "y": 0.1922,
+    "z": 0.8,
+    "yaw": 2.9518,
+    "scale": 0.24741
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.61038,
+   0.00621,
+   1.64127
+  ],
+  "quat": [
+   0.61467,
+   0.20364,
+   0.23965,
+   0.72338
+  ],
+  "fovy": 50.09,
+  "azimuth": 0.1621,
+  "elevation": 0.7204,
+  "distance": 0.7391
+ },
+ "obj_src": [
+  0.1433,
+  -0.1077,
+  0.835
+ ],
+ "obj_dst": [
+  0.0248,
+  -0.0296,
+  0.835
+ ],
+ "obj_travel": 0.14188,
+ "obj_final": [
+  0.02479,
+  -0.02969,
+  0.83493
+ ],
+ "obj_start": [
+  0.14329,
+  -0.10771,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00948,
+ "finite": true,
+ "state_min": -0.31418,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 9e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 88,
+ "asset_id": "penetration_resistance_device",
+ "name_en": "penetration_resistance_device",
+ "name_zh": "贯入阻力仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000088",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3a605056605f8efccf8fbeb8d0b5f58e03b3713691a92883b2f8e7603d00c615",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2354,
+   0.0793,
+   0.8
+  ],
+  "main_yaw": 1.2767,
+  "main_scale": 0.3465,
+  "bg": [
+   {
+    "id": "extraction_shaker",
+    "x": -0.3151,
+    "y": -0.1411,
+    "z": 0.8,
+    "yaw": -2.0557,
+    "scale": 0.16397
+   },
+   {
+    "id": "ultrasonic_flaw_detector",
+    "x": -0.1525,
+    "y": -0.1521,
+    "z": 0.8,
+    "yaw": -3.1075,
+    "scale": 0.19039
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.3425,
+   -0.40562,
+   1.38724
+  ],
+  "quat": [
+   0.84699,
+   0.37245,
+   -0.15269,
+   -0.34724
+  ],
+  "fovy": 55.735,
+  "azimuth": -2.3489,
+  "elevation": 0.4813,
+  "distance": 0.6367
+ },
+ "obj_src": [
+  0.1223,
+  -0.0545,
+  0.835
+ ],
+ "obj_dst": [
+  0.0278,
+  -0.0394,
+  0.835
+ ],
+ "obj_travel": 0.09549,
+ "obj_final": [
+  0.02799,
+  -0.03945,
+  0.83493
+ ],
+ "obj_start": [
+  0.12229,
+  -0.05449,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00755,
+ "finite": true,
+ "state_min": -0.30936,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0002,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

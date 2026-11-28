@@ -1,0 +1,116 @@
+{
+ "seed": 14,
+ "asset_id": "total_station",
+ "name_en": "total_station",
+ "name_zh": "全站仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000014",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "170773243cb09a5d54bac4cad4a49d9e0d923b7e549647d6f1e53bdb6728d41a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2324,
+   0.1512,
+   0.8
+  ],
+  "main_yaw": -0.8737,
+  "main_scale": 0.21797,
+  "bg": [
+   {
+    "id": "digital_pcr_system",
+    "x": -0.1985,
+    "y": -0.2095,
+    "z": 0.8,
+    "yaw": 0.4553,
+    "scale": 0.19271
+   },
+   {
+    "id": "concrete_permeability_apparatus",
+    "x": -0.3822,
+    "y": -0.1294,
+    "z": 0.8,
+    "yaw": -0.234,
+    "scale": 0.21821
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.53107,
+   -0.21607,
+   1.67853
+  ],
+  "quat": [
+   0.82922,
+   0.27076,
+   0.15178,
+   0.46482
+  ],
+  "fovy": 51.444,
+  "azimuth": -0.549,
+  "elevation": 0.7315,
+  "distance": 0.7697
+ },
+ "obj_src": [
+  0.1216,
+  0.0933,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0193,
+  0.0915,
+  0.835
+ ],
+ "obj_travel": 0.13751,
+ "obj_final": [
+  -0.01587,
+  0.09061,
+  0.83493
+ ],
+ "obj_start": [
+  0.12162,
+  0.0933,
+  0.83493
+ ],
+ "obj_lift": 0.10227,
+ "max_obj_step": 0.02206,
+ "max_track": 0.03049,
+ "finite": true,
+ "state_min": -1.7206,
+ "state_max": 2.54917,
+ "eef_max_step": 0.02616,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00354,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00352,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

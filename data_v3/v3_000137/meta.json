@@ -1,0 +1,114 @@
+{
+ "seed": 137,
+ "asset_id": "granulator",
+ "name_en": "granulator",
+ "name_zh": "制粒机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000137",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9975631347680b984bc10daf3b3c8220a4774894858e2acefdaebcab15a6dd99",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2903,
+   0.0526,
+   0.8
+  ],
+  "main_yaw": -1.4134,
+  "main_scale": 0.09962,
+  "bg": [
+   {
+    "id": "conductivity_meter",
+    "x": -0.3067,
+    "y": -0.2076,
+    "z": 0.793,
+    "yaw": 0.431,
+    "scale": 0.70225
+   },
+   {
+    "id": "small_animal_echocardiography",
+    "x": -0.3253,
+    "y": 0.2395,
+    "z": 0.8,
+    "yaw": 1.0983,
+    "scale": 0.08135
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60544,
+   -0.07909,
+   1.26323
+  ],
+  "quat": [
+   0.67145,
+   0.38451,
+   -0.31481,
+   -0.54973
+  ],
+  "fovy": 55.61,
+  "azimuth": -2.9429,
+  "elevation": 0.224,
+  "distance": 0.6436
+ },
+ "obj_src": [
+  0.0774,
+  0.0735,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0481,
+  0.0244,
+  0.835
+ ],
+ "obj_travel": 0.13378,
+ "obj_final": [
+  -0.04794,
+  0.02674,
+  0.83494
+ ],
+ "obj_start": [
+  0.07741,
+  0.07349,
+  0.83493
+ ],
+ "obj_lift": 0.09759,
+ "max_obj_step": 0.02095,
+ "max_track": 0.03285,
+ "finite": true,
+ "state_min": -2.3994,
+ "state_max": 3.10012,
+ "eef_max_step": 0.02536,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00235,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

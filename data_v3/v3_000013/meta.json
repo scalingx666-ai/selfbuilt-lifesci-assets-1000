@@ -1,0 +1,113 @@
+{
+ "seed": 13,
+ "asset_id": "high_speed_refrigerated_centrifuge",
+ "name_en": "high_speed_refrigerated_centrifuge",
+ "name_zh": "高速冷冻离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000013",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e77d713fbd607f5ea2193969871a06a9962e9c8e661d13149a88beebf66c3a80",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2097,
+   -0.1002,
+   0.8
+  ],
+  "main_yaw": 2.2324,
+  "main_scale": 0.43383,
+  "bg": [
+   {
+    "id": "qc_beads",
+    "x": -0.3993,
+    "y": 0.197,
+    "z": 0.8,
+    "yaw": 0.715,
+    "scale": 0.99236
+   },
+   {
+    "id": "metal_block_heater",
+    "x": -0.1447,
+    "y": 0.1799,
+    "z": 0.8,
+    "yaw": 2.6923,
+    "scale": 0.22986
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.09921,
+   -0.90929,
+   1.43277
+  ],
+  "quat": [
+   0.87273,
+   0.48611,
+   0.02192,
+   0.03936
+  ],
+  "fovy": 41.232,
+  "azimuth": -1.4807,
+  "elevation": 0.2522,
+  "distance": 0.8969
+ },
+ "obj_src": [
+  0.0432,
+  -0.0604,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0494,
+  -0.0165,
+  0.835
+ ],
+ "obj_travel": 0.10207,
+ "obj_final": [
+  -0.04854,
+  -0.01566,
+  0.83493
+ ],
+ "obj_start": [
+  0.04321,
+  -0.06039,
+  0.83493
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02203,
+ "max_track": 0.05461,
+ "finite": true,
+ "state_min": -0.34965,
+ "state_max": 1.71933,
+ "eef_max_step": 0.02237,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0012,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

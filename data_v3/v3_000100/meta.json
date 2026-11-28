@@ -1,0 +1,115 @@
+{
+ "seed": 100,
+ "asset_id": "vacuum_drying_oven",
+ "name_en": "vacuum_drying_oven",
+ "name_zh": "真空干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000100",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "850375292b6d83e96e67c1cd556c44f7578f06ae03873aa36297f7a94951a7bd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3193,
+   -0.192,
+   0.8
+  ],
+  "main_yaw": 0.6067,
+  "main_scale": 0.31011,
+  "bg": [
+   {
+    "id": "portable_gas_detector",
+    "x": -0.2666,
+    "y": 0.2389,
+    "z": 0.7928,
+    "yaw": 1.7029,
+    "scale": 0.71715
+   },
+   {
+    "id": "rotational_viscometer",
+    "x": -0.2127,
+    "y": 0.0543,
+    "z": 0.8,
+    "yaw": 3.0954,
+    "scale": 0.28022
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.86065,
+   -0.21554,
+   1.64086
+  ],
+  "quat": [
+   0.70659,
+   0.32698,
+   -0.26355,
+   -0.56952
+  ],
+  "fovy": 45.282,
+  "azimuth": -2.9276,
+  "elevation": 0.4339,
+  "distance": 0.9806
+ },
+ "obj_src": [
+  0.0843,
+  0.0483,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0298,
+  0.0152,
+  0.835
+ ],
+ "obj_travel": 0.11917,
+ "obj_final": [
+  -0.03011,
+  0.01501,
+  0.83497
+ ],
+ "obj_start": [
+  0.08431,
+  0.0483,
+  0.83493
+ ],
+ "obj_lift": 0.12309,
+ "max_obj_step": 0.02852,
+ "max_track": 0.03215,
+ "finite": true,
+ "state_min": -0.55913,
+ "state_max": 3.09928,
+ "eef_max_step": 0.03064,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00037,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00459,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

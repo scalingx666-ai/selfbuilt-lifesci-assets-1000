@@ -1,0 +1,113 @@
+{
+ "seed": 81,
+ "asset_id": "stool_culture_analyzer",
+ "name_en": "stool_culture_analyzer",
+ "name_zh": "粪便培养分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000081",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "db0d9ee8fa15c3d41400f16950fcb29c061559afb9275a43d6c761444435c0b0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2744,
+   -0.0145,
+   0.8
+  ],
+  "main_yaw": -0.3484,
+  "main_scale": 0.38166,
+  "bg": [
+   {
+    "id": "microwave_therapy_unit",
+    "x": -0.3475,
+    "y": 0.1833,
+    "z": 0.8,
+    "yaw": -0.4559,
+    "scale": 0.18638
+   },
+   {
+    "id": "cold_chain_logger",
+    "x": -0.1353,
+    "y": -0.2242,
+    "z": 0.792,
+    "yaw": -2.8747,
+    "scale": 0.79702
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67761,
+   0.30731,
+   1.508
+  ],
+  "quat": [
+   -0.46384,
+   -0.22961,
+   0.3796,
+   0.76684
+  ],
+  "fovy": 42.93,
+  "azimuth": 2.6588,
+  "elevation": 0.3695,
+  "distance": 0.8439
+ },
+ "obj_src": [
+  0.1361,
+  -0.0739,
+  0.835
+ ],
+ "obj_dst": [
+  0.0008,
+  -0.1438,
+  0.835
+ ],
+ "obj_travel": 0.15346,
+ "obj_final": [
+  -0.00025,
+  -0.14433,
+  0.83493
+ ],
+ "obj_start": [
+  0.1361,
+  -0.07393,
+  0.83493
+ ],
+ "obj_lift": 0.0639,
+ "max_obj_step": 0.02077,
+ "max_track": 0.06124,
+ "finite": true,
+ "state_min": -2.63981,
+ "state_max": 0.74029,
+ "eef_max_step": 0.02075,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00118,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

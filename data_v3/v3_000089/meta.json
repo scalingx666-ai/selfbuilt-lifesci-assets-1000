@@ -1,0 +1,116 @@
+{
+ "seed": 89,
+ "asset_id": "audio_electrotherapy_unit",
+ "name_en": "audio_electrotherapy_unit",
+ "name_zh": "音频电疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000089",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4f8fc479c2c2ea383f0c2a2bb2d718f10d720bdae9d46a60dd3606c300e5a885",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2265,
+   -0.2017,
+   0.8
+  ],
+  "main_yaw": 1.6961,
+  "main_scale": 0.30323,
+  "bg": [
+   {
+    "id": "laryngoscope",
+    "x": -0.2664,
+    "y": 0.2146,
+    "z": 0.7932,
+    "yaw": -2.0275,
+    "scale": 0.6763
+   },
+   {
+    "id": "food_sampling_tools",
+    "x": -0.3484,
+    "y": -0.0213,
+    "z": 0.8,
+    "yaw": 2.4741,
+    "scale": 0.48297
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.96363,
+   -0.05104,
+   1.93728
+  ],
+  "quat": [
+   0.67638,
+   0.24766,
+   0.2385,
+   0.65137
+  ],
+  "fovy": 38.257,
+  "azimuth": -0.0377,
+  "elevation": 0.6408,
+  "distance": 1.1338
+ },
+ "obj_src": [
+  0.1321,
+  0.1129,
+  0.835
+ ],
+ "obj_dst": [
+  0.0161,
+  0.0411,
+  0.835
+ ],
+ "obj_travel": 0.13376,
+ "obj_final": [
+  0.02062,
+  0.03898,
+  0.83494
+ ],
+ "obj_start": [
+  0.1321,
+  0.1129,
+  0.83493
+ ],
+ "obj_lift": 0.09906,
+ "max_obj_step": 0.022,
+ "max_track": 0.03036,
+ "finite": true,
+ "state_min": -2.01311,
+ "state_max": 2.59421,
+ "eef_max_step": 0.02477,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00499,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0038,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

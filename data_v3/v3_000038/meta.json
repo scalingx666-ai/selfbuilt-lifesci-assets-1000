@@ -1,0 +1,113 @@
+{
+ "seed": 38,
+ "asset_id": "western_blot_imager",
+ "name_en": "western_blot_imager",
+ "name_zh": "免疫印迹自动成像仪",
+ "archetype": "optical",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000038",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "451fa16e5e598a45b4a91726d7dccd42226b4a79834db2cf9885d0f9b72e10df",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2287,
+   0.0565,
+   0.8
+  ],
+  "main_yaw": -1.5725,
+  "main_scale": 0.12807,
+  "bg": [
+   {
+    "id": "spin_column_dna_extractor",
+    "x": -0.3635,
+    "y": -0.2047,
+    "z": 0.8,
+    "yaw": -0.0969,
+    "scale": 0.15788
+   },
+   {
+    "id": "audit_trail_system",
+    "x": -0.2745,
+    "y": 0.2249,
+    "z": 0.8,
+    "yaw": 1.9829,
+    "scale": 0.235
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.0964,
+   -0.7814,
+   1.55776
+  ],
+  "quat": [
+   0.90203,
+   0.42516,
+   -0.03186,
+   -0.06759
+  ],
+  "fovy": 41.682,
+  "azimuth": -1.7204,
+  "elevation": 0.4165,
+  "distance": 0.8783
+ },
+ "obj_src": [
+  0.0711,
+  -0.0375,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0492,
+  0.0323,
+  0.835
+ ],
+ "obj_travel": 0.13886,
+ "obj_final": [
+  -0.04922,
+  0.03185,
+  0.83496
+ ],
+ "obj_start": [
+  0.07108,
+  -0.0375,
+  0.83494
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.03071,
+ "max_track": 0.0595,
+ "finite": true,
+ "state_min": -1.87604,
+ "state_max": 0.139,
+ "eef_max_step": 0.03117,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00045,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

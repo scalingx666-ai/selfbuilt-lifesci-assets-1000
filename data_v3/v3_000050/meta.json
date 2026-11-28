@@ -1,0 +1,115 @@
+{
+ "seed": 50,
+ "asset_id": "metabolic_cage",
+ "name_en": "metabolic_cage",
+ "name_zh": "代谢笼",
+ "archetype": "rack",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000050",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f5122f2c7b5b0c342779e85528f4cb41a9a00403422109342c73dfea38292884",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2649,
+   0.1988,
+   0.8
+  ],
+  "main_yaw": 2.0965,
+  "main_scale": 0.47989,
+  "bg": [
+   {
+    "id": "balance_function_analyzer",
+    "x": -0.25,
+    "y": -0.0469,
+    "z": 0.8,
+    "yaw": -2.733,
+    "scale": 0.06054
+   },
+   {
+    "id": "total_colony_counter",
+    "x": -0.1591,
+    "y": -0.2328,
+    "z": 0.8,
+    "yaw": 0.496,
+    "scale": 0.19393
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.05276,
+   -0.79445,
+   1.5115
+  ],
+  "quat": [
+   0.8918,
+   0.45023,
+   -0.02008,
+   -0.03978
+  ],
+  "fovy": 46.075,
+  "azimuth": -1.66,
+  "elevation": 0.3503,
+  "distance": 0.8894
+ },
+ "obj_src": [
+  0.0819,
+  -0.0207,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0305,
+  0.0164,
+  0.835
+ ],
+ "obj_travel": 0.11838,
+ "obj_final": [
+  -0.03057,
+  0.01622,
+  0.83497
+ ],
+ "obj_start": [
+  0.08191,
+  -0.02071,
+  0.83493
+ ],
+ "obj_lift": 0.12309,
+ "max_obj_step": 0.02853,
+ "max_track": 0.03219,
+ "finite": true,
+ "state_min": -0.71123,
+ "state_max": 3.09935,
+ "eef_max_step": 0.03076,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00019,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00447,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

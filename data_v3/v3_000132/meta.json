@@ -1,0 +1,114 @@
+{
+ "seed": 132,
+ "asset_id": "mobile_laboratory_vehicle",
+ "name_en": "mobile_laboratory_vehicle",
+ "name_zh": "车载移动检验车",
+ "archetype": "vehicle",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000132",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "16eba5897109c952ed61d0c81ffaf56d3016fefca26c778f643ece2e7e875148",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3371,
+   0.1893,
+   0.8
+  ],
+  "main_yaw": 1.6255,
+  "main_scale": 0.08405,
+  "bg": [
+   {
+    "id": "guardrail_testing_system",
+    "x": -0.3423,
+    "y": -0.1584,
+    "z": 0.8,
+    "yaw": -1.4268,
+    "scale": 0.07598
+   },
+   {
+    "id": "airtight_door",
+    "x": -0.2447,
+    "y": -0.0633,
+    "z": 0.8,
+    "yaw": 1.4917,
+    "scale": 0.06748
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64904,
+   -0.43382,
+   1.59601
+  ],
+  "quat": [
+   0.81004,
+   0.36111,
+   0.18811,
+   0.42196
+  ],
+  "fovy": 50.125,
+  "azimuth": -0.6103,
+  "elevation": 0.4687,
+  "distance": 0.8881
+ },
+ "obj_src": [
+  0.0643,
+  -0.0642,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0281,
+  -0.0811,
+  0.835
+ ],
+ "obj_travel": 0.09447,
+ "obj_final": [
+  -0.02817,
+  -0.08353,
+  0.83494
+ ],
+ "obj_start": [
+  0.06431,
+  -0.06421,
+  0.83493
+ ],
+ "obj_lift": 0.10096,
+ "max_obj_step": 0.02428,
+ "max_track": 0.02622,
+ "finite": true,
+ "state_min": -2.79649,
+ "state_max": 3.09983,
+ "eef_max_step": 0.02548,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00243,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00526,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

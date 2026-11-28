@@ -1,0 +1,114 @@
+{
+ "seed": 127,
+ "asset_id": "glassware_verification_system",
+ "name_en": "glassware_verification_system",
+ "name_zh": "玻璃容量器具检定装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000127",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d017d11146ad8b0ccbaf50089fe6b60a293ba94f02eb722de05ecbdd35a42d27",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3171,
+   0.1722,
+   0.8
+  ],
+  "main_yaw": -1.8244,
+  "main_scale": 0.18558,
+  "bg": [
+   {
+    "id": "proctor_compaction_apparatus",
+    "x": -0.1802,
+    "y": -0.1114,
+    "z": 0.8,
+    "yaw": 2.8889,
+    "scale": 0.08351
+   },
+   {
+    "id": "multiplex_pcr_chip_reader",
+    "x": -0.2534,
+    "y": 0.0367,
+    "z": 0.8,
+    "yaw": 2.3583,
+    "scale": 0.16481
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.95344,
+   0.07986,
+   1.80785
+  ],
+  "quat": [
+   0.61994,
+   0.27091,
+   -0.29487,
+   -0.67478
+  ],
+  "fovy": 40.318,
+  "azimuth": 3.0569,
+  "elevation": 0.4871,
+  "distance": 1.1159
+ },
+ "obj_src": [
+  0.113,
+  -0.0892,
+  0.835
+ ],
+ "obj_dst": [
+  0.0208,
+  -0.0522,
+  0.835
+ ],
+ "obj_travel": 0.09852,
+ "obj_final": [
+  0.02077,
+  -0.05453,
+  0.83494
+ ],
+ "obj_start": [
+  0.11299,
+  -0.08918,
+  0.83493
+ ],
+ "obj_lift": 0.12053,
+ "max_obj_step": 0.02693,
+ "max_track": 0.03035,
+ "finite": true,
+ "state_min": -3.10043,
+ "state_max": 2.03378,
+ "eef_max_step": 0.02907,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00233,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 67,
+ "asset_id": "deflection_measuring_device",
+ "name_en": "deflection_measuring_device",
+ "name_zh": "挠度检测仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000067",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fab11e9ad6480d4a82a710d824d261effcb7af5cb666570432be079dfed81ceb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2721,
+   -0.0852,
+   0.8
+  ],
+  "main_yaw": -2.344,
+  "main_scale": 0.24084,
+  "bg": [
+   {
+    "id": "operating_table",
+    "x": -0.1696,
+    "y": 0.2249,
+    "z": 0.8,
+    "yaw": 1.9933,
+    "scale": 0.05788
+   },
+   {
+    "id": "sound_level_meter",
+    "x": -0.3932,
+    "y": 0.2336,
+    "z": 0.7938,
+    "yaw": 1.1984,
+    "scale": 0.62201
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.51061,
+   -0.53516,
+   1.65992
+  ],
+  "quat": [
+   0.85483,
+   0.34232,
+   -0.14497,
+   -0.36202
+  ],
+  "fovy": 42.614,
+  "azimuth": -2.372,
+  "elevation": 0.565,
+  "distance": 0.8802
+ },
+ "obj_src": [
+  0.0901,
+  0.0145,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0247,
+  -0.0436,
+  0.835
+ ],
+ "obj_travel": 0.12847,
+ "obj_final": [
+  -0.02557,
+  -0.04146,
+  0.83494
+ ],
+ "obj_start": [
+  0.09008,
+  0.0145,
+  0.83494
+ ],
+ "obj_lift": 0.14133,
+ "max_obj_step": 0.03201,
+ "max_track": 0.03335,
+ "finite": true,
+ "state_min": -3.09963,
+ "state_max": 1.93059,
+ "eef_max_step": 0.03492,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00231,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

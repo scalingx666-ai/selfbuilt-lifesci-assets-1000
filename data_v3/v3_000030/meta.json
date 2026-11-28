@@ -1,0 +1,115 @@
+{
+ "seed": 30,
+ "asset_id": "heat_transfer_coefficient_meter",
+ "name_en": "heat_transfer_coefficient_meter",
+ "name_zh": "传热系数测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000030",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d178b6edcf67324119d2949657fb5b80da8c99da1635e92a8f2d8702deb6c91b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3606,
+   0.0389,
+   0.8
+  ],
+  "main_yaw": -0.4454,
+  "main_scale": 0.29546,
+  "bg": [
+   {
+    "id": "automated_microbiology_detection_system",
+    "x": -0.1616,
+    "y": -0.1653,
+    "z": 0.8,
+    "yaw": 0.0433,
+    "scale": 0.07099
+   },
+   {
+    "id": "medical_linear_accelerator",
+    "x": -0.1564,
+    "y": 0.2059,
+    "z": 0.8,
+    "yaw": -2.3784,
+    "scale": 0.06141
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83706,
+   0.42125,
+   1.79511
+  ],
+  "quat": [
+   -0.48142,
+   -0.19967,
+   0.32697,
+   0.78833
+  ],
+  "fovy": 40.451,
+  "azimuth": 2.6673,
+  "elevation": 0.5341,
+  "distance": 1.088
+ },
+ "obj_src": [
+  0.0767,
+  -0.0966,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0322,
+  -0.0107,
+  0.835
+ ],
+ "obj_travel": 0.13951,
+ "obj_final": [
+  -0.03462,
+  -0.01248,
+  0.83497
+ ],
+ "obj_start": [
+  0.07669,
+  -0.09659,
+  0.83493
+ ],
+ "obj_lift": 0.14337,
+ "max_obj_step": 0.03365,
+ "max_track": 0.04089,
+ "finite": true,
+ "state_min": -3.09947,
+ "state_max": 0.52609,
+ "eef_max_step": 0.03598,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.003,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00434,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

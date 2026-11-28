@@ -1,0 +1,116 @@
+{
+ "seed": 134,
+ "asset_id": "tissue_embedding_station",
+ "name_en": "tissue_embedding_station",
+ "name_zh": "组织包埋机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000134",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0b757837680a35f5016a6919bf3cfd4368d8be97910f0df65f7767805fde9d83",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2657,
+   0.1176,
+   0.8
+  ],
+  "main_yaw": 0.0268,
+  "main_scale": 0.10938,
+  "bg": [
+   {
+    "id": "shock_wave_therapy_unit",
+    "x": -0.2219,
+    "y": -0.143,
+    "z": 0.8,
+    "yaw": 1.5757,
+    "scale": 0.0587
+   },
+   {
+    "id": "automated_microbiology_identification_system",
+    "x": -0.3294,
+    "y": -0.1974,
+    "z": 0.8,
+    "yaw": 1.0458,
+    "scale": 0.08802
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69264,
+   0.29112,
+   1.62829
+  ],
+  "quat": [
+   0.50589,
+   0.21146,
+   0.32252,
+   0.77159
+  ],
+  "fovy": 47.954,
+  "azimuth": 0.4101,
+  "elevation": 0.5272,
+  "distance": 0.8595
+ },
+ "obj_src": [
+  0.0606,
+  -0.0807,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0491,
+  -0.1002,
+  0.835
+ ],
+ "obj_travel": 0.11149,
+ "obj_final": [
+  -0.04888,
+  -0.10182,
+  0.83493
+ ],
+ "obj_start": [
+  0.06059,
+  -0.08069,
+  0.83493
+ ],
+ "obj_lift": 0.14618,
+ "max_obj_step": 0.03503,
+ "max_track": 0.04016,
+ "finite": true,
+ "state_min": -1.87876,
+ "state_max": 2.25498,
+ "eef_max_step": 0.03783,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00164,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00282,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

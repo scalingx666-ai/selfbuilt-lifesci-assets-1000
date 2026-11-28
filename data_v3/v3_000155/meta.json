@@ -1,0 +1,115 @@
+{
+ "seed": 155,
+ "asset_id": "immunofluorescence_analyzer",
+ "name_en": "immunofluorescence_analyzer",
+ "name_zh": "免疫荧光分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000155",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1bd24d8f235da738fe07dc3f691312c1a7925fc8cf56b9fce3c4178ec9195572",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.304,
+   0.0603,
+   0.8
+  ],
+  "main_yaw": 2.0771,
+  "main_scale": 0.11026,
+  "bg": [
+   {
+    "id": "mammography_system",
+    "x": -0.1385,
+    "y": 0.1974,
+    "z": 0.8,
+    "yaw": -1.8237,
+    "scale": 0.09605
+   },
+   {
+    "id": "microplate_shaker",
+    "x": -0.358,
+    "y": 0.2132,
+    "z": 0.8,
+    "yaw": 0.9557,
+    "scale": 0.18304
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.51112,
+   -0.60104,
+   1.45202
+  ],
+  "quat": [
+   0.837,
+   0.43567,
+   0.15287,
+   0.29369
+  ],
+  "fovy": 47.661,
+  "azimuth": -0.8959,
+  "elevation": 0.3202,
+  "distance": 0.838
+ },
+ "obj_src": [
+  0.1,
+  0.0161,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0394,
+  0.0091,
+  0.835
+ ],
+ "obj_travel": 0.13962,
+ "obj_final": [
+  -0.03947,
+  0.00939,
+  0.83496
+ ],
+ "obj_start": [
+  0.1,
+  0.01608,
+  0.83493
+ ],
+ "obj_lift": 0.1219,
+ "max_obj_step": 0.02766,
+ "max_track": 0.03215,
+ "finite": true,
+ "state_min": -0.78896,
+ "state_max": 3.0994,
+ "eef_max_step": 0.03083,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0003,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00463,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 148,
+ "asset_id": "endurance_testing_machine",
+ "name_en": "endurance_testing_machine",
+ "name_zh": "持久试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000148",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bf9cfe7ab12a66a96862afec05c620f41cc5ea858bd85ac4e266dd8556d5ab41",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2249,
+   0.0716,
+   0.8
+  ],
+  "main_yaw": 0.314,
+  "main_scale": 0.12986,
+  "bg": [
+   {
+    "id": "decoction_machine",
+    "x": -0.235,
+    "y": 0.2396,
+    "z": 0.8,
+    "yaw": 0.9088,
+    "scale": 0.25009
+   },
+   {
+    "id": "stable_isotope_ratio_ms",
+    "x": -0.3092,
+    "y": -0.206,
+    "z": 0.8,
+    "yaw": -1.174,
+    "scale": 0.06798
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.76973,
+   0.08729,
+   1.42808
+  ],
+  "quat": [
+   0.59247,
+   0.32453,
+   -0.35422,
+   -0.64668
+  ],
+  "fovy": 43.24,
+  "azimuth": 3.0541,
+  "elevation": 0.2692,
+  "distance": 0.8655
+ },
+ "obj_src": [
+  0.1384,
+  -0.0045,
+  0.835
+ ],
+ "obj_dst": [
+  0.0321,
+  -0.0094,
+  0.835
+ ],
+ "obj_travel": 0.1062,
+ "obj_final": [
+  0.03231,
+  -0.00943,
+  0.83494
+ ],
+ "obj_start": [
+  0.13839,
+  -0.00449,
+  0.83494
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00851,
+ "finite": true,
+ "state_min": -0.30596,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00021,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

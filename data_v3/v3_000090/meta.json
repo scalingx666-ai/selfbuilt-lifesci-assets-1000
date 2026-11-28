@@ -1,0 +1,115 @@
+{
+ "seed": 90,
+ "asset_id": "fume_hood",
+ "name_en": "fume_hood",
+ "name_zh": "实验室通风柜",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000090",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "01e491bbafd63bba488727f4e4e8294621cd3dbe4db49c66f1f11332ac430e72",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2711,
+   -0.0343,
+   0.8
+  ],
+  "main_yaw": 1.1429,
+  "main_scale": 0.11525,
+  "bg": [
+   {
+    "id": "soil_sampler",
+    "x": -0.3645,
+    "y": 0.162,
+    "z": 0.8,
+    "yaw": -3.1392,
+    "scale": 0.62222
+   },
+   {
+    "id": "sand_replacement_cylinder",
+    "x": -0.1555,
+    "y": -0.0426,
+    "z": 0.8,
+    "yaw": 0.364,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.51147,
+   -0.49056,
+   1.61733
+  ],
+  "quat": [
+   0.83502,
+   0.3448,
+   -0.16366,
+   -0.39633
+  ],
+  "fovy": 45.554,
+  "azimuth": -2.4571,
+  "elevation": 0.5381,
+  "distance": 0.8375
+ },
+ "obj_src": [
+  0.1276,
+  -0.119,
+  0.835
+ ],
+ "obj_dst": [
+  0.0263,
+  -0.036,
+  0.835
+ ],
+ "obj_travel": 0.13018,
+ "obj_final": [
+  0.02691,
+  -0.0365,
+  0.83499
+ ],
+ "obj_start": [
+  0.12761,
+  -0.11899,
+  0.83493
+ ],
+ "obj_lift": 0.12418,
+ "max_obj_step": 0.02939,
+ "max_track": 0.0324,
+ "finite": true,
+ "state_min": -3.09941,
+ "state_max": 1.82548,
+ "eef_max_step": 0.0297,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00079,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00446,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

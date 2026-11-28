@@ -1,0 +1,115 @@
+{
+ "seed": 75,
+ "asset_id": "microplate_reader",
+ "name_en": "microplate_reader",
+ "name_zh": "酶标仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000075",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d0567a6181f3f12c84ba45189c3a790fb64782e835b441cfae93840f3c3ce399",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2405,
+   0.0774,
+   0.8
+  ],
+  "main_yaw": -2.1795,
+  "main_scale": 0.26746,
+  "bg": [
+   {
+    "id": "endotracheal_intubator",
+    "x": -0.3625,
+    "y": 0.2333,
+    "z": 0.8,
+    "yaw": -2.9992,
+    "scale": 0.19753
+   },
+   {
+    "id": "audit_trail_system",
+    "x": -0.239,
+    "y": -0.2341,
+    "z": 0.8,
+    "yaw": 2.0217,
+    "scale": 0.25375
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.38199,
+   -0.46332,
+   1.40749
+  ],
+  "quat": [
+   0.85506,
+   0.38323,
+   -0.14286,
+   -0.31876
+  ],
+  "fovy": 52.354,
+  "azimuth": -2.2845,
+  "elevation": 0.4638,
+  "distance": 0.6886
+ },
+ "obj_src": [
+  0.0714,
+  -0.0193,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0463,
+  -0.0247,
+  0.835
+ ],
+ "obj_travel": 0.11801,
+ "obj_final": [
+  -0.0464,
+  -0.02595,
+  0.83497
+ ],
+ "obj_start": [
+  0.07142,
+  -0.01929,
+  0.83493
+ ],
+ "obj_lift": 0.12388,
+ "max_obj_step": 0.0291,
+ "max_track": 0.03226,
+ "finite": true,
+ "state_min": -3.09946,
+ "state_max": 3.09934,
+ "eef_max_step": 0.03076,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00125,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00449,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 153,
+ "asset_id": "cold_storage_monitoring_system",
+ "name_en": "cold_storage_monitoring_system",
+ "name_zh": "阴凉库温湿度监控",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000153",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2a38e9c2635ccbcee76999e1c980c47258cdbdedcaab217740ba4d010febbe3d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3567,
+   0.1498,
+   0.8
+  ],
+  "main_yaw": 0.2768,
+  "main_scale": 0.14251,
+  "bg": [
+   {
+    "id": "electrosurgical_unit",
+    "x": -0.2967,
+    "y": -0.1975,
+    "z": 0.8,
+    "yaw": 2.1518,
+    "scale": 0.20037
+   },
+   {
+    "id": "nitrogen_evaporator",
+    "x": -0.2148,
+    "y": -0.0286,
+    "z": 0.8,
+    "yaw": -0.5211,
+    "scale": 0.22353
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.82312,
+   -0.08548,
+   1.6686
+  ],
+  "quat": [
+   0.68088,
+   0.29834,
+   0.26844,
+   0.61264
+  ],
+  "fovy": 47.521,
+  "azimuth": -0.1054,
+  "elevation": 0.4846,
+  "distance": 0.9482
+ },
+ "obj_src": [
+  0.0614,
+  -0.0371,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0497,
+  -0.1015,
+  0.835
+ ],
+ "obj_travel": 0.12852,
+ "obj_final": [
+  -0.04925,
+  -0.10246,
+  0.83494
+ ],
+ "obj_start": [
+  0.0614,
+  -0.03709,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.05137,
+ "finite": true,
+ "state_min": -1.62117,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00106,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

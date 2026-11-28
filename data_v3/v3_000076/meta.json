@@ -1,0 +1,113 @@
+{
+ "seed": 76,
+ "asset_id": "gel_permeation_chromatography_system",
+ "name_en": "gel_permeation_chromatography_system",
+ "name_zh": "凝胶渗透色谱系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000076",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d86b8256d5ebf29ee08ee248944389e16049c46e9486d6541e990befb011fd9e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2367,
+   0.0928,
+   0.8
+  ],
+  "main_yaw": 3.0506,
+  "main_scale": 0.12476,
+  "bg": [
+   {
+    "id": "backpack_sprayer",
+    "x": -0.139,
+    "y": -0.1329,
+    "z": 0.8,
+    "yaw": 0.3879,
+    "scale": 0.0704
+   },
+   {
+    "id": "pcr_thermal_cycler",
+    "x": -0.3847,
+    "y": -0.084,
+    "z": 0.8,
+    "yaw": -1.9519,
+    "scale": 0.19366
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60299,
+   0.24552,
+   1.62442
+  ],
+  "quat": [
+   0.55559,
+   0.21746,
+   -0.2925,
+   -0.74731
+  ],
+  "fovy": 43.17,
+  "azimuth": 2.8494,
+  "elevation": 0.5848,
+  "distance": 0.774
+ },
+ "obj_src": [
+  0.1055,
+  0.0742,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0236,
+  0.0714,
+  0.835
+ ],
+ "obj_travel": 0.12912,
+ "obj_final": [
+  -0.02358,
+  0.07171,
+  0.83493
+ ],
+ "obj_start": [
+  0.10551,
+  0.0742,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.0207,
+ "max_track": 0.02759,
+ "finite": true,
+ "state_min": -0.02083,
+ "state_max": 2.20347,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00031,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 53,
+ "asset_id": "emergency_shower",
+ "name_en": "emergency_shower",
+ "name_zh": "紧急喷淋装置",
+ "archetype": "safety_fixture",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000053",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4e22ced2fbaf2ed593e57889584ce11196b1fe665e348466de53c632a0c35a75",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3105,
+   0.1819,
+   0.8
+  ],
+  "main_yaw": 1.3755,
+  "main_scale": 0.15672,
+  "bg": [
+   {
+    "id": "auto_sampler_injector",
+    "x": -0.2133,
+    "y": 0.2392,
+    "z": 0.8,
+    "yaw": 2.0059,
+    "scale": 0.22514
+   },
+   {
+    "id": "magnetic_separator_rack",
+    "x": -0.3186,
+    "y": 0.0479,
+    "z": 0.8,
+    "yaw": -1.308,
+    "scale": 0.22012
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22938,
+   0.78122,
+   1.39431
+  ],
+  "quat": [
+   0.12451,
+   0.06865,
+   0.47795,
+   0.8668
+  ],
+  "fovy": 52.502,
+  "azimuth": 1.2855,
+  "elevation": 0.2625,
+  "distance": 0.8192
+ },
+ "obj_src": [
+  0.087,
+  -0.0826,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0498,
+  -0.0112,
+  0.835
+ ],
+ "obj_travel": 0.15299,
+ "obj_final": [
+  -0.04783,
+  -0.01034,
+  0.83493
+ ],
+ "obj_start": [
+  0.08702,
+  -0.0826,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.04824,
+ "finite": true,
+ "state_min": -0.35062,
+ "state_max": 1.51915,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00215,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

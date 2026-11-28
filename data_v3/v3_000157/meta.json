@@ -1,0 +1,114 @@
+{
+ "seed": 157,
+ "asset_id": "thermal_conductivity_meter",
+ "name_en": "thermal_conductivity_meter",
+ "name_zh": "导热系数测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000157",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1e87544654d09beac5c8ded5941ac853c85568734160eef5caad3bc5202ba600",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2973,
+   -0.1278,
+   0.8
+  ],
+  "main_yaw": 2.2744,
+  "main_scale": 0.3175,
+  "bg": [
+   {
+    "id": "mycoplasma_pcr_system",
+    "x": -0.2059,
+    "y": 0.1732,
+    "z": 0.8,
+    "yaw": -2.9593,
+    "scale": 0.24134
+   },
+   {
+    "id": "liquid_based_cytology_system",
+    "x": -0.3395,
+    "y": 0.2347,
+    "z": 0.8,
+    "yaw": 0.7109,
+    "scale": 0.07896
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.02641,
+   -0.92107,
+   1.70392
+  ],
+  "quat": [
+   0.92259,
+   0.38548,
+   -0.00594,
+   -0.01421
+  ],
+  "fovy": 42.318,
+  "azimuth": -1.6016,
+  "elevation": 0.5276,
+  "distance": 0.977
+ },
+ "obj_src": [
+  0.1486,
+  -0.0972,
+  0.835
+ ],
+ "obj_dst": [
+  0.0583,
+  -0.1286,
+  0.835
+ ],
+ "obj_travel": 0.09664,
+ "obj_final": [
+  0.05821,
+  -0.13142,
+  0.83498
+ ],
+ "obj_start": [
+  0.14859,
+  -0.09719,
+  0.83493
+ ],
+ "obj_lift": 0.14023,
+ "max_obj_step": 0.03176,
+ "max_track": 0.03356,
+ "finite": true,
+ "state_min": -2.522,
+ "state_max": 3.10016,
+ "eef_max_step": 0.03462,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00282,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

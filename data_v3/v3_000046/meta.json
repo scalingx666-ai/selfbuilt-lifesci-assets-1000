@@ -1,0 +1,113 @@
+{
+ "seed": 46,
+ "asset_id": "asphalt_mixing_plant",
+ "name_en": "asphalt_mixing_plant",
+ "name_zh": "沥青混合料拌合站",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000046",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "03e07c9d827888859b15599ec20e2b6b049b94d849ce4a72bcbcefd917021359",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3228,
+   0.0512,
+   0.8
+  ],
+  "main_yaw": -2.6564,
+  "main_scale": 0.0969,
+  "bg": [
+   {
+    "id": "specimen_prep_workstation",
+    "x": -0.3821,
+    "y": -0.1896,
+    "z": 0.8,
+    "yaw": 1.7147,
+    "scale": 0.19672
+   },
+   {
+    "id": "data_integrity_system",
+    "x": -0.2321,
+    "y": 0.236,
+    "z": 0.8,
+    "yaw": 2.5133,
+    "scale": 0.25686
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.34438,
+   -0.59097,
+   1.59945
+  ],
+  "quat": [
+   0.89304,
+   0.38096,
+   -0.09397,
+   -0.22029
+  ],
+  "fovy": 46.067,
+  "azimuth": -2.0545,
+  "elevation": 0.509,
+  "distance": 0.804
+ },
+ "obj_src": [
+  0.0645,
+  0.0573,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0281,
+  0.014,
+  0.835
+ ],
+ "obj_travel": 0.10181,
+ "obj_final": [
+  -0.02796,
+  0.01466,
+  0.83493
+ ],
+ "obj_start": [
+  0.06449,
+  0.0573,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.0207,
+ "max_track": 0.02281,
+ "finite": true,
+ "state_min": -0.02083,
+ "state_max": 2.33249,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00067,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

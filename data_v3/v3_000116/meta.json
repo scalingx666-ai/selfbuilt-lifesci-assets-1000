@@ -1,0 +1,113 @@
+{
+ "seed": 116,
+ "asset_id": "air_change_rate_meter",
+ "name_en": "air_change_rate_meter",
+ "name_zh": "换气次数检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "path": "v3_000116",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f43b28540da1d52637046f1f78741f1be20801588f22701215da576d067920dc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.179,
+   0.1894,
+   0.8
+  ],
+  "main_yaw": 2.3683,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "sampling_pump",
+    "x": -0.2523,
+    "y": -0.0898,
+    "z": 0.8,
+    "yaw": -1.2556,
+    "scale": 0.28035
+   },
+   {
+    "id": "automated_biobank_access_system",
+    "x": -0.3519,
+    "y": 0.2172,
+    "z": 0.8,
+    "yaw": -1.1503,
+    "scale": 0.06814
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.59815,
+   0.65208,
+   1.78275
+  ],
+  "quat": [
+   0.3177,
+   0.13047,
+   0.35678,
+   0.86876
+  ],
+  "fovy": 40.292,
+  "azimuth": 0.8696,
+  "elevation": 0.5429,
+  "distance": 0.9883
+ },
+ "obj_src": [
+  0.1398,
+  -0.124,
+  0.835
+ ],
+ "obj_dst": [
+  0.0332,
+  -0.0434,
+  0.835
+ ],
+ "obj_travel": 0.11578,
+ "obj_final": [
+  0.03971,
+  -0.06577,
+  0.83493
+ ],
+ "obj_start": [
+  0.13979,
+  -0.124,
+  0.83493
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.04548,
+ "max_track": 0.29047,
+ "finite": true,
+ "state_min": -2.32854,
+ "state_max": 3.05963,
+ "eef_max_step": 0.03524,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.02329,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

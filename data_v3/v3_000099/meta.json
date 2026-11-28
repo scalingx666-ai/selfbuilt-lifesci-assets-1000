@@ -1,0 +1,116 @@
+{
+ "seed": 99,
+ "asset_id": "beams_ deflectometer",
+ "name_en": "beams_ deflectometer",
+ "name_zh": "贝克曼梁",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000099",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "629e2d4650888b9341188aa3bb8a946b614c1df0218a1abb7ab0635f68729f8e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2725,
+   0.1983,
+   0.8
+  ],
+  "main_yaw": 0.409,
+  "main_scale": 0.25691,
+  "bg": [
+   {
+    "id": "lever_indicator",
+    "x": -0.2503,
+    "y": -0.0156,
+    "z": 0.7935,
+    "yaw": -1.3397,
+    "scale": 0.65068
+   },
+   {
+    "id": "aging_test_chamber",
+    "x": -0.3319,
+    "y": -0.1943,
+    "z": 0.8,
+    "yaw": -2.7083,
+    "scale": 0.16553
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57092,
+   -0.4601,
+   1.31489
+  ],
+  "quat": [
+   0.7985,
+   0.45898,
+   0.19412,
+   0.33772
+  ],
+  "fovy": 51.054,
+  "azimuth": -0.7705,
+  "elevation": 0.2202,
+  "distance": 0.7633
+ },
+ "obj_src": [
+  0.1315,
+  0.0039,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0132,
+  0.0017,
+  0.835
+ ],
+ "obj_travel": 0.14123,
+ "obj_final": [
+  -0.00972,
+  0.00119,
+  0.83494
+ ],
+ "obj_start": [
+  0.13149,
+  0.00391,
+  0.83493
+ ],
+ "obj_lift": 0.10122,
+ "max_obj_step": 0.02206,
+ "max_track": 0.02887,
+ "finite": true,
+ "state_min": -2.16127,
+ "state_max": 0.72935,
+ "eef_max_step": 0.02591,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00352,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00373,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

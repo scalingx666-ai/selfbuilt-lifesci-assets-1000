@@ -1,0 +1,115 @@
+{
+ "seed": 80,
+ "asset_id": "genome_sequencer",
+ "name_en": "genome_sequencer",
+ "name_zh": "基因组测序仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000080",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "78fb77b3c445b8a89bd948dc1c086407bda9a3a41e1434055a4290092b0336ee",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3723,
+   0.0398,
+   0.8
+  ],
+  "main_yaw": -3.0259,
+  "main_scale": 0.11677,
+  "bg": [
+   {
+    "id": "clinical_chemistry_analyzer",
+    "x": -0.1906,
+    "y": 0.1177,
+    "z": 0.8,
+    "yaw": 0.8679,
+    "scale": 0.10134
+   },
+   {
+    "id": "vibration_monitor",
+    "x": -0.2315,
+    "y": -0.0964,
+    "z": 0.8,
+    "yaw": -1.3052,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84897,
+   -0.45948,
+   1.55381
+  ],
+  "quat": [
+   0.7623,
+   0.40228,
+   -0.23664,
+   -0.44842
+  ],
+  "fovy": 46.797,
+  "azimuth": -2.6343,
+  "elevation": 0.3065,
+  "distance": 1.0108
+ },
+ "obj_src": [
+  0.0718,
+  0.0215,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0261,
+  -0.0055,
+  0.835
+ ],
+ "obj_travel": 0.10335,
+ "obj_final": [
+  -0.02801,
+  -0.00536,
+  0.835
+ ],
+ "obj_start": [
+  0.07179,
+  0.02151,
+  0.83493
+ ],
+ "obj_lift": 0.10112,
+ "max_obj_step": 0.02396,
+ "max_track": 0.02772,
+ "finite": true,
+ "state_min": -0.41326,
+ "state_max": 3.09925,
+ "eef_max_step": 0.02549,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00192,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00402,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

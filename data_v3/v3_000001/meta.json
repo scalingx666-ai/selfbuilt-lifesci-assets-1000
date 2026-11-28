@@ -1,0 +1,113 @@
+{
+ "seed": 1,
+ "asset_id": "elisa_plate_washer",
+ "name_en": "elisa_plate_washer",
+ "name_zh": "酶联免疫吸附试验洗板机",
+ "archetype": "washer",
+ "robot_kind": "arm_scara",
+ "path": "v3_000001",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4e4dda3be98f1f83f53d73512ad883c8447d17101f6c6cb9fa6c129f2b6eba0e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3497,
+   0.1884,
+   0.8
+  ],
+  "main_yaw": 2.8303,
+  "main_scale": 0.18769,
+  "bg": [
+   {
+    "id": "clinical_chemistry_analyzer",
+    "x": -0.2895,
+    "y": 0.0238,
+    "z": 0.8,
+    "yaw": 2.059,
+    "scale": 0.10134
+   },
+   {
+    "id": "chlamydia_naat_system",
+    "x": -0.2912,
+    "y": -0.1423,
+    "z": 0.8,
+    "yaw": -2.2994,
+    "scale": 0.16672
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.20159,
+   0.7907,
+   1.5435
+  ],
+  "quat": [
+   -0.09872,
+   -0.04852,
+   0.43843,
+   0.89201
+  ],
+  "fovy": 51.838,
+  "azimuth": 1.7912,
+  "elevation": 0.3764,
+  "distance": 0.8602
+ },
+ "obj_src": [
+  0.063,
+  -0.0747,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0349,
+  -0.0736,
+  0.835
+ ],
+ "obj_travel": 0.09782,
+ "obj_final": [
+  -0.03483,
+  -0.07382,
+  0.83494
+ ],
+ "obj_start": [
+  0.06298,
+  -0.0747,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02058,
+ "max_track": 0.02009,
+ "finite": true,
+ "state_min": -2.1868,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02055,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00023,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

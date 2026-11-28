@@ -1,0 +1,113 @@
+{
+ "seed": 156,
+ "asset_id": "embryo_cryo_dewar",
+ "name_en": "embryo_cryo_dewar",
+ "name_zh": "冻胚液氮罐",
+ "archetype": "liquid_nitrogen_dewar",
+ "robot_kind": "arm_scara",
+ "path": "v3_000156",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0693d9f774b01ad0cb45c8f2e9692e0f7ec2a7626194dc1c7e6d554748ee5a95",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3596,
+   -0.1792,
+   0.8
+  ],
+  "main_yaw": -3.1136,
+  "main_scale": 0.35691,
+  "bg": [
+   {
+    "id": "surgical_lamp",
+    "x": -0.2015,
+    "y": -0.1352,
+    "z": 0.8,
+    "yaw": 2.717,
+    "scale": 0.08951
+   },
+   {
+    "id": "dry_chemistry_analyzer",
+    "x": -0.328,
+    "y": 0.1416,
+    "z": 0.8,
+    "yaw": 2.3432,
+    "scale": 0.07777
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.33345,
+   -0.68373,
+   1.65954
+  ],
+  "quat": [
+   0.90672,
+   0.35917,
+   -0.08139,
+   -0.20548
+  ],
+  "fovy": 53.722,
+  "azimuth": -2.0165,
+  "elevation": 0.5744,
+  "distance": 0.8208
+ },
+ "obj_src": [
+  0.0448,
+  -0.0203,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0458,
+  -0.0484,
+  0.835
+ ],
+ "obj_travel": 0.09495,
+ "obj_final": [
+  -0.04598,
+  -0.04817,
+  0.83493
+ ],
+ "obj_start": [
+  0.0448,
+  -0.02032,
+  0.83494
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02082,
+ "finite": true,
+ "state_min": -2.27019,
+ "state_max": 0.0451,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00029,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

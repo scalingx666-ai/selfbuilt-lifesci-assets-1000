@@ -1,0 +1,115 @@
+{
+ "seed": 140,
+ "asset_id": "step_down_test_apparatus",
+ "name_en": "step_down_test_apparatus",
+ "name_zh": "跳台实验装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000140",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8cf18ff84dc70facb7053c406b1b8ac743daf30d24c29b03ccbf75af6c35a796",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2315,
+   -0.1163,
+   0.8
+  ],
+  "main_yaw": 0.7625,
+  "main_scale": 0.25978,
+  "bg": [
+   {
+    "id": "evaporative_light_scattering_detector",
+    "x": -0.3728,
+    "y": 0.1005,
+    "z": 0.8,
+    "yaw": 3.0152,
+    "scale": 0.09161
+   },
+   {
+    "id": "withstand_voltage_tester",
+    "x": -0.1353,
+    "y": 0.1775,
+    "z": 0.8,
+    "yaw": 2.8475,
+    "scale": 0.17443
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72377,
+   0.28978,
+   1.59589
+  ],
+  "quat": [
+   0.50132,
+   0.23161,
+   -0.34964,
+   -0.75682
+  ],
+  "fovy": 41.915,
+  "azimuth": 2.7409,
+  "elevation": 0.4355,
+  "distance": 0.9081
+ },
+ "obj_src": [
+  0.0959,
+  0.0364,
+  0.835
+ ],
+ "obj_dst": [
+  -0.027,
+  -0.0371,
+  0.835
+ ],
+ "obj_travel": 0.14386,
+ "obj_final": [
+  -0.02737,
+  -0.03776,
+  0.83499
+ ],
+ "obj_start": [
+  0.09591,
+  0.03639,
+  0.83493
+ ],
+ "obj_lift": 0.12259,
+ "max_obj_step": 0.02818,
+ "max_track": 0.03205,
+ "finite": true,
+ "state_min": -3.09944,
+ "state_max": 3.09934,
+ "eef_max_step": 0.03056,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00075,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00453,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 108,
+ "asset_id": "transmission_electron_microscope",
+ "name_en": "transmission_electron_microscope",
+ "name_zh": "透射电镜",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000108",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "82fbcc74d57d005b0fbb366b249f5c90ba0ca8cbe869bfd1b93bc9292408fd18",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3552,
+   -0.0627,
+   0.8
+  ],
+  "main_yaw": 0.8311,
+  "main_scale": 0.13201,
+  "bg": [
+   {
+    "id": "drying_cabinet",
+    "x": -0.367,
+    "y": 0.2396,
+    "z": 0.8,
+    "yaw": -0.5653,
+    "scale": 0.14545
+   },
+   {
+    "id": "air_microbial_sampler",
+    "x": -0.3398,
+    "y": 0.1,
+    "z": 0.8,
+    "yaw": -0.9715,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.00136,
+   0.62999,
+   1.62947
+  ],
+  "quat": [
+   -0.00901,
+   -0.00363,
+   0.37397,
+   0.92739
+  ],
+  "fovy": 53.998,
+  "azimuth": 1.5902,
+  "elevation": 0.5589,
+  "distance": 0.8344
+ },
+ "obj_src": [
+  0.1244,
+  -0.1115,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0197,
+  -0.1349,
+  0.835
+ ],
+ "obj_travel": 0.14582,
+ "obj_final": [
+  -0.01952,
+  -0.13492,
+  0.83493
+ ],
+ "obj_start": [
+  0.12441,
+  -0.11148,
+  0.83493
+ ],
+ "obj_lift": 0.12008,
+ "max_obj_step": 0.02635,
+ "max_track": 0.0115,
+ "finite": true,
+ "state_min": -0.35072,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02674,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00018,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 95,
+ "asset_id": "mosquito_netting_cage",
+ "name_en": "mosquito_netting_cage",
+ "name_zh": "捕蚊帐",
+ "archetype": "rack",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000095",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f10fb70464d7f5a76afa0cc8bd96944b93944f5bcaa8a56266019a844f4636df",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3325,
+   -0.0501,
+   0.8
+  ],
+  "main_yaw": 2.5969,
+  "main_scale": 0.36424,
+  "bg": [
+   {
+    "id": "animal_barrier_system",
+    "x": -0.1899,
+    "y": 0.1407,
+    "z": 0.8,
+    "yaw": -2.1252,
+    "scale": 0.03432
+   },
+   {
+    "id": "scanning_electron_microscope",
+    "x": -0.1547,
+    "y": -0.1725,
+    "z": 0.8,
+    "yaw": -0.2386,
+    "scale": 0.08138
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.58054,
+   -0.75773,
+   1.53574
+  ],
+  "quat": [
+   0.84264,
+   0.44591,
+   0.14119,
+   0.26682
+  ],
+  "fovy": 48.889,
+  "azimuth": -0.9575,
+  "elevation": 0.3038,
+  "distance": 0.9948
+ },
+ "obj_src": [
+  0.141,
+  0.0497,
+  0.835
+ ],
+ "obj_dst": [
+  0.0282,
+  0.1143,
+  0.835
+ ],
+ "obj_travel": 0.13046,
+ "obj_final": [
+  0.02756,
+  0.11413,
+  0.83502
+ ],
+ "obj_start": [
+  0.14099,
+  0.0497,
+  0.83493
+ ],
+ "obj_lift": 0.10198,
+ "max_obj_step": 0.02279,
+ "max_track": 0.02799,
+ "finite": true,
+ "state_min": -0.41224,
+ "state_max": 3.0993,
+ "eef_max_step": 0.02534,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00067,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00446,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

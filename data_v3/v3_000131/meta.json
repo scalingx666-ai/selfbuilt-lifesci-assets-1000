@@ -1,0 +1,113 @@
+{
+ "seed": 131,
+ "asset_id": "non_invasive_ventilator",
+ "name_en": "non_invasive_ventilator",
+ "name_zh": "无创通气机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000131",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bb0c4be9ba55cfac9ac6c1e9bdceffb343364f9e26499fdf438f29fc82014a47",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2682,
+   -0.1474,
+   0.8
+  ],
+  "main_yaw": 0.6355,
+  "main_scale": 0.09037,
+  "bg": [
+   {
+    "id": "microarray_hybridizer",
+    "x": -0.2441,
+    "y": 0.0647,
+    "z": 0.8,
+    "yaw": 2.4662,
+    "scale": 0.07158
+   },
+   {
+    "id": "thermostatic_shaker",
+    "x": -0.3722,
+    "y": 0.221,
+    "z": 0.8,
+    "yaw": 1.721,
+    "scale": 0.24683
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.4385,
+   0.43461,
+   1.57545
+  ],
+  "quat": [
+   -0.32735,
+   -0.13483,
+   0.35617,
+   0.86476
+  ],
+  "fovy": 49.297,
+  "azimuth": 2.2945,
+  "elevation": 0.5403,
+  "distance": 0.751
+ },
+ "obj_src": [
+  0.0524,
+  -0.0634,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0473,
+  0.0189,
+  0.835
+ ],
+ "obj_travel": 0.12866,
+ "obj_final": [
+  -0.04698,
+  0.01832,
+  0.83494
+ ],
+ "obj_start": [
+  0.05239,
+  -0.0634,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02571,
+ "finite": true,
+ "state_min": -2.50676,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00066,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

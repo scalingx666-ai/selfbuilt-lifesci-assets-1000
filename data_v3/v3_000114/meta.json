@@ -1,0 +1,116 @@
+{
+ "seed": 114,
+ "asset_id": "sampling_bottles_case",
+ "name_en": "sampling_bottles_case",
+ "name_zh": "采样瓶与保存箱",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000114",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "24530d13a2859c126d053d9cd81c2508b8346c5838107a2e6f9b80e6324eb448",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.289,
+   0.0857,
+   0.8
+  ],
+  "main_yaw": -2.2484,
+  "main_scale": 0.7713,
+  "bg": [
+   {
+    "id": "aerosol_particle_monitor",
+    "x": -0.3568,
+    "y": -0.2351,
+    "z": 0.7931,
+    "yaw": -2.455,
+    "scale": 0.68678
+   },
+   {
+    "id": "torque_tester",
+    "x": -0.136,
+    "y": -0.2291,
+    "z": 0.8,
+    "yaw": 1.7345,
+    "scale": 0.24661
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.23889,
+   0.62302,
+   1.28169
+  ],
+  "quat": [
+   0.13481,
+   0.07408,
+   0.47583,
+   0.86598
+  ],
+  "fovy": 55.406,
+  "azimuth": 1.2619,
+  "elevation": 0.266,
+  "distance": 0.6925
+ },
+ "obj_src": [
+  0.1186,
+  -0.0741,
+  0.835
+ ],
+ "obj_dst": [
+  0.0135,
+  -0.0193,
+  0.835
+ ],
+ "obj_travel": 0.11741,
+ "obj_final": [
+  0.01428,
+  -0.02024,
+  0.83493
+ ],
+ "obj_start": [
+  0.1186,
+  -0.0741,
+  0.83493
+ ],
+ "obj_lift": 0.12058,
+ "max_obj_step": 0.02633,
+ "max_track": 0.0343,
+ "finite": true,
+ "state_min": -2.8881,
+ "state_max": 2.40737,
+ "eef_max_step": 0.03026,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00122,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00253,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

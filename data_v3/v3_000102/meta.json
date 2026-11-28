@@ -1,0 +1,114 @@
+{
+ "seed": 102,
+ "asset_id": "blood_smear_preparer",
+ "name_en": "blood_smear_preparer",
+ "name_zh": "血液涂片机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000102",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "57cee78cff755024a910a6cc17d76b02b6cc24edfa245ec0740739c3be9bfeb1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2826,
+   0.1644,
+   0.8
+  ],
+  "main_yaw": 1.1618,
+  "main_scale": 0.30952,
+  "bg": [
+   {
+    "id": "dental_cadcam_furnace",
+    "x": -0.3705,
+    "y": -0.0741,
+    "z": 0.8,
+    "yaw": -1.6178,
+    "scale": 0.19922
+   },
+   {
+    "id": "dietary_fiber_analyzer",
+    "x": -0.1519,
+    "y": -0.1697,
+    "z": 0.8,
+    "yaw": 1.4178,
+    "scale": 0.24732
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.28544,
+   -0.89747,
+   1.45968
+  ],
+  "quat": [
+   0.86614,
+   0.47892,
+   0.06916,
+   0.12508
+  ],
+  "fovy": 43.254,
+  "azimuth": -1.284,
+  "elevation": 0.2597,
+  "distance": 0.986
+ },
+ "obj_src": [
+  0.0841,
+  -0.1159,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0382,
+  -0.0301,
+  0.835
+ ],
+ "obj_travel": 0.14779,
+ "obj_final": [
+  -0.03771,
+  -0.03224,
+  0.83494
+ ],
+ "obj_start": [
+  0.08412,
+  -0.11589,
+  0.83493
+ ],
+ "obj_lift": 0.10163,
+ "max_obj_step": 0.024,
+ "max_track": 0.02902,
+ "finite": true,
+ "state_min": -3.09957,
+ "state_max": 0.6497,
+ "eef_max_step": 0.02535,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00219,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

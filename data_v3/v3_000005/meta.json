@@ -1,0 +1,115 @@
+{
+ "seed": 5,
+ "asset_id": "gis_data_collection_terminal",
+ "name_en": "gis_data_collection_terminal",
+ "name_zh": "地理信息采集终端",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000005",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4775dba6cdf5fec0dfc02ced61385a48b7446770b74478c0c7f8fd6ef0aaffa2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2718,
+   -0.09,
+   0.7878
+  ],
+  "main_yaw": 1.9348,
+  "main_scale": 1.22345,
+  "bg": [
+   {
+    "id": "thermogravimetric_analyzer",
+    "x": -0.137,
+    "y": 0.1909,
+    "z": 0.8,
+    "yaw": -0.4087,
+    "scale": 0.07117
+   },
+   {
+    "id": "heated_water_bath",
+    "x": -0.3386,
+    "y": 0.1898,
+    "z": 0.8,
+    "yaw": 2.3253,
+    "scale": 0.30716
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34871,
+   -0.69953,
+   1.68578
+  ],
+  "quat": [
+   0.91397,
+   0.33203,
+   0.07965,
+   0.21925
+  ],
+  "fovy": 43.696,
+  "azimuth": -1.0999,
+  "elevation": 0.6473,
+  "distance": 0.8499
+ },
+ "obj_src": [
+  0.1283,
+  -0.1252,
+  0.835
+ ],
+ "obj_dst": [
+  0.0081,
+  -0.1366,
+  0.835
+ ],
+ "obj_travel": 0.11941,
+ "obj_final": [
+  0.00948,
+  -0.13709,
+  0.83494
+ ],
+ "obj_start": [
+  0.1283,
+  -0.12519,
+  0.83493
+ ],
+ "obj_lift": 0.10137,
+ "max_obj_step": 0.02265,
+ "max_track": 0.0285,
+ "finite": true,
+ "state_min": -3.09982,
+ "state_max": 2.13786,
+ "eef_max_step": 0.02521,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00147,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00355,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

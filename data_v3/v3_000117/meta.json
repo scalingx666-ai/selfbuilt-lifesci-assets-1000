@@ -1,0 +1,114 @@
+{
+ "seed": 117,
+ "asset_id": "electrophoresis_power_supply",
+ "name_en": "electrophoresis_power_supply",
+ "name_zh": "电泳仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000117",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "971b10047cf275e00c4b71cfbfca93b830830127dbfff46fcbfc620933125e19",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2531,
+   -0.0586,
+   0.8
+  ],
+  "main_yaw": -2.1496,
+  "main_scale": 0.324,
+  "bg": [
+   {
+    "id": "asphalt_penetration_apparatus",
+    "x": -0.1622,
+    "y": 0.192,
+    "z": 0.8,
+    "yaw": -3.1275,
+    "scale": 0.15794
+   },
+   {
+    "id": "laboratory_automation_line",
+    "x": -0.389,
+    "y": 0.1066,
+    "z": 0.8,
+    "yaw": -0.4545,
+    "scale": 0.05813
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.54671,
+   -0.02976,
+   1.4303
+  ],
+  "quat": [
+   0.63,
+   0.2671,
+   -0.28464,
+   -0.67137
+  ],
+  "fovy": 52.144,
+  "azimuth": 3.078,
+  "elevation": 0.5145,
+  "distance": 0.674
+ },
+ "obj_src": [
+  0.1025,
+  -0.0957,
+  0.835
+ ],
+ "obj_dst": [
+  0.0061,
+  -0.1171,
+  0.835
+ ],
+ "obj_travel": 0.09821,
+ "obj_final": [
+  0.00723,
+  -0.11951,
+  0.83506
+ ],
+ "obj_start": [
+  0.10251,
+  -0.0957,
+  0.83493
+ ],
+ "obj_lift": 0.13623,
+ "max_obj_step": 0.02976,
+ "max_track": 0.04554,
+ "finite": true,
+ "state_min": -3.10022,
+ "state_max": 0.46514,
+ "eef_max_step": 0.0343,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00266,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0036,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

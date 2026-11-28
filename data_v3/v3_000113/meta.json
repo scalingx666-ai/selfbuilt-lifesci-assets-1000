@@ -1,0 +1,113 @@
+{
+ "seed": 113,
+ "asset_id": "microarray_hybridizer",
+ "name_en": "microarray_hybridizer",
+ "name_zh": "芯片杂交仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000113",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "037ef3a670ecdc67615d2ffb4b18fb2b58950992f4303541ed13bbaf959b8bbc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3496,
+   0.0464,
+   0.8
+  ],
+  "main_yaw": -2.1937,
+  "main_scale": 0.10474,
+  "bg": [
+   {
+    "id": "dental_treatment_chair",
+    "x": -0.354,
+    "y": -0.2183,
+    "z": 0.8,
+    "yaw": -0.0205,
+    "scale": 0.06466
+   },
+   {
+    "id": "small_animal_live_imaging_system",
+    "x": -0.2342,
+    "y": -0.1021,
+    "z": 0.8,
+    "yaw": -0.0738,
+    "scale": 0.06136
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.16159,
+   0.64452,
+   1.73057
+  ],
+  "quat": [
+   -0.12961,
+   -0.04434,
+   0.32061,
+   0.93725
+  ],
+  "fovy": 52.769,
+  "azimuth": 1.8456,
+  "elevation": 0.6956,
+  "distance": 0.8446
+ },
+ "obj_src": [
+  0.1126,
+  -0.0042,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0055,
+  0.0396,
+  0.835
+ ],
+ "obj_travel": 0.12582,
+ "obj_final": [
+  -0.00533,
+  0.03962,
+  0.83493
+ ],
+ "obj_start": [
+  0.11262,
+  -0.00421,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00945,
+ "finite": true,
+ "state_min": -0.34445,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00017,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

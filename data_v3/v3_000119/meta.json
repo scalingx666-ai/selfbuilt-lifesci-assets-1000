@@ -1,0 +1,116 @@
+{
+ "seed": 119,
+ "asset_id": "ultrafiltration_centrifugal_filter",
+ "name_en": "ultrafiltration_centrifugal_filter",
+ "name_zh": "超滤离心滤器",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000119",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8e87480be930014d147dcfef9b5d02f3808f572e2a9148881064472f3b8c75f6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.208,
+   -0.1497,
+   0.7892
+  ],
+  "main_yaw": 1.4584,
+  "main_scale": 1.08482,
+  "bg": [
+   {
+    "id": "auto_immunohistochemistry_stainer",
+    "x": -0.3955,
+    "y": 0.0288,
+    "z": 0.8,
+    "yaw": 0.3983,
+    "scale": 0.06182
+   },
+   {
+    "id": "cardiac_pacemaker",
+    "x": -0.3928,
+    "y": 0.2392,
+    "z": 0.7939,
+    "yaw": 0.9599,
+    "scale": 0.61015
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46492,
+   -0.54683,
+   1.4452
+  ],
+  "quat": [
+   0.83142,
+   0.42365,
+   -0.16322,
+   -0.32033
+  ],
+  "fovy": 49.11,
+  "azimuth": -2.3063,
+  "elevation": 0.3412,
+  "distance": 0.8076
+ },
+ "obj_src": [
+  0.1036,
+  0.0501,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0127,
+  0.1352,
+  0.835
+ ],
+ "obj_travel": 0.14429,
+ "obj_final": [
+  -0.01502,
+  0.13226,
+  0.83493
+ ],
+ "obj_start": [
+  0.1036,
+  0.05011,
+  0.83493
+ ],
+ "obj_lift": 0.10233,
+ "max_obj_step": 0.02372,
+ "max_track": 0.02682,
+ "finite": true,
+ "state_min": -2.39984,
+ "state_max": 3.1002,
+ "eef_max_step": 0.02531,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00375,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00272,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 19,
+ "asset_id": "heavy_metal_detector",
+ "name_en": "heavy_metal_detector",
+ "name_zh": "重金属检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000019",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6d08430c0f7474b546b391bf0d1d0519da5b09eff43d492abb420c737aca8e9c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3225,
+   -0.1848,
+   0.8
+  ],
+  "main_yaw": 2.6758,
+  "main_scale": 0.36588,
+  "bg": [
+   {
+    "id": "infusion_pump",
+    "x": -0.2344,
+    "y": 0.1025,
+    "z": 0.8,
+    "yaw": -0.5674,
+    "scale": 0.18533
+   },
+   {
+    "id": "mycoplasma_naat_system",
+    "x": -0.3576,
+    "y": 0.2166,
+    "z": 0.8,
+    "yaw": -0.6427,
+    "scale": 0.20447
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.07512,
+   -0.63658,
+   1.65342
+  ],
+  "quat": [
+   0.94515,
+   0.32133,
+   0.01887,
+   0.05549
+  ],
+  "fovy": 50.441,
+  "azimuth": -1.4535,
+  "elevation": 0.7004,
+  "distance": 0.7873
+ },
+ "obj_src": [
+  0.0766,
+  0.0254,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0354,
+  0.0261,
+  0.835
+ ],
+ "obj_travel": 0.10898,
+ "obj_final": [
+  -0.03239,
+  0.02527,
+  0.83493
+ ],
+ "obj_start": [
+  0.07659,
+  0.02541,
+  0.83493
+ ],
+ "obj_lift": 0.10178,
+ "max_obj_step": 0.023,
+ "max_track": 0.02967,
+ "finite": true,
+ "state_min": -2.29124,
+ "state_max": 2.12843,
+ "eef_max_step": 0.02633,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00312,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00333,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

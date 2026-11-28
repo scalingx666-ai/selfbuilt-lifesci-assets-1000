@@ -1,0 +1,113 @@
+{
+ "seed": 41,
+ "asset_id": "hysteroscopy_system",
+ "name_en": "hysteroscopy_system",
+ "name_zh": "宫腔镜系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000041",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9928d1c1922d845a22daa525103f4cff04139ac880f3087364b331d4362226b8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3535,
+   0.1373,
+   0.8
+  ],
+  "main_yaw": 1.6835,
+  "main_scale": 0.09975,
+  "bg": [
+   {
+    "id": "fluorescence_microscope",
+    "x": -0.2373,
+    "y": -0.0774,
+    "z": 0.8,
+    "yaw": 0.0717,
+    "scale": 0.26561
+   },
+   {
+    "id": "capsule_filling_machine",
+    "x": -0.1739,
+    "y": 0.1906,
+    "z": 0.8,
+    "yaw": -0.9524,
+    "scale": 0.2377
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.18437,
+   -0.61365,
+   1.40383
+  ],
+  "quat": [
+   0.87377,
+   0.46575,
+   0.06585,
+   0.12354
+  ],
+  "fovy": 52.825,
+  "azimuth": -1.2899,
+  "elevation": 0.2965,
+  "distance": 0.7437
+ },
+ "obj_src": [
+  0.115,
+  0.0418,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0277,
+  0.0996,
+  0.835
+ ],
+ "obj_travel": 0.15406,
+ "obj_final": [
+  -0.02783,
+  0.09954,
+  0.83494
+ ],
+ "obj_start": [
+  0.115,
+  0.04181,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02075,
+ "max_track": 0.03141,
+ "finite": true,
+ "state_min": -0.02084,
+ "state_max": 2.33665,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

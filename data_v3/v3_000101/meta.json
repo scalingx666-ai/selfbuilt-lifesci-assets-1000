@@ -1,0 +1,113 @@
+{
+ "seed": 101,
+ "asset_id": "glassware_washer",
+ "name_en": "glassware_washer",
+ "name_zh": "玻璃器皿洗涤机",
+ "archetype": "washer",
+ "robot_kind": "arm_scara",
+ "path": "v3_000101",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "792c105846e18a7aad8d034262a59bf3bdc1ce170c0ce7d08dfcc4f063f68d72",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2152,
+   0.0383,
+   0.8
+  ],
+  "main_yaw": -0.8833,
+  "main_scale": 0.15643,
+  "bg": [
+   {
+    "id": "roughness_tester",
+    "x": -0.3017,
+    "y": 0.2271,
+    "z": 0.8,
+    "yaw": 2.3206,
+    "scale": 0.62222
+   },
+   {
+    "id": "immunoturbidimetry_analyzer",
+    "x": -0.1731,
+    "y": -0.1224,
+    "z": 0.8,
+    "yaw": 2.9521,
+    "scale": 0.15693
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.45228,
+   0.39623,
+   1.55086
+  ],
+  "quat": [
+   -0.4286,
+   -0.16506,
+   0.31925,
+   0.82894
+  ],
+  "fovy": 45.166,
+  "azimuth": 2.5252,
+  "elevation": 0.5986,
+  "distance": 0.6838
+ },
+ "obj_src": [
+  0.0765,
+  0.1185,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0417,
+  0.1218,
+  0.835
+ ],
+ "obj_travel": 0.13214,
+ "obj_final": [
+  -0.05537,
+  0.11014,
+  0.83494
+ ],
+ "obj_start": [
+  0.07651,
+  0.11849,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.03901,
+ "max_track": 0.12881,
+ "finite": true,
+ "state_min": -3.099,
+ "state_max": 3.01312,
+ "eef_max_step": 0.03596,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01797,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

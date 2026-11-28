@@ -1,0 +1,116 @@
+{
+ "seed": 79,
+ "asset_id": "thermocouple_logger",
+ "name_en": "thermocouple_logger",
+ "name_zh": "热电偶记录仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000079",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b909cd0f10d62ec4bd9d853e43ea92a449a31dfa05cdc70d544ccf710167a102",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3536,
+   -0.0094,
+   0.7858
+  ],
+  "main_yaw": -2.592,
+  "main_scale": 1.4204,
+  "bg": [
+   {
+    "id": "friction_coefficient_tester",
+    "x": -0.3888,
+    "y": 0.2177,
+    "z": 0.8,
+    "yaw": -2.443,
+    "scale": 0.21291
+   },
+   {
+    "id": "protein_chromatography_workstation",
+    "x": -0.1738,
+    "y": -0.1081,
+    "z": 0.8,
+    "yaw": 2.3639,
+    "scale": 0.06984
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67101,
+   -0.21743,
+   1.56558
+  ],
+  "quat": [
+   0.75304,
+   0.33018,
+   -0.22854,
+   -0.52123
+  ],
+  "fovy": 55.47,
+  "azimuth": -2.7817,
+  "elevation": 0.484,
+  "distance": 0.8506
+ },
+ "obj_src": [
+  0.1404,
+  0.0652,
+  0.835
+ ],
+ "obj_dst": [
+  0.0477,
+  0.0925,
+  0.835
+ ],
+ "obj_travel": 0.09261,
+ "obj_final": [
+  0.05168,
+  0.09179,
+  0.83494
+ ],
+ "obj_start": [
+  0.14038,
+  0.0652,
+  0.83493
+ ],
+ "obj_lift": 0.0992,
+ "max_obj_step": 0.02145,
+ "max_track": 0.02993,
+ "finite": true,
+ "state_min": -2.99649,
+ "state_max": 2.32416,
+ "eef_max_step": 0.02412,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00404,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00421,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
