@@ -1,0 +1,114 @@
+{
+ "seed": 447,
+ "asset_id": "grip_strength_meter",
+ "name_en": "grip_strength_meter",
+ "name_zh": "抓握力测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000447",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "849792842d7d3cdc7cbbaaafb0221441ced5f45671cf3a6b0161bb250882a3f5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2958,
+   0.0837,
+   0.8
+  ],
+  "main_yaw": 1.1176,
+  "main_scale": 0.31862,
+  "bg": [
+   {
+    "id": "softgel_capsule_machine",
+    "x": -0.3966,
+    "y": -0.1301,
+    "z": 0.8,
+    "yaw": 1.7587,
+    "scale": 0.08191
+   },
+   {
+    "id": "penetration_resistance_device",
+    "x": -0.2194,
+    "y": -0.1193,
+    "z": 0.8,
+    "yaw": -0.8981,
+    "scale": 0.22948
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57279,
+   -0.19164,
+   1.39678
+  ],
+  "quat": [
+   0.76628,
+   0.36288,
+   -0.22693,
+   -0.4792
+  ],
+  "fovy": 52.765,
+  "azimuth": -2.6885,
+  "elevation": 0.412,
+  "distance": 0.698
+ },
+ "obj_src": [
+  0.0514,
+  0.0888,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0466,
+  0.1346,
+  0.835
+ ],
+ "obj_travel": 0.10702,
+ "obj_final": [
+  -0.04641,
+  0.13221,
+  0.83498
+ ],
+ "obj_start": [
+  0.05141,
+  0.08879,
+  0.83493
+ ],
+ "obj_lift": 0.1006,
+ "max_obj_step": 0.0239,
+ "max_track": 0.03113,
+ "finite": true,
+ "state_min": -3.09975,
+ "state_max": 0.02865,
+ "eef_max_step": 0.02573,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0024,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

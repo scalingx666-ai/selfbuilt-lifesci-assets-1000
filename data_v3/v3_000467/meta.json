@@ -1,0 +1,114 @@
+{
+ "seed": 467,
+ "asset_id": "microplate_shaker",
+ "name_en": "microplate_shaker",
+ "name_zh": "微量板振荡器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000467",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e169b20e440111e6fc2bfc549de06807917996f0937daa5d0e2b2c9aa8e18cb6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2542,
+   0.1113,
+   0.8
+  ],
+  "main_yaw": 1.4909,
+  "main_scale": 0.34961,
+  "bg": [
+   {
+    "id": "traction_table",
+    "x": -0.2672,
+    "y": -0.102,
+    "z": 0.8,
+    "yaw": -0.4424,
+    "scale": 0.0568
+   },
+   {
+    "id": "isoflurane_vaporizer",
+    "x": -0.3537,
+    "y": -0.2338,
+    "z": 0.8,
+    "yaw": 3.0973,
+    "scale": 0.15278
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.86025,
+   0.32521,
+   1.45844
+  ],
+  "quat": [
+   0.52938,
+   0.28169,
+   0.37592,
+   0.70646
+  ],
+  "fovy": 40.687,
+  "azimuth": 0.2846,
+  "elevation": 0.2983,
+  "distance": 0.9156
+ },
+ "obj_src": [
+  0.0772,
+  0.1216,
+  0.835
+ ],
+ "obj_dst": [
+  -0.042,
+  0.1079,
+  0.835
+ ],
+ "obj_travel": 0.12078,
+ "obj_final": [
+  -0.04253,
+  0.10565,
+  0.83496
+ ],
+ "obj_start": [
+  0.07719,
+  0.12161,
+  0.83493
+ ],
+ "obj_lift": 0.10103,
+ "max_obj_step": 0.02366,
+ "max_track": 0.02912,
+ "finite": true,
+ "state_min": -3.09957,
+ "state_max": 0.02865,
+ "eef_max_step": 0.0264,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00231,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

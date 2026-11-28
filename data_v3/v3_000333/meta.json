@@ -1,0 +1,113 @@
+{
+ "seed": 333,
+ "asset_id": "uv_irradiance_meter_2",
+ "name_en": "uv_irradiance_meter_2",
+ "name_zh": "紫外照度计",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000333",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8d418d8ebd1f2f50c19e06109bdc8e18c1fa6fbc9da69e44cf23a9686f67807c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2635,
+   0.1287,
+   0.7864
+  ],
+  "main_yaw": 2.0829,
+  "main_scale": 1.35782,
+  "bg": [
+   {
+    "id": "gas_cylinder_rack",
+    "x": -0.3443,
+    "y": -0.1904,
+    "z": 0.8,
+    "yaw": -2.2973,
+    "scale": 0.27927
+   },
+   {
+    "id": "brinell_viscometer",
+    "x": -0.2011,
+    "y": -0.0645,
+    "z": 0.8,
+    "yaw": -1.0154,
+    "scale": 0.23747
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56916,
+   0.6322,
+   1.53251
+  ],
+  "quat": [
+   -0.33726,
+   -0.17028,
+   0.4173,
+   0.82651
+  ],
+  "fovy": 47.5,
+  "azimuth": 2.3457,
+  "elevation": 0.3502,
+  "distance": 0.9247
+ },
+ "obj_src": [
+  0.1331,
+  -0.0325,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0155,
+  -0.0499,
+  0.835
+ ],
+ "obj_travel": 0.14976,
+ "obj_final": [
+  -0.01567,
+  -0.0499,
+  0.83493
+ ],
+ "obj_start": [
+  0.13308,
+  -0.03251,
+  0.83494
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.0119,
+ "finite": true,
+ "state_min": -0.35132,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00017,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

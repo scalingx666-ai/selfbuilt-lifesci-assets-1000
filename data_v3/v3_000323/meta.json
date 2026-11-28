@@ -1,0 +1,113 @@
+{
+ "seed": 323,
+ "asset_id": "compressed_air_tank",
+ "name_en": "compressed_air_tank",
+ "name_zh": "压缩空气储气罐",
+ "archetype": "gas_cylinder",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000323",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "409f65f30954c4566d4935939df5554871a6fb03e2bd6c2d86b3da8f8c89aaa7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1755,
+   0.1021,
+   0.8
+  ],
+  "main_yaw": 2.1061,
+  "main_scale": 0.21233,
+  "bg": [
+   {
+    "id": "grip_strength_meter",
+    "x": -0.1422,
+    "y": -0.1889,
+    "z": 0.8,
+    "yaw": 0.6682,
+    "scale": 0.19628
+   },
+   {
+    "id": "library_prep_workstation",
+    "x": -0.3748,
+    "y": -0.0228,
+    "z": 0.8,
+    "yaw": -1.4344,
+    "scale": 0.18424
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.7468,
+   0.21316,
+   1.42559
+  ],
+  "quat": [
+   0.53761,
+   0.29069,
+   -0.37646,
+   -0.69624
+  ],
+  "fovy": 39.868,
+  "azimuth": 2.8859,
+  "elevation": 0.2822,
+  "distance": 0.8443
+ },
+ "obj_src": [
+  0.0706,
+  -0.0774,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0443,
+  0.0075,
+  0.835
+ ],
+ "obj_travel": 0.14228,
+ "obj_final": [
+  -0.04411,
+  0.00677,
+  0.83493
+ ],
+ "obj_start": [
+  0.07061,
+  -0.0774,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03067,
+ "max_track": 0.0526,
+ "finite": true,
+ "state_min": -1.65956,
+ "state_max": 0.13905,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00076,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

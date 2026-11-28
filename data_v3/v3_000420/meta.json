@@ -1,0 +1,115 @@
+{
+ "seed": 420,
+ "asset_id": "auto_sampler_injector",
+ "name_en": "auto_sampler_injector",
+ "name_zh": "自动进样器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000420",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2397ade8ecaeb3710d5de60aa5167a77fefee3ba97508ef962da75f9bdaf7f6c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.222,
+   -0.2019,
+   0.8
+  ],
+  "main_yaw": 0.9085,
+  "main_scale": 0.3851,
+  "bg": [
+   {
+    "id": "uv_aging_chamber",
+    "x": -0.3041,
+    "y": 0.1911,
+    "z": 0.8,
+    "yaw": -2.5699,
+    "scale": 0.22111
+   },
+   {
+    "id": "membrane_filtration_system",
+    "x": -0.3464,
+    "y": -0.0288,
+    "z": 0.8,
+    "yaw": 1.3394,
+    "scale": 0.16784
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.94143,
+   -0.52319,
+   1.86936
+  ],
+  "quat": [
+   0.79884,
+   0.33627,
+   0.19352,
+   0.45971
+  ],
+  "fovy": 38.883,
+  "azimuth": -0.5264,
+  "elevation": 0.5209,
+  "distance": 1.1671
+ },
+ "obj_src": [
+  0.1413,
+  0.0227,
+  0.835
+ ],
+ "obj_dst": [
+  0.0453,
+  0.0721,
+  0.835
+ ],
+ "obj_travel": 0.10549,
+ "obj_final": [
+  0.04702,
+  0.07006,
+  0.83497
+ ],
+ "obj_start": [
+  0.14128,
+  0.02271,
+  0.83493
+ ],
+ "obj_lift": 0.09863,
+ "max_obj_step": 0.02147,
+ "max_track": 0.02953,
+ "finite": true,
+ "state_min": -3.10026,
+ "state_max": 0.38959,
+ "eef_max_step": 0.02381,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00267,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00343,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

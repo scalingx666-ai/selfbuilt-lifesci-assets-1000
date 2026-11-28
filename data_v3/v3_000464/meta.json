@@ -1,0 +1,116 @@
+{
+ "seed": 464,
+ "asset_id": "smoke_density_tester",
+ "name_en": "smoke_density_tester",
+ "name_zh": "烟密度测试仪",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000464",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e8bac6c6a55acb272c4572169de440ae2d74455640aed90a77cc9b50907d80bb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1708,
+   -0.1371,
+   0.8
+  ],
+  "main_yaw": -0.1849,
+  "main_scale": 0.27431,
+  "bg": [
+   {
+    "id": "microarray_hybridizer",
+    "x": -0.1704,
+    "y": 0.232,
+    "z": 0.8,
+    "yaw": 2.9141,
+    "scale": 0.07158
+   },
+   {
+    "id": "water_bath",
+    "x": -0.3374,
+    "y": 0.0596,
+    "z": 0.8,
+    "yaw": -1.8227,
+    "scale": 0.20176
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4813,
+   0.50526,
+   1.4916
+  ],
+  "quat": [
+   0.31744,
+   0.14242,
+   0.38376,
+   0.85538
+  ],
+  "fovy": 47.846,
+  "azimuth": 0.8601,
+  "elevation": 0.4628,
+  "distance": 0.749
+ },
+ "obj_src": [
+  0.0962,
+  0.0275,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0491,
+  0.0885,
+  0.835
+ ],
+ "obj_travel": 0.15507,
+ "obj_final": [
+  -0.04666,
+  0.08777,
+  0.83493
+ ],
+ "obj_start": [
+  0.09621,
+  0.02749,
+  0.83493
+ ],
+ "obj_lift": 0.10021,
+ "max_obj_step": 0.02177,
+ "max_track": 0.02993,
+ "finite": true,
+ "state_min": -2.17696,
+ "state_max": 2.65125,
+ "eef_max_step": 0.02646,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00254,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00375,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

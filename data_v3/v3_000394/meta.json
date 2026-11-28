@@ -1,0 +1,116 @@
+{
+ "seed": 394,
+ "asset_id": "suspension_test_apparatus",
+ "name_en": "suspension_test_apparatus",
+ "name_zh": "悬吊装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000394",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "30d70ad9b061ba0c2eecd06194e0504359b8c394162b3a25ac903eef19dc2bfd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2726,
+   0.0881,
+   0.8
+  ],
+  "main_yaw": -2.7009,
+  "main_scale": 0.3333,
+  "bg": [
+   {
+    "id": "rotary_culturer",
+    "x": -0.3887,
+    "y": -0.2301,
+    "z": 0.8,
+    "yaw": 1.5447,
+    "scale": 0.14666
+   },
+   {
+    "id": "c_arm_xray_system",
+    "x": -0.1508,
+    "y": 0.2234,
+    "z": 0.8,
+    "yaw": 0.8249,
+    "scale": 0.09415
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.38012,
+   0.56783,
+   1.45048
+  ],
+  "quat": [
+   0.25533,
+   0.12108,
+   0.41101,
+   0.86673
+  ],
+  "fovy": 52.02,
+  "azimuth": 0.9978,
+  "elevation": 0.4107,
+  "distance": 0.7413
+ },
+ "obj_src": [
+  0.0573,
+  -0.0642,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0381,
+  -0.0163,
+  0.835
+ ],
+ "obj_travel": 0.10604,
+ "obj_final": [
+  -0.03762,
+  -0.01689,
+  0.83494
+ ],
+ "obj_start": [
+  0.05729,
+  -0.06419,
+  0.83493
+ ],
+ "obj_lift": 0.14517,
+ "max_obj_step": 0.0339,
+ "max_track": 0.03835,
+ "finite": true,
+ "state_min": -2.08926,
+ "state_max": 1.9019,
+ "eef_max_step": 0.03687,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00076,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00279,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

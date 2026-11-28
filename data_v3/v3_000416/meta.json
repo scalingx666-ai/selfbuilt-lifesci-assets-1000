@@ -1,0 +1,113 @@
+{
+ "seed": 416,
+ "asset_id": "temperature_rise_test_chamber",
+ "name_en": "temperature_rise_test_chamber",
+ "name_zh": "温升测试箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_scara",
+ "path": "v3_000416",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fbe0402ccf5d2580ffd40fc0d2a0894fabcb790fd3cfa204b5b19b406fef8523",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3272,
+   0.039,
+   0.8
+  ],
+  "main_yaw": -0.0726,
+  "main_scale": 0.37045,
+  "bg": [
+   {
+    "id": "medical_low_temperature_freezer",
+    "x": -0.1896,
+    "y": -0.1137,
+    "z": 0.8,
+    "yaw": -0.2831,
+    "scale": 0.10504
+   },
+   {
+    "id": "spatial_transcriptomics_slicer",
+    "x": -0.2628,
+    "y": 0.2328,
+    "z": 0.8,
+    "yaw": -1.4146,
+    "scale": 0.22832
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64037,
+   -0.23208,
+   1.49654
+  ],
+  "quat": [
+   0.73037,
+   0.33652,
+   0.24874,
+   0.53986
+  ],
+  "fovy": 49.416,
+  "azimuth": -0.2978,
+  "elevation": 0.438,
+  "distance": 0.7646
+ },
+ "obj_src": [
+  0.0643,
+  -0.0735,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0384,
+  -0.0813,
+  0.835
+ ],
+ "obj_travel": 0.10294,
+ "obj_final": [
+  -0.03835,
+  -0.08132,
+  0.83493
+ ],
+ "obj_start": [
+  0.06429,
+  -0.0735,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02074,
+ "max_track": 0.0227,
+ "finite": true,
+ "state_min": -2.11775,
+ "state_max": 0.11283,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 5e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

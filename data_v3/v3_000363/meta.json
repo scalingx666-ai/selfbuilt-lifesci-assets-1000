@@ -1,0 +1,113 @@
+{
+ "seed": 363,
+ "asset_id": "muffle_furnace",
+ "name_en": "muffle_furnace",
+ "name_zh": "灼烧炉",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000363",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "001da1c760c7fd7413c3596d67b7ddee4c3cdd28a6c286d0167a02c7350edec8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2718,
+   -0.1516,
+   0.8
+  ],
+  "main_yaw": 2.5581,
+  "main_scale": 0.34041,
+  "bg": [
+   {
+    "id": "airflow_hood",
+    "x": -0.3103,
+    "y": 0.2287,
+    "z": 0.8,
+    "yaw": 1.9757,
+    "scale": 0.11714
+   },
+   {
+    "id": "thermocouple_logger",
+    "x": -0.2067,
+    "y": 0.1227,
+    "z": 0.7931,
+    "yaw": -2.912,
+    "scale": 0.69272
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83414,
+   -0.48908,
+   1.69625
+  ],
+  "quat": [
+   0.79475,
+   0.36951,
+   0.203,
+   0.43662
+  ],
+  "fovy": 43.953,
+  "azimuth": -0.5661,
+  "elevation": 0.4295,
+  "distance": 1.0455
+ },
+ "obj_src": [
+  0.1097,
+  0.1255,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0104,
+  0.1089,
+  0.835
+ ],
+ "obj_travel": 0.12119,
+ "obj_final": [
+  -0.01034,
+  0.10898,
+  0.83494
+ ],
+ "obj_start": [
+  0.10971,
+  0.1255,
+  0.83493
+ ],
+ "obj_lift": 0.12008,
+ "max_obj_step": 0.02633,
+ "max_track": 0.0096,
+ "finite": true,
+ "state_min": -0.3495,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02673,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0001,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

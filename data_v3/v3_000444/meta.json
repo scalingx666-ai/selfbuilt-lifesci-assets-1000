@@ -1,0 +1,116 @@
+{
+ "seed": 444,
+ "asset_id": "stability_testing_chamber",
+ "name_en": "stability_testing_chamber",
+ "name_zh": "稳定性试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000444",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "11b269b2d91c7cce068965f608e713f501f9ac9440b5753f27bc7f6351016015",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.232,
+   0.1416,
+   0.8
+  ],
+  "main_yaw": -2.4263,
+  "main_scale": 0.29655,
+  "bg": [
+   {
+    "id": "metal_block_heater",
+    "x": -0.2962,
+    "y": -0.0866,
+    "z": 0.8,
+    "yaw": -3.0418,
+    "scale": 0.2016
+   },
+   {
+    "id": "spinal_cord_injury_instrument",
+    "x": -0.1975,
+    "y": -0.2136,
+    "z": 0.8,
+    "yaw": 2.1546,
+    "scale": 0.1352
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.7186,
+   0.31016,
+   1.46752
+  ],
+  "quat": [
+   0.52226,
+   0.26257,
+   -0.36445,
+   -0.7249
+  ],
+  "fovy": 44.022,
+  "azimuth": 2.8194,
+  "elevation": 0.3543,
+  "distance": 0.8286
+ },
+ "obj_src": [
+  0.0492,
+  0.0431,
+  0.835
+ ],
+ "obj_dst": [
+  -0.043,
+  0.0397,
+  0.835
+ ],
+ "obj_travel": 0.0882,
+ "obj_final": [
+  -0.0389,
+  0.03909,
+  0.83493
+ ],
+ "obj_start": [
+  0.04921,
+  0.04309,
+  0.83493
+ ],
+ "obj_lift": 0.12444,
+ "max_obj_step": 0.02935,
+ "max_track": 0.03354,
+ "finite": true,
+ "state_min": -1.91821,
+ "state_max": 1.64156,
+ "eef_max_step": 0.0316,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00414,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00313,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

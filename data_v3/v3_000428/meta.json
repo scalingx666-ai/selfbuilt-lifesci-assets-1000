@@ -1,0 +1,113 @@
+{
+ "seed": 428,
+ "asset_id": "aerosol_particle_monitor",
+ "name_en": "aerosol_particle_monitor",
+ "name_zh": "悬浮粒子监测仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000428",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "aba2ef1e3cd78b13d11fae40d6922437e8d59eebf6d03b855f73b4a799d23854",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2501,
+   -0.0776,
+   0.7897
+  ],
+  "main_yaw": 0.6233,
+  "main_scale": 1.03017,
+  "bg": [
+   {
+    "id": "portable_food_safety_test_kit",
+    "x": -0.3037,
+    "y": 0.2259,
+    "z": 0.8,
+    "yaw": -0.5498,
+    "scale": 0.29905
+   },
+   {
+    "id": "mobile_xray_system",
+    "x": -0.3896,
+    "y": 0.0935,
+    "z": 0.8,
+    "yaw": 2.9822,
+    "scale": 0.07977
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60355,
+   -0.76381,
+   1.6182
+  ],
+  "quat": [
+   0.85212,
+   0.42446,
+   0.1365,
+   0.27402
+  ],
+  "fovy": 39.588,
+  "azimuth": -0.9485,
+  "elevation": 0.3634,
+  "distance": 1.0288
+ },
+ "obj_src": [
+  0.1209,
+  0.0961,
+  0.835
+ ],
+ "obj_dst": [
+  0.0013,
+  0.0519,
+  0.835
+ ],
+ "obj_travel": 0.12733,
+ "obj_final": [
+  0.00146,
+  0.05194,
+  0.83494
+ ],
+ "obj_start": [
+  0.12089,
+  0.09609,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00957,
+ "finite": true,
+ "state_min": -0.33777,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00016,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

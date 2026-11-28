@@ -1,0 +1,113 @@
+{
+ "seed": 431,
+ "asset_id": "small_animal_ventilator",
+ "name_en": "small_animal_ventilator",
+ "name_zh": "小动物呼吸机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000431",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4d9f7b020e5a4c2b942b393742c3a1bc78387b71d6a5ce09ed7db38860b73ac9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2631,
+   0.0257,
+   0.8
+  ],
+  "main_yaw": 2.1273,
+  "main_scale": 0.10014,
+  "bg": [
+   {
+    "id": "stable_isotope_ratio_ms",
+    "x": -0.3498,
+    "y": -0.0972,
+    "z": 0.8,
+    "yaw": -0.5302,
+    "scale": 0.06798
+   },
+   {
+    "id": "pcr_reagent_aliquoter",
+    "x": -0.2393,
+    "y": -0.2031,
+    "z": 0.8,
+    "yaw": -3.0545,
+    "scale": 0.19635
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.07856,
+   0.55536,
+   1.65547
+  ],
+  "quat": [
+   -0.07751,
+   -0.02798,
+   0.3384,
+   0.93739
+  ],
+  "fovy": 50.835,
+  "azimuth": 1.7358,
+  "elevation": 0.6524,
+  "distance": 0.7619
+ },
+ "obj_src": [
+  0.1383,
+  -0.1044,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0067,
+  -0.0886,
+  0.835
+ ],
+ "obj_travel": 0.14512,
+ "obj_final": [
+  -0.00601,
+  -0.08886,
+  0.83493
+ ],
+ "obj_start": [
+  0.13828,
+  -0.1044,
+  0.83493
+ ],
+ "obj_lift": 0.06406,
+ "max_obj_step": 0.02046,
+ "max_track": 0.03443,
+ "finite": true,
+ "state_min": -2.35983,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02044,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00074,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

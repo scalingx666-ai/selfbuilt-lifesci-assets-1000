@@ -1,0 +1,115 @@
+{
+ "seed": 410,
+ "asset_id": "co2_inhalation_cabinet",
+ "name_en": "co2_inhalation_cabinet",
+ "name_zh": "CO2 吸入柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000410",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "05986efb24ec196602e7937bb56c275c84e0cd657a27ef49f441d277b5b56bd7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2005,
+   -0.0198,
+   0.8
+  ],
+  "main_yaw": 2.3821,
+  "main_scale": 0.19587,
+  "bg": [
+   {
+    "id": "drying_cabinet",
+    "x": -0.349,
+    "y": 0.0993,
+    "z": 0.8,
+    "yaw": 1.0028,
+    "scale": 0.18132
+   },
+   {
+    "id": "stereo_microscope",
+    "x": -0.2087,
+    "y": 0.2053,
+    "z": 0.8,
+    "yaw": 1.5099,
+    "scale": 0.2875
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57331,
+   0.21862,
+   1.41614
+  ],
+  "quat": [
+   0.55653,
+   0.24273,
+   0.31766,
+   0.72832
+  ],
+  "fovy": 51.687,
+  "azimuth": 0.2658,
+  "elevation": 0.4888,
+  "distance": 0.6359
+ },
+ "obj_src": [
+  0.0662,
+  0.1279,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0392,
+  0.1277,
+  0.835
+ ],
+ "obj_travel": 0.10474,
+ "obj_final": [
+  -0.03856,
+  0.12806,
+  0.83495
+ ],
+ "obj_start": [
+  0.06619,
+  0.12791,
+  0.83493
+ ],
+ "obj_lift": 0.10002,
+ "max_obj_step": 0.02312,
+ "max_track": 0.03127,
+ "finite": true,
+ "state_min": -2.2663,
+ "state_max": 3.09981,
+ "eef_max_step": 0.02589,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00074,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00454,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

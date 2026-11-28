@@ -1,0 +1,113 @@
+{
+ "seed": 406,
+ "asset_id": "survey_winch",
+ "name_en": "survey_winch",
+ "name_zh": "绞车",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000406",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9b56c605a0daacf70e783ac53a577639f4424065316d0df5227d695003a0dc45",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1741,
+   -0.0048,
+   0.8
+  ],
+  "main_yaw": -2.6495,
+  "main_scale": 0.09085,
+  "bg": [
+   {
+    "id": "anaerobic_incubator",
+    "x": -0.2564,
+    "y": -0.1238,
+    "z": 0.8,
+    "yaw": -0.5876,
+    "scale": 0.14204
+   },
+   {
+    "id": "constant_humidity_chamber",
+    "x": -0.3856,
+    "y": 0.1758,
+    "z": 0.8,
+    "yaw": 0.8272,
+    "scale": 0.18534
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.1082,
+   0.59375,
+   1.42658
+  ],
+  "quat": [
+   -0.09148,
+   -0.04395,
+   0.43084,
+   0.8967
+  ],
+  "fovy": 44.859,
+  "azimuth": 1.7741,
+  "elevation": 0.3982,
+  "distance": 0.6781
+ },
+ "obj_src": [
+  0.0631,
+  -0.0348,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0319,
+  -0.0342,
+  0.835
+ ],
+ "obj_travel": 0.09491,
+ "obj_final": [
+  -0.03181,
+  -0.0342,
+  0.83493
+ ],
+ "obj_start": [
+  0.06309,
+  -0.0348,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02155,
+ "finite": true,
+ "state_min": -2.21272,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 9e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

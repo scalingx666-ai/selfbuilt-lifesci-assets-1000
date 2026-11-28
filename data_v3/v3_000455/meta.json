@@ -1,0 +1,115 @@
+{
+ "seed": 455,
+ "asset_id": "thermogravimetric_analyzer",
+ "name_en": "thermogravimetric_analyzer",
+ "name_zh": "热重分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000455",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4c6998eaa7e935b563fc8274d2cdc1ecc8438771d6c161afc7aa787bd4b54ccb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3711,
+   0.2095,
+   0.8
+  ],
+  "main_yaw": 3.1246,
+  "main_scale": 0.10676,
+  "bg": [
+   {
+    "id": "ventilator",
+    "x": -0.2297,
+    "y": -0.0505,
+    "z": 0.8,
+    "yaw": -3.1258,
+    "scale": 0.06039
+   },
+   {
+    "id": "ground_penetrating_radar",
+    "x": -0.1598,
+    "y": 0.1631,
+    "z": 0.8,
+    "yaw": 0.6975,
+    "scale": 0.08532
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.1018,
+   0.38497,
+   1.97753
+  ],
+  "quat": [
+   0.562,
+   0.24363,
+   -0.31439,
+   -0.72523
+  ],
+  "fovy": 39.434,
+  "azimuth": 2.8893,
+  "elevation": 0.4944,
+  "distance": 1.313
+ },
+ "obj_src": [
+  0.1238,
+  0.0452,
+  0.835
+ ],
+ "obj_dst": [
+  0.0169,
+  0.1138,
+  0.835
+ ],
+ "obj_travel": 0.12647,
+ "obj_final": [
+  0.01729,
+  0.11337,
+  0.83498
+ ],
+ "obj_start": [
+  0.12381,
+  0.0452,
+  0.83493
+ ],
+ "obj_lift": 0.12078,
+ "max_obj_step": 0.02647,
+ "max_track": 0.03239,
+ "finite": true,
+ "state_min": -3.09935,
+ "state_max": 3.09903,
+ "eef_max_step": 0.02997,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00058,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00459,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

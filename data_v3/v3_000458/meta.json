@@ -1,0 +1,113 @@
+{
+ "seed": 458,
+ "asset_id": "impactor_sampler",
+ "name_en": "impactor_sampler",
+ "name_zh": "撞击采样器",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000458",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5adfb7e0f800671315c9a983fbd0cafe44d0c798f9020bd8a40088f2754c78c5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3611,
+   -0.1714,
+   0.8
+  ],
+  "main_yaw": -1.1822,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "pet_mr_scanner",
+    "x": -0.2775,
+    "y": 0.1514,
+    "z": 0.8,
+    "yaw": 2.819,
+    "scale": 0.12229
+   },
+   {
+    "id": "torque_wrench",
+    "x": -0.1345,
+    "y": 0.2287,
+    "z": 0.7923,
+    "yaw": 2.48,
+    "scale": 0.76696
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.00553,
+   -0.89536,
+   1.63214
+  ],
+  "quat": [
+   0.91228,
+   0.40954,
+   0.00214,
+   0.00476
+  ],
+  "fovy": 51.711,
+  "azimuth": -1.5604,
+  "elevation": 0.4623,
+  "distance": 0.9261
+ },
+ "obj_src": [
+  0.0495,
+  -0.0923,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0451,
+  -0.0024,
+  0.835
+ ],
+ "obj_travel": 0.12924,
+ "obj_final": [
+  -0.04266,
+  -0.00169,
+  0.83495
+ ],
+ "obj_start": [
+  0.04951,
+  -0.09229,
+  0.83493
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02202,
+ "max_track": 0.04328,
+ "finite": true,
+ "state_min": -0.35048,
+ "state_max": 1.36234,
+ "eef_max_step": 0.02235,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00255,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

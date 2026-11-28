@@ -1,0 +1,115 @@
+{
+ "seed": 360,
+ "asset_id": "hydrogen_peroxide_disinfector",
+ "name_en": "hydrogen_peroxide_disinfector",
+ "name_zh": "过氧化氢消毒机",
+ "archetype": "sterilizer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000360",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a2defdd4c76111be231e02b77d6b2cb3360449e8955b74019ea414dfa80cc1f0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3257,
+   -0.0469,
+   0.8
+  ],
+  "main_yaw": -0.2849,
+  "main_scale": 0.28679,
+  "bg": [
+   {
+    "id": "diaphragm_vacuum_pump",
+    "x": -0.2373,
+    "y": 0.2373,
+    "z": 0.8,
+    "yaw": 0.4931,
+    "scale": 0.31416
+   },
+   {
+    "id": "fluorometer",
+    "x": -0.1475,
+    "y": -0.2199,
+    "z": 0.8,
+    "yaw": -0.3193,
+    "scale": 0.07577
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72338,
+   0.0068,
+   1.53311
+  ],
+  "quat": [
+   0.66362,
+   0.28651,
+   0.2739,
+   0.63443
+  ],
+  "fovy": 53.992,
+  "azimuth": -0.045,
+  "elevation": 0.4981,
+  "distance": 0.7921
+ },
+ "obj_src": [
+  0.1261,
+  0.1144,
+  0.835
+ ],
+ "obj_dst": [
+  0.0127,
+  0.0455,
+  0.835
+ ],
+ "obj_travel": 0.13028,
+ "obj_final": [
+  0.01406,
+  0.04792,
+  0.83502
+ ],
+ "obj_start": [
+  0.12611,
+  0.11439,
+  0.83493
+ ],
+ "obj_lift": 0.12048,
+ "max_obj_step": 0.02711,
+ "max_track": 0.03241,
+ "finite": true,
+ "state_min": -3.1001,
+ "state_max": 3.00006,
+ "eef_max_step": 0.02957,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00277,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00391,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

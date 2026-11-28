@@ -1,0 +1,114 @@
+{
+ "seed": 397,
+ "asset_id": "xray_shield_door",
+ "name_en": "xray_shield_door",
+ "name_zh": "X 射线屏蔽门",
+ "archetype": "door_panel",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000397",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f441039a5e74597f6d4e0a6aa2032629f6696c835ccfafafbb4177c36b4d177d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2681,
+   -0.0827,
+   0.8
+  ],
+  "main_yaw": 1.8435,
+  "main_scale": 0.10504,
+  "bg": [
+   {
+    "id": "stereotaxic_instrument",
+    "x": -0.3829,
+    "y": 0.1953,
+    "z": 0.8,
+    "yaw": -2.8361,
+    "scale": 0.1609
+   },
+   {
+    "id": "point_of_care_ultrasound",
+    "x": -0.184,
+    "y": -0.0315,
+    "z": 0.8,
+    "yaw": -0.1642,
+    "scale": 0.06088
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.90715,
+   0.18869,
+   1.71794
+  ],
+  "quat": [
+   0.56899,
+   0.25512,
+   0.31984,
+   0.71335
+  ],
+  "fovy": 39.459,
+  "azimuth": 0.2242,
+  "elevation": 0.4634,
+  "distance": 1.0325
+ },
+ "obj_src": [
+  0.0424,
+  -0.0322,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0478,
+  0.0007,
+  0.835
+ ],
+ "obj_travel": 0.09289,
+ "obj_final": [
+  -0.04338,
+  0.00341,
+  0.83511
+ ],
+ "obj_start": [
+  0.04241,
+  -0.03221,
+  0.83493
+ ],
+ "obj_lift": 0.11912,
+ "max_obj_step": 0.02788,
+ "max_track": 0.033,
+ "finite": true,
+ "state_min": -2.19924,
+ "state_max": 3.0998,
+ "eef_max_step": 0.03095,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00518,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 408,
+ "asset_id": "data_logger",
+ "name_en": "data_logger",
+ "name_zh": "数据记录仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000408",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bb95dfe67458547972800244b90f716598036510ac4ba8b565477d527a978b64",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3357,
+   -0.2015,
+   0.7881
+  ],
+  "main_yaw": -1.7979,
+  "main_scale": 1.18952,
+  "bg": [
+   {
+    "id": "bca_protein_quantifier",
+    "x": -0.2225,
+    "y": 0.2254,
+    "z": 0.8,
+    "yaw": 1.0345,
+    "scale": 0.18989
+   },
+   {
+    "id": "grip_strength_meter",
+    "x": -0.348,
+    "y": 0.1339,
+    "z": 0.8,
+    "yaw": 2.8758,
+    "scale": 0.17319
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.49346,
+   0.86952,
+   1.47692
+  ],
+  "quat": [
+   0.19987,
+   0.11445,
+   0.48356,
+   0.84447
+  ],
+  "fovy": 42.156,
+  "azimuth": 1.106,
+  "elevation": 0.2241,
+  "distance": 1.057
+ },
+ "obj_src": [
+  0.134,
+  0.0202,
+  0.835
+ ],
+ "obj_dst": [
+  0.0277,
+  -0.0255,
+  0.835
+ ],
+ "obj_travel": 0.1157,
+ "obj_final": [
+  0.02776,
+  -0.02554,
+  0.83494
+ ],
+ "obj_start": [
+  0.13403,
+  0.02022,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.0085,
+ "finite": true,
+ "state_min": -0.31035,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 7e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

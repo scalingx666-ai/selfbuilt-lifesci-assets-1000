@@ -1,0 +1,115 @@
+{
+ "seed": 460,
+ "asset_id": "static_detector",
+ "name_en": "static_detector",
+ "name_zh": "静电检测仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000460",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fd5848f6e60584c6b27253088ec2521eb1095829a775de1018ca8095722ab6e0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3329,
+   0.1413,
+   0.7771
+  ],
+  "main_yaw": -1.9532,
+  "main_scale": 2.28509,
+  "bg": [
+   {
+    "id": "metabolic_cage",
+    "x": -0.2333,
+    "y": -0.1232,
+    "z": 0.8,
+    "yaw": -2.8658,
+    "scale": 0.31993
+   },
+   {
+    "id": "smoke_density_tester",
+    "x": -0.3992,
+    "y": -0.1185,
+    "z": 0.8,
+    "yaw": 1.7679,
+    "scale": 0.18287
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64653,
+   -0.13504,
+   1.69027
+  ],
+  "quat": [
+   0.72699,
+   0.26121,
+   -0.21472,
+   -0.59761
+  ],
+  "fovy": 53.746,
+  "azimuth": -2.9469,
+  "elevation": 0.6563,
+  "distance": 0.8342
+ },
+ "obj_src": [
+  0.0714,
+  -0.1272,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0309,
+  -0.0459,
+  0.835
+ ],
+ "obj_travel": 0.13016,
+ "obj_final": [
+  -0.03197,
+  -0.04809,
+  0.83494
+ ],
+ "obj_start": [
+  0.07139,
+  -0.1272,
+  0.83493
+ ],
+ "obj_lift": 0.10222,
+ "max_obj_step": 0.02498,
+ "max_track": 0.0283,
+ "finite": true,
+ "state_min": -2.96213,
+ "state_max": 3.1002,
+ "eef_max_step": 0.02559,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00243,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00454,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

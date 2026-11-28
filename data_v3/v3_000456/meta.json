@@ -1,0 +1,113 @@
+{
+ "seed": 456,
+ "asset_id": "qc_beads",
+ "name_en": "qc_beads",
+ "name_zh": "质控微球",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "path": "v3_000456",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1885b615b0aa5186865cd9872d0d5fe920a5ce381b7d6117cbe42daf6331cee7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3539,
+   0.107,
+   0.8
+  ],
+  "main_yaw": -0.3289,
+  "main_scale": 1.42658,
+  "bg": [
+   {
+    "id": "coating_thickness_gauge",
+    "x": -0.1851,
+    "y": -0.0475,
+    "z": 0.8,
+    "yaw": -1.2296,
+    "scale": 0.62222
+   },
+   {
+    "id": "rotational_viscometer",
+    "x": -0.3659,
+    "y": -0.1361,
+    "z": 0.8,
+    "yaw": -1.4043,
+    "scale": 0.28054
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72056,
+   0.29805,
+   1.39313
+  ],
+  "quat": [
+   0.50239,
+   0.27123,
+   -0.39003,
+   -0.72244
+  ],
+  "fovy": 55.264,
+  "azimuth": 2.7861,
+  "elevation": 0.2838,
+  "distance": 0.7881
+ },
+ "obj_src": [
+  0.0995,
+  0.0497,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0056,
+  -0.018,
+  0.835
+ ],
+ "obj_travel": 0.1246,
+ "obj_final": [
+  -0.00522,
+  -0.01777,
+  0.83493
+ ],
+ "obj_start": [
+  0.09953,
+  0.04971,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.03177,
+ "finite": true,
+ "state_min": -0.16427,
+ "state_max": 2.40495,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00044,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

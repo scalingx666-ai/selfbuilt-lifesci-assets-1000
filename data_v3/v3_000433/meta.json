@@ -1,0 +1,113 @@
+{
+ "seed": 433,
+ "asset_id": "shock_wave_therapy_unit",
+ "name_en": "shock_wave_therapy_unit",
+ "name_zh": "冲击波治疗仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000433",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "01081ccb26e4b8fbb347809ec4b9b55f55448cd2eda7342cf10bef77f7017a0c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3284,
+   0.1255,
+   0.8
+  ],
+  "main_yaw": 0.6258,
+  "main_scale": 0.08805,
+  "bg": [
+   {
+    "id": "wave_gauge",
+    "x": -0.2539,
+    "y": -0.0373,
+    "z": 0.8,
+    "yaw": -1.2518,
+    "scale": 0.62222
+   },
+   {
+    "id": "slit_lamp",
+    "x": -0.2185,
+    "y": -0.188,
+    "z": 0.8,
+    "yaw": -2.6141,
+    "scale": 0.08214
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.55428,
+   -0.34678,
+   1.53809
+  ],
+  "quat": [
+   0.82471,
+   0.36149,
+   -0.17461,
+   -0.39836
+  ],
+  "fovy": 53.882,
+  "azimuth": -2.4708,
+  "elevation": 0.4843,
+  "distance": 0.7885
+ },
+ "obj_src": [
+  0.0444,
+  0.095,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0466,
+  0.1276,
+  0.835
+ ],
+ "obj_travel": 0.09517,
+ "obj_final": [
+  -0.04533,
+  0.12669,
+  0.83493
+ ],
+ "obj_start": [
+  0.04441,
+  0.095,
+  0.83493
+ ],
+ "obj_lift": 0.09998,
+ "max_obj_step": 0.02204,
+ "max_track": 0.05216,
+ "finite": true,
+ "state_min": -1.64074,
+ "state_max": 0.15776,
+ "eef_max_step": 0.02237,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00157,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

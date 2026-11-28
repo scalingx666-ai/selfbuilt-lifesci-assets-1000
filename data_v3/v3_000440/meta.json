@@ -1,0 +1,115 @@
+{
+ "seed": 440,
+ "asset_id": "hemocytometer",
+ "name_en": "hemocytometer",
+ "name_zh": "血球计数板",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000440",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6c9b72672cac3574fe5f4975f2b370d8f26e3d5d4a2f76856cf06d85ee5e984a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3017,
+   0.1326,
+   0.7905
+  ],
+  "main_yaw": -2.7329,
+  "main_scale": 0.95342,
+  "bg": [
+   {
+    "id": "fluidized_bed_dryer_2",
+    "x": -0.1965,
+    "y": -0.236,
+    "z": 0.8,
+    "yaw": -1.127,
+    "scale": 0.16024
+   },
+   {
+    "id": "elisa_analyzer",
+    "x": -0.3868,
+    "y": -0.1574,
+    "z": 0.8,
+    "yaw": 0.1334,
+    "scale": 0.10255
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.643,
+   0.23417,
+   1.60466
+  ],
+  "quat": [
+   0.53219,
+   0.213,
+   0.30446,
+   0.76073
+  ],
+  "fovy": 52.208,
+  "azimuth": 0.3499,
+  "elevation": 0.5655,
+  "distance": 0.8038
+ },
+ "obj_src": [
+  0.0613,
+  -0.0006,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0377,
+  -0.0793,
+  0.835
+ ],
+ "obj_travel": 0.12586,
+ "obj_final": [
+  -0.03721,
+  -0.07893,
+  0.83493
+ ],
+ "obj_start": [
+  0.06131,
+  -0.00062,
+  0.83493
+ ],
+ "obj_lift": 0.0993,
+ "max_obj_step": 0.02283,
+ "max_track": 0.03129,
+ "finite": true,
+ "state_min": -2.28211,
+ "state_max": 3.10014,
+ "eef_max_step": 0.02561,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00061,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00439,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

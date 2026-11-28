@@ -1,0 +1,113 @@
+{
+ "seed": 383,
+ "asset_id": "protein_chromatography_workstation",
+ "name_en": "protein_chromatography_workstation",
+ "name_zh": "蛋白层析工作站",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000383",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ca30c836224902f6a1f79783393ea168c4bd89c2187d61a452da68e0e2557f7d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2066,
+   0.1144,
+   0.8
+  ],
+  "main_yaw": 1.9312,
+  "main_scale": 0.10476,
+  "bg": [
+   {
+    "id": "vacuum_lyophilizer",
+    "x": -0.3058,
+    "y": 0.0082,
+    "z": 0.8,
+    "yaw": -1.9576,
+    "scale": 0.14405
+   },
+   {
+    "id": "shaker_mixer",
+    "x": -0.1507,
+    "y": -0.2015,
+    "z": 0.8,
+    "yaw": 1.2577,
+    "scale": 0.23556
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5823,
+   -0.15674,
+   1.31075
+  ],
+  "quat": [
+   0.70957,
+   0.39069,
+   -0.28284,
+   -0.51369
+  ],
+  "fovy": 47.722,
+  "azimuth": -2.824,
+  "elevation": 0.2639,
+  "distance": 0.6806
+ },
+ "obj_src": [
+  0.0852,
+  0.0169,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0112,
+  0.0623,
+  0.835
+ ],
+ "obj_travel": 0.10636,
+ "obj_final": [
+  -0.011,
+  0.0623,
+  0.83493
+ ],
+ "obj_start": [
+  0.08519,
+  0.01691,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00773,
+ "finite": true,
+ "state_min": -0.34852,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0002,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

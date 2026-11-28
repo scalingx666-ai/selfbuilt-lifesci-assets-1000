@@ -1,0 +1,113 @@
+{
+ "seed": 461,
+ "asset_id": "pcr_clean_bench",
+ "name_en": "pcr_clean_bench",
+ "name_zh": "PCR 洁净工作台",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_scara",
+ "path": "v3_000461",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "739ce858674d0955c057c99f365dd23a1469a31d8e5abcf270d27da999d80e71",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3788,
+   -0.0159,
+   0.8
+  ],
+  "main_yaw": -0.2503,
+  "main_scale": 0.17056,
+  "bg": [
+   {
+    "id": "indirect_calorimetry_system",
+    "x": -0.1743,
+    "y": -0.0891,
+    "z": 0.8,
+    "yaw": 2.2696,
+    "scale": 0.06154
+   },
+   {
+    "id": "millimeter_wave_therapy_unit",
+    "x": -0.3506,
+    "y": 0.234,
+    "z": 0.8,
+    "yaw": 1.9725,
+    "scale": 0.18044
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.50968,
+   -0.66231,
+   1.66533
+  ],
+  "quat": [
+   0.86084,
+   0.39348,
+   0.13414,
+   0.29348
+  ],
+  "fovy": 42.804,
+  "azimuth": -0.9137,
+  "elevation": 0.4455,
+  "distance": 0.9634
+ },
+ "obj_src": [
+  0.089,
+  0.0262,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0107,
+  0.0938,
+  0.835
+ ],
+ "obj_travel": 0.12189,
+ "obj_final": [
+  -0.0129,
+  0.09306,
+  0.83494
+ ],
+ "obj_start": [
+  0.08901,
+  0.02621,
+  0.83494
+ ],
+ "obj_lift": 0.06406,
+ "max_obj_step": 0.0205,
+ "max_track": 0.062,
+ "finite": true,
+ "state_min": -0.02079,
+ "state_max": 2.30502,
+ "eef_max_step": 0.02048,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00232,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

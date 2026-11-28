@@ -1,0 +1,113 @@
+{
+ "seed": 463,
+ "asset_id": "lyophilizing_concentrator",
+ "name_en": "lyophilizing_concentrator",
+ "name_zh": "冻干浓缩机",
+ "archetype": "vacuum_dryer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000463",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "10593e7f0de3b7f874af22c9f5410db26d0141ff619a154aa07c843f2d2d8bfd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3225,
+   0.1909,
+   0.8
+  ],
+  "main_yaw": -1.3171,
+  "main_scale": 0.27048,
+  "bg": [
+   {
+    "id": "automated_microbiology_identification_system",
+    "x": -0.2025,
+    "y": -0.052,
+    "z": 0.8,
+    "yaw": -1.4573,
+    "scale": 0.08802
+   },
+   {
+    "id": "wax_therapy_machine",
+    "x": -0.3553,
+    "y": -0.1552,
+    "z": 0.8,
+    "yaw": 1.9741,
+    "scale": 0.22305
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.43321,
+   0.60579,
+   1.85455
+  ],
+  "quat": [
+   -0.30548,
+   -0.10078,
+   0.29664,
+   0.89918
+  ],
+  "fovy": 48.979,
+  "azimuth": 2.2258,
+  "elevation": 0.7237,
+  "distance": 0.948
+ },
+ "obj_src": [
+  0.0554,
+  0.012,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0347,
+  -0.0333,
+  0.835
+ ],
+ "obj_travel": 0.09689,
+ "obj_final": [
+  -0.03037,
+  -0.03306,
+  0.83493
+ ],
+ "obj_start": [
+  0.05541,
+  0.01199,
+  0.83493
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02202,
+ "max_track": 0.0289,
+ "finite": true,
+ "state_min": -0.35044,
+ "state_max": 0.91076,
+ "eef_max_step": 0.02235,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00433,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

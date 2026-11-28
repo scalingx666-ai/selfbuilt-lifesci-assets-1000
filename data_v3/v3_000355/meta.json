@@ -1,0 +1,115 @@
+{
+ "seed": 355,
+ "asset_id": "anaerobic_incubator",
+ "name_en": "anaerobic_incubator",
+ "name_zh": "厌氧培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000355",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "def4b8e59816540cf7632d588037935d87131803e7c93fa6008ab34bbefe32d1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2271,
+   -0.023,
+   0.8
+  ],
+  "main_yaw": 1.1756,
+  "main_scale": 0.21306,
+  "bg": [
+   {
+    "id": "liquid_handling_workstation",
+    "x": -0.3831,
+    "y": 0.177,
+    "z": 0.8,
+    "yaw": -2.0707,
+    "scale": 0.21113
+   },
+   {
+    "id": "sampling_pump",
+    "x": -0.2217,
+    "y": -0.2341,
+    "z": 0.8,
+    "yaw": 2.9115,
+    "scale": 0.29503
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.04941,
+   0.74852,
+   1.35599
+  ],
+  "quat": [
+   -0.04037,
+   -0.02272,
+   0.48986,
+   0.87057
+  ],
+  "fovy": 46.965,
+  "azimuth": 1.6635,
+  "elevation": 0.2419,
+  "distance": 0.7819
+ },
+ "obj_src": [
+  0.0541,
+  0.0375,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0436,
+  -0.0082,
+  0.835
+ ],
+ "obj_travel": 0.10694,
+ "obj_final": [
+  -0.0432,
+  -0.00688,
+  0.83493
+ ],
+ "obj_start": [
+  0.0541,
+  0.03749,
+  0.83493
+ ],
+ "obj_lift": 0.1012,
+ "max_obj_step": 0.02379,
+ "max_track": 0.03166,
+ "finite": true,
+ "state_min": -2.24947,
+ "state_max": 3.09941,
+ "eef_max_step": 0.02575,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00138,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00444,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

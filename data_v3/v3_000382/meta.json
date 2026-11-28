@@ -1,0 +1,114 @@
+{
+ "seed": 382,
+ "asset_id": "incubation_chamber",
+ "name_en": "incubation_chamber",
+ "name_zh": "恒温孵育箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000382",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "79532120efa39d6d2b172b8c0dd2848c130b1019d8fe53d6331937462b1e32fd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2073,
+   0.1436,
+   0.8
+  ],
+  "main_yaw": 0.1585,
+  "main_scale": 0.19945,
+  "bg": [
+   {
+    "id": "air_microbe_sampler",
+    "x": -0.1536,
+    "y": -0.1794,
+    "z": 0.8,
+    "yaw": -2.2913,
+    "scale": 0.62222
+   },
+   {
+    "id": "laboratory_information_management_system",
+    "x": -0.2481,
+    "y": -0.2209,
+    "z": 0.8,
+    "yaw": -0.1644,
+    "scale": 0.20398
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.88758,
+   0.13408,
+   1.54227
+  ],
+  "quat": [
+   0.5811,
+   0.31004,
+   -0.35421,
+   -0.66388
+  ],
+  "fovy": 38.324,
+  "azimuth": 3.0088,
+  "elevation": 0.2956,
+  "distance": 1.0093
+ },
+ "obj_src": [
+  0.1442,
+  -0.076,
+  0.835
+ ],
+ "obj_dst": [
+  0.041,
+  -0.0317,
+  0.835
+ ],
+ "obj_travel": 0.1128,
+ "obj_final": [
+  0.04153,
+  -0.02925,
+  0.83498
+ ],
+ "obj_start": [
+  0.14419,
+  -0.07599,
+  0.83493
+ ],
+ "obj_lift": 0.11836,
+ "max_obj_step": 0.02574,
+ "max_track": 0.03286,
+ "finite": true,
+ "state_min": -3.09966,
+ "state_max": 2.15172,
+ "eef_max_step": 0.02828,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00251,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

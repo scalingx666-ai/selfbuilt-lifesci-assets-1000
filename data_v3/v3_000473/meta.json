@@ -1,0 +1,113 @@
+{
+ "seed": 473,
+ "asset_id": "protein_digestion_system",
+ "name_en": "protein_digestion_system",
+ "name_zh": "蛋白质酶解仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000473",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9cccc3b199c937cd44d356c099ebf28e68e69c665f5b9be50bf99aabd503583f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3016,
+   -0.0996,
+   0.8
+  ],
+  "main_yaw": -0.5274,
+  "main_scale": 0.34769,
+  "bg": [
+   {
+    "id": "bsc_performance_tester",
+    "x": -0.2062,
+    "y": 0.1436,
+    "z": 0.8,
+    "yaw": -2.6365,
+    "scale": 0.62222
+   },
+   {
+    "id": "co2_incubator",
+    "x": -0.2879,
+    "y": 0.2358,
+    "z": 0.8,
+    "yaw": -2.3422,
+    "scale": 0.12278
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.07512,
+   0.94089,
+   1.50673
+  ],
+  "quat": [
+   0.02258,
+   0.01234,
+   0.4795,
+   0.87716
+  ],
+  "fovy": 41.713,
+  "azimuth": 1.5193,
+  "elevation": 0.2712,
+  "distance": 1.0287
+ },
+ "obj_src": [
+  0.0979,
+  -0.0193,
+  0.835
+ ],
+ "obj_dst": [
+  0.0002,
+  -0.0765,
+  0.835
+ ],
+ "obj_travel": 0.11314,
+ "obj_final": [
+  0.00027,
+  -0.07649,
+  0.83493
+ ],
+ "obj_start": [
+  0.0979,
+  -0.01931,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00781,
+ "finite": true,
+ "state_min": -0.3372,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 7e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

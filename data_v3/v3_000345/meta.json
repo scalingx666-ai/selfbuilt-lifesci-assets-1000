@@ -1,0 +1,115 @@
+{
+ "seed": 345,
+ "asset_id": "affinity_chromatography_column",
+ "name_en": "affinity_chromatography_column",
+ "name_zh": "亲和层析柱",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000345",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ae6e5807747fdfa8bae5bab848b18b327b549a0790230726d9816aaa1636e3ce",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2122,
+   -0.1333,
+   0.8
+  ],
+  "main_yaw": -0.6557,
+  "main_scale": 0.29527,
+  "bg": [
+   {
+    "id": "live_cell_imaging_system",
+    "x": -0.2069,
+    "y": 0.0652,
+    "z": 0.8,
+    "yaw": -2.9666,
+    "scale": 0.27058
+   },
+   {
+    "id": "nutrition_pump",
+    "x": -0.3926,
+    "y": 0.151,
+    "z": 0.8,
+    "yaw": 1.6293,
+    "scale": 0.23444
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50113,
+   0.46512,
+   1.35267
+  ],
+  "quat": [
+   -0.37202,
+   -0.19357,
+   0.41902,
+   0.80532
+  ],
+  "fovy": 48.92,
+  "azimuth": 2.4363,
+  "elevation": 0.3206,
+  "distance": 0.7265
+ },
+ "obj_src": [
+  0.0573,
+  0.0701,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0496,
+  0.1141,
+  0.835
+ ],
+ "obj_travel": 0.11607,
+ "obj_final": [
+  -0.04894,
+  0.11684,
+  0.83499
+ ],
+ "obj_start": [
+  0.05731,
+  0.07009,
+  0.83493
+ ],
+ "obj_lift": 0.10164,
+ "max_obj_step": 0.02438,
+ "max_track": 0.02805,
+ "finite": true,
+ "state_min": -1.77899,
+ "state_max": 3.10066,
+ "eef_max_step": 0.02607,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00282,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00493,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

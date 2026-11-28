@@ -1,0 +1,113 @@
+{
+ "seed": 338,
+ "asset_id": "hand_wash_sink",
+ "name_en": "hand_wash_sink",
+ "name_zh": "洗手池",
+ "archetype": "safety_fixture",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000338",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "03284fb587bc6dd572f92522a2e8890448877e130e4d7260c20989c9b9b00d79",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2789,
+   0.0443,
+   0.8
+  ],
+  "main_yaw": 2.8469,
+  "main_scale": 0.15672,
+  "bg": [
+   {
+    "id": "hematology_flow_cytometer",
+    "x": -0.3825,
+    "y": 0.0916,
+    "z": 0.8,
+    "yaw": 2.2754,
+    "scale": 0.07474
+   },
+   {
+    "id": "endoscope_cleaning_disinfector",
+    "x": -0.1465,
+    "y": -0.2197,
+    "z": 0.8,
+    "yaw": -0.655,
+    "scale": 0.08989
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56512,
+   -0.48294,
+   1.71705
+  ],
+  "quat": [
+   0.8488,
+   0.32183,
+   0.14872,
+   0.39224
+  ],
+  "fovy": 46.501,
+  "azimuth": -0.705,
+  "elevation": 0.6118,
+  "distance": 0.8893
+ },
+ "obj_src": [
+  0.064,
+  -0.0577,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0425,
+  -0.0311,
+  0.835
+ ],
+ "obj_travel": 0.10956,
+ "obj_final": [
+  -0.04208,
+  -0.03035,
+  0.83493
+ ],
+ "obj_start": [
+  0.06402,
+  -0.0577,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.05577,
+ "finite": true,
+ "state_min": -0.34239,
+ "state_max": 1.75614,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00086,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

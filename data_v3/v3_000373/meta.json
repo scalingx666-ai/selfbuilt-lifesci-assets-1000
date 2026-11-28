@@ -1,0 +1,113 @@
+{
+ "seed": 373,
+ "asset_id": "gel_filtration_column",
+ "name_en": "gel_filtration_column",
+ "name_zh": "凝胶过滤层析柱",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000373",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e5863d58344e5dffadc3998290c09a0f329ebe72de5f1af7d510efa95687fb58",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2133,
+   -0.177,
+   0.8
+  ],
+  "main_yaw": 0.2157,
+  "main_scale": 0.40793,
+  "bg": [
+   {
+    "id": "medical_waste_incinerator",
+    "x": -0.2317,
+    "y": 0.1826,
+    "z": 0.8,
+    "yaw": 1.608,
+    "scale": 0.18953
+   },
+   {
+    "id": "anesthesia_machine",
+    "x": -0.3667,
+    "y": 0.0331,
+    "z": 0.8,
+    "yaw": 2.3026,
+    "scale": 0.07552
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.66593,
+   -0.29065,
+   1.57107
+  ],
+  "quat": [
+   0.76676,
+   0.33479,
+   -0.21917,
+   -0.50196
+  ],
+  "fovy": 41.564,
+  "azimuth": -2.7301,
+  "elevation": 0.4878,
+  "distance": 0.8552
+ },
+ "obj_src": [
+  0.0564,
+  0.0992,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0372,
+  0.124,
+  0.835
+ ],
+ "obj_travel": 0.09175,
+ "obj_final": [
+  -0.03186,
+  0.12428,
+  0.83493
+ ],
+ "obj_start": [
+  0.05639,
+  0.09919,
+  0.83493
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02204,
+ "max_track": 0.03068,
+ "finite": true,
+ "state_min": -0.35045,
+ "state_max": 0.97026,
+ "eef_max_step": 0.02237,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00535,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

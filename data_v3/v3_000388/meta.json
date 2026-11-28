@@ -1,0 +1,113 @@
+{
+ "seed": 388,
+ "asset_id": "auto_pathology_slide_stainer",
+ "name_en": "auto_pathology_slide_stainer",
+ "name_zh": "全自动病理切片染色机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000388",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b8a2800230922aba32ecd5cbad7f117dfc64934a96f16e33e35fb9f19722828e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2136,
+   -0.1238,
+   0.8
+  ],
+  "main_yaw": 2.244,
+  "main_scale": 0.10875,
+  "bg": [
+   {
+    "id": "kidney_function_module",
+    "x": -0.3856,
+    "y": -0.0909,
+    "z": 0.8,
+    "yaw": 1.4166,
+    "scale": 0.08071
+   },
+   {
+    "id": "titration_system",
+    "x": -0.2965,
+    "y": 0.1995,
+    "z": 0.8,
+    "yaw": 3.0855,
+    "scale": 0.18279
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.30397,
+   -0.62781,
+   1.3592
+  ],
+  "quat": [
+   0.84761,
+   0.46645,
+   -0.12195,
+   -0.22161
+  ],
+  "fovy": 49.225,
+  "azimuth": -2.0822,
+  "elevation": 0.2645,
+  "distance": 0.7593
+ },
+ "obj_src": [
+  0.1294,
+  0.0837,
+  0.835
+ ],
+ "obj_dst": [
+  0.0031,
+  0.0852,
+  0.835
+ ],
+ "obj_travel": 0.12591,
+ "obj_final": [
+  0.00351,
+  0.08517,
+  0.83494
+ ],
+ "obj_start": [
+  0.12941,
+  0.08372,
+  0.83493
+ ],
+ "obj_lift": 0.14048,
+ "max_obj_step": 0.03078,
+ "max_track": 0.0101,
+ "finite": true,
+ "state_min": -0.33647,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03124,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00041,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

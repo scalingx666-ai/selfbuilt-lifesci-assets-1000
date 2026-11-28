@@ -1,0 +1,114 @@
+{
+ "seed": 462,
+ "asset_id": "automated_microbiology_identification_system",
+ "name_en": "automated_microbiology_identification_system",
+ "name_zh": "全自动微生物鉴定药敏分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000462",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "37f20d29b19186a8acfa633a2cca61f870ee831f4d985927cbf0a70aab9397fb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2967,
+   0.2002,
+   0.8
+  ],
+  "main_yaw": -0.3693,
+  "main_scale": 0.13203,
+  "bg": [
+   {
+    "id": "flow_cell_sorter",
+    "x": -0.145,
+    "y": 0.2261,
+    "z": 0.8,
+    "yaw": 0.8997,
+    "scale": 0.05542
+   },
+   {
+    "id": "co2_incubator",
+    "x": -0.1874,
+    "y": -0.1586,
+    "z": 0.8,
+    "yaw": -2.0149,
+    "scale": 0.13241
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.35031,
+   0.82636,
+   1.4568
+  ],
+  "quat": [
+   0.17794,
+   0.09285,
+   0.45318,
+   0.86853
+  ],
+  "fovy": 50.473,
+  "azimuth": 1.1666,
+  "elevation": 0.3178,
+  "distance": 0.8481
+ },
+ "obj_src": [
+  0.1198,
+  0.1024,
+  0.835
+ ],
+ "obj_dst": [
+  0.0109,
+  0.0598,
+  0.835
+ ],
+ "obj_travel": 0.11565,
+ "obj_final": [
+  0.01116,
+  0.06274,
+  0.83514
+ ],
+ "obj_start": [
+  0.1198,
+  0.1024,
+  0.83493
+ ],
+ "obj_lift": 0.11178,
+ "max_obj_step": 0.0243,
+ "max_track": 0.03496,
+ "finite": true,
+ "state_min": -2.39945,
+ "state_max": 3.10012,
+ "eef_max_step": 0.02907,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00295,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

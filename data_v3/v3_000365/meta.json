@@ -1,0 +1,115 @@
+{
+ "seed": 365,
+ "asset_id": "rotational_viscometer",
+ "name_en": "rotational_viscometer",
+ "name_zh": "旋转粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000365",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4a28f673189c8205bb99e59eb9ce892c53b23b2d14a2a135ee3c26e4244d1914",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2479,
+   -0.1246,
+   0.8
+  ],
+  "main_yaw": 1.6727,
+  "main_scale": 0.43409,
+  "bg": [
+   {
+    "id": "clean_bench",
+    "x": -0.3708,
+    "y": 0.1823,
+    "z": 0.8,
+    "yaw": 1.34,
+    "scale": 0.10579
+   },
+   {
+    "id": "magnetic_particle_flaw_detector",
+    "x": -0.172,
+    "y": 0.2012,
+    "z": 0.8,
+    "yaw": -2.9623,
+    "scale": 0.17153
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.50572,
+   -0.80539,
+   1.48591
+  ],
+  "quat": [
+   0.85198,
+   0.45537,
+   0.12181,
+   0.2279
+  ],
+  "fovy": 41.863,
+  "azimuth": -1.048,
+  "elevation": 0.2938,
+  "distance": 0.9545
+ },
+ "obj_src": [
+  0.1201,
+  0.0673,
+  0.835
+ ],
+ "obj_dst": [
+  0.0262,
+  0.0394,
+  0.835
+ ],
+ "obj_travel": 0.10095,
+ "obj_final": [
+  0.02343,
+  0.03823,
+  0.83494
+ ],
+ "obj_start": [
+  0.12011,
+  0.06729,
+  0.83493
+ ],
+ "obj_lift": 0.14099,
+ "max_obj_step": 0.03231,
+ "max_track": 0.0361,
+ "finite": true,
+ "state_min": 0.00824,
+ "state_max": 3.10047,
+ "eef_max_step": 0.03475,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00301,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00439,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

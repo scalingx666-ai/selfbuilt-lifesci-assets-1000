@@ -1,0 +1,113 @@
+{
+ "seed": 318,
+ "asset_id": "injection_water_system",
+ "name_en": "injection_water_system",
+ "name_zh": "注射用水系统",
+ "archetype": "water_system",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000318",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "39eee652dcabf414293e55a2af6050f14302b171ff73e763d4c5bdf407645f4a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1802,
+   -0.1665,
+   0.8
+  ],
+  "main_yaw": 1.6571,
+  "main_scale": 0.15593,
+  "bg": [
+   {
+    "id": "laser_distance_meter",
+    "x": -0.2676,
+    "y": 0.1017,
+    "z": 0.7896,
+    "yaw": 2.9387,
+    "scale": 1.04043
+   },
+   {
+    "id": "suspension_test_apparatus",
+    "x": -0.3382,
+    "y": -0.1202,
+    "z": 0.8,
+    "yaw": -2.057,
+    "scale": 0.2222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.5299,
+   -0.16076,
+   1.46064
+  ],
+  "quat": [
+   0.72795,
+   0.26542,
+   0.21655,
+   0.59393
+  ],
+  "fovy": 55.02,
+  "azimuth": -0.2021,
+  "elevation": 0.6443,
+  "distance": 0.595
+ },
+ "obj_src": [
+  0.13,
+  -0.0206,
+  0.835
+ ],
+ "obj_dst": [
+  0.0056,
+  -0.074,
+  0.835
+ ],
+ "obj_travel": 0.1352,
+ "obj_final": [
+  0.00581,
+  -0.074,
+  0.83493
+ ],
+ "obj_start": [
+  0.13001,
+  -0.02059,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00996,
+ "finite": true,
+ "state_min": -0.33383,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00021,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

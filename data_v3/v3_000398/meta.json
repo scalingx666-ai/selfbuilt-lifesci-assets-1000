@@ -1,0 +1,113 @@
+{
+ "seed": 398,
+ "asset_id": "digital_pathology_workstation",
+ "name_en": "digital_pathology_workstation",
+ "name_zh": "数字化病理工作站",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000398",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a11391e8495ff61973ceba7a429b3e8583a4a080fd6b17ec35d5bc1afe063825",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2844,
+   0.0237,
+   0.8
+  ],
+  "main_yaw": -0.2272,
+  "main_scale": 0.37615,
+  "bg": [
+   {
+    "id": "automated_nucleic_acid_extractor",
+    "x": -0.3891,
+    "y": 0.2137,
+    "z": 0.8,
+    "yaw": -1.8098,
+    "scale": 0.19337
+   },
+   {
+    "id": "concrete_curing_chamber",
+    "x": -0.177,
+    "y": -0.1928,
+    "z": 0.8,
+    "yaw": 0.3116,
+    "scale": 0.25256
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69005,
+   -0.11465,
+   1.68316
+  ],
+  "quat": [
+   0.71004,
+   0.25378,
+   0.22107,
+   0.61852
+  ],
+  "fovy": 50.724,
+  "azimuth": -0.1376,
+  "elevation": 0.6605,
+  "distance": 0.8269
+ },
+ "obj_src": [
+  0.1381,
+  -0.0669,
+  0.835
+ ],
+ "obj_dst": [
+  0.0192,
+  -0.0572,
+  0.835
+ ],
+ "obj_travel": 0.1193,
+ "obj_final": [
+  0.0192,
+  -0.05716,
+  0.83493
+ ],
+ "obj_start": [
+  0.1381,
+  -0.0669,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03066,
+ "max_track": 0.00951,
+ "finite": true,
+ "state_min": -0.31981,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 4e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

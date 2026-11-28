@@ -1,0 +1,115 @@
+{
+ "seed": 350,
+ "asset_id": "vacuum_concentrator",
+ "name_en": "vacuum_concentrator",
+ "name_zh": "真空浓缩仪",
+ "archetype": "vacuum_dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000350",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cbe3f797cbae30aa37e0788a758f108fc7681336f44b5e77592af376b0f9f1bd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2678,
+   0.0699,
+   0.8
+  ],
+  "main_yaw": -0.3446,
+  "main_scale": 0.20461,
+  "bg": [
+   {
+    "id": "slide_sealer_2",
+    "x": -0.3949,
+    "y": -0.0675,
+    "z": 0.8,
+    "yaw": 2.5513,
+    "scale": 0.21123
+   },
+   {
+    "id": "ventilator",
+    "x": -0.3107,
+    "y": -0.1766,
+    "z": 0.8,
+    "yaw": -0.826,
+    "scale": 0.06039
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.26565,
+   -0.62142,
+   1.57129
+  ],
+  "quat": [
+   0.90083,
+   0.38473,
+   -0.07904,
+   -0.18506
+  ],
+  "fovy": 44.059,
+  "azimuth": -1.976,
+  "elevation": 0.5079,
+  "distance": 0.8086
+ },
+ "obj_src": [
+  0.0593,
+  0.0372,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0399,
+  0.0196,
+  0.835
+ ],
+ "obj_travel": 0.10708,
+ "obj_final": [
+  -0.04619,
+  0.01875,
+  0.83497
+ ],
+ "obj_start": [
+  0.0593,
+  0.03719,
+  0.83493
+ ],
+ "obj_lift": 0.11788,
+ "max_obj_step": 0.02718,
+ "max_track": 0.03654,
+ "finite": true,
+ "state_min": -3.09993,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03155,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00634,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00439,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

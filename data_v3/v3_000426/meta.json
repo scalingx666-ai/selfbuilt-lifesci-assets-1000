@@ -1,0 +1,113 @@
+{
+ "seed": 426,
+ "asset_id": "gradient_medium_prep_system",
+ "name_en": "gradient_medium_prep_system",
+ "name_zh": "密度梯度离心介质配置系统",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000426",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "82235b33f443de460edcf47ad34fe8e9fe33eb15851cb7fc64f65290ebbe8f8c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3581,
+   -0.0599,
+   0.8
+  ],
+  "main_yaw": -2.1359,
+  "main_scale": 0.29215,
+  "bg": [
+   {
+    "id": "lead_apron",
+    "x": -0.1864,
+    "y": 0.0838,
+    "z": 0.8,
+    "yaw": 0.4192,
+    "scale": 0.33573
+   },
+   {
+    "id": "centrifuge_aliquoter",
+    "x": -0.1599,
+    "y": -0.1103,
+    "z": 0.8,
+    "yaw": -2.6255,
+    "scale": 0.098
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81054,
+   -0.06612,
+   1.4224
+  ],
+  "quat": [
+   0.62091,
+   0.33714,
+   -0.33768,
+   -0.62192
+  ],
+  "fovy": 49.044,
+  "azimuth": 3.14,
+  "elevation": 0.278,
+  "distance": 0.8375
+ },
+ "obj_src": [
+  0.1213,
+  -0.1059,
+  0.835
+ ],
+ "obj_dst": [
+  0.0011,
+  -0.1039,
+  0.835
+ ],
+ "obj_travel": 0.11987,
+ "obj_final": [
+  0.00145,
+  -0.10389,
+  0.83493
+ ],
+ "obj_start": [
+  0.1213,
+  -0.10592,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02771,
+ "finite": true,
+ "state_min": -2.07159,
+ "state_max": 0.14133,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00035,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

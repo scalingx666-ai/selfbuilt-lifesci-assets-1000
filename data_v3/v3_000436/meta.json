@@ -1,0 +1,113 @@
+{
+ "seed": 436,
+ "asset_id": "ftir_spectrometer",
+ "name_en": "ftir_spectrometer",
+ "name_zh": "红外光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_scara",
+ "path": "v3_000436",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "df5828dc4e3c8c3a68b3ca3bdf3821e4424927158c19d4ed56cb1d0befb7881a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3538,
+   0.176,
+   0.8
+  ],
+  "main_yaw": -0.456,
+  "main_scale": 0.10929,
+  "bg": [
+   {
+    "id": "rinsing_machine",
+    "x": -0.2565,
+    "y": -0.2363,
+    "z": 0.8,
+    "yaw": -1.0008,
+    "scale": 0.13981
+   },
+   {
+    "id": "backpack_sprayer",
+    "x": -0.1422,
+    "y": 0.2113,
+    "z": 0.8,
+    "yaw": 0.9731,
+    "scale": 0.0704
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69046,
+   0.39111,
+   1.41372
+  ],
+  "quat": [
+   0.48497,
+   0.26842,
+   0.40305,
+   0.72822
+  ],
+  "fovy": 53.14,
+  "azimuth": 0.3957,
+  "elevation": 0.2587,
+  "distance": 0.8047
+ },
+ "obj_src": [
+  0.0694,
+  0.077,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0399,
+  0.1119,
+  0.835
+ ],
+ "obj_travel": 0.11443,
+ "obj_final": [
+  -0.04,
+  0.11061,
+  0.83493
+ ],
+ "obj_start": [
+  0.06939,
+  0.07701,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.02085,
+ "max_track": 0.07601,
+ "finite": true,
+ "state_min": -0.02066,
+ "state_max": 2.41203,
+ "eef_max_step": 0.02082,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00129,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

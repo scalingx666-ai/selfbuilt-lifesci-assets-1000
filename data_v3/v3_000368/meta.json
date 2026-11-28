@@ -1,0 +1,113 @@
+{
+ "seed": 368,
+ "asset_id": "food_sampling_tools",
+ "name_en": "food_sampling_tools",
+ "name_zh": "食品采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000368",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f3e25ed6925aa5b61920d3d9c07bfe5000d7bca849c6b1cbf8fcdae9e336cec6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2543,
+   0.0108,
+   0.8
+  ],
+  "main_yaw": 0.5963,
+  "main_scale": 0.67447,
+  "bg": [
+   {
+    "id": "nerve_conduction_tester",
+    "x": -0.1654,
+    "y": -0.2222,
+    "z": 0.8,
+    "yaw": 2.9174,
+    "scale": 0.06532
+   },
+   {
+    "id": "swab",
+    "x": -0.3523,
+    "y": 0.2246,
+    "z": 0.8,
+    "yaw": 0.1144,
+    "scale": 0.38973
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25771,
+   -0.55728,
+   1.35328
+  ],
+  "quat": [
+   0.87783,
+   0.40808,
+   -0.10571,
+   -0.2274
+  ],
+  "fovy": 55.415,
+  "azimuth": -2.0777,
+  "elevation": 0.4296,
+  "distance": 0.6464
+ },
+ "obj_src": [
+  0.1055,
+  -0.076,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0408,
+  -0.109,
+  0.835
+ ],
+ "obj_travel": 0.1493,
+ "obj_final": [
+  -0.04024,
+  -0.1085,
+  0.83493
+ ],
+ "obj_start": [
+  0.10548,
+  -0.07601,
+  0.83493
+ ],
+ "obj_lift": 0.14013,
+ "max_obj_step": 0.03069,
+ "max_track": 0.04003,
+ "finite": true,
+ "state_min": -0.35076,
+ "state_max": 1.25977,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00075,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

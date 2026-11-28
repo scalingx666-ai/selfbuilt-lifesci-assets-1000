@@ -1,0 +1,115 @@
+{
+ "seed": 320,
+ "asset_id": "exercise_fatigue_meter",
+ "name_en": "exercise_fatigue_meter",
+ "name_zh": "疲劳性运动测定仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000320",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d60fcab8baa0723613b989dda4a8f3f50fc9e7ce7d76be3984f62e78c654e11d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3375,
+   0.0596,
+   0.8
+  ],
+  "main_yaw": 1.2529,
+  "main_scale": 0.32283,
+  "bg": [
+   {
+    "id": "embryo_transfer_device",
+    "x": -0.181,
+    "y": -0.0154,
+    "z": 0.8,
+    "yaw": 0.6496,
+    "scale": 0.13142
+   },
+   {
+    "id": "nucleic_acid_quantifier",
+    "x": -0.1459,
+    "y": 0.163,
+    "z": 0.8,
+    "yaw": -0.7119,
+    "scale": 0.18975
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68406,
+   0.11211,
+   1.47006
+  ],
+  "quat": [
+   0.57854,
+   0.27365,
+   0.32855,
+   0.6946
+  ],
+  "fovy": 52.731,
+  "azimuth": 0.1818,
+  "elevation": 0.4132,
+  "distance": 0.7652
+ },
+ "obj_src": [
+  0.0645,
+  -0.0193,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0478,
+  -0.0622,
+  0.835
+ ],
+ "obj_travel": 0.12261,
+ "obj_final": [
+  -0.05063,
+  -0.0615,
+  0.83497
+ ],
+ "obj_start": [
+  0.06448,
+  -0.0193,
+  0.83493
+ ],
+ "obj_lift": 0.1391,
+ "max_obj_step": 0.03133,
+ "max_track": 0.04436,
+ "finite": true,
+ "state_min": -2.33728,
+ "state_max": 3.10049,
+ "eef_max_step": 0.03647,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00292,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00453,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

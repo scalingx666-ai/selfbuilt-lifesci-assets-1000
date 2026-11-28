@@ -1,0 +1,115 @@
+{
+ "seed": 465,
+ "asset_id": "uv_irradiance_meter",
+ "name_en": "uv_irradiance_meter",
+ "name_zh": "紫外线照度计",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000465",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6716eebc3bb638f50489c1c80373a9ec7c66aeded98d75b9eb670ab3088de05f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3655,
+   0.1146,
+   0.7897
+  ],
+  "main_yaw": -1.4411,
+  "main_scale": 1.03469,
+  "bg": [
+   {
+    "id": "paraffin_microtome",
+    "x": -0.3588,
+    "y": -0.1725,
+    "z": 0.8,
+    "yaw": 2.6408,
+    "scale": 0.07281
+   },
+   {
+    "id": "western_blot_imager",
+    "x": -0.1802,
+    "y": -0.0394,
+    "z": 0.8,
+    "yaw": 0.4638,
+    "scale": 0.08538
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68966,
+   -0.06078,
+   1.51161
+  ],
+  "quat": [
+   0.70058,
+   0.31566,
+   0.26289,
+   0.58347
+  ],
+  "fovy": 53.314,
+  "azimuth": -0.1819,
+  "elevation": 0.4589,
+  "distance": 0.7809
+ },
+ "obj_src": [
+  0.0971,
+  0.0327,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0272,
+  0.1164,
+  0.835
+ ],
+ "obj_travel": 0.14801,
+ "obj_final": [
+  -0.02454,
+  0.11702,
+  0.83498
+ ],
+ "obj_start": [
+  0.0971,
+  0.03271,
+  0.83493
+ ],
+ "obj_lift": 0.1216,
+ "max_obj_step": 0.02775,
+ "max_track": 0.0324,
+ "finite": true,
+ "state_min": -2.01192,
+ "state_max": 3.0999,
+ "eef_max_step": 0.03089,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00273,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00326,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

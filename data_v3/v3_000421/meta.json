@@ -1,0 +1,113 @@
+{
+ "seed": 421,
+ "asset_id": "volumetric_flask",
+ "name_en": "volumetric_flask",
+ "name_zh": "容量瓶",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "path": "v3_000421",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4cbae29133e2178cc16c1773bf89d4e761c62885948c6c5a06c38f939e73c382",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3232,
+   0.1418,
+   0.8
+  ],
+  "main_yaw": -1.8619,
+  "main_scale": 0.84019,
+  "bg": [
+   {
+    "id": "particle_counter",
+    "x": -0.2248,
+    "y": -0.1001,
+    "z": 0.7916,
+    "yaw": -0.7734,
+    "scale": 0.83762
+   },
+   {
+    "id": "pcr_thermal_cycler",
+    "x": -0.3702,
+    "y": -0.209,
+    "z": 0.8,
+    "yaw": -2.5472,
+    "scale": 0.22935
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10213,
+   0.62005,
+   1.60796
+  ],
+  "quat": [
+   -0.05926,
+   -0.02265,
+   0.35635,
+   0.93219
+  ],
+  "fovy": 54.537,
+  "azimuth": 1.6978,
+  "elevation": 0.6049,
+  "distance": 0.775
+ },
+ "obj_src": [
+  0.0722,
+  -0.1221,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0496,
+  -0.0689,
+  0.835
+ ],
+ "obj_travel": 0.13359,
+ "obj_final": [
+  -0.05048,
+  -0.06923,
+  0.83493
+ ],
+ "obj_start": [
+  0.0722,
+  -0.12211,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02693,
+ "finite": true,
+ "state_min": -2.27711,
+ "state_max": 1.0984,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00095,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

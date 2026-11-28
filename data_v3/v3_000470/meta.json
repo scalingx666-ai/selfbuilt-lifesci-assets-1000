@@ -1,0 +1,115 @@
+{
+ "seed": 470,
+ "asset_id": "phacoemulsification_machine",
+ "name_en": "phacoemulsification_machine",
+ "name_zh": "眼科手术超乳乳化机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000470",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e821b82f7c73364f684d88f88a2c64bb4226bcf71a354424069f27a6fb1db8e9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3415,
+   -0.0888,
+   0.8
+  ],
+  "main_yaw": -2.4157,
+  "main_scale": 0.09395,
+  "bg": [
+   {
+    "id": "emergency_shower",
+    "x": -0.2346,
+    "y": 0.032,
+    "z": 0.8,
+    "yaw": -1.2852,
+    "scale": 0.10448
+   },
+   {
+    "id": "magnetic_separator_rack",
+    "x": -0.3696,
+    "y": 0.1457,
+    "z": 0.8,
+    "yaw": 1.9008,
+    "scale": 0.22814
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52255,
+   -0.72311,
+   1.97848
+  ],
+  "quat": [
+   0.89585,
+   0.31622,
+   -0.10391,
+   -0.29437
+  ],
+  "fovy": 39.462,
+  "azimuth": -2.2058,
+  "elevation": 0.6706,
+  "distance": 1.1153
+ },
+ "obj_src": [
+  0.0691,
+  -0.0102,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0447,
+  0.0407,
+  0.835
+ ],
+ "obj_travel": 0.12657,
+ "obj_final": [
+  -0.04592,
+  0.04262,
+  0.83493
+ ],
+ "obj_start": [
+  0.0691,
+  -0.0102,
+  0.83493
+ ],
+ "obj_lift": 0.10105,
+ "max_obj_step": 0.02387,
+ "max_track": 0.0277,
+ "finite": true,
+ "state_min": -3.0999,
+ "state_max": 3.08624,
+ "eef_max_step": 0.02585,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00228,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00456,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

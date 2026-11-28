@@ -1,0 +1,114 @@
+{
+ "seed": 402,
+ "asset_id": "lever_indicator",
+ "name_en": "lever_indicator",
+ "name_zh": "杠杆表",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000402",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9633be33d67f8ab5b8041598b98962b73201e54836927178f8ee226461c41d4e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3292,
+   -0.0778,
+   0.7838
+  ],
+  "main_yaw": 2.3174,
+  "main_scale": 1.61962,
+  "bg": [
+   {
+    "id": "hyperthermia_unit",
+    "x": -0.1708,
+    "y": 0.1211,
+    "z": 0.8,
+    "yaw": 0.3492,
+    "scale": 0.14599
+   },
+   {
+    "id": "drying_cabinet",
+    "x": -0.3244,
+    "y": 0.2009,
+    "z": 0.8,
+    "yaw": -0.683,
+    "scale": 0.15249
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.80547,
+   0.43426,
+   1.53253
+  ],
+  "quat": [
+   -0.46857,
+   -0.24244,
+   0.39038,
+   0.7545
+  ],
+  "fovy": 45.774,
+  "azimuth": 2.6823,
+  "elevation": 0.3261,
+  "distance": 0.9571
+ },
+ "obj_src": [
+  0.0817,
+  0.0884,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0238,
+  0.1166,
+  0.835
+ ],
+ "obj_travel": 0.11216,
+ "obj_final": [
+  -0.02718,
+  0.11534,
+  0.83498
+ ],
+ "obj_start": [
+  0.0817,
+  0.08842,
+  0.83494
+ ],
+ "obj_lift": 0.13856,
+ "max_obj_step": 0.03063,
+ "max_track": 0.04563,
+ "finite": true,
+ "state_min": -3.10018,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03557,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00361,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00533,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

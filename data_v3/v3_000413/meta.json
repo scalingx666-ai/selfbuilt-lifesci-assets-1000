@@ -1,0 +1,113 @@
+{
+ "seed": 413,
+ "asset_id": "vacuum_pump",
+ "name_en": "vacuum_pump",
+ "name_zh": "真空泵",
+ "archetype": "pump",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000413",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a8634482756e3083119f5317d4f217433a73811b2bc17f49abf32f263711bdc9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3733,
+   -0.177,
+   0.8
+  ],
+  "main_yaw": -0.0863,
+  "main_scale": 0.34952,
+  "bg": [
+   {
+    "id": "joint_range_motion_measure",
+    "x": -0.2854,
+    "y": 0.1915,
+    "z": 0.8,
+    "yaw": 2.2551,
+    "scale": 0.18821
+   },
+   {
+    "id": "glassware_verification_system",
+    "x": -0.2405,
+    "y": 0.0457,
+    "z": 0.8,
+    "yaw": 0.9596,
+    "scale": 0.12372
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67615,
+   -0.3046,
+   1.57279
+  ],
+  "quat": [
+   0.7675,
+   0.33428,
+   -0.21842,
+   -0.50148
+  ],
+  "fovy": 55.564,
+  "azimuth": -2.7283,
+  "elevation": 0.4901,
+  "distance": 0.8377
+ },
+ "obj_src": [
+  0.1032,
+  0.1123,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0271,
+  0.0336,
+  0.835
+ ],
+ "obj_travel": 0.14813,
+ "obj_final": [
+  -0.02232,
+  0.03364,
+  0.83493
+ ],
+ "obj_start": [
+  0.10321,
+  0.11229,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.01392,
+ "finite": true,
+ "state_min": -0.35072,
+ "state_max": 0.44146,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00478,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

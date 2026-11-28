@@ -1,0 +1,113 @@
+{
+ "seed": 378,
+ "asset_id": "individually_ventilated_cage",
+ "name_en": "individually_ventilated_cage",
+ "name_zh": "动物饲养笼",
+ "archetype": "rack",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000378",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ba6a76bf5e9624cf506987e52a635b99a5637973e964d1e22af04eeb3f0bab72",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3496,
+   -0.207,
+   0.8
+  ],
+  "main_yaw": -2.3146,
+  "main_scale": 0.40713,
+  "bg": [
+   {
+    "id": "molecular_diagnostics_prep_area",
+    "x": -0.3686,
+    "y": 0.061,
+    "z": 0.8,
+    "yaw": 2.9792,
+    "scale": 0.08961
+   },
+   {
+    "id": "mic_mic_measurement_instrument",
+    "x": -0.1336,
+    "y": -0.2052,
+    "z": 0.8,
+    "yaw": -0.0055,
+    "scale": 0.17062
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73947,
+   -0.08079,
+   1.74747
+  ],
+  "quat": [
+   0.64645,
+   0.24944,
+   -0.25956,
+   -0.67269
+  ],
+  "fovy": 48.764,
+  "azimuth": 3.1018,
+  "elevation": 0.597,
+  "distance": 0.9346
+ },
+ "obj_src": [
+  0.1381,
+  -0.1119,
+  0.835
+ ],
+ "obj_dst": [
+  0.0429,
+  -0.1272,
+  0.835
+ ],
+ "obj_travel": 0.09628,
+ "obj_final": [
+  0.04304,
+  -0.12724,
+  0.83493
+ ],
+ "obj_start": [
+  0.13809,
+  -0.1119,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00762,
+ "finite": true,
+ "state_min": -0.29432,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

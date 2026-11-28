@@ -1,0 +1,113 @@
+{
+ "seed": 471,
+ "asset_id": "negative_pressure_airlock",
+ "name_en": "negative_pressure_airlock",
+ "name_zh": "负压隔离间",
+ "archetype": "room_shell",
+ "robot_kind": "arm_scara",
+ "path": "v3_000471",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "73e67e010d941d7b25738700a1a8516952af3cbfd97287dbb03a3c7d7042fc36",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3531,
+   0.1828,
+   0.8
+  ],
+  "main_yaw": -3.0628,
+  "main_scale": 0.05926,
+  "bg": [
+   {
+    "id": "airtight_door",
+    "x": -0.1753,
+    "y": 0.0765,
+    "z": 0.8,
+    "yaw": 1.1617,
+    "scale": 0.06748
+   },
+   {
+    "id": "medical_linear_accelerator",
+    "x": -0.2242,
+    "y": -0.1912,
+    "z": 0.8,
+    "yaw": 0.5977,
+    "scale": 0.06141
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.53862,
+   0.39582,
+   1.59418
+  ],
+  "quat": [
+   0.41525,
+   0.17393,
+   0.34496,
+   0.8236
+  ],
+  "fovy": 55.522,
+  "azimuth": 0.6368,
+  "elevation": 0.5254,
+  "distance": 0.7953
+ },
+ "obj_src": [
+  0.1033,
+  -0.0987,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0234,
+  -0.1373,
+  0.835
+ ],
+ "obj_travel": 0.14093,
+ "obj_final": [
+  -0.02836,
+  -0.14898,
+  0.83493
+ ],
+ "obj_start": [
+  0.1033,
+  -0.09869,
+  0.83493
+ ],
+ "obj_lift": 0.06415,
+ "max_obj_step": 0.0302,
+ "max_track": 0.22993,
+ "finite": true,
+ "state_min": -2.14794,
+ "state_max": 3.0684,
+ "eef_max_step": 0.02715,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01269,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

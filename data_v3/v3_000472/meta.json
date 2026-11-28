@@ -1,0 +1,114 @@
+{
+ "seed": 472,
+ "asset_id": "protein_ultrasonic_homogenizer",
+ "name_en": "protein_ultrasonic_homogenizer",
+ "name_zh": "超声破碎仪(蛋白)",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000472",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9c81636a107639317197ff4a4796406fda6114fd454165579fa5f641eeb93737",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2132,
+   -0.1921,
+   0.8
+  ],
+  "main_yaw": -0.0967,
+  "main_scale": 0.32518,
+  "bg": [
+   {
+    "id": "fat_analyzer_soxhlet",
+    "x": -0.2626,
+    "y": 0.1951,
+    "z": 0.8,
+    "yaw": 2.5839,
+    "scale": 0.2535
+   },
+   {
+    "id": "asphalt_mixing_plant",
+    "x": -0.3641,
+    "y": -0.0603,
+    "z": 0.8,
+    "yaw": 0.0697,
+    "scale": 0.0646
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.18875,
+   -0.67427,
+   1.34254
+  ],
+  "quat": [
+   0.87247,
+   0.45649,
+   -0.08084,
+   -0.15451
+  ],
+  "fovy": 51.241,
+  "azimuth": -1.9214,
+  "elevation": 0.3151,
+  "distance": 0.731
+ },
+ "obj_src": [
+  0.1067,
+  0.0796,
+  0.835
+ ],
+ "obj_dst": [
+  0.0063,
+  0.0461,
+  0.835
+ ],
+ "obj_travel": 0.10504,
+ "obj_final": [
+  0.00643,
+  0.04827,
+  0.83511
+ ],
+ "obj_start": [
+  0.10669,
+  0.07959,
+  0.83493
+ ],
+ "obj_lift": 0.11094,
+ "max_obj_step": 0.02428,
+ "max_track": 0.03497,
+ "finite": true,
+ "state_min": -2.39945,
+ "state_max": 3.1001,
+ "eef_max_step": 0.02916,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00217,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00517,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

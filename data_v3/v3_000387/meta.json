@@ -1,0 +1,114 @@
+{
+ "seed": 387,
+ "asset_id": "magnetic_bead_purifier",
+ "name_en": "magnetic_bead_purifier",
+ "name_zh": "磁珠纯化仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000387",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9b411a1c78ea4a9bc3abc1bc98673ac55e2279b185e5332d5e06c0382edc21bf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2846,
+   0.1416,
+   0.8
+  ],
+  "main_yaw": -0.8108,
+  "main_scale": 0.29093,
+  "bg": [
+   {
+    "id": "spinal_cord_injury_instrument",
+    "x": -0.2975,
+    "y": -0.0583,
+    "z": 0.8,
+    "yaw": 2.4904,
+    "scale": 0.1352
+   },
+   {
+    "id": "barcode_scanning_station",
+    "x": -0.2129,
+    "y": -0.2063,
+    "z": 0.8,
+    "yaw": 2.6094,
+    "scale": 0.16144
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30042,
+   -0.78969,
+   1.43348
+  ],
+  "quat": [
+   0.86524,
+   0.47196,
+   0.08102,
+   0.14853
+  ],
+  "fovy": 44.501,
+  "azimuth": -1.2308,
+  "elevation": 0.2734,
+  "distance": 0.9082
+ },
+ "obj_src": [
+  0.0598,
+  0.0571,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0401,
+  -0.0166,
+  0.835
+ ],
+ "obj_travel": 0.12515,
+ "obj_final": [
+  -0.04314,
+  -0.01405,
+  0.83499
+ ],
+ "obj_start": [
+  0.05981,
+  0.0571,
+  0.83493
+ ],
+ "obj_lift": 0.11784,
+ "max_obj_step": 0.02724,
+ "max_track": 0.03426,
+ "finite": true,
+ "state_min": -2.24533,
+ "state_max": 3.10015,
+ "eef_max_step": 0.03088,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00397,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

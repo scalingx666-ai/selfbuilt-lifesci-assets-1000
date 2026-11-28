@@ -1,0 +1,114 @@
+{
+ "seed": 442,
+ "asset_id": "barcode_scanning_station",
+ "name_en": "barcode_scanning_station",
+ "name_zh": "扫码工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000442",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "456b1d322473364725ff967e269721c62cec1fe20e3f439638fdbaac16c8e118",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3593,
+   -0.0892,
+   0.8
+  ],
+  "main_yaw": 1.8407,
+  "main_scale": 0.28071,
+  "bg": [
+   {
+    "id": "multi_parameter_water_analyzer",
+    "x": -0.1332,
+    "y": -0.0646,
+    "z": 0.8,
+    "yaw": 2.3603,
+    "scale": 0.62222
+   },
+   {
+    "id": "road_roughness_profilometer",
+    "x": -0.1395,
+    "y": -0.1955,
+    "z": 0.8,
+    "yaw": -2.5113,
+    "scale": 0.08106
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.80328,
+   -0.14537,
+   1.97466
+  ],
+  "quat": [
+   0.70664,
+   0.23607,
+   0.21135,
+   0.63266
+  ],
+  "fovy": 40.474,
+  "azimuth": -0.1104,
+  "elevation": 0.714,
+  "distance": 1.0911
+ },
+ "obj_src": [
+  0.0423,
+  -0.0891,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0483,
+  -0.0691,
+  0.835
+ ],
+ "obj_travel": 0.09513,
+ "obj_final": [
+  -0.05134,
+  -0.07236,
+  0.83494
+ ],
+ "obj_start": [
+  0.04231,
+  -0.08911,
+  0.83493
+ ],
+ "obj_lift": 0.14221,
+ "max_obj_step": 0.03372,
+ "max_track": 0.0366,
+ "finite": true,
+ "state_min": -3.10014,
+ "state_max": 0.43107,
+ "eef_max_step": 0.03627,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00446,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

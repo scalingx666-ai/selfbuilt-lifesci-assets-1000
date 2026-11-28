@@ -1,0 +1,114 @@
+{
+ "seed": 422,
+ "asset_id": "c_arm_xray_system",
+ "name_en": "c_arm_xray_system",
+ "name_zh": "C 形臂 X 光机",
+ "archetype": "imager",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000422",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ecc751b7e4d6d60698272c006662889f3a77d861bc8a84b19384092382da1b90",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2927,
+   -0.1081,
+   0.8
+  ],
+  "main_yaw": 1.1785,
+  "main_scale": 0.14122,
+  "bg": [
+   {
+    "id": "pcr_thermal_cycler",
+    "x": -0.1908,
+    "y": 0.1266,
+    "z": 0.8,
+    "yaw": -2.5014,
+    "scale": 0.20666
+   },
+   {
+    "id": "electronic_pipette",
+    "x": -0.3586,
+    "y": 0.0813,
+    "z": 0.7921,
+    "yaw": -0.1158,
+    "scale": 0.78749
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.4344,
+   -0.64746,
+   1.8587
+  ],
+  "quat": [
+   0.90136,
+   0.32205,
+   -0.09742,
+   -0.27266
+  ],
+  "fovy": 43.245,
+  "azimuth": -2.1583,
+  "elevation": 0.6608,
+  "distance": 0.9999
+ },
+ "obj_src": [
+  0.055,
+  0.072,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0496,
+  0.1027,
+  0.835
+ ],
+ "obj_travel": 0.11192,
+ "obj_final": [
+  -0.05296,
+  0.10145,
+  0.83493
+ ],
+ "obj_start": [
+  0.05501,
+  0.072,
+  0.83493
+ ],
+ "obj_lift": 0.11842,
+ "max_obj_step": 0.02753,
+ "max_track": 0.03365,
+ "finite": true,
+ "state_min": -3.10013,
+ "state_max": 0.02864,
+ "eef_max_step": 0.03176,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00358,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 427,
+ "asset_id": "indoor_formaldehyde_detector",
+ "name_en": "indoor_formaldehyde_detector",
+ "name_zh": "甲醛检测仪_室内",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000427",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8b7c05da5a5058a2b06cbd25e46816ed96d65393cbd12ae7be453163ec3b2555",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2148,
+   0.0684,
+   0.8
+  ],
+  "main_yaw": 2.9145,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "implant_device_tester",
+    "x": -0.1813,
+    "y": 0.187,
+    "z": 0.8,
+    "yaw": -0.181,
+    "scale": 0.08464
+   },
+   {
+    "id": "negative_pressure_enclosure",
+    "x": -0.3422,
+    "y": -0.0818,
+    "z": 0.8,
+    "yaw": 1.24,
+    "scale": 0.08539
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.19339,
+   -0.52313,
+   1.64658
+  ],
+  "quat": [
+   0.93004,
+   0.31047,
+   -0.06224,
+   -0.18646
+  ],
+  "fovy": 48.593,
+  "azimuth": -1.9665,
+  "elevation": 0.7146,
+  "distance": 0.7476
+ },
+ "obj_src": [
+  0.0527,
+  -0.049,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0407,
+  -0.0482,
+  0.835
+ ],
+ "obj_travel": 0.095,
+ "obj_final": [
+  -0.04224,
+  -0.04624,
+  0.83497
+ ],
+ "obj_start": [
+  0.05272,
+  -0.04899,
+  0.83494
+ ],
+ "obj_lift": 0.14366,
+ "max_obj_step": 0.03427,
+ "max_track": 0.03413,
+ "finite": true,
+ "state_min": -3.09957,
+ "state_max": 1.68826,
+ "eef_max_step": 0.03506,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00249,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

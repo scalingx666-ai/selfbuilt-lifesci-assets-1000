@@ -1,0 +1,113 @@
+{
+ "seed": 448,
+ "asset_id": "feeler_gauge",
+ "name_en": "feeler_gauge",
+ "name_zh": "塞尺",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000448",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5a9fb18dcd47b2ebe18cd0495068968c9fbdec0e0799235c4a3e1bbf99a8e110",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2884,
+   -0.0332,
+   0.7888
+  ],
+  "main_yaw": -2.4444,
+  "main_scale": 1.11587,
+  "bg": [
+   {
+    "id": "refractometer_eye",
+    "x": -0.1962,
+    "y": -0.2398,
+    "z": 0.8,
+    "yaw": 2.6308,
+    "scale": 0.25037
+   },
+   {
+    "id": "bca_protein_quantifier",
+    "x": -0.3893,
+    "y": -0.2224,
+    "z": 0.8,
+    "yaw": -1.8246,
+    "scale": 0.19614
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.39578,
+   0.42461,
+   1.44385
+  ],
+  "quat": [
+   -0.33382,
+   -0.14334,
+   0.3676,
+   0.85609
+  ],
+  "fovy": 52.184,
+  "azimuth": 2.3144,
+  "elevation": 0.503,
+  "distance": 0.6733
+ },
+ "obj_src": [
+  0.0506,
+  -0.0059,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0479,
+  0.0007,
+  0.835
+ ],
+ "obj_travel": 0.09485,
+ "obj_final": [
+  -0.04398,
+  0.00137,
+  0.83494
+ ],
+ "obj_start": [
+  0.05059,
+  -0.00589,
+  0.83493
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02206,
+ "max_track": 0.04478,
+ "finite": true,
+ "state_min": -0.35041,
+ "state_max": 1.41144,
+ "eef_max_step": 0.02239,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00397,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

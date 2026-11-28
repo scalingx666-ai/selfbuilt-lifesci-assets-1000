@@ -1,0 +1,113 @@
+{
+ "seed": 386,
+ "asset_id": "portable_spirometer",
+ "name_en": "portable_spirometer",
+ "name_zh": "便携式肺功能仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_000386",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b77c4a6cd6f3649a5cd3b9c38229255c5c3d2d3fa395ef391dc36dab59fd291d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.265,
+   0.1057,
+   0.787
+  ],
+  "main_yaw": 2.7178,
+  "main_scale": 1.3004,
+  "bg": [
+   {
+    "id": "stereo_microscope",
+    "x": -0.2316,
+    "y": -0.0966,
+    "z": 0.8,
+    "yaw": -1.988,
+    "scale": 0.2875
+   },
+   {
+    "id": "ms_ion_source",
+    "x": -0.1768,
+    "y": -0.2017,
+    "z": 0.8,
+    "yaw": 2.1866,
+    "scale": 0.07343
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.22931,
+   -0.59069,
+   1.33863
+  ],
+  "quat": [
+   0.86751,
+   0.46549,
+   -0.08291,
+   -0.15451
+  ],
+  "fovy": 53.343,
+  "azimuth": -1.9233,
+  "elevation": 0.2899,
+  "distance": 0.6677
+ },
+ "obj_src": [
+  0.0657,
+  -0.0322,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0493,
+  -0.0343,
+  0.835
+ ],
+ "obj_travel": 0.115,
+ "obj_final": [
+  -0.04928,
+  -0.03458,
+  0.83494
+ ],
+ "obj_start": [
+  0.06569,
+  -0.03221,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02071,
+ "max_track": 0.04514,
+ "finite": true,
+ "state_min": -2.51415,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00028,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

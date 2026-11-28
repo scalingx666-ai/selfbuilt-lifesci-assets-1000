@@ -1,0 +1,113 @@
+{
+ "seed": 438,
+ "asset_id": "digital_subtraction_angiography",
+ "name_en": "digital_subtraction_angiography",
+ "name_zh": "数字减影血管造影机",
+ "archetype": "imager",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000438",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bdb922c2d4b4b40506f1ec3635bf87526c54f53932c4ae7c32f38f70c82d4f5f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3128,
+   0.0174,
+   0.8
+  ],
+  "main_yaw": -1.261,
+  "main_scale": 0.22388,
+  "bg": [
+   {
+    "id": "proctor_compaction_apparatus",
+    "x": -0.1551,
+    "y": 0.2307,
+    "z": 0.8,
+    "yaw": 2.0927,
+    "scale": 0.08351
+   },
+   {
+    "id": "mosquito_lure_lamp",
+    "x": -0.3865,
+    "y": 0.2387,
+    "z": 0.8,
+    "yaw": -3.1012,
+    "scale": 0.09076
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.62343,
+   -0.08875,
+   1.74437
+  ],
+  "quat": [
+   0.73343,
+   0.23829,
+   0.19672,
+   0.60547
+  ],
+  "fovy": 50.423,
+  "azimuth": -0.1906,
+  "elevation": 0.7353,
+  "distance": 0.832
+ },
+ "obj_src": [
+  0.106,
+  0.0406,
+  0.835
+ ],
+ "obj_dst": [
+  -0.023,
+  0.0545,
+  0.835
+ ],
+ "obj_travel": 0.12632,
+ "obj_final": [
+  -0.01954,
+  0.0545,
+  0.83494
+ ],
+ "obj_start": [
+  0.10601,
+  0.0406,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03066,
+ "max_track": 0.01002,
+ "finite": true,
+ "state_min": -0.35073,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00346,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 418,
+ "asset_id": "vibration_test_table",
+ "name_en": "vibration_test_table",
+ "name_zh": "振动试验台",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000418",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9857d9dd6eb53c453c2a1f9d16963a4893a7d695ec6b4a25154d11cbb4d0cd13",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3329,
+   -0.0856,
+   0.8
+  ],
+  "main_yaw": 3.0766,
+  "main_scale": 0.14855,
+  "bg": [
+   {
+    "id": "sediment_thickness_profiler",
+    "x": -0.1462,
+    "y": -0.2124,
+    "z": 0.8,
+    "yaw": 1.3914,
+    "scale": 0.62222
+   },
+   {
+    "id": "cold_storage_monitoring_system",
+    "x": -0.1959,
+    "y": -0.0527,
+    "z": 0.8,
+    "yaw": 2.0348,
+    "scale": 0.07886
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33685,
+   0.65108,
+   1.81358
+  ],
+  "quat": [
+   0.22879,
+   0.07709,
+   0.30987,
+   0.91961
+  ],
+  "fovy": 52.082,
+  "azimuth": 1.0831,
+  "elevation": 0.7073,
+  "distance": 0.9188
+ },
+ "obj_src": [
+  0.102,
+  0.1218,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0306,
+  0.1004,
+  0.835
+ ],
+ "obj_travel": 0.13408,
+ "obj_final": [
+  -0.03029,
+  0.09998,
+  0.83493
+ ],
+ "obj_start": [
+  0.102,
+  0.12181,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.0307,
+ "max_track": 0.0309,
+ "finite": true,
+ "state_min": -0.97111,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00052,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

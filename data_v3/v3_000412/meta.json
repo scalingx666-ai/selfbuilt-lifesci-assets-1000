@@ -1,0 +1,114 @@
+{
+ "seed": 412,
+ "asset_id": "dehydrator",
+ "name_en": "dehydrator",
+ "name_zh": "脱水机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000412",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d94d4f12a235e0d4f1c529fad43085432f95e20ee26bca3a5b0b9c1961039cfb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.346,
+   -0.165,
+   0.8
+  ],
+  "main_yaw": 0.0019,
+  "main_scale": 0.10016,
+  "bg": [
+   {
+    "id": "medical_linear_accelerator",
+    "x": -0.392,
+    "y": 0.1261,
+    "z": 0.8,
+    "yaw": 0.8324,
+    "scale": 0.06141
+   },
+   {
+    "id": "level",
+    "x": -0.1729,
+    "y": 0.1053,
+    "z": 0.8,
+    "yaw": -2.5817,
+    "scale": 0.12729
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.6984,
+   0.25346,
+   1.69108
+  ],
+  "quat": [
+   -0.49196,
+   -0.20233,
+   0.32208,
+   0.78314
+  ],
+  "fovy": 46.041,
+  "azimuth": 2.6926,
+  "elevation": 0.5416,
+  "distance": 0.9198
+ },
+ "obj_src": [
+  0.0985,
+  -0.0804,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0061,
+  -0.0671,
+  0.835
+ ],
+ "obj_travel": 0.10602,
+ "obj_final": [
+  -0.00639,
+  -0.06485,
+  0.83494
+ ],
+ "obj_start": [
+  0.09849,
+  -0.08038,
+  0.83494
+ ],
+ "obj_lift": 0.1217,
+ "max_obj_step": 0.02756,
+ "max_track": 0.0298,
+ "finite": true,
+ "state_min": -3.09961,
+ "state_max": 1.96896,
+ "eef_max_step": 0.02968,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00227,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

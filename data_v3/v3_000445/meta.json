@@ -1,0 +1,115 @@
+{
+ "seed": 445,
+ "asset_id": "heat_sealer",
+ "name_en": "heat_sealer",
+ "name_zh": "封口机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000445",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "dedb99c57d8433fbde64e7c2d960cc8cce8fbe4527e29fd01bcde4e237c0db1a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2458,
+   0.1897,
+   0.8
+  ],
+  "main_yaw": -0.0069,
+  "main_scale": 0.36708,
+  "bg": [
+   {
+    "id": "swab",
+    "x": -0.228,
+    "y": -0.205,
+    "z": 0.8,
+    "yaw": -0.7214,
+    "scale": 0.34091
+   },
+   {
+    "id": "wax_therapy_machine",
+    "x": -0.3232,
+    "y": -0.041,
+    "z": 0.8,
+    "yaw": 1.7006,
+    "scale": 0.18101
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63966,
+   0.61088,
+   1.70847
+  ],
+  "quat": [
+   0.3557,
+   0.14826,
+   0.35501,
+   0.85174
+  ],
+  "fovy": 43.494,
+  "azimuth": 0.7796,
+  "elevation": 0.5298,
+  "distance": 0.9829
+ },
+ "obj_src": [
+  0.114,
+  -0.1048,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0225,
+  -0.0334,
+  0.835
+ ],
+ "obj_travel": 0.15259,
+ "obj_final": [
+  -0.02155,
+  -0.03474,
+  0.83498
+ ],
+ "obj_start": [
+  0.11401,
+  -0.10482,
+  0.83494
+ ],
+ "obj_lift": 0.12227,
+ "max_obj_step": 0.02814,
+ "max_track": 0.03228,
+ "finite": true,
+ "state_min": -2.44496,
+ "state_max": 3.09969,
+ "eef_max_step": 0.03065,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00165,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00326,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

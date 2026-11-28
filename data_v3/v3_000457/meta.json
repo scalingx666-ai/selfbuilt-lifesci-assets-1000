@@ -1,0 +1,114 @@
+{
+ "seed": 457,
+ "asset_id": "hplc_system",
+ "name_en": "hplc_system",
+ "name_zh": "高效液相色谱仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000457",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c43cdc13c68089ede3228849277821143efb21f6b08e65dd06e4ed9f6f0f8766",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3642,
+   0.0497,
+   0.8
+  ],
+  "main_yaw": 2.1379,
+  "main_scale": 0.11477,
+  "bg": [
+   {
+    "id": "diagnostic_display",
+    "x": -0.2703,
+    "y": 0.2339,
+    "z": 0.8,
+    "yaw": 1.3245,
+    "scale": 0.22165
+   },
+   {
+    "id": "media_dispenser",
+    "x": -0.3518,
+    "y": -0.1335,
+    "z": 0.8,
+    "yaw": 0.5554,
+    "scale": 0.17641
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52615,
+   0.78472,
+   1.98817
+  ],
+  "quat": [
+   -0.2655,
+   -0.10305,
+   0.34685,
+   0.89364
+  ],
+  "fovy": 39.702,
+  "azimuth": 2.1484,
+  "elevation": 0.592,
+  "distance": 1.2039
+ },
+ "obj_src": [
+  0.121,
+  -0.1266,
+  0.835
+ ],
+ "obj_dst": [
+  0.0206,
+  -0.1398,
+  0.835
+ ],
+ "obj_travel": 0.09637,
+ "obj_final": [
+  0.02501,
+  -0.13513,
+  0.83499
+ ],
+ "obj_start": [
+  0.12101,
+  -0.12661,
+  0.83493
+ ],
+ "obj_lift": 0.09838,
+ "max_obj_step": 0.02149,
+ "max_track": 0.03446,
+ "finite": true,
+ "state_min": -2.39942,
+ "state_max": 3.09962,
+ "eef_max_step": 0.02414,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00643,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00525,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 354,
+ "asset_id": "fluidized_bed_dryer_2",
+ "name_en": "fluidized_bed_dryer_2",
+ "name_zh": "气流干燥机",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000354",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0ca17b2a7677899295e116ffa282fa3a06c4d14a193803345dfb4c69db7abde1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3393,
+   0.1926,
+   0.8
+  ],
+  "main_yaw": -2.0711,
+  "main_scale": 0.35459,
+  "bg": [
+   {
+    "id": "moisture_analyzer",
+    "x": -0.3874,
+    "y": -0.1574,
+    "z": 0.8,
+    "yaw": 2.501,
+    "scale": 0.16336
+   },
+   {
+    "id": "medicine_refrigerator",
+    "x": -0.1868,
+    "y": -0.082,
+    "z": 0.8,
+    "yaw": 2.4905,
+    "scale": 0.12229
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68896,
+   0.60614,
+   1.59054
+  ],
+  "quat": [
+   0.38555,
+   0.18667,
+   0.39376,
+   0.8133
+  ],
+  "fovy": 46.054,
+  "azimuth": 0.6854,
+  "elevation": 0.3909,
+  "distance": 0.9655
+ },
+ "obj_src": [
+  0.0622,
+  -0.0062,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0312,
+  -0.0037,
+  0.835
+ ],
+ "obj_travel": 0.09059,
+ "obj_final": [
+  -0.02839,
+  -0.00495,
+  0.83494
+ ],
+ "obj_start": [
+  0.06219,
+  -0.00621,
+  0.83493
+ ],
+ "obj_lift": 0.10244,
+ "max_obj_step": 0.02358,
+ "max_track": 0.03033,
+ "finite": true,
+ "state_min": -2.06562,
+ "state_max": 2.34255,
+ "eef_max_step": 0.02628,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00308,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00311,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

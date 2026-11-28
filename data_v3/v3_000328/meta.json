@@ -1,0 +1,113 @@
+{
+ "seed": 328,
+ "asset_id": "karl_fischer_titration_analyzer",
+ "name_en": "karl_fischer_titration_analyzer",
+ "name_zh": "卡尔费休水分测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000328",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f57db9799274dcdfc6f1144a127ed76a8884676da7c35e1e4075e8714330755a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2704,
+   -0.0047,
+   0.8
+  ],
+  "main_yaw": 2.5586,
+  "main_scale": 0.33955,
+  "bg": [
+   {
+    "id": "ground_penetrating_radar",
+    "x": -0.2191,
+    "y": 0.1962,
+    "z": 0.8,
+    "yaw": 1.2147,
+    "scale": 0.08532
+   },
+   {
+    "id": "hplc_system",
+    "x": -0.1933,
+    "y": -0.2152,
+    "z": 0.8,
+    "yaw": 2.7952,
+    "scale": 0.07651
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63617,
+   0.13036,
+   1.31292
+  ],
+  "quat": [
+   0.54356,
+   0.28267,
+   0.36464,
+   0.7012
+  ],
+  "fovy": 52.83,
+  "azimuth": 0.2519,
+  "elevation": 0.3211,
+  "distance": 0.6788
+ },
+ "obj_src": [
+  0.0662,
+  -0.0243,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0461,
+  -0.0918,
+  0.835
+ ],
+ "obj_travel": 0.12677,
+ "obj_final": [
+  -0.04146,
+  -0.09121,
+  0.83493
+ ],
+ "obj_start": [
+  0.06621,
+  -0.02429,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03069,
+ "max_track": 0.04169,
+ "finite": true,
+ "state_min": -0.35055,
+ "state_max": 1.31282,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00468,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

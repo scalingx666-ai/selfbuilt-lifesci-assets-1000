@@ -1,0 +1,115 @@
+{
+ "seed": 335,
+ "asset_id": "blood_culture_incubator",
+ "name_en": "blood_culture_incubator",
+ "name_zh": "血培养瓶培养仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000335",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1d0c061055ef79141591101d38d114b7cda23e613aa7280a6c5165238e050588",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3298,
+   -0.0517,
+   0.8
+  ],
+  "main_yaw": -0.2207,
+  "main_scale": 0.09946,
+  "bg": [
+   {
+    "id": "ozone_therapy_unit",
+    "x": -0.2873,
+    "y": -0.1966,
+    "z": 0.8,
+    "yaw": -1.1077,
+    "scale": 0.20818
+   },
+   {
+    "id": "gis_data_collection_terminal",
+    "x": -0.36,
+    "y": 0.1755,
+    "z": 0.7936,
+    "yaw": -2.414,
+    "scale": 0.64077
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.39308,
+   0.56786,
+   1.44161
+  ],
+  "quat": [
+   0.24569,
+   0.12248,
+   0.42902,
+   0.86057
+  ],
+  "fovy": 53.761,
+  "azimuth": 1.0146,
+  "elevation": 0.3626,
+  "distance": 0.7757
+ },
+ "obj_src": [
+  0.1058,
+  -0.0803,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0353,
+  -0.0579,
+  0.835
+ ],
+ "obj_travel": 0.14199,
+ "obj_final": [
+  -0.03472,
+  -0.05983,
+  0.83494
+ ],
+ "obj_start": [
+  0.10578,
+  -0.08029,
+  0.83493
+ ],
+ "obj_lift": 0.12265,
+ "max_obj_step": 0.02822,
+ "max_track": 0.03214,
+ "finite": true,
+ "state_min": -3.09983,
+ "state_max": 0.40594,
+ "eef_max_step": 0.0307,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00201,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00443,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

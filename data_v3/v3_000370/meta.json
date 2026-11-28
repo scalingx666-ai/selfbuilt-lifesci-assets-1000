@@ -1,0 +1,115 @@
+{
+ "seed": 370,
+ "asset_id": "differential_pressure_gauge",
+ "name_en": "differential_pressure_gauge",
+ "name_zh": "压差计",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000370",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c4434d3d4ba4e44a316c3f0b6c0fda66f12a79e1dfe8d8c6aff9086886d4b199",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3558,
+   0.0468,
+   0.7859
+  ],
+  "main_yaw": 2.0108,
+  "main_scale": 1.4112,
+  "bg": [
+   {
+    "id": "ultrasound_diagnostic_system",
+    "x": -0.3516,
+    "y": -0.2194,
+    "z": 0.8,
+    "yaw": 3.013,
+    "scale": 0.09351
+   },
+   {
+    "id": "magnetic_separator_rack",
+    "x": -0.1674,
+    "y": -0.1633,
+    "z": 0.8,
+    "yaw": 1.299,
+    "scale": 0.20567
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63449,
+   0.21563,
+   1.55326
+  ],
+  "quat": [
+   0.55127,
+   0.22575,
+   0.30439,
+   0.74329
+  ],
+  "fovy": 53.395,
+  "azimuth": 0.2945,
+  "elevation": 0.5454,
+  "distance": 0.7809
+ },
+ "obj_src": [
+  0.0664,
+  0.0274,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0281,
+  0.0195,
+  0.835
+ ],
+ "obj_travel": 0.09475,
+ "obj_final": [
+  -0.02795,
+  0.01882,
+  0.83512
+ ],
+ "obj_start": [
+  0.06641,
+  0.0274,
+  0.83493
+ ],
+ "obj_lift": 0.14152,
+ "max_obj_step": 0.03215,
+ "max_track": 0.10363,
+ "finite": true,
+ "state_min": -3.10027,
+ "state_max": 2.40717,
+ "eef_max_step": 0.03583,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00069,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00408,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

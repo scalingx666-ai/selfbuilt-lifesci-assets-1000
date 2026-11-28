@@ -1,0 +1,114 @@
+{
+ "seed": 372,
+ "asset_id": "auto_immunohistochemistry_stainer",
+ "name_en": "auto_immunohistochemistry_stainer",
+ "name_zh": "自动免疫组化染色机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000372",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "18cca48a77eda35528d95e8e632889af729ba0f4c51cd82bb4c815530449b971",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3395,
+   -0.1895,
+   0.8
+  ],
+  "main_yaw": 0.915,
+  "main_scale": 0.09273,
+  "bg": [
+   {
+    "id": "confocal_raman_microscope",
+    "x": -0.3758,
+    "y": 0.2014,
+    "z": 0.8,
+    "yaw": -0.7103,
+    "scale": 0.26376
+   },
+   {
+    "id": "torque_balance",
+    "x": -0.2963,
+    "y": 0.0026,
+    "z": 0.8,
+    "yaw": 2.218,
+    "scale": 0.42753
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.11923,
+   0.69105,
+   1.37331
+  ],
+  "quat": [
+   0.06597,
+   0.03729,
+   0.49068,
+   0.86804
+  ],
+  "fovy": 50.997,
+  "azimuth": 1.4191,
+  "elevation": 0.2373,
+  "distance": 0.8176
+ },
+ "obj_src": [
+  0.0696,
+  -0.128,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0336,
+  -0.0414,
+  0.835
+ ],
+ "obj_travel": 0.12994,
+ "obj_final": [
+  -0.02912,
+  -0.04353,
+  0.83507
+ ],
+ "obj_start": [
+  0.0696,
+  -0.12803,
+  0.83493
+ ],
+ "obj_lift": 0.1177,
+ "max_obj_step": 0.02703,
+ "max_track": 0.03424,
+ "finite": true,
+ "state_min": -3.09964,
+ "state_max": 0.44214,
+ "eef_max_step": 0.03055,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00497,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

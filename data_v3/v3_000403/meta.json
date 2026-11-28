@@ -1,0 +1,113 @@
+{
+ "seed": 403,
+ "asset_id": "culture_dish",
+ "name_en": "culture_dish",
+ "name_zh": "培养皿",
+ "archetype": "consumable_box",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000403",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fc922d5275b6ec86a3a53a3db6b9687c1b6b748e80b0209b82e2bcaede2d1111",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3218,
+   0.1657,
+   0.8
+  ],
+  "main_yaw": 2.7489,
+  "main_scale": 0.76342,
+  "bg": [
+   {
+    "id": "compressed_air_tank",
+    "x": -0.1634,
+    "y": -0.2366,
+    "z": 0.8,
+    "yaw": 2.906,
+    "scale": 0.14155
+   },
+   {
+    "id": "aging_test_chamber",
+    "x": -0.3309,
+    "y": -0.2362,
+    "z": 0.8,
+    "yaw": 1.7398,
+    "scale": 0.14772
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.13346,
+   0.92972,
+   1.86037
+  ],
+  "quat": [
+   -0.08334,
+   -0.03155,
+   0.35267,
+   0.93149
+  ],
+  "fovy": 42.431,
+  "azimuth": 1.7493,
+  "elevation": 0.613,
+  "distance": 1.0821
+ },
+ "obj_src": [
+  0.1092,
+  0.0143,
+  0.835
+ ],
+ "obj_dst": [
+  0.0072,
+  0.0549,
+  0.835
+ ],
+ "obj_travel": 0.10961,
+ "obj_final": [
+  0.00737,
+  0.05485,
+  0.83493
+ ],
+ "obj_start": [
+  0.10919,
+  0.01429,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00817,
+ "finite": true,
+ "state_min": -0.33054,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00018,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

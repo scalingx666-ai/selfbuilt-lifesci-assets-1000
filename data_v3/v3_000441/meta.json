@@ -1,0 +1,113 @@
+{
+ "seed": 441,
+ "asset_id": "fluorescence_microscope",
+ "name_en": "fluorescence_microscope",
+ "name_zh": "荧光显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_scara",
+ "path": "v3_000441",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7b441001cc1e2444fc1a0100c30d6df578d61493ccc8f1213be9776b92e2e66c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2625,
+   0.1752,
+   0.8
+  ],
+  "main_yaw": 0.3024,
+  "main_scale": 0.39842,
+  "bg": [
+   {
+    "id": "laser_distance_meter",
+    "x": -0.3999,
+    "y": -0.0822,
+    "z": 0.791,
+    "yaw": 1.1567,
+    "scale": 0.89512
+   },
+   {
+    "id": "surgical_lamp",
+    "x": -0.2443,
+    "y": -0.1639,
+    "z": 0.8,
+    "yaw": -2.8007,
+    "scale": 0.08951
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.59686,
+   0.08727,
+   1.49751
+  ],
+  "quat": [
+   0.60093,
+   0.26541,
+   -0.30461,
+   -0.68968
+  ],
+  "fovy": 54.583,
+  "azimuth": 3.0043,
+  "elevation": 0.4773,
+  "distance": 0.7058
+ },
+ "obj_src": [
+  0.1287,
+  -0.1222,
+  0.835
+ ],
+ "obj_dst": [
+  0.0154,
+  -0.0472,
+  0.835
+ ],
+ "obj_travel": 0.13665,
+ "obj_final": [
+  0.01463,
+  -0.04697,
+  0.83494
+ ],
+ "obj_start": [
+  0.1287,
+  -0.1222,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.02074,
+ "max_track": 0.03285,
+ "finite": true,
+ "state_min": -2.36197,
+ "state_max": 0.7007,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00081,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

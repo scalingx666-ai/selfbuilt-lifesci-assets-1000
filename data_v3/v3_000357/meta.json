@@ -1,0 +1,114 @@
+{
+ "seed": 357,
+ "asset_id": "micro_ct_scanner",
+ "name_en": "micro_ct_scanner",
+ "name_zh": "Micro-CT",
+ "archetype": "imager",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000357",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "feef7b43d7c4b2ecab08aaad3878dec500d0af95c25784daacf7ac2532a00652",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3522,
+   0.2091,
+   0.8
+  ],
+  "main_yaw": -1.413,
+  "main_scale": 0.14356,
+  "bg": [
+   {
+    "id": "ihc_autostainer",
+    "x": -0.3495,
+    "y": -0.1691,
+    "z": 0.8,
+    "yaw": -1.3163,
+    "scale": 0.08904
+   },
+   {
+    "id": "uv_vis_spectrophotometer",
+    "x": -0.2118,
+    "y": -0.1093,
+    "z": 0.8,
+    "yaw": 1.0864,
+    "scale": 0.06731
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83586,
+   0.5265,
+   1.51485
+  ],
+  "quat": [
+   0.42477,
+   0.23609,
+   0.42459,
+   0.76391
+  ],
+  "fovy": 45.443,
+  "azimuth": 0.5558,
+  "elevation": 0.2544,
+  "distance": 1.0302
+ },
+ "obj_src": [
+  0.0496,
+  -0.0636,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0418,
+  -0.0951,
+  0.835
+ ],
+ "obj_travel": 0.10056,
+ "obj_final": [
+  -0.045,
+  -0.09768,
+  0.83497
+ ],
+ "obj_start": [
+  0.04961,
+  -0.0636,
+  0.83493
+ ],
+ "obj_lift": 0.14306,
+ "max_obj_step": 0.0334,
+ "max_track": 0.04427,
+ "finite": true,
+ "state_min": -3.09976,
+ "state_max": 0.13494,
+ "eef_max_step": 0.03568,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00411,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00225,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

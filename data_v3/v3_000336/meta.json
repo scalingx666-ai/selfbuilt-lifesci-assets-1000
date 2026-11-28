@@ -1,0 +1,113 @@
+{
+ "seed": 336,
+ "asset_id": "sample_concentrator_centrifuge",
+ "name_en": "sample_concentrator_centrifuge",
+ "name_zh": "样品浓缩离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_scara",
+ "path": "v3_000336",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "82e8f013e54d958ef7afc348d1343dc3aa9284b938c8966ab9d873df39bd9351",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1778,
+   -0.188,
+   0.8
+  ],
+  "main_yaw": -1.0719,
+  "main_scale": 0.45904,
+  "bg": [
+   {
+    "id": "plant_sampling_tools",
+    "x": -0.3891,
+    "y": -0.0983,
+    "z": 0.8,
+    "yaw": 0.8778,
+    "scale": 0.59501
+   },
+   {
+    "id": "digital_slide_scanner",
+    "x": -0.2024,
+    "y": 0.1278,
+    "z": 0.8,
+    "yaw": -2.7738,
+    "scale": 0.0574
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34922,
+   -0.57207,
+   1.31721
+  ],
+  "quat": [
+   0.84047,
+   0.47117,
+   0.13086,
+   0.23342
+  ],
+  "fovy": 51.499,
+  "azimuth": -1.029,
+  "elevation": 0.2457,
+  "distance": 0.659
+ },
+ "obj_src": [
+  0.0879,
+  0.0704,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0468,
+  0.0201,
+  0.835
+ ],
+ "obj_travel": 0.14312,
+ "obj_final": [
+  -0.04638,
+  0.02091,
+  0.83494
+ ],
+ "obj_start": [
+  0.08792,
+  0.0704,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02725,
+ "finite": true,
+ "state_min": -0.02084,
+ "state_max": 2.37314,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00091,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 407,
+ "asset_id": "labeler_2",
+ "name_en": "labeler_2",
+ "name_zh": "贴签机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000407",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "694c3a4195dfec5f98100893030761e49f3a56efe6c1bfab328322480a6b2704",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3194,
+   0.063,
+   0.8
+  ],
+  "main_yaw": -2.6939,
+  "main_scale": 0.31627,
+  "bg": [
+   {
+    "id": "indirect_calorimetry_system",
+    "x": -0.2016,
+    "y": 0.2147,
+    "z": 0.8,
+    "yaw": -0.4435,
+    "scale": 0.06154
+   },
+   {
+    "id": "hand_grip_dynamometer",
+    "x": -0.2399,
+    "y": -0.2052,
+    "z": 0.7922,
+    "yaw": 0.5695,
+    "scale": 0.77735
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.55058,
+   -0.17582,
+   1.63398
+  ],
+  "quat": [
+   0.76232,
+   0.25609,
+   0.18928,
+   0.56344
+  ],
+  "fovy": 53.665,
+  "azimuth": -0.2978,
+  "elevation": 0.7097,
+  "distance": 0.7653
+ },
+ "obj_src": [
+  0.0465,
+  -0.0624,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0445,
+  -0.0334,
+  0.835
+ ],
+ "obj_travel": 0.09901,
+ "obj_final": [
+  -0.04758,
+  -0.03147,
+  0.83496
+ ],
+ "obj_start": [
+  0.04648,
+  -0.0624,
+  0.83493
+ ],
+ "obj_lift": 0.11833,
+ "max_obj_step": 0.02748,
+ "max_track": 0.03379,
+ "finite": true,
+ "state_min": -2.22827,
+ "state_max": 3.10008,
+ "eef_max_step": 0.03073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00363,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

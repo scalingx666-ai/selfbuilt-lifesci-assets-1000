@@ -1,0 +1,114 @@
+{
+ "seed": 352,
+ "asset_id": "data_analysis_server",
+ "name_en": "data_analysis_server",
+ "name_zh": "数据分析服务器",
+ "archetype": "cabinet",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000352",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c6ea221319a54049722111f575fb219b7803fc566bd5bee4dce35319f8d723d7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2165,
+   0.066,
+   0.8
+  ],
+  "main_yaw": 0.4372,
+  "main_scale": 0.13037,
+  "bg": [
+   {
+    "id": "agarose_gel_electrophoresis_tank",
+    "x": -0.2242,
+    "y": -0.2131,
+    "z": 0.8,
+    "yaw": 2.336,
+    "scale": 0.17806
+   },
+   {
+    "id": "microbe_sampling_transport_case",
+    "x": -0.3194,
+    "y": 0.2146,
+    "z": 0.8,
+    "yaw": 2.4788,
+    "scale": 0.26508
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.53256,
+   -0.30001,
+   1.41651
+  ],
+  "quat": [
+   0.78087,
+   0.38295,
+   -0.21732,
+   -0.44314
+  ],
+  "fovy": 50.981,
+  "azimuth": -2.6031,
+  "elevation": 0.3785,
+  "distance": 0.7248
+ },
+ "obj_src": [
+  0.1218,
+  0.1015,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0228,
+  0.0476,
+  0.835
+ ],
+ "obj_travel": 0.157,
+ "obj_final": [
+  -0.02505,
+  0.04591,
+  0.83495
+ ],
+ "obj_start": [
+  0.12179,
+  0.10149,
+  0.83493
+ ],
+ "obj_lift": 0.12306,
+ "max_obj_step": 0.02844,
+ "max_track": 0.02991,
+ "finite": true,
+ "state_min": 0.0082,
+ "state_max": 3.09959,
+ "eef_max_step": 0.03009,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00281,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

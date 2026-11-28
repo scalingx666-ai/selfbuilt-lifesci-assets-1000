@@ -1,0 +1,116 @@
+{
+ "seed": 449,
+ "asset_id": "decoction_machine",
+ "name_en": "decoction_machine",
+ "name_zh": "煎药机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000449",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b10f7c1d678c1937026b40476bc7617d36c0755c54e6d1c55822537ee04b6040",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2993,
+   -0.0196,
+   0.8
+  ],
+  "main_yaw": 1.0504,
+  "main_scale": 0.40546,
+  "bg": [
+   {
+    "id": "hardness_tester",
+    "x": -0.202,
+    "y": 0.1942,
+    "z": 0.8,
+    "yaw": -2.9572,
+    "scale": 0.20275
+   },
+   {
+    "id": "flow_cell_loader",
+    "x": -0.3832,
+    "y": 0.2158,
+    "z": 0.8,
+    "yaw": -0.9622,
+    "scale": 0.26513
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.28298,
+   -0.90466,
+   1.82492
+  ],
+  "quat": [
+   0.9071,
+   0.3903,
+   -0.06228,
+   -0.14475
+  ],
+  "fovy": 38.062,
+  "azimuth": -1.8873,
+  "elevation": 0.5012,
+  "distance": 1.1359
+ },
+ "obj_src": [
+  0.1026,
+  0.0601,
+  0.835
+ ],
+ "obj_dst": [
+  0.0049,
+  0.116,
+  0.835
+ ],
+ "obj_travel": 0.10915,
+ "obj_final": [
+  0.00775,
+  0.11412,
+  0.83493
+ ],
+ "obj_start": [
+  0.1026,
+  0.0601,
+  0.83493
+ ],
+ "obj_lift": 0.1003,
+ "max_obj_step": 0.0218,
+ "max_track": 0.0305,
+ "finite": true,
+ "state_min": -2.1306,
+ "state_max": 2.49959,
+ "eef_max_step": 0.02561,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00342,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00415,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
