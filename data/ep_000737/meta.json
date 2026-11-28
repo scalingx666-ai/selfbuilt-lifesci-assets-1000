@@ -1,0 +1,78 @@
+{
+ "seed": 737,
+ "asset_id": "pathology_workstation",
+ "name_en": "pathology_workstation",
+ "name_zh": "病理工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.61799,
+  "main_pos": [
+   -0.0605,
+   -0.0145,
+   0.8
+  ],
+  "yaw": 2.3776,
+  "base": [
+   -0.3177,
+   0.0173,
+   0.8
+  ],
+  "bg_ids": [
+   "primer_synthesis_system",
+   "pet_ct_scanner"
+  ],
+  "op": [
+   -0.0605,
+   -0.0145,
+   1.0292
+  ],
+  "op2": [
+   0.0386,
+   0.0561,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.20151,
+   0.62576,
+   1.50314
+  ],
+  "quat": [
+   0.43122,
+   0.29638,
+   0.48269,
+   0.7023
+  ],
+  "fovy": 51.303,
+  "azimuth": 0.4695,
+  "elevation": 0.3665,
+  "distance": 1.5158
+ },
+ "path": "ep_000737",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d4d1f8f47580a84d01071dd97b0a93da1f40c82cf8f455a2ce4322be780f4c1f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00307,
+ "success": true
+}

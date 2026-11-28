@@ -1,0 +1,76 @@
+{
+ "seed": 537,
+ "asset_id": "electrophoresis_power_supply",
+ "name_en": "electrophoresis_power_supply",
+ "name_zh": "电泳仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.43064,
+  "main_pos": [
+   0.1242,
+   -0.0357,
+   0.8
+  ],
+  "yaw": 0.1152,
+  "base": [
+   0.1242,
+   -0.0357,
+   0.8
+  ],
+  "bg_ids": [
+   "inverted_microscope",
+   "illuminance_meter"
+  ],
+  "op": [
+   0.1242,
+   -0.0357,
+   0.909
+  ],
+  "op2": [
+   0.255,
+   -0.0489,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79702,
+   1.24419,
+   1.51157
+  ],
+  "quat": [
+   0.19735,
+   0.13594,
+   0.55074,
+   0.79953
+  ],
+  "fovy": 50.322,
+  "azimuth": 1.0868,
+  "elevation": 0.3644,
+  "distance": 1.5476
+ },
+ "path": "ep_000537",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b360de9ddb571d2e72ee9ae6d6f2a9ea6524813320ada1eb8ccb5d4d2e6fdb3c",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

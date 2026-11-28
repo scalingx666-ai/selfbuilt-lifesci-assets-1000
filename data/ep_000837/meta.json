@@ -1,0 +1,78 @@
+{
+ "seed": 837,
+ "asset_id": "formaldehyde_disinfection_cabinet",
+ "name_en": "formaldehyde_disinfection_cabinet",
+ "name_zh": "甲醛熏蒸消毒柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.34319,
+  "main_pos": [
+   -0.0986,
+   -0.0431,
+   0.8
+  ],
+  "yaw": 2.8336,
+  "base": [
+   -0.3597,
+   -0.1019,
+   0.8
+  ],
+  "bg_ids": [
+   "mycoplasma_luminescence_detector",
+   "data_integrity_system"
+  ],
+  "op": [
+   -0.0986,
+   -0.0431,
+   1.1142
+  ],
+  "op2": [
+   0.0347,
+   -0.1329,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76757,
+   0.49516,
+   1.74927
+  ],
+  "quat": [
+   0.43624,
+   0.214,
+   0.38494,
+   0.78468
+  ],
+  "fovy": 51.481,
+  "azimuth": 0.556,
+  "elevation": 0.6587,
+  "distance": 1.2896
+ },
+ "path": "ep_000837",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b74349e046a8bd33bd87856d3d841d08bf7482b03a63e0d53528247f4cc4d923",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00276,
+ "success": true
+}

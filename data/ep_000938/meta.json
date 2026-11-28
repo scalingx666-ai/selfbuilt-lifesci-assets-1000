@@ -1,0 +1,76 @@
+{
+ "seed": 938,
+ "asset_id": "infrared_therapy_unit",
+ "name_en": "infrared_therapy_unit",
+ "name_zh": "红外线治疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.4952,
+  "main_pos": [
+   -0.0434,
+   0.0771,
+   0.8
+  ],
+  "yaw": 1.4016,
+  "base": [
+   -0.0434,
+   0.0771,
+   0.8
+  ],
+  "bg_ids": [
+   "thickness_gauge",
+   "implant_device_tester"
+  ],
+  "op": [
+   -0.0434,
+   0.0771,
+   0.92
+  ],
+  "op2": [
+   0.0348,
+   0.1664,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60786,
+   -0.80821,
+   1.61638
+  ],
+  "quat": [
+   0.82632,
+   0.46897,
+   0.15393,
+   0.27121
+  ],
+  "fovy": 52.084,
+  "azimuth": -0.9365,
+  "elevation": 0.5384,
+  "distance": 1.2801
+ },
+ "path": "ep_000938",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "47c2e7ab7ee22c4ec8593933d3fe8961a0ba8fadc52c3c286f2c16153a4c8e60",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

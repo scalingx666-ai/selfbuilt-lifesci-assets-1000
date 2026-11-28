@@ -1,0 +1,77 @@
+{
+ "seed": 73,
+ "asset_id": "smear_centrifuge",
+ "name_en": "smear_centrifuge",
+ "name_zh": "涂片离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.7567,
+  "main_pos": [
+   -0.0211,
+   -0.0463,
+   0.8
+  ],
+  "yaw": 3.0483,
+  "base": [
+   -0.3466,
+   -0.0068,
+   0.8
+  ],
+  "bg_ids": [
+   "automated_dispensing_machine",
+   "fluid_warmer"
+  ],
+  "op": [
+   -0.0211,
+   -0.0463,
+   1.062
+  ],
+  "op2": [
+   0.0665,
+   -0.1399,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.29334,
+   -0.66731,
+   1.71191
+  ],
+  "quat": [
+   0.90562,
+   0.35485,
+   0.08472,
+   0.21622
+  ],
+  "fovy": 60.844,
+  "azimuth": -1.1021,
+  "elevation": 0.8239,
+  "distance": 1.0247
+ },
+ "path": "ep_000073",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "703f0e51a4db935e3afb9c915a95730410d3c0c0eccc5ccc1ae5d5b78f8e44e3",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00125,
+ "success": true
+}

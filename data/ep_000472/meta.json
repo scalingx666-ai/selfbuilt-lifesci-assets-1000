@@ -1,0 +1,76 @@
+{
+ "seed": 472,
+ "asset_id": "mycoplasma_pcr_system",
+ "name_en": "mycoplasma_pcr_system",
+ "name_zh": "支原体检测 PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.55657,
+  "main_pos": [
+   0.026,
+   0.0589,
+   0.8
+  ],
+  "yaw": -2.8743,
+  "base": [
+   0.026,
+   0.0589,
+   0.8
+  ],
+  "bg_ids": [
+   "allergen_specific_ige_analyzer",
+   "oxygen_index_tester"
+  ],
+  "op": [
+   0.026,
+   0.0589,
+   0.92
+  ],
+  "op2": [
+   0.1515,
+   0.0855,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.1341,
+   0.86007,
+   1.76653
+  ],
+  "quat": [
+   0.06189,
+   0.02568,
+   0.38237,
+   0.92157
+  ],
+  "fovy": 45.643,
+  "azimuth": 1.4367,
+  "elevation": 0.7842,
+  "distance": 1.142
+ },
+ "path": "ep_000472",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a7495389ef00271ae173ae135474300ed1e4f0e0549eb1cebcf2c802132bc997",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

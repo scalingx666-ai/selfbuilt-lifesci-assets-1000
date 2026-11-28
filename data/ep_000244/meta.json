@@ -1,0 +1,79 @@
+{
+ "seed": 244,
+ "asset_id": "vebe_consolidometer",
+ "name_en": "vebe_consolidometer",
+ "name_zh": "维勃稠度仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.45754,
+  "main_pos": [
+   0.016,
+   -0.0322,
+   0.8
+  ],
+  "yaw": 0.9723,
+  "base": [
+   -0.2669,
+   0.0102,
+   0.8
+  ],
+  "bg_ids": [
+   "bioluminescence_tomography_system",
+   "oxygen_index_tester"
+  ],
+  "op": [
+   0.016,
+   -0.0322,
+   0.9149
+  ],
+  "op2": [
+   0.1058,
+   -0.1262,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.21793,
+   1.04802,
+   1.53245
+  ],
+  "quat": [
+   0.07887,
+   0.04785,
+   0.51644,
+   0.85134
+  ],
+  "fovy": 45.833,
+  "azimuth": 1.386,
+  "elevation": 0.4802,
+  "distance": 1.2391
+ },
+ "path": "ep_000244",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f039f701cf6d9055b4baa746b8c3950d11c45fadab99bf7b7ed88e81d0faa653",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00247,
+ "success": true
+}

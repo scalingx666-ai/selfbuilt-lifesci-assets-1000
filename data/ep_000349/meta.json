@@ -1,0 +1,79 @@
+{
+ "seed": 349,
+ "asset_id": "animal_room_environment_monitor",
+ "name_en": "animal_room_environment_monitor",
+ "name_zh": "动物房环境监控系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.22088,
+  "main_pos": [
+   0.049,
+   0.06,
+   0.8
+  ],
+  "yaw": -1.6097,
+  "base": [
+   -0.2867,
+   0.015,
+   0.8
+  ],
+  "bg_ids": [
+   "agarose_gel_electrophoresis_tank",
+   "fat_analyzer_soxhlet"
+  ],
+  "op": [
+   0.049,
+   0.06,
+   1.1142
+  ],
+  "op2": [
+   0.1718,
+   0.0454,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.12938,
+   0.98003,
+   1.85481
+  ],
+  "quat": [
+   0.04009,
+   0.01698,
+   0.3896,
+   0.91995
+  ],
+  "fovy": 47.468,
+  "azimuth": 1.4837,
+  "elevation": 0.7696,
+  "distance": 1.2859
+ },
+ "path": "ep_000349",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ae22c2915cb9fc691b63e5175e0380f0fd18881163dba7408c83adad405b8067",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00149,
+ "success": true
+}

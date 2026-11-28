@@ -1,0 +1,79 @@
+{
+ "seed": 730,
+ "asset_id": "clean_bench",
+ "name_en": "clean_bench",
+ "name_zh": "超净工作台",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.2922,
+  "main_pos": [
+   0.0754,
+   -0.0872,
+   0.8
+  ],
+  "yaw": -0.411,
+  "base": [
+   -0.221,
+   -0.0816,
+   0.8
+  ],
+  "bg_ids": [
+   "sequencing_reagent_kit",
+   "elisa_analyzer"
+  ],
+  "op": [
+   0.0754,
+   -0.0872,
+   1.0581
+  ],
+  "op2": [
+   0.1572,
+   -0.0264,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4686,
+   0.87423,
+   2.1132
+  ],
+  "quat": [
+   0.18007,
+   0.06914,
+   0.35173,
+   0.91601
+  ],
+  "fovy": 59.22,
+  "azimuth": 1.1826,
+  "elevation": 0.8376,
+  "distance": 1.5521
+ },
+ "path": "ep_000730",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6a43cc77f9a79025e8a450119fa5460295fff0f91b705c965666c4e08c27a869",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00242,
+ "success": true
+}

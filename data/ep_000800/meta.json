@@ -1,0 +1,79 @@
+{
+ "seed": 800,
+ "asset_id": "sampling_bottles_case",
+ "name_en": "sampling_bottles_case",
+ "name_zh": "采样瓶与保存箱",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.06156,
+  "main_pos": [
+   -0.0967,
+   -0.0059,
+   0.8
+  ],
+  "yaw": 1.4356,
+  "base": [
+   -0.3899,
+   -0.0184,
+   0.8
+  ],
+  "bg_ids": [
+   "elisa_analyzer",
+   "surgical_lamp"
+  ],
+  "op": [
+   -0.0967,
+   -0.0059,
+   0.8866
+  ],
+  "op2": [
+   -0.0207,
+   0.0784,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.99103,
+   0.02097,
+   1.84097
+  ],
+  "quat": [
+   0.64236,
+   0.269,
+   -0.2772,
+   -0.66195
+  ],
+  "fovy": 42.636,
+  "azimuth": 3.1116,
+  "elevation": 0.7776,
+  "distance": 1.2557
+ },
+ "path": "ep_000800",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4085aa8ef6a9bc875e32138e0285239551a829adf8833dc15f2681a480f52319",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00277,
+ "success": true
+}

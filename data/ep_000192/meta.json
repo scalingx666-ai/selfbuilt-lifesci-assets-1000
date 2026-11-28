@@ -1,0 +1,76 @@
+{
+ "seed": 192,
+ "asset_id": "rinsing_machine",
+ "name_en": "rinsing_machine",
+ "name_zh": "漂洗机",
+ "archetype": "washer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.33952,
+  "main_pos": [
+   0.0575,
+   -0.0982,
+   0.8
+  ],
+  "yaw": -2.5462,
+  "base": [
+   0.0575,
+   -0.0982,
+   0.8
+  ],
+  "bg_ids": [
+   "orbital_shaker",
+   "liver_function_module"
+  ],
+  "op": [
+   0.0575,
+   -0.0982,
+   0.92
+  ],
+  "op2": [
+   0.2046,
+   -0.0681,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83569,
+   -0.46047,
+   1.84276
+  ],
+  "quat": [
+   0.75914,
+   0.33415,
+   -0.22505,
+   -0.51128
+  ],
+  "fovy": 44.028,
+  "azimuth": -2.7562,
+  "elevation": 0.7415,
+  "distance": 1.307
+ },
+ "path": "ep_000192",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d221acfb7315ba5ca582c148761e1fe752a41df39b80e36474047a0d73a85dd9",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 618,
+ "asset_id": "water_storage_tank",
+ "name_en": "water_storage_tank",
+ "name_zh": "水储罐",
+ "archetype": "gas_cylinder",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.2743,
+  "main_pos": [
+   0.0612,
+   -0.0489,
+   0.8
+  ],
+  "yaw": 0.4379,
+  "base": [
+   -0.1883,
+   -0.0077,
+   0.8
+  ],
+  "bg_ids": [
+   "chlamydia_naat_system",
+   "gas_detector"
+  ],
+  "op": [
+   0.0612,
+   -0.0489,
+   1.1142
+  ],
+  "op2": [
+   0.1969,
+   -0.0528,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.13999,
+   -0.03032,
+   1.75323
+  ],
+  "quat": [
+   0.61785,
+   0.33243,
+   -0.33762,
+   -0.62751
+  ],
+  "fovy": 60.766,
+  "azimuth": 3.1261,
+  "elevation": 0.5836,
+  "distance": 1.4396
+ },
+ "path": "ep_000618",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "42d63e8c248c752efe1f7839ca71fc68ba7825fa1799865a85c404f49b21df36",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00205,
+ "success": true
+}

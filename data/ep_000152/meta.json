@@ -1,0 +1,76 @@
+{
+ "seed": 152,
+ "asset_id": "cell_passaging_workstation",
+ "name_en": "cell_passaging_workstation",
+ "name_zh": "细胞传代工作台",
+ "archetype": "fume_hood",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.30452,
+  "main_pos": [
+   -0.0322,
+   -0.0901,
+   0.8
+  ],
+  "yaw": 0.2425,
+  "base": [
+   -0.0322,
+   -0.0901,
+   0.8
+  ],
+  "bg_ids": [
+   "cold_storage_monitoring_system",
+   "microbe_sampling_transport_case"
+  ],
+  "op": [
+   -0.0322,
+   -0.0901,
+   0.92
+  ],
+  "op2": [
+   0.0811,
+   -0.0323,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66405,
+   0.48706,
+   2.1348
+  ],
+  "quat": [
+   0.40266,
+   0.13704,
+   0.29159,
+   0.85677
+  ],
+  "fovy": 46.506,
+  "azimuth": 0.6921,
+  "elevation": 0.9147,
+  "distance": 1.4826
+ },
+ "path": "ep_000152",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "551e410322d851c90a003f13600d065102debe0dfd8ba0145292d93aafd2e379",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

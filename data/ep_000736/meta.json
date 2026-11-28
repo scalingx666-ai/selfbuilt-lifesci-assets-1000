@@ -1,0 +1,76 @@
+{
+ "seed": 736,
+ "asset_id": "asphalt_penetration_apparatus",
+ "name_en": "asphalt_penetration_apparatus",
+ "name_zh": "沥青针入度仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.46183,
+  "main_pos": [
+   -0.0141,
+   0.024,
+   0.8
+  ],
+  "yaw": 2.3643,
+  "base": [
+   -0.2141,
+   -0.036,
+   0.8
+  ],
+  "bg_ids": [
+   "specimen_weighing_station",
+   "fragment_size_analyzer"
+  ],
+  "op": [
+   -0.0141,
+   0.024,
+   0.86
+  ],
+  "op2": [
+   0.0895,
+   0.0091,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.71817,
+   -0.04982,
+   1.82509
+  ],
+  "quat": [
+   0.6998,
+   0.24984,
+   -0.22501,
+   -0.63026
+  ],
+  "fovy": 47.02,
+  "azimuth": -3.0371,
+  "elevation": 0.885,
+  "distance": 1.1178
+ },
+ "path": "ep_000736",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "5ba3809a07d26e51e6af29199e3af000c0b388e559b0fc8d41913b7c2367e166",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00693,
+ "success": true
+}

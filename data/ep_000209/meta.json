@@ -1,0 +1,79 @@
+{
+ "seed": 209,
+ "asset_id": "portable_mobile_dr",
+ "name_en": "portable_mobile_dr",
+ "name_zh": "高频移动式 DR",
+ "archetype": "imager",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.21488,
+  "main_pos": [
+   0.0518,
+   0.0373,
+   0.8
+  ],
+  "yaw": -3.0732,
+  "base": [
+   -0.2641,
+   0.0121,
+   0.8
+  ],
+  "bg_ids": [
+   "electrophoresis_power_supply",
+   "microtome"
+  ],
+  "op": [
+   0.0518,
+   0.0373,
+   1.0525
+  ],
+  "op2": [
+   0.1329,
+   0.0855,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.93431,
+   -0.68795,
+   1.36634
+  ],
+  "quat": [
+   0.72357,
+   0.5222,
+   -0.26416,
+   -0.36603
+  ],
+  "fovy": 44.513,
+  "azimuth": -2.5075,
+  "elevation": 0.3205,
+  "distance": 1.2898
+ },
+ "path": "ep_000209",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0fd3838035a6e0a630c0b1e51ada19617925ef5e6ebabbf4ad1ee9d8604dee59",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00278,
+ "success": true
+}

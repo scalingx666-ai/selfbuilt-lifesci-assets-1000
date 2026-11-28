@@ -1,0 +1,76 @@
+{
+ "seed": 312,
+ "asset_id": "laryngoscope",
+ "name_en": "laryngoscope",
+ "name_zh": "喉镜",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.64251,
+  "main_pos": [
+   -0.0059,
+   0.0125,
+   0.8
+  ],
+  "yaw": -3.0119,
+  "base": [
+   -0.0059,
+   0.0125,
+   0.8
+  ],
+  "bg_ids": [
+   "hazardous_cabinet",
+   "ultrafiltration_unit"
+  ],
+  "op": [
+   -0.0059,
+   0.0125,
+   0.92
+  ],
+  "op2": [
+   0.1082,
+   -0.0373,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43125,
+   -0.98485,
+   1.53847
+  ],
+  "quat": [
+   0.83885,
+   0.50425,
+   0.10567,
+   0.17579
+  ],
+  "fovy": 59.615,
+  "azimuth": -1.1577,
+  "elevation": 0.4883,
+  "distance": 1.233
+ },
+ "path": "ep_000312",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "43a2ae760047f397cc9cc64bca660723f9d0067cb86648bf294afbdded197435",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 555,
+ "asset_id": "data_logger",
+ "name_en": "data_logger",
+ "name_zh": "数据记录仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.62666,
+  "main_pos": [
+   -0.0968,
+   -0.0948,
+   0.8
+  ],
+  "yaw": 1.3857,
+  "base": [
+   -0.2968,
+   -0.1548,
+   0.8
+  ],
+  "bg_ids": [
+   "oct_scanner",
+   "bca_protein_quantifier"
+  ],
+  "op": [
+   -0.0968,
+   -0.0948,
+   0.86
+  ],
+  "op2": [
+   -0.0206,
+   -0.0165,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64927,
+   0.53626,
+   1.94041
+  ],
+  "quat": [
+   0.38894,
+   0.16072,
+   0.34644,
+   0.83838
+  ],
+  "fovy": 43.133,
+  "azimuth": 0.7021,
+  "elevation": 0.7871,
+  "distance": 1.3842
+ },
+ "path": "ep_000555",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "bca7dce88cf011711cb1121d6c49ae45e94d4672a6afa72e05746dce66980a41",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00889,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 438,
+ "asset_id": "illuminance_meter",
+ "name_en": "illuminance_meter",
+ "name_zh": "照度计",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.78578,
+  "main_pos": [
+   0.0781,
+   0.0475,
+   0.8
+  ],
+  "yaw": 2.1995,
+  "base": [
+   -0.2151,
+   0.0186,
+   0.8
+  ],
+  "bg_ids": [
+   "lever_compaction_device",
+   "window_airtightness_tester"
+  ],
+  "op": [
+   0.0781,
+   0.0475,
+   1.0462
+  ],
+  "op2": [
+   0.2272,
+   0.124,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84008,
+   0.15982,
+   1.26455
+  ],
+  "quat": [
+   0.53697,
+   0.38853,
+   -0.43896,
+   -0.60665
+  ],
+  "fovy": 58.958,
+  "azimuth": 3.0199,
+  "elevation": 0.3181,
+  "distance": 0.9739
+ },
+ "path": "ep_000438",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "57f7da0910f167a2791bd1fcc22fda5ed1d0c0bfd4d4872a4ea7997a293d9e45",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00212,
+ "success": true
+}

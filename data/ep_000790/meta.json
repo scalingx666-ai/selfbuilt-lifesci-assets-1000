@@ -1,0 +1,79 @@
+{
+ "seed": 790,
+ "asset_id": "temperature_rise_test_chamber",
+ "name_en": "temperature_rise_test_chamber",
+ "name_zh": "温升测试箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.71921,
+  "main_pos": [
+   0.1319,
+   -0.0394,
+   0.8
+  ],
+  "yaw": -1.6568,
+  "base": [
+   -0.2016,
+   -0.0073,
+   0.8
+  ],
+  "bg_ids": [
+   "tablet_counting_machine",
+   "total_organic_carbon_analyzer"
+  ],
+  "op": [
+   0.1319,
+   -0.0394,
+   1.0262
+  ],
+  "op2": [
+   0.2506,
+   -0.0644,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.33631,
+   0.68111,
+   1.67919
+  ],
+  "quat": [
+   -0.25747,
+   -0.12026,
+   0.40576,
+   0.86868
+  ],
+  "fovy": 60.197,
+  "azimuth": 2.1471,
+  "elevation": 0.6968,
+  "distance": 1.1206
+ },
+ "path": "ep_000790",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fab18e51d45a87bab3f2f6e7b53b62c53ed46fc89dea93c9712876700a2684cf",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00213,
+ "success": true
+}

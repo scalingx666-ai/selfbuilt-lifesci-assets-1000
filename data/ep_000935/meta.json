@@ -1,0 +1,79 @@
+{
+ "seed": 935,
+ "asset_id": "disinfection_cabinet",
+ "name_en": "disinfection_cabinet",
+ "name_zh": "消毒灭菌柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.25013,
+  "main_pos": [
+   -0.016,
+   -0.0437,
+   0.8
+  ],
+  "yaw": -0.2235,
+  "base": [
+   -0.3009,
+   0.0135,
+   0.8
+  ],
+  "bg_ids": [
+   "freeze_dryer",
+   "muffle_furnace"
+  ],
+  "op": [
+   -0.016,
+   -0.0437,
+   1.1142
+  ],
+  "op2": [
+   0.079,
+   -0.0279,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.44804,
+   -1.26403,
+   1.87883
+  ],
+  "quat": [
+   0.87565,
+   0.45229,
+   -0.07769,
+   -0.15042
+  ],
+  "fovy": 48.412,
+  "azimuth": -1.911,
+  "elevation": 0.6172,
+  "distance": 1.5875
+ },
+ "path": "ep_000935",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cb4c314fc6592c68fd1d9f8d40bcefa3a861c3616b68620d61688d36518baf75",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00271,
+ "success": true
+}

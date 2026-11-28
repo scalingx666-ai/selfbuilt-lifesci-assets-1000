@@ -1,0 +1,79 @@
+{
+ "seed": 654,
+ "asset_id": "thermogravimetric_analyzer",
+ "name_en": "thermogravimetric_analyzer",
+ "name_zh": "热重分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.17284,
+  "main_pos": [
+   0.1578,
+   0.0393,
+   0.8
+  ],
+  "yaw": 1.0296,
+  "base": [
+   -0.1108,
+   0.0401,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_disinfection_unit",
+   "sieve"
+  ],
+  "op": [
+   0.1578,
+   0.0393,
+   1.1142
+  ],
+  "op2": [
+   0.2575,
+   0.0488,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60441,
+   0.76256,
+   1.50797
+  ],
+  "quat": [
+   0.23978,
+   0.13071,
+   0.46045,
+   0.84464
+  ],
+  "fovy": 50.574,
+  "azimuth": 1.0176,
+  "elevation": 0.5726,
+  "distance": 1.0114
+ },
+ "path": "ep_000654",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "37d5482800b2b2a7d0fbaab8a907235b91d4ce5c9997acb58303caaeb1a3ddf3",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00284,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 834,
+ "asset_id": "refractometer_eye",
+ "name_en": "refractometer_eye",
+ "name_zh": "验光仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.57272,
+  "main_pos": [
+   0.121,
+   -0.051,
+   0.8
+  ],
+  "yaw": -3.009,
+  "base": [
+   -0.1455,
+   -0.0284,
+   0.8
+  ],
+  "bg_ids": [
+   "air_microbial_sampler",
+   "cage_change_machine"
+  ],
+  "op": [
+   0.121,
+   -0.051,
+   1.0028
+  ],
+  "op2": [
+   0.2328,
+   -0.1268,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.75494,
+   -0.21267,
+   1.50387
+  ],
+  "quat": [
+   0.6703,
+   0.37609,
+   -0.31303,
+   -0.55792
+  ],
+  "fovy": 42.244,
+  "azimuth": -2.9591,
+  "elevation": 0.5482,
+  "distance": 1.0436
+ },
+ "path": "ep_000834",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fa7ffc57153f84d993944689a779611ca673b267cc8a7dbba8e818cc2f69e36f",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00264,
+ "success": true
+}

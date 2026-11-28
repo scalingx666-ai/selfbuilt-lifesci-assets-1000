@@ -1,0 +1,78 @@
+{
+ "seed": 26,
+ "asset_id": "electrophoresis_tank",
+ "name_en": "electrophoresis_tank",
+ "name_zh": "电泳槽",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.4642,
+  "main_pos": [
+   -0.0391,
+   -0.0865,
+   0.8
+  ],
+  "yaw": 1.3374,
+  "base": [
+   -0.3425,
+   -0.0468,
+   0.8
+  ],
+  "bg_ids": [
+   "volumetric_flask",
+   "static_detector"
+  ],
+  "op": [
+   -0.0391,
+   -0.0865,
+   0.9424
+  ],
+  "op2": [
+   0.096,
+   -0.0768,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81181,
+   1.00243,
+   1.723
+  ],
+  "quat": [
+   -0.26269,
+   -0.15244,
+   0.47822,
+   0.82405
+  ],
+  "fovy": 46.807,
+  "azimuth": 2.188,
+  "elevation": 0.5191,
+  "distance": 1.5379
+ },
+ "path": "ep_000026",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "bc6c9a63b35a68b78857ee8e88d7b28da4709ed704d8b62f92d762a93b89cbc7",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0023,
+ "success": true
+}

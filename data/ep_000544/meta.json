@@ -1,0 +1,79 @@
+{
+ "seed": 544,
+ "asset_id": "syringe_pump",
+ "name_en": "syringe_pump",
+ "name_zh": "注射泵",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.4374,
+  "main_pos": [
+   0.1291,
+   -0.0233,
+   0.8
+  ],
+  "yaw": -0.5321,
+  "base": [
+   -0.1899,
+   0.0298,
+   0.8
+  ],
+  "bg_ids": [
+   "mycoplasma_naat_system",
+   "audiology_test_system"
+  ],
+  "op": [
+   0.1291,
+   -0.0233,
+   0.9045
+  ],
+  "op2": [
+   0.2312,
+   -0.0239,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79046,
+   0.17704,
+   1.83261
+  ],
+  "quat": [
+   0.56275,
+   0.19585,
+   0.26396,
+   0.75847
+  ],
+  "fovy": 48.038,
+  "azimuth": 0.2941,
+  "elevation": 0.901,
+  "distance": 1.1131
+ },
+ "path": "ep_000544",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "333aa4802a758446f80b4a1bcefd0cda48deefd25f18e3f227ce4e56331e5c4b",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00236,
+ "success": true
+}

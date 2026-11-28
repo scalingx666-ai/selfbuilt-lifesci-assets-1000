@@ -1,0 +1,79 @@
+{
+ "seed": 404,
+ "asset_id": "vortex_mixer",
+ "name_en": "vortex_mixer",
+ "name_zh": "涡旋混合器",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.5011,
+  "main_pos": [
+   0.0176,
+   -0.0391,
+   0.8
+  ],
+  "yaw": 0.3558,
+  "base": [
+   -0.2254,
+   -0.0359,
+   0.8
+  ],
+  "bg_ids": [
+   "magnetic_separator_rack",
+   "hysteroscopy_system"
+  ],
+  "op": [
+   0.0176,
+   -0.0391,
+   1.1142
+  ],
+  "op2": [
+   0.1202,
+   -0.0633,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.40394,
+   -0.99138,
+   1.603
+  ],
+  "quat": [
+   0.85443,
+   0.47661,
+   -0.10078,
+   -0.18067
+  ],
+  "fovy": 48.861,
+  "azimuth": -1.9876,
+  "elevation": 0.5531,
+  "distance": 1.2239
+ },
+ "path": "ep_000404",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2826bc6d5a83ab19b486281e255d29a77aacad2bebfc4c5e0978cb8521ea1255",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00331,
+ "success": true
+}

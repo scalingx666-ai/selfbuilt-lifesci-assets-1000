@@ -1,0 +1,77 @@
+{
+ "seed": 368,
+ "asset_id": "water_sampler",
+ "name_en": "water_sampler",
+ "name_zh": "水质采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0547,
+   0.0198,
+   0.8
+  ],
+  "yaw": 0.162,
+  "base": [
+   -0.2576,
+   -0.0375,
+   0.8
+  ],
+  "bg_ids": [
+   "dental_cadcam_furnace",
+   "beams_ deflectometer"
+  ],
+  "op": [
+   0.0547,
+   0.0198,
+   1.1142
+  ],
+  "op2": [
+   0.1682,
+   -0.0443,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.29656,
+   0.33316,
+   1.63017
+  ],
+  "quat": [
+   0.52571,
+   0.31825,
+   0.40855,
+   0.67486
+  ],
+  "fovy": 48.667,
+  "azimuth": 0.2472,
+  "elevation": 0.4821,
+  "distance": 1.4456
+ },
+ "path": "ep_000368",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b9cf5f4d6f6ed5ea3ec88f84d5e114b633201262df550c7fe11dab1f250fb33d",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00242,
+ "success": true
+}

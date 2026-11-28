@@ -1,0 +1,77 @@
+{
+ "seed": 353,
+ "asset_id": "sterile_sampler",
+ "name_en": "sterile_sampler",
+ "name_zh": "无菌采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   -0.0863,
+   0.0476,
+   0.8
+  ],
+  "yaw": 1.5054,
+  "base": [
+   -0.3274,
+   -0.0027,
+   0.8
+  ],
+  "bg_ids": [
+   "simulation_localizer",
+   "spiral_plating_inoculator"
+  ],
+  "op": [
+   -0.0863,
+   0.0476,
+   1.1142
+  ],
+  "op2": [
+   0.0614,
+   -0.0322,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.69476,
+   -0.02054,
+   1.73905
+  ],
+  "quat": [
+   0.70445,
+   0.2437,
+   -0.21794,
+   -0.62997
+  ],
+  "fovy": 60.913,
+  "azimuth": -3.0301,
+  "elevation": 0.9047,
+  "distance": 0.9909
+ },
+ "path": "ep_000353",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4038a150a23338f08a5d6ce657b5e9a731a8e98ed530b07b289f81876ea09e07",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0021,
+ "success": true
+}

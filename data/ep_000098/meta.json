@@ -1,0 +1,77 @@
+{
+ "seed": 98,
+ "asset_id": "pesticide_residue_analyzer",
+ "name_en": "pesticide_residue_analyzer",
+ "name_zh": "农残残留检测设备",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.17392,
+  "main_pos": [
+   0.1213,
+   -0.0856,
+   0.8
+  ],
+  "yaw": -1.3124,
+  "base": [
+   -0.1466,
+   -0.0311,
+   0.8
+  ],
+  "bg_ids": [
+   "immunofluorescence_analyzer",
+   "stereotactic_radiotherapy_system"
+  ],
+  "op": [
+   0.1213,
+   -0.0856,
+   1.1142
+  ],
+  "op2": [
+   0.1983,
+   -0.1156,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.90559,
+   0.26257,
+   1.40643
+  ],
+  "quat": [
+   0.46598,
+   0.28284,
+   0.435,
+   0.71668
+  ],
+  "fovy": 47.548,
+  "azimuth": 0.4178,
+  "elevation": 0.4797,
+  "distance": 0.9672
+ },
+ "path": "ep_000098",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "766c3dc4c144234662322c9cb1da7d65f66ec1ecbf266e5f83bf174c11c706e7",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00292,
+ "success": true
+}

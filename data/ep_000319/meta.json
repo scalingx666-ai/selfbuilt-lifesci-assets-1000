@@ -1,0 +1,79 @@
+{
+ "seed": 319,
+ "asset_id": "smoke_density_tester",
+ "name_en": "smoke_density_tester",
+ "name_zh": "烟密度测试仪",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.4441,
+  "main_pos": [
+   0.1246,
+   -0.0419,
+   0.8
+  ],
+  "yaw": -1.3705,
+  "base": [
+   -0.1821,
+   -0.0642,
+   0.8
+  ],
+  "bg_ids": [
+   "tims_ms",
+   "gamma_camera"
+  ],
+  "op": [
+   0.1246,
+   -0.0419,
+   1.1142
+  ],
+  "op2": [
+   0.2237,
+   -0.0713,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.3482,
+   -0.72971,
+   1.47268
+  ],
+  "quat": [
+   0.83348,
+   0.4662,
+   -0.14478,
+   -0.25884
+  ],
+  "fovy": 48.491,
+  "azimuth": -2.173,
+  "elevation": 0.5508,
+  "distance": 0.9795
+ },
+ "path": "ep_000319",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "933522b0c78c1c0040b8b71aa0e593318835e966267a7a689075d456c7e36a26",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00251,
+ "success": true
+}

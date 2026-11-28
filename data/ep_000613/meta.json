@@ -1,0 +1,77 @@
+{
+ "seed": 613,
+ "asset_id": "gas_regulator",
+ "name_en": "gas_regulator",
+ "name_zh": "气体减压器",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.1069,
+   0.0513,
+   0.8
+  ],
+  "yaw": -0.1939,
+  "base": [
+   -0.2256,
+   0.0349,
+   0.8
+  ],
+  "bg_ids": [
+   "rotary_culturer",
+   "sterilization_validation_thermo"
+  ],
+  "op": [
+   0.1069,
+   0.0513,
+   1.1142
+  ],
+  "op2": [
+   0.2305,
+   0.1432,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.02056,
+   1.23284,
+   1.76917
+  ],
+  "quat": [
+   -0.04748,
+   -0.02511,
+   0.46687,
+   0.88269
+  ],
+  "fovy": 44.305,
+  "azimuth": 1.6783,
+  "elevation": 0.5978,
+  "distance": 1.4377
+ },
+ "path": "ep_000613",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "98cdc8c142b1ed267974b8b0e4c14bfd2ae58267f1e66bb18fdf67a4c414440d",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0019,
+ "success": true
+}

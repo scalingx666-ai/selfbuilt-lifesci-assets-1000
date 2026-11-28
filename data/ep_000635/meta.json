@@ -1,0 +1,78 @@
+{
+ "seed": 635,
+ "asset_id": "affinity_chromatography_system",
+ "name_en": "affinity_chromatography_system",
+ "name_zh": "亲和层析系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17912,
+  "main_pos": [
+   0.0044,
+   0.0543,
+   0.8
+  ],
+  "yaw": 0.272,
+  "base": [
+   -0.3054,
+   0.0259,
+   0.8
+  ],
+  "bg_ids": [
+   "asphalt_softening_point_apparatus",
+   "erythrocyte_sedimentation_analyzer"
+  ],
+  "op": [
+   0.0044,
+   0.0543,
+   1.1142
+  ],
+  "op2": [
+   0.1118,
+   0.1301,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79029,
+   -0.27809,
+   1.79242
+  ],
+  "quat": [
+   0.76808,
+   0.32374,
+   0.21459,
+   0.50912
+  ],
+  "fovy": 48.025,
+  "azimuth": -0.4001,
+  "elevation": 0.773,
+  "distance": 1.1921
+ },
+ "path": "ep_000635",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b29c051ef1afd83f4956e5622d7b5c8f502703298f8abc804529408cad5589ea",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00133,
+ "success": true
+}

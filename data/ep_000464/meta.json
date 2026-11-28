@@ -1,0 +1,79 @@
+{
+ "seed": 464,
+ "asset_id": "stability_testing_chamber",
+ "name_en": "stability_testing_chamber",
+ "name_zh": "稳定性试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.42602,
+  "main_pos": [
+   0.0223,
+   0.0993,
+   0.8
+  ],
+  "yaw": -2.0508,
+  "base": [
+   -0.314,
+   0.0572,
+   0.8
+  ],
+  "bg_ids": [
+   "standard_light_source_box",
+   "laryngoscope"
+  ],
+  "op": [
+   0.0223,
+   0.0993,
+   1.0553
+  ],
+  "op2": [
+   0.0966,
+   0.0956,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75533,
+   0.67319,
+   2.13025
+  ],
+  "quat": [
+   0.41341,
+   0.14438,
+   0.29642,
+   0.84876
+  ],
+  "fovy": 54.057,
+  "azimuth": 0.6643,
+  "elevation": 0.8988,
+  "distance": 1.4954
+ },
+ "path": "ep_000464",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1ce1f649f08b42b904a42c81b447dd9a9139140863630ba49111eb547fa24c2c",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00172,
+ "success": true
+}

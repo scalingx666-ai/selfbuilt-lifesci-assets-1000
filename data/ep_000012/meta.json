@@ -1,0 +1,76 @@
+{
+ "seed": 12,
+ "asset_id": "pathology_workstation",
+ "name_en": "pathology_workstation",
+ "name_zh": "病理工作站",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.5938,
+  "main_pos": [
+   0.1462,
+   -0.0621,
+   0.8
+  ],
+  "yaw": -2.0151,
+  "base": [
+   0.1462,
+   -0.0621,
+   0.8
+  ],
+  "bg_ids": [
+   "electric_sprayer",
+   "adhesion_pull_off_tester"
+  ],
+  "op": [
+   0.1462,
+   -0.0621,
+   0.92
+  ],
+  "op2": [
+   0.2441,
+   -0.116,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.37014,
+   -0.42931,
+   1.84232
+  ],
+  "quat": [
+   0.71042,
+   0.37279,
+   0.27737,
+   0.52858
+  ],
+  "fovy": 47.175,
+  "azimuth": -0.2914,
+  "elevation": 0.6043,
+  "distance": 1.5529
+ },
+ "path": "ep_000012",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b077b89607ef2eb49eb5a34cb7fa88ccdd2c458f98f29d2bcf2acf13ce6208b7",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

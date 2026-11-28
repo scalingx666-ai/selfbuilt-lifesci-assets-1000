@@ -1,0 +1,79 @@
+{
+ "seed": 509,
+ "asset_id": "proctor_compaction_apparatus",
+ "name_en": "proctor_compaction_apparatus",
+ "name_zh": "击实仪",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.20282,
+  "main_pos": [
+   0.1458,
+   0.0251,
+   0.8
+  ],
+  "yaw": 0.8724,
+  "base": [
+   -0.1058,
+   0.0597,
+   0.8
+  ],
+  "bg_ids": [
+   "temperature_logger",
+   "cytotoxicity_analyzer"
+  ],
+  "op": [
+   0.1458,
+   0.0251,
+   1.1142
+  ],
+  "op2": [
+   0.2928,
+   -0.0408,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.20629,
+   0.59366,
+   1.77928
+  ],
+  "quat": [
+   -0.25786,
+   -0.09188,
+   0.32282,
+   0.90601
+  ],
+  "fovy": 60.133,
+  "azimuth": 2.1253,
+  "elevation": 0.8862,
+  "distance": 1.0576
+ },
+ "path": "ep_000509",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "018fd7c3ce5da7ff49b552bbb9ec0e55ef6cb555525baa841ad8499709be7917",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00134,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 683,
+ "asset_id": "western_blot_transfer_system",
+ "name_en": "western_blot_transfer_system",
+ "name_zh": "Western Blot 转膜仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.55698,
+  "main_pos": [
+   0.1509,
+   0.0515,
+   0.8
+  ],
+  "yaw": 0.9788,
+  "base": [
+   -0.165,
+   0.1009,
+   0.8
+  ],
+  "bg_ids": [
+   "hplc_system",
+   "animal_room_cleanliness_monitor"
+  ],
+  "op": [
+   0.1509,
+   0.0515,
+   0.923
+  ],
+  "op2": [
+   0.2731,
+   0.1083,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56816,
+   -0.77979,
+   1.3746
+  ],
+  "quat": [
+   0.77075,
+   0.53303,
+   -0.19854,
+   -0.28708
+  ],
+  "fovy": 47.958,
+  "azimuth": -2.2839,
+  "elevation": 0.3607,
+  "distance": 1.1747
+ },
+ "path": "ep_000683",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "725e466603faa1757da62308066f192dac247496016304521d8bb34858941613",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0021,
+ "success": true
+}

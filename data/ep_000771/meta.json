@@ -1,0 +1,76 @@
+{
+ "seed": 771,
+ "asset_id": "solid_waste_sampling_tools",
+ "name_en": "solid_waste_sampling_tools",
+ "name_zh": "固体废物采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.03681,
+  "main_pos": [
+   0.0145,
+   -0.0365,
+   0.8
+  ],
+  "yaw": -1.5056,
+  "base": [
+   -0.1855,
+   -0.0965,
+   0.8
+  ],
+  "bg_ids": [
+   "exercise_fatigue_meter",
+   "refractometer"
+  ],
+  "op": [
+   0.0145,
+   -0.0365,
+   0.86
+  ],
+  "op2": [
+   0.1046,
+   -0.1011,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.20209,
+   -0.97824,
+   2.2363
+  ],
+  "quat": [
+   0.94387,
+   0.31541,
+   0.0311,
+   0.09308
+  ],
+  "fovy": 49.034,
+  "azimuth": -1.3742,
+  "elevation": 0.9258,
+  "distance": 1.5972
+ },
+ "path": "ep_000771",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "47c2bf2dd05646ff8fdb879d2ca95566c88130d11545c4c57b22b43f25228417",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00092,
+ "success": true
+}

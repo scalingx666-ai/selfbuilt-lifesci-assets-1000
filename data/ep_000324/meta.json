@@ -1,0 +1,79 @@
+{
+ "seed": 324,
+ "asset_id": "magnetic_separator_rack",
+ "name_en": "magnetic_separator_rack",
+ "name_zh": "磁分离架",
+ "archetype": "rack",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.4788,
+  "main_pos": [
+   0.0567,
+   0.0119,
+   0.8
+  ],
+  "yaw": -1.184,
+  "base": [
+   -0.1866,
+   -0.024,
+   0.8
+  ],
+  "bg_ids": [
+   "fire_point_tester",
+   "mosquito_netting_cage"
+  ],
+  "op": [
+   0.0567,
+   0.0119,
+   1.0359
+  ],
+  "op2": [
+   0.1723,
+   0.0793,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13886,
+   1.12598,
+   1.62958
+  ],
+  "quat": [
+   0.032,
+   0.01813,
+   0.49257,
+   0.8695
+  ],
+  "fovy": 49.234,
+  "azimuth": 1.4972,
+  "elevation": 0.54,
+  "distance": 1.3024
+ },
+ "path": "ep_000324",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9e163235bfa62a6106d74b6a0770d5739adcf179c39ccd0c0f8fc2f8023b242d",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00276,
+ "success": true
+}

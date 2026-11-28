@@ -1,0 +1,77 @@
+{
+ "seed": 443,
+ "asset_id": "hardness_tester",
+ "name_en": "hardness_tester",
+ "name_zh": "硬度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.43431,
+  "main_pos": [
+   0.0148,
+   0.0372,
+   0.8
+  ],
+  "yaw": 1.9733,
+  "base": [
+   -0.27,
+   0.0007,
+   0.8
+  ],
+  "bg_ids": [
+   "volumetric_flask",
+   "side_scan_sounder"
+  ],
+  "op": [
+   0.0148,
+   0.0372,
+   0.9589
+  ],
+  "op2": [
+   0.1089,
+   0.1104,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.69072,
+   -0.84589,
+   2.06858
+  ],
+  "quat": [
+   0.87013,
+   0.36539,
+   -0.12804,
+   -0.3049
+  ],
+  "fovy": 47.003,
+  "azimuth": -2.2449,
+  "elevation": 0.7757,
+  "distance": 1.5832
+ },
+ "path": "ep_000443",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ebe2d1db8e40a08b583a81a7ab235a0dcb837e139c15d8ecb55e8389b029e0db",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00263,
+ "success": true
+}

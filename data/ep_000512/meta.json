@@ -1,0 +1,76 @@
+{
+ "seed": 512,
+ "asset_id": "temp_humidity_chamber",
+ "name_en": "temp_humidity_chamber",
+ "name_zh": "高低温交变湿热试验箱",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.56783,
+  "main_pos": [
+   0.1476,
+   -0.0927,
+   0.8
+  ],
+  "yaw": -1.6804,
+  "base": [
+   0.1476,
+   -0.0927,
+   0.8
+  ],
+  "bg_ids": [
+   "softgel_capsule_machine",
+   "continuous_density_gradient_centrifuge"
+  ],
+  "op": [
+   0.1476,
+   -0.0927,
+   0.92
+  ],
+  "op2": [
+   0.2334,
+   -0.1413,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60785,
+   0.49571,
+   1.79838
+  ],
+  "quat": [
+   0.30448,
+   0.11597,
+   0.33652,
+   0.88351
+  ],
+  "fovy": 49.634,
+  "azimuth": 0.907,
+  "elevation": 0.843,
+  "distance": 1.1229
+ },
+ "path": "ep_000512",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4c9d4bb630c920813e49bcff2f8a5356fb6ecd1c606b089d9c78dc9b2f9ad659",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

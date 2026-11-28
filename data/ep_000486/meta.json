@@ -1,0 +1,78 @@
+{
+ "seed": 486,
+ "asset_id": "personal_dosimeter",
+ "name_en": "personal_dosimeter",
+ "name_zh": "个人剂量监测仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.74717,
+  "main_pos": [
+   0.1578,
+   -0.096,
+   0.8
+  ],
+  "yaw": 1.6685,
+  "base": [
+   -0.1733,
+   -0.0839,
+   0.8
+  ],
+  "bg_ids": [
+   "automatic_cell_counter",
+   "muffle_furnace"
+  ],
+  "op": [
+   0.1578,
+   -0.096,
+   1.1142
+  ],
+  "op2": [
+   0.2877,
+   0.0006,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.90007,
+   -0.11245,
+   1.62843
+  ],
+  "quat": [
+   0.6241,
+   0.34393,
+   -0.33861,
+   -0.61445
+  ],
+  "fovy": 51.584,
+  "azimuth": -3.126,
+  "elevation": 0.5635,
+  "distance": 1.2515
+ },
+ "path": "ep_000486",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "eddf239a06f29336fa03e6a8e8c7bba2bd46381355a126ccc006e1d166f94634",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00329,
+ "success": true
+}

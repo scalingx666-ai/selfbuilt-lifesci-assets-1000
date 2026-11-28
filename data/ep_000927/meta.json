@@ -1,0 +1,78 @@
+{
+ "seed": 927,
+ "asset_id": "ms_vacuum_pump",
+ "name_en": "ms_vacuum_pump",
+ "name_zh": "质谱真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.7232,
+  "main_pos": [
+   -0.0825,
+   -0.0399,
+   0.8
+  ],
+  "yaw": -2.0722,
+  "base": [
+   -0.4038,
+   -0.0817,
+   0.8
+  ],
+  "bg_ids": [
+   "thermostatic_water_circulator",
+   "spiral_plating_inoculator"
+  ],
+  "op": [
+   -0.0825,
+   -0.0399,
+   1.0285
+  ],
+  "op2": [
+   -0.0005,
+   -0.0945,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.37201,
+   -0.71339,
+   1.54444
+  ],
+  "quat": [
+   0.851,
+   0.43616,
+   0.13342,
+   0.26031
+  ],
+  "fovy": 61.278,
+  "azimuth": -0.9771,
+  "elevation": 0.6236,
+  "distance": 1.0009
+ },
+ "path": "ep_000927",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9656515476ec08966e503fae542f5c456646d1420a636d14ef5d87417887d608",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00257,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 868,
+ "asset_id": "lyophilizing_concentrator",
+ "name_en": "lyophilizing_concentrator",
+ "name_zh": "冻干浓缩机",
+ "archetype": "vacuum_dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.43792,
+  "main_pos": [
+   0.02,
+   0.0717,
+   0.8
+  ],
+  "yaw": 1.0156,
+  "base": [
+   0.02,
+   0.0717,
+   0.8
+  ],
+  "bg_ids": [
+   "solid_waste_sampling_tools",
+   "colony_counter"
+  ],
+  "op": [
+   0.02,
+   0.0717,
+   0.92
+  ],
+  "op2": [
+   0.1359,
+   0.05,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.63712,
+   -0.76042,
+   1.60621
+  ],
+  "quat": [
+   0.82365,
+   0.46258,
+   -0.16064,
+   -0.28602
+  ],
+  "fovy": 43.445,
+  "azimuth": -2.2393,
+  "elevation": 0.5474,
+  "distance": 1.2417
+ },
+ "path": "ep_000868",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "299cd609e92aecd8c07879ff5a52749786987e606741cdb6d691221c20bfef05",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

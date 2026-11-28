@@ -1,0 +1,78 @@
+{
+ "seed": 170,
+ "asset_id": "mobile_xray_system",
+ "name_en": "mobile_xray_system",
+ "name_zh": "移动式 X 光机",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.19372,
+  "main_pos": [
+   0.1492,
+   0.0718,
+   0.8
+  ],
+  "yaw": 2.9189,
+  "base": [
+   -0.0936,
+   0.1252,
+   0.8
+  ],
+  "bg_ids": [
+   "vernier_caliper",
+   "auto_sampler"
+  ],
+  "op": [
+   0.1492,
+   0.0718,
+   1.1142
+  ],
+  "op2": [
+   0.2341,
+   0.1665,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81791,
+   -0.89753,
+   1.52199
+  ],
+  "quat": [
+   0.76753,
+   0.51465,
+   -0.21282,
+   -0.3174
+  ],
+  "fovy": 43.831,
+  "azimuth": -2.355,
+  "elevation": 0.3895,
+  "distance": 1.4801
+ },
+ "path": "ep_000170",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "7ab453a4eee0b09d6547d899cb57524675cb939f93369f10feb026b0184cd71d",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00372,
+ "success": true
+}

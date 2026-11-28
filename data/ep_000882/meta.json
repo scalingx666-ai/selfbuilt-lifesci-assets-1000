@@ -1,0 +1,78 @@
+{
+ "seed": 882,
+ "asset_id": "real_time_pcr_system",
+ "name_en": "real_time_pcr_system",
+ "name_zh": "荧光定量 PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.5044,
+  "main_pos": [
+   -0.087,
+   0.0148,
+   0.8
+  ],
+  "yaw": 0.0643,
+  "base": [
+   -0.3639,
+   0.0151,
+   0.8
+  ],
+  "bg_ids": [
+   "xray_shield_door",
+   "tissue_homogenizer"
+  ],
+  "op": [
+   -0.087,
+   0.0148,
+   0.9133
+  ],
+  "op2": [
+   0.0249,
+   -0.0149,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66475,
+   -0.542,
+   2.18328
+  ],
+  "quat": [
+   0.84592,
+   0.28639,
+   0.14427,
+   0.42612
+  ],
+  "fovy": 54.337,
+  "azimuth": -0.6375,
+  "elevation": 0.9179,
+  "distance": 1.54
+ },
+ "path": "ep_000882",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8ebd98a83d185898f373cf7ab6f7dc54f571db4a0407fd7f9f138af8d77b8e02",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00266,
+ "success": true
+}

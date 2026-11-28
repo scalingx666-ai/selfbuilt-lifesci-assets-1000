@@ -1,0 +1,78 @@
+{
+ "seed": 335,
+ "asset_id": "purified_water_system",
+ "name_en": "purified_water_system",
+ "name_zh": "实验室纯化水系统",
+ "archetype": "water_system",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.22313,
+  "main_pos": [
+   0.0209,
+   -0.0522,
+   0.8
+  ],
+  "yaw": -0.7731,
+  "base": [
+   -0.2515,
+   -0.0423,
+   0.8
+  ],
+  "bg_ids": [
+   "sampling_bottles_case",
+   "injection_water_system"
+  ],
+  "op": [
+   0.0209,
+   -0.0522,
+   1.1142
+  ],
+  "op2": [
+   0.1666,
+   -0.0896,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.04622,
+   -0.92926,
+   1.67308
+  ],
+  "quat": [
+   0.90287,
+   0.42967,
+   0.00621,
+   0.01305
+  ],
+  "fovy": 45.211,
+  "azimuth": -1.5419,
+  "elevation": 0.6824,
+  "distance": 1.1306
+ },
+ "path": "ep_000335",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f55525e7d7d686908252536babec178cfa9c20dcf74c48e71bb6ecd0366bd45b",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00244,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 418,
+ "asset_id": "electric_incubator",
+ "name_en": "electric_incubator",
+ "name_zh": "电热恒温培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.35284,
+  "main_pos": [
+   0.1573,
+   -0.0552,
+   0.8
+  ],
+  "yaw": -1.2802,
+  "base": [
+   -0.1548,
+   -0.108,
+   0.8
+  ],
+  "bg_ids": [
+   "benchtop_centrifuge",
+   "nerve_conduction_tester"
+  ],
+  "op": [
+   0.1573,
+   -0.0552,
+   1.1142
+  ],
+  "op2": [
+   0.3003,
+   0.024,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.58337,
+   0.7481,
+   2.10039
+  ],
+  "quat": [
+   0.22788,
+   0.07973,
+   0.32047,
+   0.91598
+  ],
+  "fovy": 61.827,
+  "azimuth": 1.0831,
+  "elevation": 0.8977,
+  "distance": 1.4585
+ },
+ "path": "ep_000418",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "74e9e5668b79fcf3e2f6642e8d7699fac6af81dd28392b100f6ff7febb711b96",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00193,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 48,
+ "asset_id": "capsule_machine",
+ "name_en": "capsule_machine",
+ "name_zh": "胶囊生产机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.14398,
+  "main_pos": [
+   0.0549,
+   0.0028,
+   0.8
+  ],
+  "yaw": 1.222,
+  "base": [
+   -0.2441,
+   -0.0006,
+   0.8
+  ],
+  "bg_ids": [
+   "pacs_imaging_workstation",
+   "mammography_system"
+  ],
+  "op": [
+   0.0549,
+   0.0028,
+   1.1142
+  ],
+  "op2": [
+   0.1771,
+   0.0754,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.25778,
+   0.79259,
+   1.76831
+  ],
+  "quat": [
+   0.11573,
+   0.04824,
+   0.38169,
+   0.91575
+  ],
+  "fovy": 42.416,
+  "azimuth": 1.3194,
+  "elevation": 0.781,
+  "distance": 1.1482
+ },
+ "path": "ep_000048",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "5406e49078fc8e2398986275a155338d1fd14851c8868478cd98421c7ef044e7",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00237,
+ "success": true
+}

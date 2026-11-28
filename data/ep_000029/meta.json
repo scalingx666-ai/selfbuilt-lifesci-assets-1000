@@ -1,0 +1,79 @@
+{
+ "seed": 29,
+ "asset_id": "automatic_cell_counter",
+ "name_en": "automatic_cell_counter",
+ "name_zh": "细胞计数仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.51149,
+  "main_pos": [
+   0.0316,
+   0.0038,
+   0.8
+  ],
+  "yaw": -1.4753,
+  "base": [
+   -0.2477,
+   0.0182,
+   0.8
+  ],
+  "bg_ids": [
+   "lead_apron",
+   "compression_testing_machine"
+  ],
+  "op": [
+   0.0316,
+   0.0038,
+   0.9706
+  ],
+  "op2": [
+   0.112,
+   -0.092,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.34301,
+   -0.70369,
+   1.45125
+  ],
+  "quat": [
+   0.69581,
+   0.50325,
+   0.3003,
+   0.41521
+  ],
+  "fovy": 60.877,
+  "azimuth": -0.4948,
+  "elevation": 0.3185,
+  "distance": 1.569
+ },
+ "path": "ep_000029",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "693e68e15bcea39db77f70f65154d237fb77e8ad3045358df566655e2b9fb268",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00286,
+ "success": true
+}

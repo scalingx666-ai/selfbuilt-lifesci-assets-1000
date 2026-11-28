@@ -1,0 +1,77 @@
+{
+ "seed": 533,
+ "asset_id": "ultrafiltration_centrifugal_filter",
+ "name_en": "ultrafiltration_centrifugal_filter",
+ "name_zh": "超滤离心滤器",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.7562,
+  "main_pos": [
+   0.0652,
+   0.0802,
+   0.8
+  ],
+  "yaw": -1.0824,
+  "base": [
+   -0.183,
+   0.1003,
+   0.8
+  ],
+  "bg_ids": [
+   "lead_apron_skirt",
+   "mobile_xray_system"
+  ],
+  "op": [
+   0.0652,
+   0.0802,
+   1.1142
+  ],
+  "op2": [
+   0.1496,
+   0.0528,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.5679,
+   0.8717,
+   1.54974
+  ],
+  "quat": [
+   0.24438,
+   0.135,
+   0.4643,
+   0.84052
+  ],
+  "fovy": 42.966,
+  "azimuth": 1.0049,
+  "elevation": 0.5614,
+  "distance": 1.1077
+ },
+ "path": "ep_000533",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2b76562aeb4fe1f344033ec3d1f8b64387a0e54779cdf071f363a5818d2e0ebb",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00344,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 605,
+ "asset_id": "free_fatty_acid_analyzer",
+ "name_en": "free_fatty_acid_analyzer",
+ "name_zh": "游离脂肪酸分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.39131,
+  "main_pos": [
+   0.1151,
+   0.0203,
+   0.8
+  ],
+  "yaw": 0.0938,
+  "base": [
+   -0.0849,
+   -0.0397,
+   0.8
+  ],
+  "bg_ids": [
+   "conductivity_meter",
+   "gel_documentation_system"
+  ],
+  "op": [
+   0.1151,
+   0.0203,
+   0.86
+  ],
+  "op2": [
+   0.2092,
+   -0.0224,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.18562,
+   0.4406,
+   2.02405
+  ],
+  "quat": [
+   0.51612,
+   0.22562,
+   0.33096,
+   0.75708
+  ],
+  "fovy": 46.777,
+  "azimuth": 0.3741,
+  "elevation": 0.7466,
+  "distance": 1.5668
+ },
+ "path": "ep_000605",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8831ad4a1c5f81742bca806b85716ae52c6b270aefb7ebe56d45933efb52db5a",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00175,
+ "success": true
+}

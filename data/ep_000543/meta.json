@@ -1,0 +1,77 @@
+{
+ "seed": 543,
+ "asset_id": "amino_acid_analyzer",
+ "name_en": "amino_acid_analyzer",
+ "name_zh": "氨基酸分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.19037,
+  "main_pos": [
+   0.0719,
+   -0.0108,
+   0.8
+  ],
+  "yaw": -0.3418,
+  "base": [
+   -0.1794,
+   0.0222,
+   0.8
+  ],
+  "bg_ids": [
+   "thermostatic_shaker",
+   "analytical_balance"
+  ],
+  "op": [
+   0.0719,
+   -0.0108,
+   1.0786
+  ],
+  "op2": [
+   0.2004,
+   -0.0315,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.95939,
+   -0.02527,
+   2.12652
+  ],
+  "quat": [
+   0.66591,
+   0.25217,
+   -0.24865,
+   -0.65662
+  ],
+  "fovy": 56.336,
+  "azimuth": -3.1275,
+  "elevation": 0.8468,
+  "distance": 1.5571
+ },
+ "path": "ep_000543",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "56eb79e3bf72d9f060999b47c04205ec762d7ad6e2a09654d28ca75dd818f71b",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00272,
+ "success": true
+}

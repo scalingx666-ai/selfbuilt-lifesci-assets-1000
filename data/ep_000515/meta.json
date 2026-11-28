@@ -1,0 +1,78 @@
+{
+ "seed": 515,
+ "asset_id": "liver_function_module",
+ "name_en": "liver_function_module",
+ "name_zh": "肝功能检测模块",
+ "archetype": "analyzer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.21692,
+  "main_pos": [
+   -0.0751,
+   0.0906,
+   0.8
+  ],
+  "yaw": 2.7692,
+  "base": [
+   -0.4132,
+   0.1102,
+   0.8
+  ],
+  "bg_ids": [
+   "fire_extinguisher",
+   "survey_winch"
+  ],
+  "op": [
+   -0.0751,
+   0.0906,
+   1.1142
+  ],
+  "op2": [
+   0.053,
+   0.1579,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.38755,
+   0.12734,
+   1.53125
+  ],
+  "quat": [
+   0.58304,
+   0.38217,
+   -0.39303,
+   -0.59961
+  ],
+  "fovy": 45.178,
+  "azimuth": 3.1136,
+  "elevation": 0.4104,
+  "distance": 1.4319
+ },
+ "path": "ep_000515",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "18b4215360861a5f4719a325352f3051a7a9b17c39bd0cb62a1bcb4cc6200834",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00213,
+ "success": true
+}

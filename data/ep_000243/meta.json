@@ -1,0 +1,77 @@
+{
+ "seed": 243,
+ "asset_id": "thermocouple_logger",
+ "name_en": "thermocouple_logger",
+ "name_zh": "热电偶记录仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.93721,
+  "main_pos": [
+   0.1284,
+   0.065,
+   0.8
+  ],
+  "yaw": 2.6665,
+  "base": [
+   -0.152,
+   0.0336,
+   0.8
+  ],
+  "bg_ids": [
+   "endotracheal_intubator",
+   "cell_counting_viability_analyzer"
+  ],
+  "op": [
+   0.1284,
+   0.065,
+   0.9742
+  ],
+  "op2": [
+   0.2216,
+   0.0306,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.95174,
+   -0.11799,
+   1.75903
+  ],
+  "quat": [
+   0.71657,
+   0.30823,
+   0.24724,
+   0.5748
+  ],
+  "fovy": 44.966,
+  "azimuth": -0.2187,
+  "elevation": 0.7584,
+  "distance": 1.1618
+ },
+ "path": "ep_000243",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "41f373bc202f2eaf32c1551b177414f9623a9114f5b5d401be44f953e6bbad76",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0026,
+ "success": true
+}

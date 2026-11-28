@@ -1,0 +1,78 @@
+{
+ "seed": 700,
+ "asset_id": "micro_balance",
+ "name_en": "micro_balance",
+ "name_zh": "十万分之一电子天平",
+ "archetype": "balance",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.03278,
+  "main_pos": [
+   -0.0334,
+   0.0855,
+   0.8
+  ],
+  "yaw": -0.2732,
+  "base": [
+   -0.2995,
+   0.1235,
+   0.8
+  ],
+  "bg_ids": [
+   "area_dose_monitoring_system",
+   "soil_sampler"
+  ],
+  "op": [
+   -0.0334,
+   0.0855,
+   0.9022
+  ],
+  "op2": [
+   0.1094,
+   0.0043,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67809,
+   -0.8691,
+   1.4042
+  ],
+  "quat": [
+   0.77968,
+   0.54129,
+   0.17953,
+   0.2586
+  ],
+  "fovy": 49.771,
+  "azimuth": -0.9303,
+  "elevation": 0.3571,
+  "distance": 1.2708
+ },
+ "path": "ep_000700",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cf98283740634bd10452b61d4e155c9079237d4178e5ade51f84f249fb85d80c",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00234,
+ "success": true
+}

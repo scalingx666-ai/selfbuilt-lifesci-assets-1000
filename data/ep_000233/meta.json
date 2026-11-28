@@ -1,0 +1,77 @@
+{
+ "seed": 233,
+ "asset_id": "microfluidic_chip_loader",
+ "name_en": "microfluidic_chip_loader",
+ "name_zh": "微流控芯片上样仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.523,
+  "main_pos": [
+   0.0505,
+   -0.0778,
+   0.8
+  ],
+  "yaw": -0.3699,
+  "base": [
+   -0.1908,
+   -0.0629,
+   0.8
+  ],
+  "bg_ids": [
+   "carbohydrate_analyzer",
+   "anaerobic_chamber_incubator"
+  ],
+  "op": [
+   0.0505,
+   -0.0778,
+   0.9397
+  ],
+  "op2": [
+   0.1324,
+   -0.0317,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.58979,
+   0.46488,
+   1.44831
+  ],
+  "quat": [
+   -0.36443,
+   -0.2096,
+   0.45236,
+   0.78653
+  ],
+  "fovy": 51.512,
+  "azimuth": 2.4386,
+  "elevation": 0.5269,
+  "distance": 0.971
+ },
+ "path": "ep_000233",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "01fd4728a4ee3ec5f1840e096aa03c7fa18b39bca24b50533f571d56d778934f",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00327,
+ "success": true
+}

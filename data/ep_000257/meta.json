@@ -1,0 +1,76 @@
+{
+ "seed": 257,
+ "asset_id": "thermal_pain_test_instrument",
+ "name_en": "thermal_pain_test_instrument",
+ "name_zh": "热痛觉测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.51129,
+  "main_pos": [
+   0.1196,
+   0.0102,
+   0.8
+  ],
+  "yaw": 2.7566,
+  "base": [
+   0.1196,
+   0.0102,
+   0.8
+  ],
+  "bg_ids": [
+   "xenon_aging_chamber",
+   "uv_irradiance_meter"
+  ],
+  "op": [
+   0.1196,
+   0.0102,
+   0.92
+  ],
+  "op2": [
+   0.2655,
+   -0.0208,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.86991,
+   0.27925,
+   1.63071
+  ],
+  "quat": [
+   0.53418,
+   0.28891,
+   -0.37795,
+   -0.69881
+  ],
+  "fovy": 42.214,
+  "azimuth": 2.8761,
+  "elevation": 0.5792,
+  "distance": 1.2253
+ },
+ "path": "ep_000257",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f95ab1d1248552de6560e73b4add41e567624f370943f410e958c07cf99677c9",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

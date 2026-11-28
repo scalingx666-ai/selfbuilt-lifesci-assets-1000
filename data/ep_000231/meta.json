@@ -1,0 +1,78 @@
+{
+ "seed": 231,
+ "asset_id": "slide_warming_table",
+ "name_en": "slide_warming_table",
+ "name_zh": "摊片烤片机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.47299,
+  "main_pos": [
+   0.1263,
+   -0.0691,
+   0.8
+  ],
+  "yaw": -0.5745,
+  "base": [
+   -0.1767,
+   -0.0254,
+   0.8
+  ],
+  "bg_ids": [
+   "micromanipulator",
+   "static_detector"
+  ],
+  "op": [
+   0.1263,
+   -0.0691,
+   0.9303
+  ],
+  "op2": [
+   0.2404,
+   -0.0841,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.69211,
+   0.93445,
+   1.75951
+  ],
+  "quat": [
+   -0.29294,
+   -0.16342,
+   0.45894,
+   0.82271
+  ],
+  "fovy": 58.255,
+  "azimuth": 2.2549,
+  "elevation": 0.5531,
+  "distance": 1.5219
+ },
+ "path": "ep_000231",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "319cff73ff3995942fc763f3d5639cb670691a675205f653e13c15fada66e3ce",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00242,
+ "success": true
+}

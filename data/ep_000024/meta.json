@@ -1,0 +1,79 @@
+{
+ "seed": 24,
+ "asset_id": "spinal_cord_injury_instrument",
+ "name_en": "spinal_cord_injury_instrument",
+ "name_zh": "脊髓损伤打击器",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.32834,
+  "main_pos": [
+   0.0053,
+   0.0149,
+   0.8
+  ],
+  "yaw": 0.0402,
+  "base": [
+   -0.3221,
+   0.0646,
+   0.8
+  ],
+  "bg_ids": [
+   "suction_unit",
+   "multi_function_air_quality_meter"
+  ],
+  "op": [
+   0.0053,
+   0.0149,
+   1.1142
+  ],
+  "op2": [
+   0.1205,
+   0.0289,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45558,
+   -0.77556,
+   1.51262
+  ],
+  "quat": [
+   0.8425,
+   0.47399,
+   0.12551,
+   0.2231
+  ],
+  "fovy": 54.852,
+  "azimuth": -1.0531,
+  "elevation": 0.5459,
+  "distance": 1.0644
+ },
+ "path": "ep_000024",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "530e73f2b6441fac5d23f0701b94564f2cb3cf9c56d12380b075ac1045a645e2",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00106,
+ "success": true
+}

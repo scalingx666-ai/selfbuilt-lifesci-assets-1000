@@ -1,0 +1,78 @@
+{
+ "seed": 505,
+ "asset_id": "ground_resistance_tester",
+ "name_en": "ground_resistance_tester",
+ "name_zh": "接地电阻测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.50734,
+  "main_pos": [
+   0.0829,
+   -0.0965,
+   0.8
+  ],
+  "yaw": 3.1367,
+  "base": [
+   -0.165,
+   -0.0758,
+   0.8
+  ],
+  "bg_ids": [
+   "erythrocyte_sedimentation_analyzer",
+   "slit_lamp"
+  ],
+  "op": [
+   0.0829,
+   -0.0965,
+   0.98
+  ],
+  "op2": [
+   0.2152,
+   -0.0945,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.80226,
+   0.94892,
+   1.72047
+  ],
+  "quat": [
+   0.25825,
+   0.14631,
+   0.47072,
+   0.83085
+  ],
+  "fovy": 51.161,
+  "azimuth": 0.9681,
+  "elevation": 0.5399,
+  "distance": 1.4794
+ },
+ "path": "ep_000505",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "14da3570050133741b718f3855e50d35a96388e98938d11ce2404d950d3dddef",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00298,
+ "success": true
+}

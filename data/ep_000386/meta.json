@@ -1,0 +1,78 @@
+{
+ "seed": 386,
+ "asset_id": "pet_ct_scanner",
+ "name_en": "pet_ct_scanner",
+ "name_zh": "PET/CT",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.21354,
+  "main_pos": [
+   -0.0037,
+   0.0551,
+   0.8
+  ],
+  "yaw": 1.1579,
+  "base": [
+   -0.3188,
+   0.0688,
+   0.8
+  ],
+  "bg_ids": [
+   "fluorescent_protein_quantifier",
+   "von_frey_aesthesiometer"
+  ],
+  "op": [
+   -0.0037,
+   0.0551,
+   1.0523
+  ],
+  "op2": [
+   0.1409,
+   0.0646,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81832,
+   -0.4416,
+   1.70459
+  ],
+  "quat": [
+   0.78359,
+   0.38244,
+   -0.21475,
+   -0.44001
+  ],
+  "fovy": 46.297,
+  "azimuth": -2.5941,
+  "elevation": 0.6627,
+  "distance": 1.2103
+ },
+ "path": "ep_000386",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ae4370a57019b978a44f8f0ae30f676e2bfd22d2e9d2ff8cd86958fa674c387b",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00173,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 761,
+ "asset_id": "blood_storage_refrigerator",
+ "name_en": "blood_storage_refrigerator",
+ "name_zh": "血液冷藏箱",
+ "archetype": "freezer",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.42001,
+  "main_pos": [
+   0.0017,
+   -0.0231,
+   0.8
+  ],
+  "yaw": 1.4327,
+  "base": [
+   -0.1983,
+   -0.0831,
+   0.8
+  ],
+  "bg_ids": [
+   "gradient_diffusion_disk",
+   "invasive_ventilator"
+  ],
+  "op": [
+   0.0017,
+   -0.0231,
+   0.86
+  ],
+  "op2": [
+   0.1008,
+   -0.035,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34515,
+   -0.97616,
+   1.80702
+  ],
+  "quat": [
+   0.89242,
+   0.4171,
+   0.07286,
+   0.1559
+  ],
+  "fovy": 52.224,
+  "azimuth": -1.2249,
+  "elevation": 0.6964,
+  "distance": 1.3205
+ },
+ "path": "ep_000761",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d9dc9315d52af5ddd70783713e99742e83582150c6beb377bee368990686a0d1",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00411,
+ "success": true
+}

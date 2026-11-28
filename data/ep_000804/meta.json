@@ -1,0 +1,77 @@
+{
+ "seed": 804,
+ "asset_id": "liquid_handling_workstation",
+ "name_en": "liquid_handling_workstation",
+ "name_zh": "液体处理工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.71188,
+  "main_pos": [
+   0.0801,
+   0.0946,
+   0.8
+  ],
+  "yaw": -2.4071,
+  "base": [
+   -0.1768,
+   0.0518,
+   0.8
+  ],
+  "bg_ids": [
+   "digital_radiography_system",
+   "hydrogen_peroxide_disinfector"
+  ],
+  "op": [
+   0.0801,
+   0.0946,
+   0.9699
+  ],
+  "op2": [
+   0.1864,
+   0.0487,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.86005,
+   1.03772,
+   1.71621
+  ],
+  "quat": [
+   -0.33008,
+   -0.19215,
+   0.46495,
+   0.79871
+  ],
+  "fovy": 57.565,
+  "azimuth": 2.3546,
+  "elevation": 0.5165,
+  "distance": 1.5314
+ },
+ "path": "ep_000804",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0bed36c315417d8d3876fa45a698f1ccd2aaac0d8d159fb83dea3972ce156221",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00288,
+ "success": true
+}

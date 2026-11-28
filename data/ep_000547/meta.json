@@ -1,0 +1,76 @@
+{
+ "seed": 547,
+ "asset_id": "torque_balance",
+ "name_en": "torque_balance",
+ "name_zh": "扭力天平",
+ "archetype": "balance",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.10977,
+  "main_pos": [
+   0.059,
+   0.0993,
+   0.8
+  ],
+  "yaw": -0.148,
+  "base": [
+   0.059,
+   0.0993,
+   0.8
+  ],
+  "bg_ids": [
+   "theodolite",
+   "dexa_bone_densitometer"
+  ],
+  "op": [
+   0.059,
+   0.0993,
+   0.9088
+  ],
+  "op2": [
+   0.2,
+   0.0297,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.10076,
+   1.15334,
+   1.74625
+  ],
+  "quat": [
+   0.01768,
+   0.00887,
+   0.44845,
+   0.89359
+  ],
+  "fovy": 47.361,
+  "azimuth": 1.5312,
+  "elevation": 0.6405,
+  "distance": 1.3156
+ },
+ "path": "ep_000547",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0a20a6ec047e1e40ca3d0fd1a52be95cbc0b694902a9fd124fcd6a6b7fc56990",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

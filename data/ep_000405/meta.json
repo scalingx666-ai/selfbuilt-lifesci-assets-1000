@@ -1,0 +1,78 @@
+{
+ "seed": 405,
+ "asset_id": "burette",
+ "name_en": "burette",
+ "name_zh": "滴定管",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.7801,
+  "main_pos": [
+   -0.0468,
+   0.0394,
+   0.8
+  ],
+  "yaw": 2.3936,
+  "base": [
+   -0.305,
+   0.0332,
+   0.8
+  ],
+  "bg_ids": [
+   "cold_chain_logger",
+   "fire_extinguisher"
+  ],
+  "op": [
+   -0.0468,
+   0.0394,
+   1.1142
+  ],
+  "op2": [
+   0.0716,
+   0.0368,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.27841,
+   -0.22947,
+   1.41732
+  ],
+  "quat": [
+   0.63779,
+   0.44708,
+   -0.36,
+   -0.51356
+  ],
+  "fovy": 42.028,
+  "azimuth": -2.9266,
+  "elevation": 0.348,
+  "distance": 1.341
+ },
+ "path": "ep_000405",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ae335c7e1b9d98f6d6738a2d12770c3a810f19fed4698cbbd64e5357d74fa0b8",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00309,
+ "success": true
+}

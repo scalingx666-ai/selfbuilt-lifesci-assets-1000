@@ -1,0 +1,78 @@
+{
+ "seed": 131,
+ "asset_id": "stereotaxic_instrument",
+ "name_en": "stereotaxic_instrument",
+ "name_zh": "脑立体定位仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.47791,
+  "main_pos": [
+   0.0563,
+   0.0065,
+   0.8
+  ],
+  "yaw": -2.2051,
+  "base": [
+   -0.273,
+   -0.0028,
+   0.8
+  ],
+  "bg_ids": [
+   "asphalt_softening_point_apparatus",
+   "bca_protein_quantifier"
+  ],
+  "op": [
+   0.0563,
+   0.0065,
+   1.0254
+  ],
+  "op2": [
+   0.1328,
+   0.1036,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74991,
+   -0.55916,
+   1.61411
+  ],
+  "quat": [
+   0.78188,
+   0.41932,
+   -0.21804,
+   -0.40656
+  ],
+  "fovy": 47.171,
+  "azimuth": -2.5298,
+  "elevation": 0.5863,
+  "distance": 1.1823
+ },
+ "path": "ep_000131",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "66366de7f0e698ad94d032d66e97a46a4108fc076ade00e087e105f2a647744e",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00248,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 997,
+ "asset_id": "implant_device_tester",
+ "name_en": "implant_device_tester",
+ "name_zh": "植入类器械检测设备",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.20555,
+  "main_pos": [
+   0.1111,
+   0.0905,
+   0.8
+  ],
+  "yaw": -1.9738,
+  "base": [
+   -0.1595,
+   0.0583,
+   0.8
+  ],
+  "bg_ids": [
+   "bioluminescence_tomography_system",
+   "liquid_handler"
+  ],
+  "op": [
+   0.1111,
+   0.0905,
+   1.1142
+  ],
+  "op2": [
+   0.2338,
+   0.1723,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.39793,
+   0.92686,
+   1.38263
+  ],
+  "quat": [
+   0.13909,
+   0.08768,
+   0.52601,
+   0.83444
+  ],
+  "fovy": 51.112,
+  "azimuth": 1.2405,
+  "elevation": 0.4459,
+  "distance": 0.98
+ },
+ "path": "ep_000997",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9198b16d5ec4d935e43b2d91aaf1a41015aa69356f88ccacac7913f80b04bab5",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00254,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 762,
+ "asset_id": "asphalt_ductility_apparatus",
+ "name_en": "asphalt_ductility_apparatus",
+ "name_zh": "沥青延度仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.48061,
+  "main_pos": [
+   0.007,
+   -0.0553,
+   0.8
+  ],
+  "yaw": 1.2318,
+  "base": [
+   -0.2807,
+   -0.0545,
+   0.8
+  ],
+  "bg_ids": [
+   "small_animal_ventilator",
+   "cold_chain_logger"
+  ],
+  "op": [
+   0.007,
+   -0.0553,
+   0.9412
+  ],
+  "op2": [
+   0.0993,
+   -0.1513,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47551,
+   -1.12834,
+   1.4313
+  ],
+  "quat": [
+   0.81118,
+   0.54791,
+   0.11441,
+   0.16938
+  ],
+  "fovy": 55.505,
+  "azimuth": -1.1591,
+  "elevation": 0.3827,
+  "distance": 1.2622
+ },
+ "path": "ep_000762",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1f41ffd0d7adba7b9e93b2816a69e772641b40c35539b6026e643d7bf31b8e2a",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00244,
+ "success": true
+}

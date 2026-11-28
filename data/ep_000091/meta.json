@@ -1,0 +1,78 @@
+{
+ "seed": 91,
+ "asset_id": "optical_microscope",
+ "name_en": "optical_microscope",
+ "name_zh": "光学显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.64614,
+  "main_pos": [
+   0.1367,
+   0.0639,
+   0.8
+  ],
+  "yaw": -1.3036,
+  "base": [
+   -0.1318,
+   0.0167,
+   0.8
+  ],
+  "bg_ids": [
+   "circular_dichroism_spectrometer",
+   "animal_barrier_system"
+  ],
+  "op": [
+   0.1367,
+   0.0639,
+   1.1142
+  ],
+  "op2": [
+   0.2735,
+   0.1448,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.53985,
+   -0.23896,
+   1.90472
+  ],
+  "quat": [
+   0.79321,
+   0.27403,
+   -0.17757,
+   -0.514
+  ],
+  "fovy": 50.388,
+  "azimuth": -2.7207,
+  "elevation": 0.9055,
+  "distance": 1.2008
+ },
+ "path": "ep_000091",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d745b5d9f931b933c272cddc458d7600dc6f98f0a816327479cf2e732ecd5384",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00229,
+ "success": true
+}

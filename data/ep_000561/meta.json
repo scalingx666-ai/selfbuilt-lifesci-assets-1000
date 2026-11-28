@@ -1,0 +1,78 @@
+{
+ "seed": 561,
+ "asset_id": "suction_unit",
+ "name_en": "suction_unit",
+ "name_zh": "吸引器",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.70766,
+  "main_pos": [
+   0.1072,
+   -0.0765,
+   0.8
+  ],
+  "yaw": 0.911,
+  "base": [
+   -0.2228,
+   -0.1002,
+   0.8
+  ],
+  "bg_ids": [
+   "window_thermal_performance_tester",
+   "oxygen_index_tester"
+  ],
+  "op": [
+   0.1072,
+   -0.0765,
+   1.104
+  ],
+  "op2": [
+   0.2394,
+   -0.1621,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.85239,
+   0.64417,
+   1.36815
+  ],
+  "quat": [
+   -0.36336,
+   -0.26022,
+   0.52085,
+   0.7273
+  ],
+  "fovy": 45.952,
+  "azimuth": 2.4975,
+  "elevation": 0.3278,
+  "distance": 1.2676
+ },
+ "path": "ep_000561",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "508bc2ec41fa737e29de84f53d93fc26ee8d202ab13fb4e3292a4006bbc2f713",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00219,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 465,
+ "asset_id": "gait_analyzer",
+ "name_en": "gait_analyzer",
+ "name_zh": "步态分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.15438,
+  "main_pos": [
+   -0.0567,
+   0.0424,
+   0.8
+  ],
+  "yaw": -0.5111,
+  "base": [
+   -0.2567,
+   -0.0176,
+   0.8
+  ],
+  "bg_ids": [
+   "acidity_meter",
+   "static_detector"
+  ],
+  "op": [
+   -0.0567,
+   0.0424,
+   0.86
+  ],
+  "op2": [
+   0.0284,
+   0.0952,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.28647,
+   -1.11223,
+   1.68263
+  ],
+  "quat": [
+   0.86847,
+   0.48595,
+   -0.04788,
+   -0.08557
+  ],
+  "fovy": 50.669,
+  "azimuth": -1.7672,
+  "elevation": 0.5505,
+  "distance": 1.3814
+ },
+ "path": "ep_000465",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8f3b00392ba6b2c87c052963d3560c702c7579d9629b632658eae44def29f0a2",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0066,
+ "success": true
+}

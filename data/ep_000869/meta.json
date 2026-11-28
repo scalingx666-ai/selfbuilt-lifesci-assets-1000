@@ -1,0 +1,77 @@
+{
+ "seed": 869,
+ "asset_id": "tissue_embedding_station",
+ "name_en": "tissue_embedding_station",
+ "name_zh": "组织包埋机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1771,
+  "main_pos": [
+   0.0518,
+   -0.0527,
+   0.8
+  ],
+  "yaw": -2.7814,
+  "base": [
+   -0.2299,
+   -0.0852,
+   0.8
+  ],
+  "bg_ids": [
+   "spiral_plating_inoculator",
+   "heated_water_bath"
+  ],
+  "op": [
+   0.0518,
+   -0.0527,
+   1.1142
+  ],
+  "op2": [
+   0.1981,
+   0.0422,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66031,
+   1.25706,
+   1.48268
+  ],
+  "quat": [
+   0.17662,
+   0.12391,
+   0.56079,
+   0.79935
+  ],
+  "fovy": 44.115,
+  "azimuth": 1.1359,
+  "elevation": 0.3473,
+  "distance": 1.5359
+ },
+ "path": "ep_000869",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1080e99b3dc28a7255ac6d18adc109c1090be94df5cd499a2a92f53bbed97233",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00224,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 234,
+ "asset_id": "multichannel_pipette",
+ "name_en": "multichannel_pipette",
+ "name_zh": "多通道移液器",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.70447,
+  "main_pos": [
+   0.0172,
+   -0.0436,
+   0.8
+  ],
+  "yaw": -1.2649,
+  "base": [
+   -0.3084,
+   -0.0047,
+   0.8
+  ],
+  "bg_ids": [
+   "suspension_test_apparatus",
+   "colloidal_gold_analyzer"
+  ],
+  "op": [
+   0.0172,
+   -0.0436,
+   1.046
+  ],
+  "op2": [
+   0.1274,
+   0.0081,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.00433,
+   0.49064,
+   1.83158
+  ],
+  "quat": [
+   -0.46372,
+   -0.23074,
+   0.38107,
+   0.76584
+  ],
+  "fovy": 60.742,
+  "azimuth": 2.6597,
+  "elevation": 0.6474,
+  "distance": 1.4452
+ },
+ "path": "ep_000234",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a9bcfc9e995c1bbdf1449544d273299cadc5460f0a9456c7479977d7898a84b0",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00112,
+ "success": true
+}

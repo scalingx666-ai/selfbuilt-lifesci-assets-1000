@@ -1,0 +1,76 @@
+{
+ "seed": 627,
+ "asset_id": "refrigerated_centrifuge",
+ "name_en": "refrigerated_centrifuge",
+ "name_zh": "冷冻离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.69242,
+  "main_pos": [
+   0.0333,
+   0.0115,
+   0.8
+  ],
+  "yaw": 0.6597,
+  "base": [
+   0.0333,
+   0.0115,
+   0.8
+  ],
+  "bg_ids": [
+   "pathogen_quant_reader",
+   "insulation_resistance_tester"
+  ],
+  "op": [
+   0.0333,
+   0.0115,
+   0.92
+  ],
+  "op2": [
+   0.1038,
+   0.012,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.43745,
+   -0.20347,
+   1.52436
+  ],
+  "quat": [
+   0.62778,
+   0.4261,
+   0.36583,
+   0.53899
+  ],
+  "fovy": 45.218,
+  "azimuth": -0.1519,
+  "elevation": 0.3782,
+  "distance": 1.5285
+ },
+ "path": "ep_000627",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e77fa4cb54816299f0f967c9a5ebbf5ecdd72b692daf960b182310feac704c5f",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

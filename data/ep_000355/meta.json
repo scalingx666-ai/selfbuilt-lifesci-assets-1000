@@ -1,0 +1,76 @@
+{
+ "seed": 355,
+ "asset_id": "microwave_therapy_unit",
+ "name_en": "microwave_therapy_unit",
+ "name_zh": "微波治疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.47119,
+  "main_pos": [
+   0.0786,
+   0.0456,
+   0.8
+  ],
+  "yaw": -0.3438,
+  "base": [
+   -0.1214,
+   -0.0144,
+   0.8
+  ],
+  "bg_ids": [
+   "flow_cell_loader",
+   "single_cell_suspension_prep_system"
+  ],
+  "op": [
+   0.0786,
+   0.0456,
+   0.86
+  ],
+  "op2": [
+   0.1678,
+   -0.0436,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.26146,
+   1.14676,
+   1.57673
+  ],
+  "quat": [
+   -0.12801,
+   -0.07668,
+   0.50814,
+   0.84825
+  ],
+  "fovy": 46.475,
+  "azimuth": 1.8704,
+  "elevation": 0.4914,
+  "distance": 1.3071
+ },
+ "path": "ep_000355",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "182e58afe6e7ecc920937d360911e2375f4fdd93234eb782bcd1a7207bd74198",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.001,
+ "success": true
+}

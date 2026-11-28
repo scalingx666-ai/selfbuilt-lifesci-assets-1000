@@ -1,0 +1,78 @@
+{
+ "seed": 130,
+ "asset_id": "rapid_test_reader",
+ "name_en": "rapid_test_reader",
+ "name_zh": "快速检测试剂盒读卡仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 2.11838,
+  "main_pos": [
+   -0.0797,
+   -0.0388,
+   0.8
+  ],
+  "yaw": -0.584,
+  "base": [
+   -0.3207,
+   -0.0396,
+   0.8
+  ],
+  "bg_ids": [
+   "pharma_purified_water_system",
+   "universal_testing_machine"
+  ],
+  "op": [
+   -0.0797,
+   -0.0388,
+   1.1142
+  ],
+  "op2": [
+   0.0506,
+   -0.0475,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.46694,
+   -0.89219,
+   2.02378
+  ],
+  "quat": [
+   0.89103,
+   0.3565,
+   0.10439,
+   0.26091
+  ],
+  "fovy": 42.87,
+  "azimuth": -1.0011,
+  "elevation": 0.8096,
+  "distance": 1.4692
+ },
+ "path": "ep_000130",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "73d657ce88b40d219655d5a64f0b64f4e66c29470d21c7d0577dfd2888c1f1d0",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0027,
+ "success": true
+}

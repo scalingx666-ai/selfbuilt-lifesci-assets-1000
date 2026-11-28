@@ -1,0 +1,77 @@
+{
+ "seed": 348,
+ "asset_id": "ent_endoscope",
+ "name_en": "ent_endoscope",
+ "name_zh": "耳鼻喉内镜",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0651,
+   -0.0199,
+   0.8
+  ],
+  "yaw": 0.8371,
+  "base": [
+   -0.2363,
+   -0.0606,
+   0.8
+  ],
+  "bg_ids": [
+   "sampling_sponge",
+   "nucleic_acid_quantifier"
+  ],
+  "op": [
+   0.0651,
+   -0.0199,
+   1.1142
+  ],
+  "op2": [
+   0.1944,
+   -0.1069,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.26316,
+   -0.83859,
+   1.70908
+  ],
+  "quat": [
+   0.90587,
+   0.40668,
+   0.04848,
+   0.10799
+  ],
+  "fovy": 56.763,
+  "azimuth": -1.3335,
+  "elevation": 0.7269,
+  "distance": 1.1272
+ },
+ "path": "ep_000348",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "57fcaa8927367d3b473ffad6e0bd0ee6f6113dc719cbfe8f3ef7d5494e665cc2",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00234,
+ "success": true
+}

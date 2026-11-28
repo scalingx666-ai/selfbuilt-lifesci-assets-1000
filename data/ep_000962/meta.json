@@ -1,0 +1,78 @@
+{
+ "seed": 962,
+ "asset_id": "softgel_capsule_machine",
+ "name_en": "softgel_capsule_machine",
+ "name_zh": "软胶囊机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.19894,
+  "main_pos": [
+   -0.0178,
+   -0.056,
+   0.8
+  ],
+  "yaw": -0.7583,
+  "base": [
+   -0.3266,
+   -0.0912,
+   0.8
+  ],
+  "bg_ids": [
+   "vibration_monitor",
+   "open_field_behavior_system"
+  ],
+  "op": [
+   -0.0178,
+   -0.056,
+   1.1142
+  ],
+  "op2": [
+   0.1289,
+   0.0381,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.94859,
+   -0.18937,
+   1.99593
+  ],
+  "quat": [
+   0.70485,
+   0.27219,
+   -0.23598,
+   -0.61108
+  ],
+  "fovy": 50.472,
+  "azimuth": -2.9993,
+  "elevation": 0.8338,
+  "distance": 1.399
+ },
+ "path": "ep_000962",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "bce7c28050e9e6266cad57aa187ff996ae93b2dc7403975d30e59f936d909a02",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00143,
+ "success": true
+}

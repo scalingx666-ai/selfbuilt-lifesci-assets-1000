@@ -1,0 +1,78 @@
+{
+ "seed": 670,
+ "asset_id": "evoked_potential_analyzer",
+ "name_en": "evoked_potential_analyzer",
+ "name_zh": "诱发电位仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.19907,
+  "main_pos": [
+   0.0141,
+   -0.0575,
+   0.8
+  ],
+  "yaw": 2.9782,
+  "base": [
+   -0.3077,
+   -0.0158,
+   0.8
+  ],
+  "bg_ids": [
+   "hand_dryer",
+   "grip_strength_meter"
+  ],
+  "op": [
+   0.0141,
+   -0.0575,
+   1.1142
+  ],
+  "op2": [
+   0.1596,
+   0.0264,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50098,
+   0.45522,
+   1.89488
+  ],
+  "quat": [
+   -0.36299,
+   -0.12449,
+   0.29958,
+   0.87349
+  ],
+  "fovy": 50.828,
+  "azimuth": 2.3585,
+  "elevation": 0.91,
+  "distance": 1.1841
+ },
+ "path": "ep_000670",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0fa0aab2903226e2739d2155f145c15ed84c8f8d752c64622150b9a0db010031",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00326,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 632,
+ "asset_id": "labeler_2",
+ "name_en": "labeler_2",
+ "name_zh": "贴签机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.47194,
+  "main_pos": [
+   0.0439,
+   -0.0079,
+   0.8
+  ],
+  "yaw": -0.2401,
+  "base": [
+   0.0439,
+   -0.0079,
+   0.8
+  ],
+  "bg_ids": [
+   "formaldehyde_detector",
+   "oxygen_index_tester"
+  ],
+  "op": [
+   0.0439,
+   -0.0079,
+   0.92
+  ],
+  "op2": [
+   0.1176,
+   0.0329,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81645,
+   0.11611,
+   1.97421
+  ],
+  "quat": [
+   0.61407,
+   0.22715,
+   -0.26223,
+   -0.70891
+  ],
+  "fovy": 45.174,
+  "azimuth": 2.9985,
+  "elevation": 0.8622,
+  "distance": 1.3358
+ },
+ "path": "ep_000632",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2bdea46e950e2ac5ede7b7246013a165c24f6329a0fbff6810fa2bce33719faf",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

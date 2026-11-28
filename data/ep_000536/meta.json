@@ -1,0 +1,78 @@
+{
+ "seed": 536,
+ "asset_id": "chemiluminescence_immunoassay_analyzer",
+ "name_en": "chemiluminescence_immunoassay_analyzer",
+ "name_zh": "化学发光免疫分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17417,
+  "main_pos": [
+   -0.0744,
+   -0.0743,
+   0.8
+  ],
+  "yaw": 2.1036,
+  "base": [
+   -0.3243,
+   -0.0635,
+   0.8
+  ],
+  "bg_ids": [
+   "metal_block_heater",
+   "magnetic_bead_nucleic_acid_extractor"
+  ],
+  "op": [
+   -0.0744,
+   -0.0743,
+   1.1142
+  ],
+  "op2": [
+   0.0137,
+   -0.0966,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.89071,
+   -0.08053,
+   1.47236
+  ],
+  "quat": [
+   0.60794,
+   0.36555,
+   0.36321,
+   0.60404
+  ],
+  "fovy": 58.194,
+  "azimuth": -0.0064,
+  "elevation": 0.4881,
+  "distance": 1.0927
+ },
+ "path": "ep_000536",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "72456023ebded86a2bbea927dcd519b49147c543733cbaf1c8d1d6a9a55b6c52",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00358,
+ "success": true
+}

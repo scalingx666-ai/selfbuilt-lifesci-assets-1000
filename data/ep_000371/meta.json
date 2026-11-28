@@ -1,0 +1,78 @@
+{
+ "seed": 371,
+ "asset_id": "slide_printer",
+ "name_en": "slide_printer",
+ "name_zh": "玻片打印机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.4786,
+  "main_pos": [
+   0.1291,
+   -0.0155,
+   0.8
+  ],
+  "yaw": -2.5666,
+  "base": [
+   -0.1499,
+   -0.0671,
+   0.8
+  ],
+  "bg_ids": [
+   "ihc_autostainer",
+   "gas_regulator"
+  ],
+  "op": [
+   0.1291,
+   -0.0155,
+   0.9437
+  ],
+  "op2": [
+   0.256,
+   -0.0346,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.30865,
+   -0.52594,
+   1.70506
+  ],
+  "quat": [
+   0.87536,
+   0.33662,
+   -0.12456,
+   -0.32391
+  ],
+  "fovy": 50.521,
+  "azimuth": -2.2796,
+  "elevation": 0.8366,
+  "distance": 1.0037
+ },
+ "path": "ep_000371",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e4b03d7af4c2baefe8c120dd2ed03a309b1f50051ce9769ffa113746ae4fa83d",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00265,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 954,
+ "asset_id": "uv_disinfection_unit",
+ "name_en": "uv_disinfection_unit",
+ "name_zh": "紫外消毒器",
+ "archetype": "sterilizer",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.37761,
+  "main_pos": [
+   0.1232,
+   0.0951,
+   0.8
+  ],
+  "yaw": 2.9362,
+  "base": [
+   -0.18,
+   0.1426,
+   0.8
+  ],
+  "bg_ids": [
+   "library_prep_workstation",
+   "integrating_sphere"
+  ],
+  "op": [
+   0.1232,
+   0.0951,
+   1.0313
+  ],
+  "op2": [
+   0.2036,
+   0.1866,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72024,
+   0.44799,
+   1.80964
+  ],
+  "quat": [
+   0.46681,
+   0.16633,
+   0.29152,
+   0.81819
+  ],
+  "fovy": 45.702,
+  "azimuth": 0.5338,
+  "elevation": 0.8862,
+  "distance": 1.0967
+ },
+ "path": "ep_000954",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "74dbaa66673a348f28f9de196da2a87e86d9ab1aa95a96b025e3c484120a3386",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00265,
+ "success": true
+}

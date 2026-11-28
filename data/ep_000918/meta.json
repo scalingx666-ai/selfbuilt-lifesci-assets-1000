@@ -1,0 +1,76 @@
+{
+ "seed": 918,
+ "asset_id": "fluorescent_protein_quantifier",
+ "name_en": "fluorescent_protein_quantifier",
+ "name_zh": "荧光蛋白定量仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.43711,
+  "main_pos": [
+   -0.089,
+   0.0576,
+   0.8
+  ],
+  "yaw": 0.0078,
+  "base": [
+   -0.089,
+   0.0576,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_irradiance_meter_2",
+   "sampling_sponge"
+  ],
+  "op": [
+   -0.089,
+   0.0576,
+   0.92
+  ],
+  "op2": [
+   -0.0002,
+   0.1388,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.00553,
+   -0.71049,
+   1.5199
+  ],
+  "quat": [
+   0.88888,
+   0.45404,
+   0.02785,
+   0.05452
+  ],
+  "fovy": 44.406,
+  "azimuth": -1.4483,
+  "elevation": 0.6263,
+  "distance": 0.9552
+ },
+ "path": "ep_000918",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "daac944378b4ed8be46d9924831888965a0ec41fbf2e8230d3fe0da6216fa1e2",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

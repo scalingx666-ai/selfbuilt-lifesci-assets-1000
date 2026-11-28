@@ -1,0 +1,79 @@
+{
+ "seed": 69,
+ "asset_id": "fume_hood",
+ "name_en": "fume_hood",
+ "name_zh": "实验室通风柜",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.1866,
+  "main_pos": [
+   0.037,
+   0.073,
+   0.8
+  ],
+  "yaw": 1.475,
+  "base": [
+   -0.2575,
+   0.0805,
+   0.8
+  ],
+  "bg_ids": [
+   "medical_low_temperature_freezer",
+   "hazardous_cabinet"
+  ],
+  "op": [
+   0.037,
+   0.073,
+   1.1142
+  ],
+  "op2": [
+   0.1451,
+   0.1363,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33192,
+   0.71772,
+   1.65716
+  ],
+  "quat": [
+   0.19633,
+   0.08229,
+   0.3777,
+   0.90112
+  ],
+  "fovy": 42.364,
+  "azimuth": 1.1417,
+  "elevation": 0.777,
+  "distance": 0.9943
+ },
+ "path": "ep_000069",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f9349dd5aaf84aa902ea03a5b1deed35c8aa5779771b6a901368bc4e44959cd5",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00175,
+ "success": true
+}

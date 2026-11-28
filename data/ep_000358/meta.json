@@ -1,0 +1,77 @@
+{
+ "seed": 358,
+ "asset_id": "animal_room_cleanliness_monitor",
+ "name_en": "animal_room_cleanliness_monitor",
+ "name_zh": "动物房洁净度监测系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1701,
+  "main_pos": [
+   0.0415,
+   -0.0156,
+   0.8
+  ],
+  "yaw": 1.0224,
+  "base": [
+   -0.2147,
+   -0.0231,
+   0.8
+  ],
+  "bg_ids": [
+   "cleanroom_validation_system",
+   "fluidized_bed_dryer"
+  ],
+  "op": [
+   0.0415,
+   -0.0156,
+   1.1142
+  ],
+  "op2": [
+   0.1436,
+   -0.0899,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.94607,
+   -0.30829,
+   2.08985
+  ],
+  "quat": [
+   0.7597,
+   0.27711,
+   0.20159,
+   0.55266
+  ],
+  "fovy": 48.342,
+  "azimuth": -0.3129,
+  "elevation": 0.8713,
+  "distance": 1.4767
+ },
+ "path": "ep_000358",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "08c2b8c49171de5df0a0f4972b69ee10980464dce98e427e6bd7a95e0ea2f83d",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00292,
+ "success": true
+}

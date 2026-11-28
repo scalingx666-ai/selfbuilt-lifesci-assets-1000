@@ -1,0 +1,76 @@
+{
+ "seed": 492,
+ "asset_id": "hemodialysis_machine",
+ "name_en": "hemodialysis_machine",
+ "name_zh": "血液净化机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.20596,
+  "main_pos": [
+   0.0973,
+   0.0119,
+   0.8
+  ],
+  "yaw": -0.646,
+  "base": [
+   0.0973,
+   0.0119,
+   0.8
+  ],
+  "bg_ids": [
+   "bioluminescence_tomography_system",
+   "electrosurgical_unit"
+  ],
+  "op": [
+   0.0973,
+   0.0119,
+   0.92
+  ],
+  "op2": [
+   0.2366,
+   0.0798,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.16421,
+   0.64594,
+   1.88204
+  ],
+  "quat": [
+   -0.18446,
+   -0.06108,
+   0.30837,
+   0.93121
+  ],
+  "fovy": 56.21,
+  "azimuth": 1.9619,
+  "elevation": 0.9312,
+  "distance": 1.1492
+ },
+ "path": "ep_000492",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c53b3cdb4272af918eea01eec3a8bb7211968346a124497ca4156f6bee554cdd",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

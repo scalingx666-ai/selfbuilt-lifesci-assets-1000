@@ -1,0 +1,76 @@
+{
+ "seed": 470,
+ "asset_id": "cryostat",
+ "name_en": "cryostat",
+ "name_zh": "冷冻切片机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.14729,
+  "main_pos": [
+   -0.07,
+   -0.0633,
+   0.8
+  ],
+  "yaw": -1.3282,
+  "base": [
+   -0.27,
+   -0.1233,
+   0.8
+  ],
+  "bg_ids": [
+   "auto_immunohistochemistry_stainer",
+   "urine_culture_quantitative_analyzer"
+  ],
+  "op": [
+   -0.07,
+   -0.0633,
+   0.86
+  ],
+  "op2": [
+   0.0083,
+   -0.0238,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.19272,
+   0.58208,
+   1.70925
+  ],
+  "quat": [
+   0.17875,
+   0.07027,
+   0.35907,
+   0.91334
+  ],
+  "fovy": 58.069,
+  "azimuth": 1.1843,
+  "elevation": 0.8216,
+  "distance": 1.0232
+ },
+ "path": "ep_000470",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e824776036da167cbb5ea3581db9f438fe4adb7d0c6f20abb40262ae7f6c2e74",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.002,
+ "success": true
+}

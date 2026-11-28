@@ -1,0 +1,76 @@
+{
+ "seed": 728,
+ "asset_id": "tablet_counting_machine",
+ "name_en": "tablet_counting_machine",
+ "name_zh": "药片分装机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.67625,
+  "main_pos": [
+   0.1502,
+   0.0682,
+   0.8
+  ],
+  "yaw": -0.0095,
+  "base": [
+   0.1502,
+   0.0682,
+   0.8
+  ],
+  "bg_ids": [
+   "shaking_incubator",
+   "ocular_biometer"
+  ],
+  "op": [
+   0.1502,
+   0.0682,
+   0.92
+  ],
+  "op2": [
+   0.2375,
+   0.1624,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.02253,
+   0.65959,
+   1.82637
+  ],
+  "quat": [
+   -0.46164,
+   -0.24852,
+   0.40364,
+   0.7498
+  ],
+  "fovy": 59.161,
+  "azimuth": 2.6745,
+  "elevation": 0.5831,
+  "distance": 1.5734
+ },
+ "path": "ep_000728",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0b194eb012ce19b0ceeb4dfeb6e394d79455466e3be4f39db9498e47d7474f56",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

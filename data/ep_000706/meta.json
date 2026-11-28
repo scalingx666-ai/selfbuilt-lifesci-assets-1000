@@ -1,0 +1,78 @@
+{
+ "seed": 706,
+ "asset_id": "engler_viscometer",
+ "name_en": "engler_viscometer",
+ "name_zh": "恩氏粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.39646,
+  "main_pos": [
+   0.0106,
+   0.0026,
+   0.8
+  ],
+  "yaw": -0.7425,
+  "base": [
+   -0.3091,
+   0.0367,
+   0.8
+  ],
+  "bg_ids": [
+   "electronic_balance",
+   "curtain_wall_tester"
+  ],
+  "op": [
+   0.0106,
+   0.0026,
+   0.9144
+  ],
+  "op2": [
+   0.1567,
+   0.0807,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.87203,
+   0.06176,
+   1.72742
+  ],
+  "quat": [
+   0.62141,
+   0.28358,
+   -0.30322,
+   -0.66445
+  ],
+  "fovy": 50.146,
+  "azimuth": 3.0747,
+  "elevation": 0.7146,
+  "distance": 1.1711
+ },
+ "path": "ep_000706",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8ded6ed06221f08f3480fbccf7f1f6dad712a87a4d8a6a4fc031ee43d8f53a8a",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00218,
+ "success": true
+}

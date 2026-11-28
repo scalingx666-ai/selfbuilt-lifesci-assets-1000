@@ -1,0 +1,79 @@
+{
+ "seed": 910,
+ "asset_id": "sediment_thickness_profiler",
+ "name_en": "sediment_thickness_profiler",
+ "name_zh": "沉积物厚度检测设备",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0836,
+   -0.0925,
+   0.8
+  ],
+  "yaw": -2.1733,
+  "base": [
+   -0.1697,
+   -0.1337,
+   0.8
+  ],
+  "bg_ids": [
+   "wax_therapy_machine",
+   "medicine_refrigerator"
+  ],
+  "op": [
+   0.0836,
+   -0.0925,
+   1.1142
+  ],
+  "op2": [
+   0.1952,
+   -0.0573,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13569,
+   0.58571,
+   1.62674
+  ],
+  "quat": [
+   0.03534,
+   0.01485,
+   0.38701,
+   0.92128
+  ],
+  "fovy": 43.62,
+  "azimuth": 1.4941,
+  "elevation": 0.7754,
+  "distance": 0.9525
+ },
+ "path": "ep_000910",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9d54dd9d244340b2a07a6e2ae6ab118246125a9171fed5d8e26caa2121e2735f",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00263,
+ "success": true
+}

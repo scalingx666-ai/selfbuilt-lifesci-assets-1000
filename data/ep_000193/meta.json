@@ -1,0 +1,77 @@
+{
+ "seed": 193,
+ "asset_id": "fluorescent_protein_quantifier",
+ "name_en": "fluorescent_protein_quantifier",
+ "name_zh": "荧光蛋白定量仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.47442,
+  "main_pos": [
+   -0.0345,
+   0.0408,
+   0.8
+  ],
+  "yaw": -2.3178,
+  "base": [
+   -0.3229,
+   0.0428,
+   0.8
+  ],
+  "bg_ids": [
+   "shortwave_therapy_unit",
+   "portable_gas_detector"
+  ],
+  "op": [
+   -0.0345,
+   0.0408,
+   0.9597
+  ],
+  "op2": [
+   0.0408,
+   0.05,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.80136,
+   -0.05421,
+   1.72565
+  ],
+  "quat": [
+   0.6916,
+   0.28833,
+   -0.25483,
+   -0.61124
+  ],
+  "fovy": 52.444,
+  "azimuth": -3.0184,
+  "elevation": 0.7808,
+  "distance": 1.0878
+ },
+ "path": "ep_000193",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cd124ccf90a3cc430f92e3a676d9489a308aceab3c7b35e95ce2e6f17157530f",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00265,
+ "success": true
+}

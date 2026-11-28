@@ -1,0 +1,77 @@
+{
+ "seed": 513,
+ "asset_id": "aerosol_particle_monitor",
+ "name_en": "aerosol_particle_monitor",
+ "name_zh": "悬浮粒子监测仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.66748,
+  "main_pos": [
+   -0.031,
+   0.0062,
+   0.8
+  ],
+  "yaw": -0.5976,
+  "base": [
+   -0.2797,
+   0.0052,
+   0.8
+  ],
+  "bg_ids": [
+   "auto_sampler",
+   "microfluidic_chip_loader"
+  ],
+  "op": [
+   -0.031,
+   0.0062,
+   1.1142
+  ],
+  "op2": [
+   0.0517,
+   0.044,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84602,
+   0.44006,
+   1.35934
+  ],
+  "quat": [
+   -0.43027,
+   -0.2827,
+   0.47075,
+   0.71648
+  ],
+  "fovy": 47.474,
+  "azimuth": 2.6524,
+  "elevation": 0.4082,
+  "distance": 1.006
+ },
+ "path": "ep_000513",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "68088fe2000dac031bacf40d6a88c25942cec599aa8e4f258121d7844b489e6e",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00305,
+ "success": true
+}

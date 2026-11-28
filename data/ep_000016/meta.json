@@ -1,0 +1,78 @@
+{
+ "seed": 16,
+ "asset_id": "uv_irradiance_meter_2",
+ "name_en": "uv_irradiance_meter_2",
+ "name_zh": "紫外照度计",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 2.1978,
+  "main_pos": [
+   0.012,
+   -0.0812,
+   0.8
+  ],
+  "yaw": -0.9545,
+  "base": [
+   -0.3155,
+   -0.1237,
+   0.8
+  ],
+  "bg_ids": [
+   "rotary_vane_pump",
+   "sterilization_validation_thermo"
+  ],
+  "op": [
+   0.012,
+   -0.0812,
+   1.1142
+  ],
+  "op2": [
+   0.1317,
+   -0.1769,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.48398,
+   -0.9031,
+   1.55744
+  ],
+  "quat": [
+   0.84217,
+   0.46782,
+   -0.13021,
+   -0.23441
+  ],
+  "fovy": 61.113,
+  "azimuth": -2.1137,
+  "elevation": 0.5567,
+  "distance": 1.1307
+ },
+ "path": "ep_000016",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0732ec0c4af0c6aa8336ed5de844f4a39003a7def72330f15ed811b6f9fa42e4",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00219,
+ "success": true
+}

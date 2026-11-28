@@ -1,0 +1,79 @@
+{
+ "seed": 629,
+ "asset_id": "torque_wrench",
+ "name_en": "torque_wrench",
+ "name_zh": "扭矩扳手",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.86301,
+  "main_pos": [
+   -0.0756,
+   0.0307,
+   0.8
+  ],
+  "yaw": 2.0843,
+  "base": [
+   -0.335,
+   0.044,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_weathering_chamber",
+   "micro_balance"
+  ],
+  "op": [
+   -0.0756,
+   0.0307,
+   1.1142
+  ],
+  "op2": [
+   0.0396,
+   0.1042,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.23802,
+   -0.05733,
+   1.43429
+  ],
+  "quat": [
+   0.60845,
+   0.40933,
+   -0.3795,
+   -0.56411
+  ],
+  "fovy": 55.91,
+  "azimuth": -3.066,
+  "elevation": 0.3864,
+  "distance": 1.2585
+ },
+ "path": "ep_000629",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d94c4d82af963a743b8a99433bc652938f6716d9f32974fcaf2eb8afd732692a",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00262,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 735,
+ "asset_id": "micrometer",
+ "name_en": "micrometer",
+ "name_zh": "千分尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.85185,
+  "main_pos": [
+   0.1239,
+   0.0969,
+   0.8
+  ],
+  "yaw": -0.4375,
+  "base": [
+   -0.2112,
+   0.1492,
+   0.8
+  ],
+  "bg_ids": [
+   "fire_coating_thickness_gauge",
+   "medical_low_temperature_freezer"
+  ],
+  "op": [
+   0.1239,
+   0.0969,
+   1.1142
+  ],
+  "op2": [
+   0.2592,
+   0.1001,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.16134,
+   1.20389,
+   1.95481
+  ],
+  "quat": [
+   0.01543,
+   0.00688,
+   0.40724,
+   0.91317
+  ],
+  "fovy": 52.938,
+  "azimuth": 1.537,
+  "elevation": 0.7318,
+  "distance": 1.4888
+ },
+ "path": "ep_000735",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c045aa0ef5d2521f95529ad7fef6c6759e0404b710fd88edd4af60414080a6e9",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00167,
+ "success": true
+}

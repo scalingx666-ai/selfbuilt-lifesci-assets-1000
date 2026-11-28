@@ -1,0 +1,78 @@
+{
+ "seed": 701,
+ "asset_id": "metallograph",
+ "name_en": "metallograph",
+ "name_zh": "金相显微仪",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.61085,
+  "main_pos": [
+   0.148,
+   0.0584,
+   0.8
+  ],
+  "yaw": 3.1215,
+  "base": [
+   -0.0992,
+   0.0807,
+   0.8
+  ],
+  "bg_ids": [
+   "gas_cylinder_rack",
+   "thermocouple_logger"
+  ],
+  "op": [
+   0.148,
+   0.0584,
+   1.1142
+  ],
+  "op2": [
+   0.292,
+   0.0184,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.99075,
+   -0.05678,
+   1.51873
+  ],
+  "quat": [
+   0.66309,
+   0.35778,
+   0.31221,
+   0.57864
+  ],
+  "fovy": 43.161,
+  "azimuth": -0.1358,
+  "elevation": 0.5812,
+  "distance": 1.0177
+ },
+ "path": "ep_000701",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "babc45f480a3267b84b27be710b48048941b98952347b4e0a7d42331f44275bb",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00174,
+ "success": true
+}

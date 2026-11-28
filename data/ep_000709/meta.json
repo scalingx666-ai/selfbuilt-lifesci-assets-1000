@@ -1,0 +1,79 @@
+{
+ "seed": 709,
+ "asset_id": "scanning_electron_microscope",
+ "name_en": "scanning_electron_microscope",
+ "name_zh": "扫描电镜",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.19764,
+  "main_pos": [
+   0.0562,
+   -0.0022,
+   0.8
+  ],
+  "yaw": -2.439,
+  "base": [
+   -0.1947,
+   0.0047,
+   0.8
+  ],
+  "bg_ids": [
+   "microarray_hybridizer",
+   "digital_pathology_workstation"
+  ],
+  "op": [
+   0.0562,
+   -0.0022,
+   1.1142
+  ],
+  "op2": [
+   0.1983,
+   -0.0194,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.23585,
+   1.4279,
+   1.55394
+  ],
+  "quat": [
+   -0.08344,
+   -0.05613,
+   0.55534,
+   0.82552
+  ],
+  "fovy": 49.805,
+  "azimuth": 1.7723,
+  "elevation": 0.3865,
+  "distance": 1.5758
+ },
+ "path": "ep_000709",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f68ce74ea16bfd4f5c6b5752d69bf6c7cad8671b6778d8a8d18c096ef709301b",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00262,
+ "success": true
+}

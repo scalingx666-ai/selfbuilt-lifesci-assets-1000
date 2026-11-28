@@ -1,0 +1,77 @@
+{
+ "seed": 458,
+ "asset_id": "fire_extinguisher",
+ "name_en": "fire_extinguisher",
+ "name_zh": "灭火器",
+ "archetype": "safety_fixture",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.25373,
+  "main_pos": [
+   -0.0189,
+   -0.082,
+   0.8
+  ],
+  "yaw": -2.5642,
+  "base": [
+   -0.3538,
+   -0.0764,
+   0.8
+  ],
+  "bg_ids": [
+   "infrared_therapy_unit",
+   "auto_immunohistochemistry_stainer"
+  ],
+  "op": [
+   -0.0189,
+   -0.082,
+   1.1142
+  ],
+  "op2": [
+   0.1287,
+   -0.052,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63423,
+   -0.9483,
+   1.53019
+  ],
+  "quat": [
+   0.81166,
+   0.49036,
+   0.16414,
+   0.27168
+  ],
+  "fovy": 43.897,
+  "azimuth": -0.9248,
+  "elevation": 0.4839,
+  "distance": 1.2257
+ },
+ "path": "ep_000458",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "27a8a736cb71126e9e3fd3467a5b5a77e41d8dfadbebbf6c578a0ca725c25793",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0019,
+ "success": true
+}

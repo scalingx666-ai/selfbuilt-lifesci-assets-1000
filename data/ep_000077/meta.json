@@ -1,0 +1,76 @@
+{
+ "seed": 77,
+ "asset_id": "ultracentrifuge",
+ "name_en": "ultracentrifuge",
+ "name_zh": "超速离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.99328,
+  "main_pos": [
+   0.0433,
+   -0.0512,
+   0.8
+  ],
+  "yaw": -1.0402,
+  "base": [
+   0.0433,
+   -0.0512,
+   0.8
+  ],
+  "bg_ids": [
+   "dental_cadcam_furnace",
+   "slide_scanning_digital_pathology_system"
+  ],
+  "op": [
+   0.0433,
+   -0.0512,
+   0.92
+  ],
+  "op2": [
+   0.1388,
+   -0.0732,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.71412,
+   0.0535,
+   1.68626
+  ],
+  "quat": [
+   0.60361,
+   0.25917,
+   -0.29747,
+   -0.69281
+  ],
+  "fovy": 59.57,
+  "azimuth": 3.0042,
+  "elevation": 0.7597,
+  "distance": 1.0546
+ },
+ "path": "ep_000077",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b8cae75c8db9129a86354fdf6bcfc645e0ca3bfa26c35bb41809a2a86b35d5de",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

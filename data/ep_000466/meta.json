@@ -1,0 +1,78 @@
+{
+ "seed": 466,
+ "asset_id": "extraction_shaker",
+ "name_en": "extraction_shaker",
+ "name_zh": "萃取震荡器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.43494,
+  "main_pos": [
+   -0.0191,
+   0.0163,
+   0.8
+  ],
+  "yaw": 1.9711,
+  "base": [
+   -0.3035,
+   0.0728,
+   0.8
+  ],
+  "bg_ids": [
+   "laminar_flow_hood",
+   "microbe_sampling_transport_case"
+  ],
+  "op": [
+   -0.0191,
+   0.0163,
+   0.9292
+  ],
+  "op2": [
+   0.0744,
+   0.0135,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61796,
+   -0.06127,
+   1.71965
+  ],
+  "quat": [
+   0.70918,
+   0.24754,
+   -0.21755,
+   -0.62327
+  ],
+  "fovy": 54.35,
+  "azimuth": -3.0128,
+  "elevation": 0.8991,
+  "distance": 0.9704
+ },
+ "path": "ep_000466",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "844cbbbe4766c904fcc08c7f396811bf832bc33fe39754f7ed4e7777fdaeaff4",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00275,
+ "success": true
+}

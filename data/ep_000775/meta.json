@@ -1,0 +1,79 @@
+{
+ "seed": 775,
+ "asset_id": "rf_therapy_controller",
+ "name_en": "rf_therapy_controller",
+ "name_zh": "射频疗控仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.48714,
+  "main_pos": [
+   0.0303,
+   -0.0483,
+   0.8
+  ],
+  "yaw": 1.0403,
+  "base": [
+   -0.225,
+   -0.0416,
+   0.8
+  ],
+  "bg_ids": [
+   "auto_sampler",
+   "protein_extract_aliquoter"
+  ],
+  "op": [
+   0.0303,
+   -0.0483,
+   0.9406
+  ],
+  "op2": [
+   0.1507,
+   0.0257,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.12819,
+   0.12475,
+   1.44333
+  ],
+  "quat": [
+   0.54253,
+   0.36304,
+   -0.42129,
+   -0.62959
+  ],
+  "fovy": 50.239,
+  "azimuth": 2.9933,
+  "elevation": 0.3914,
+  "distance": 1.2671
+ },
+ "path": "ep_000775",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c6a3ca12a701b78b5add903a2f7cbee38e2343bb15474ea8f7737756cb7143e4",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00299,
+ "success": true
+}

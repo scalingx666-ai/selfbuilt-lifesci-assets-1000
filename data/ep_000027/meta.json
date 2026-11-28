@@ -1,0 +1,76 @@
+{
+ "seed": 27,
+ "asset_id": "retroreflectometer",
+ "name_en": "retroreflectometer",
+ "name_zh": "反射式逆反射仪",
+ "archetype": "optical",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.16999,
+  "main_pos": [
+   -0.0184,
+   -0.0758,
+   0.8
+  ],
+  "yaw": -1.1084,
+  "base": [
+   -0.0184,
+   -0.0758,
+   0.8
+  ],
+  "bg_ids": [
+   "c_arm_xray_system",
+   "hazardous_cabinet"
+  ],
+  "op": [
+   -0.0184,
+   -0.0758,
+   0.92
+  ],
+  "op2": [
+   0.1261,
+   -0.0178,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.46753,
+   -0.70062,
+   1.75859
+  ],
+  "quat": [
+   0.87468,
+   0.36005,
+   0.12352,
+   0.30008
+  ],
+  "fovy": 57.788,
+  "azimuth": -0.9098,
+  "elevation": 0.7898,
+  "distance": 1.1244
+ },
+ "path": "ep_000027",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fa46d1cc2c6efb6890bcef9cc639c65279680e556abe304c8f1bbaf7ebcfb016",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

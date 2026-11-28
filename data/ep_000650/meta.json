@@ -1,0 +1,76 @@
+{
+ "seed": 650,
+ "asset_id": "glove_box",
+ "name_en": "glove_box",
+ "name_zh": "厌氧手套箱",
+ "archetype": "glovebox",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.36326,
+  "main_pos": [
+   0.0527,
+   0.0547,
+   0.8
+  ],
+  "yaw": 0.9669,
+  "base": [
+   -0.1473,
+   -0.0053,
+   0.8
+  ],
+  "bg_ids": [
+   "ground_penetrating_radar",
+   "sterilization_validation_thermo"
+  ],
+  "op": [
+   0.0527,
+   0.0547,
+   0.86
+  ],
+  "op2": [
+   0.1397,
+   0.0749,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25942,
+   -0.76822,
+   1.54036
+  ],
+  "quat": [
+   0.86605,
+   0.46632,
+   -0.08547,
+   -0.15873
+  ],
+  "fovy": 43.508,
+  "azimuth": -1.9333,
+  "elevation": 0.5829,
+  "distance": 1.0543
+ },
+ "path": "ep_000650",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a006bb2e99ec3b53a82ecd447f265ce96f89f5e1f1c2c96499a576a329312e65",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00212,
+ "success": true
+}

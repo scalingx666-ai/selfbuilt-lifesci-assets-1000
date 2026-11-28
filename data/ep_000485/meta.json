@@ -1,0 +1,78 @@
+{
+ "seed": 485,
+ "asset_id": "anesthesia_monitor",
+ "name_en": "anesthesia_monitor",
+ "name_zh": "麻醉监护仪",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.64078,
+  "main_pos": [
+   -0.0,
+   0.0143,
+   0.8
+  ],
+  "yaw": 0.5431,
+  "base": [
+   -0.321,
+   0.0431,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_weathering_chamber",
+   "medical_low_temperature_freezer"
+  ],
+  "op": [
+   -0.0,
+   0.0143,
+   1.0226
+  ],
+  "op2": [
+   0.1342,
+   -0.0132,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.01546,
+   -0.05787,
+   1.59064
+  ],
+  "quat": [
+   0.63931,
+   0.356,
+   0.3316,
+   0.59548
+  ],
+  "fovy": 51.273,
+  "azimuth": -0.071,
+  "elevation": 0.5546,
+  "distance": 1.1975
+ },
+ "path": "ep_000485",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d7610cab57cb93a542ef5b1bbfcc3c97bc99fc9c1e45fe4b156949e8adbb17c2",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.002,
+ "success": true
+}

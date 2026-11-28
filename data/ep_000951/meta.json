@@ -1,0 +1,76 @@
+{
+ "seed": 951,
+ "asset_id": "dental_xray_machine",
+ "name_en": "dental_xray_machine",
+ "name_zh": "牙科 X 线机",
+ "archetype": "imager",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.30839,
+  "main_pos": [
+   -0.0108,
+   0.0978,
+   0.8
+  ],
+  "yaw": 2.3627,
+  "base": [
+   -0.2108,
+   0.0378,
+   0.8
+  ],
+  "bg_ids": [
+   "leukocyte_differential_counter",
+   "fluorometer"
+  ],
+  "op": [
+   -0.0108,
+   0.0978,
+   0.86
+  ],
+  "op2": [
+   0.0776,
+   -0.0009,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.54145,
+   -1.25594,
+   1.43731
+  ],
+  "quat": [
+   0.79582,
+   0.57636,
+   -0.10894,
+   -0.15041
+  ],
+  "fovy": 45.22,
+  "azimuth": -1.9444,
+  "elevation": 0.3172,
+  "distance": 1.5304
+ },
+ "path": "ep_000951",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4de22f80a1dd7d361d75cf1d156e8f77cc2fd8cf7e79cb0893fb09c1e8dc2d01",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00106,
+ "success": true
+}

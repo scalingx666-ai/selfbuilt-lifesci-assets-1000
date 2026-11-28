@@ -1,0 +1,76 @@
+{
+ "seed": 798,
+ "asset_id": "smear_centrifuge",
+ "name_en": "smear_centrifuge",
+ "name_zh": "涂片离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.71295,
+  "main_pos": [
+   0.0563,
+   -0.0534,
+   0.8
+  ],
+  "yaw": -2.116,
+  "base": [
+   0.0563,
+   -0.0534,
+   0.8
+  ],
+  "bg_ids": [
+   "electromagnetic_field_meter",
+   "sample_dilution_workstation"
+  ],
+  "op": [
+   0.0563,
+   -0.0534,
+   0.92
+  ],
+  "op2": [
+   0.1558,
+   -0.1252,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.3214,
+   -1.06765,
+   1.56977
+  ],
+  "quat": [
+   0.84971,
+   0.49655,
+   -0.08946,
+   -0.15309
+  ],
+  "fovy": 61.342,
+  "azimuth": -1.9273,
+  "elevation": 0.5131,
+  "distance": 1.2422
+ },
+ "path": "ep_000798",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "509840088113869563a569d518cba00220923f7958b8ac8febefa23f90313710",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

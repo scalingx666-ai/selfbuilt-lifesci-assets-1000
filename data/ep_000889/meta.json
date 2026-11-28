@@ -1,0 +1,77 @@
+{
+ "seed": 889,
+ "asset_id": "fire_point_tester",
+ "name_en": "fire_point_tester",
+ "name_zh": "燃点测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.39174,
+  "main_pos": [
+   0.1186,
+   -0.0574,
+   0.8
+  ],
+  "yaw": -2.1413,
+  "base": [
+   -0.1334,
+   -0.0448,
+   0.8
+  ],
+  "bg_ids": [
+   "column_oven",
+   "waste_sampler"
+  ],
+  "op": [
+   0.1186,
+   -0.0574,
+   0.8987
+  ],
+  "op2": [
+   0.2351,
+   -0.0161,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.79237,
+   0.47312,
+   1.69008
+  ],
+  "quat": [
+   -0.44146,
+   -0.23127,
+   0.40231,
+   0.76797
+  ],
+  "fovy": 56.913,
+  "azimuth": 2.6142,
+  "elevation": 0.6057,
+  "distance": 1.2824
+ },
+ "path": "ep_000889",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e8e1dc512600c14f5e369e2622f5138e6f78f6c11f139b821d076a998c5369c4",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00293,
+ "success": true
+}

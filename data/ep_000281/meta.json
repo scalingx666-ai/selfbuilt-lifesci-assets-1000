@@ -1,0 +1,78 @@
+{
+ "seed": 281,
+ "asset_id": "soil_sampler",
+ "name_en": "soil_sampler",
+ "name_zh": "土壤采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.1357,
+   -0.0542,
+   0.8
+  ],
+  "yaw": -0.1425,
+  "base": [
+   -0.1893,
+   -0.0008,
+   0.8
+  ],
+  "bg_ids": [
+   "western_blot_imager",
+   "electrolyte_analyzer"
+  ],
+  "op": [
+   0.1357,
+   -0.0542,
+   1.1142
+  ],
+  "op2": [
+   0.2343,
+   -0.0171,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.16966,
+   0.74674,
+   1.84597
+  ],
+  "quat": [
+   0.3889,
+   0.20629,
+   0.42074,
+   0.79321
+  ],
+  "fovy": 42.439,
+  "azimuth": 0.6591,
+  "elevation": 0.5954,
+  "distance": 1.5797
+ },
+ "path": "ep_000281",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e9ae3eb9643f260c7feb12da8a211401b0c91f863025a227d41702123a7eb4eb",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00194,
+ "success": true
+}

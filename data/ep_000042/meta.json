@@ -1,0 +1,76 @@
+{
+ "seed": 42,
+ "asset_id": "ihc_autostainer",
+ "name_en": "ihc_autostainer",
+ "name_zh": "免疫组化自动染色机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.21623,
+  "main_pos": [
+   0.0141,
+   0.0717,
+   0.8
+  ],
+  "yaw": 1.2401,
+  "base": [
+   0.0141,
+   0.0717,
+   0.8
+  ],
+  "bg_ids": [
+   "laryngoscope",
+   "eeg_monitor"
+  ],
+  "op": [
+   0.0141,
+   0.0717,
+   0.92
+  ],
+  "op2": [
+   0.0916,
+   0.1668,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.09749,
+   -0.70326,
+   1.56827
+  ],
+  "quat": [
+   0.8959,
+   0.43848,
+   -0.03141,
+   -0.06417
+  ],
+  "fovy": 58.553,
+  "azimuth": -1.7138,
+  "elevation": 0.6605,
+  "distance": 0.9915
+ },
+ "path": "ep_000042",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b5faac14d11137abc13e90ac77c32d138281189905a1a609cc4f8ac047625078",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

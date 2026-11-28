@@ -1,0 +1,76 @@
+{
+ "seed": 906,
+ "asset_id": "anesthesia_mask",
+ "name_en": "anesthesia_mask",
+ "name_zh": "麻醉面罩",
+ "archetype": "soft_gear",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.63826,
+  "main_pos": [
+   -0.0798,
+   -0.0089,
+   0.8
+  ],
+  "yaw": 1.5384,
+  "base": [
+   -0.2798,
+   -0.0689,
+   0.8
+  ],
+  "bg_ids": [
+   "blood_gas_analyzer",
+   "mic_mic_measurement_instrument"
+  ],
+  "op": [
+   -0.0798,
+   -0.0089,
+   0.86
+  ],
+  "op2": [
+   -0.008,
+   -0.0573,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.01044,
+   -0.21621,
+   1.65586
+  ],
+  "quat": [
+   0.67402,
+   0.37293,
+   0.30871,
+   0.55795
+  ],
+  "fovy": 50.598,
+  "azimuth": -0.1879,
+  "elevation": 0.5601,
+  "distance": 1.3099
+ },
+ "path": "ep_000906",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6276ebae60df50ae82dbd7233f7d4f1fe1a33082c7c307bb80eb215997e426a0",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00049,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 830,
+ "asset_id": "volumetric_flask",
+ "name_en": "volumetric_flask",
+ "name_zh": "容量瓶",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.26532,
+  "main_pos": [
+   -0.0758,
+   0.0521,
+   0.8
+  ],
+  "yaw": -1.2761,
+  "base": [
+   -0.3952,
+   0.0594,
+   0.8
+  ],
+  "bg_ids": [
+   "lever_indicator",
+   "fat_analyzer_soxhlet"
+  ],
+  "op": [
+   -0.0758,
+   0.0521,
+   0.9329
+  ],
+  "op2": [
+   0.0193,
+   0.0795,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.89758,
+   0.97364,
+   1.66379
+  ],
+  "quat": [
+   0.3383,
+   0.20447,
+   0.47514,
+   0.78612
+  ],
+  "fovy": 44.294,
+  "azimuth": 0.758,
+  "elevation": 0.4835,
+  "distance": 1.514
+ },
+ "path": "ep_000830",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c80b4529c436b65fe7002b53b47fb82c12c79f0b40f5e708ac3127495321e065",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00227,
+ "success": true
+}

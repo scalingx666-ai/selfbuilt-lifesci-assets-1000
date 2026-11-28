@@ -1,0 +1,79 @@
+{
+ "seed": 740,
+ "asset_id": "universal_testing_machine",
+ "name_en": "universal_testing_machine",
+ "name_zh": "万能试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.25875,
+  "main_pos": [
+   0.0943,
+   -0.0782,
+   0.8
+  ],
+  "yaw": 2.2211,
+  "base": [
+   -0.1841,
+   -0.1183,
+   0.8
+  ],
+  "bg_ids": [
+   "millimeter_wave_therapy_unit",
+   "interferon_gamma_release_assay_analyzer"
+  ],
+  "op": [
+   0.0943,
+   -0.0782,
+   1.1142
+  ],
+  "op2": [
+   0.2245,
+   0.0106,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.33819,
+   0.1242,
+   1.62705
+  ],
+  "quat": [
+   0.555,
+   0.33418,
+   0.39295,
+   0.6526
+  ],
+  "fovy": 52.977,
+  "azimuth": 0.1613,
+  "elevation": 0.4868,
+  "distance": 1.4259
+ },
+ "path": "ep_000740",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3bba74776c605870105adca728e087bea23f0fefa02d1487adf525837d15f24f",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00233,
+ "success": true
+}

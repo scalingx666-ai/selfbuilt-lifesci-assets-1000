@@ -1,0 +1,76 @@
+{
+ "seed": 803,
+ "asset_id": "defibrillator",
+ "name_en": "defibrillator",
+ "name_zh": "除颤仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.1478,
+  "main_pos": [
+   0.032,
+   -0.0215,
+   0.8
+  ],
+  "yaw": 1.219,
+  "base": [
+   0.032,
+   -0.0215,
+   0.8
+  ],
+  "bg_ids": [
+   "free_fatty_acid_analyzer",
+   "optical_microscope"
+  ],
+  "op": [
+   0.032,
+   -0.0215,
+   0.92
+  ],
+  "op2": [
+   0.1555,
+   -0.0781,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.77267,
+   -0.58731,
+   1.55002
+  ],
+  "quat": [
+   0.77225,
+   0.43732,
+   -0.2271,
+   -0.40102
+  ],
+  "fovy": 52.858,
+  "azimuth": -2.5287,
+  "elevation": 0.5403,
+  "distance": 1.1471
+ },
+ "path": "ep_000803",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "447285a9d7ca3869e835fdab7b158710e62ddf83e63cd7dd95377df976dd465c",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

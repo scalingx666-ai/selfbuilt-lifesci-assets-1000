@@ -1,0 +1,76 @@
+{
+ "seed": 72,
+ "asset_id": "particle_counter",
+ "name_en": "particle_counter",
+ "name_zh": "洁净室尘埃粒子计数器",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 2.47994,
+  "main_pos": [
+   -0.0983,
+   -0.0537,
+   0.8
+  ],
+  "yaw": -2.4238,
+  "base": [
+   -0.0983,
+   -0.0537,
+   0.8
+  ],
+  "bg_ids": [
+   "cryo_electron_microscope",
+   "pesticide_residue_analyzer"
+  ],
+  "op": [
+   -0.0983,
+   -0.0537,
+   0.92
+  ],
+  "op2": [
+   0.029,
+   -0.0916,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72699,
+   0.29255,
+   1.8851
+  ],
+  "quat": [
+   0.51326,
+   0.20764,
+   0.31229,
+   0.77196
+  ],
+  "fovy": 57.743,
+  "azimuth": 0.3973,
+  "elevation": 0.802,
+  "distance": 1.2871
+ },
+ "path": "ep_000072",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0974fa82e6c005f00f6edc69239bd340c8749baf20b2d546b13a76b41f287805",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

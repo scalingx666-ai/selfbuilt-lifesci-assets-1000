@@ -1,0 +1,76 @@
+{
+ "seed": 437,
+ "asset_id": "magnetic_particle_flaw_detector",
+ "name_en": "magnetic_particle_flaw_detector",
+ "name_zh": "磁粉探伤仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.40786,
+  "main_pos": [
+   0.105,
+   -0.0184,
+   0.8
+  ],
+  "yaw": 2.6694,
+  "base": [
+   0.105,
+   -0.0184,
+   0.8
+  ],
+  "bg_ids": [
+   "radon_detector",
+   "acidity_meter"
+  ],
+  "op": [
+   0.105,
+   -0.0184,
+   0.8963
+  ],
+  "op2": [
+   0.184,
+   -0.0441,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52753,
+   0.6213,
+   2.14963
+  ],
+  "quat": [
+   -0.36031,
+   -0.1209,
+   0.29424,
+   0.87692
+  ],
+  "fovy": 51.843,
+  "azimuth": 2.3505,
+  "elevation": 0.9233,
+  "distance": 1.4915
+ },
+ "path": "ep_000437",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "04a5f287aca1b0757731f3d5b08885f53b51eae96994072a71ec82d71cb87959",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

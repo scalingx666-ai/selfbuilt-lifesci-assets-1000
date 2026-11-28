@@ -1,0 +1,77 @@
+{
+ "seed": 713,
+ "asset_id": "medical_gas_terminal",
+ "name_en": "medical_gas_terminal",
+ "name_zh": "医用气体终端",
+ "archetype": "gas_cylinder",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.20639,
+  "main_pos": [
+   0.0261,
+   0.0755,
+   0.8
+  ],
+  "yaw": -2.9769,
+  "base": [
+   -0.2988,
+   0.1313,
+   0.8
+  ],
+  "bg_ids": [
+   "slump_cone",
+   "universal_testing_machine"
+  ],
+  "op": [
+   0.0261,
+   0.0755,
+   1.1142
+  ],
+  "op2": [
+   0.1393,
+   0.0704,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.504,
+   -0.57343,
+   1.86962
+  ],
+  "quat": [
+   0.88831,
+   0.33691,
+   0.11068,
+   0.29181
+  ],
+  "fovy": 61.992,
+  "azimuth": -0.936,
+  "elevation": 0.8458,
+  "distance": 1.2153
+ },
+ "path": "ep_000713",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9b41fd1c55c66f233a820aad68da67cf9563294b968e6f8aba869f54f6e05c6d",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00214,
+ "success": true
+}

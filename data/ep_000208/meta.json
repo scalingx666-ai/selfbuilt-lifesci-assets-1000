@@ -1,0 +1,77 @@
+{
+ "seed": 208,
+ "asset_id": "pcr_thermal_cycler",
+ "name_en": "pcr_thermal_cycler",
+ "name_zh": "PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.60384,
+  "main_pos": [
+   0.0773,
+   -0.0585,
+   0.8
+  ],
+  "yaw": 0.2999,
+  "base": [
+   -0.2476,
+   -0.112,
+   0.8
+  ],
+  "bg_ids": [
+   "temperature_humidity_data_logger",
+   "atomic_absorption_spectrophotometer"
+  ],
+  "op": [
+   0.0773,
+   -0.0585,
+   0.9308
+  ],
+  "op2": [
+   0.2214,
+   -0.0005,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.2318,
+   -1.28613,
+   1.43697
+  ],
+  "quat": [
+   0.81612,
+   0.56464,
+   -0.06999,
+   -0.10116
+  ],
+  "fovy": 42.808,
+  "azimuth": -1.8175,
+  "elevation": 0.3603,
+  "distance": 1.3528
+ },
+ "path": "ep_000208",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "389281de4a2cf7c2ceae081f2a3f0b45880faa9f5648a1d8b92be17b3a75c44e",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00142,
+ "success": true
+}

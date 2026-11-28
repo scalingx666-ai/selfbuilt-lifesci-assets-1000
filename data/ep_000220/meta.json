@@ -1,0 +1,76 @@
+{
+ "seed": 220,
+ "asset_id": "cold_chain_validation_system",
+ "name_en": "cold_chain_validation_system",
+ "name_zh": "冷链验证设备",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.19382,
+  "main_pos": [
+   -0.0531,
+   0.0793,
+   0.8
+  ],
+  "yaw": 2.6215,
+  "base": [
+   -0.2531,
+   0.0193,
+   0.8
+  ],
+  "bg_ids": [
+   "vibration_monitor",
+   "stool_culture_analyzer"
+  ],
+  "op": [
+   -0.0531,
+   0.0793,
+   0.86
+  ],
+  "op2": [
+   0.0434,
+   0.1313,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.51427,
+   0.63425,
+   1.78672
+  ],
+  "quat": [
+   -0.31814,
+   -0.11932,
+   0.33027,
+   0.88061
+  ],
+  "fovy": 54.051,
+  "azimuth": 2.2642,
+  "elevation": 0.8532,
+  "distance": 1.0974
+ },
+ "path": "ep_000220",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6b1bfa001145eaac8cb742268d41869f2411c8c2bf865abdad4bb375ab483b20",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01695,
+ "success": true
+}

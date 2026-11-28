@@ -1,0 +1,78 @@
+{
+ "seed": 902,
+ "asset_id": "digestion_unit",
+ "name_en": "digestion_unit",
+ "name_zh": "消解仪",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.49558,
+  "main_pos": [
+   0.1366,
+   0.0592,
+   0.8
+  ],
+  "yaw": 0.576,
+  "base": [
+   -0.1155,
+   0.0754,
+   0.8
+  ],
+  "bg_ids": [
+   "universal_testing_machine",
+   "smoke_density_tester"
+  ],
+  "op": [
+   0.1366,
+   0.0592,
+   0.9981
+  ],
+  "op2": [
+   0.218,
+   0.0797,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79309,
+   1.16744,
+   1.64102
+  ],
+  "quat": [
+   0.22633,
+   0.13635,
+   0.4977,
+   0.82612
+  ],
+  "fovy": 48.932,
+  "azimuth": 1.036,
+  "elevation": 0.4864,
+  "distance": 1.457
+ },
+ "path": "ep_000902",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ca000bec2e4132072777727023f99dac5215044653e58cfc762b43e353b84c23",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00352,
+ "success": true
+}

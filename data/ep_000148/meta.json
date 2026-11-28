@@ -1,0 +1,77 @@
+{
+ "seed": 148,
+ "asset_id": "pcr_reagent_aliquoter",
+ "name_en": "pcr_reagent_aliquoter",
+ "name_zh": "PCR 试剂分装机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.46791,
+  "main_pos": [
+   0.043,
+   0.0477,
+   0.8
+  ],
+  "yaw": 1.0711,
+  "base": [
+   -0.283,
+   0.0814,
+   0.8
+  ],
+  "bg_ids": [
+   "pathology_slide_scanner",
+   "metallographic_microscope"
+  ],
+  "op": [
+   0.043,
+   0.0477,
+   0.931
+  ],
+  "op2": [
+   0.1439,
+   0.1366,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.41709,
+   -0.46001,
+   1.88801
+  ],
+  "quat": [
+   0.88624,
+   0.29172,
+   -0.11251,
+   -0.3418
+  ],
+  "fovy": 48.728,
+  "azimuth": -2.307,
+  "elevation": 0.9348,
+  "distance": 1.1535
+ },
+ "path": "ep_000148",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "68360dd14d7ea6fc610de358f28b818973a32a9952ad678529a7cf34b54b721e",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00232,
+ "success": true
+}

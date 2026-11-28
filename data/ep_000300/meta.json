@@ -1,0 +1,78 @@
+{
+ "seed": 300,
+ "asset_id": "confocal_laser_scanning_microscope",
+ "name_en": "confocal_laser_scanning_microscope",
+ "name_zh": "共聚焦激光扫描显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.7694,
+  "main_pos": [
+   0.0456,
+   -0.024,
+   0.8
+  ],
+  "yaw": -1.5596,
+  "base": [
+   -0.2422,
+   -0.0474,
+   0.8
+  ],
+  "bg_ids": [
+   "transmission_electron_microscope",
+   "data_analysis_server"
+  ],
+  "op": [
+   0.0456,
+   -0.024,
+   1.1142
+  ],
+  "op2": [
+   0.1758,
+   0.0422,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.87706,
+   -0.73151,
+   1.32417
+  ],
+  "quat": [
+   0.72272,
+   0.53097,
+   -0.26196,
+   -0.35656
+  ],
+  "fovy": 57.92,
+  "azimuth": -2.4874,
+  "elevation": 0.3035,
+  "distance": 1.2184
+ },
+ "path": "ep_000300",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "7930337a1ed7391614fd25ba76eab6e3a477b1ded756f733efbd454479df7029",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00253,
+ "success": true
+}

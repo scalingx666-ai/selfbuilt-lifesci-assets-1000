@@ -1,0 +1,79 @@
+{
+ "seed": 835,
+ "asset_id": "clinical_chemistry_analyzer",
+ "name_en": "clinical_chemistry_analyzer",
+ "name_zh": "生化分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.24613,
+  "main_pos": [
+   0.0815,
+   -0.0359,
+   0.8
+  ],
+  "yaw": -2.2116,
+  "base": [
+   -0.2359,
+   -0.0383,
+   0.8
+  ],
+  "bg_ids": [
+   "membrane_filtration_system",
+   "hardness_tester"
+  ],
+  "op": [
+   0.0815,
+   -0.0359,
+   1.1142
+  ],
+  "op2": [
+   0.1871,
+   -0.0121,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.1833,
+   -0.60746,
+   1.90972
+  ],
+  "quat": [
+   0.76616,
+   0.37848,
+   0.23003,
+   0.46566
+  ],
+  "fovy": 54.921,
+  "azimuth": -0.4785,
+  "elevation": 0.6531,
+  "distance": 1.5629
+ },
+ "path": "ep_000835",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d57ce001ddc47a1883d55649f3e594c7eddbb84a80ea463fbfe2f1c17c563b49",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00181,
+ "success": true
+}

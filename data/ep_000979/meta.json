@@ -1,0 +1,77 @@
+{
+ "seed": 979,
+ "asset_id": "blister_packaging_machine",
+ "name_en": "blister_packaging_machine",
+ "name_zh": "口服固体剂型包装机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.172,
+  "main_pos": [
+   -0.0021,
+   -0.0328,
+   0.8
+  ],
+  "yaw": 0.5991,
+  "base": [
+   -0.3135,
+   -0.0824,
+   0.8
+  ],
+  "bg_ids": [
+   "immunofluorescence_analyzer",
+   "treatment_planning_system"
+  ],
+  "op": [
+   -0.0021,
+   -0.0328,
+   1.1142
+  ],
+  "op2": [
+   0.11,
+   -0.1327,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.42388,
+   -1.03058,
+   1.78864
+  ],
+  "quat": [
+   0.8782,
+   0.43429,
+   0.08883,
+   0.17963
+  ],
+  "fovy": 49.027,
+  "azimuth": -1.1673,
+  "elevation": 0.6523,
+  "distance": 1.3652
+ },
+ "path": "ep_000979",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a9c359e41edd180a2726ec81e92d8a9009e6917b3bd681121cfbd8bdcdf7e99b",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00237,
+ "success": true
+}

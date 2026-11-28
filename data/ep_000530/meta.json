@@ -1,0 +1,78 @@
+{
+ "seed": 530,
+ "asset_id": "hydrogen_peroxide_disinfector",
+ "name_en": "hydrogen_peroxide_disinfector",
+ "name_zh": "过氧化氢消毒机",
+ "archetype": "sterilizer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.33341,
+  "main_pos": [
+   -0.0638,
+   0.0832,
+   0.8
+  ],
+  "yaw": 0.4028,
+  "base": [
+   -0.3509,
+   0.1133,
+   0.8
+  ],
+  "bg_ids": [
+   "evaporative_light_scattering_detector",
+   "vibration_test_table"
+  ],
+  "op": [
+   -0.0638,
+   0.0832,
+   1.034
+  ],
+  "op2": [
+   0.0358,
+   0.1762,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67443,
+   -0.75796,
+   1.35821
+  ],
+  "quat": [
+   0.78366,
+   0.53898,
+   -0.175,
+   -0.25445
+  ],
+  "fovy": 52.2,
+  "azimuth": -2.1987,
+  "elevation": 0.3659,
+  "distance": 1.1131
+ },
+ "path": "ep_000530",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c01ba031b7ba868ee440e0cfd7bf1ef4f836dd255cb79d7474fc925d0979bc2f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00282,
+ "success": true
+}

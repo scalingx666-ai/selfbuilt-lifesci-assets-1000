@@ -1,0 +1,78 @@
+{
+ "seed": 695,
+ "asset_id": "digital_radiography_system",
+ "name_en": "digital_radiography_system",
+ "name_zh": "DR 系统",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.27674,
+  "main_pos": [
+   -0.0174,
+   0.0896,
+   0.8
+  ],
+  "yaw": 2.0687,
+  "base": [
+   -0.2884,
+   0.0854,
+   0.8
+  ],
+  "bg_ids": [
+   "visible_light_transmittance_meter",
+   "flue_gas_analyzer"
+  ],
+  "op": [
+   -0.0174,
+   0.0896,
+   1.1125
+  ],
+  "op2": [
+   0.1006,
+   0.1344,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.84892,
+   -0.29853,
+   1.90612
+  ],
+  "quat": [
+   0.77515,
+   0.32184,
+   0.20847,
+   0.5021
+  ],
+  "fovy": 56.963,
+  "azimuth": -0.4212,
+  "elevation": 0.7837,
+  "distance": 1.3403
+ },
+ "path": "ep_000695",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "25d63998237d7145002bde5a3cf49ee4ef59559d7df6ee43cb536138853d4392",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00268,
+ "success": true
+}

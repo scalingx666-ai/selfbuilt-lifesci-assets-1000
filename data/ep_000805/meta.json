@@ -1,0 +1,79 @@
+{
+ "seed": 805,
+ "asset_id": "stool_culture_analyzer",
+ "name_en": "stool_culture_analyzer",
+ "name_zh": "粪便培养分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.50898,
+  "main_pos": [
+   -0.0736,
+   -0.0629,
+   0.8
+  ],
+  "yaw": -0.7089,
+  "base": [
+   -0.3999,
+   -0.0998,
+   0.8
+  ],
+  "bg_ids": [
+   "electronic_pipette",
+   "glassware_verification_system"
+  ],
+  "op": [
+   -0.0736,
+   -0.0629,
+   0.9749
+  ],
+  "op2": [
+   0.0165,
+   -0.1039,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.48422,
+   0.80278,
+   1.82426
+  ],
+  "quat": [
+   0.25588,
+   0.11931,
+   0.4054,
+   0.86945
+  ],
+  "fovy": 57.444,
+  "azimuth": 0.9983,
+  "elevation": 0.6982,
+  "distance": 1.3444
+ },
+ "path": "ep_000805",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f484fdec5d525ee9d1f1be142c6519c39b60a4d21e1c6c01d6ca9feb335bd3a7",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0017,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 988,
+ "asset_id": "library_prep_workstation",
+ "name_en": "library_prep_workstation",
+ "name_zh": "文库构建工作站",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.48463,
+  "main_pos": [
+   0.0882,
+   0.0685,
+   0.8
+  ],
+  "yaw": 0.4319,
+  "base": [
+   0.0882,
+   0.0685,
+   0.8
+  ],
+  "bg_ids": [
+   "tube_sorter",
+   "electronic_pipette"
+  ],
+  "op": [
+   0.0882,
+   0.0685,
+   0.9109
+  ],
+  "op2": [
+   0.229,
+   0.087,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22689,
+   -0.70905,
+   1.69493
+  ],
+  "quat": [
+   0.91328,
+   0.39769,
+   0.03519,
+   0.08081
+  ],
+  "fovy": 47.53,
+  "azimuth": -1.3943,
+  "elevation": 0.7494,
+  "distance": 1.0789
+ },
+ "path": "ep_000988",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "666a955d0669cd8392dfd9a8221c2dbaf0546d6399d093f6eb880daabac97088",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

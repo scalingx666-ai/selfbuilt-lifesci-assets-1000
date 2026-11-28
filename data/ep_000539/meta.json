@@ -1,0 +1,79 @@
+{
+ "seed": 539,
+ "asset_id": "vacuum_oven",
+ "name_en": "vacuum_oven",
+ "name_zh": "真空干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.36993,
+  "main_pos": [
+   0.0133,
+   0.0407,
+   0.8
+  ],
+  "yaw": -1.4005,
+  "base": [
+   -0.3229,
+   0.0863,
+   0.8
+  ],
+  "bg_ids": [
+   "air_change_rate_meter",
+   "microbial_maldi_tof_ms"
+  ],
+  "op": [
+   0.0133,
+   0.0407,
+   0.9582
+  ],
+  "op2": [
+   0.1625,
+   0.0415,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43814,
+   -1.06042,
+   1.79786
+  ],
+  "quat": [
+   0.87349,
+   0.45111,
+   0.08401,
+   0.16266
+  ],
+  "fovy": 47.96,
+  "azimuth": -1.2026,
+  "elevation": 0.6174,
+  "distance": 1.4474
+ },
+ "path": "ep_000539",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a204bbea9df32935facbc70f93014a7253f869cd6771dd0df7c9ee670199c9c6",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.002,
+ "success": true
+}

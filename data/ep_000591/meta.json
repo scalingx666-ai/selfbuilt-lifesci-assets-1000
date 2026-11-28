@@ -1,0 +1,78 @@
+{
+ "seed": 591,
+ "asset_id": "small_animal_blood_pressure_meter",
+ "name_en": "small_animal_blood_pressure_meter",
+ "name_zh": "小动物血压测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.56206,
+  "main_pos": [
+   -0.0093,
+   -0.0639,
+   0.8
+  ],
+  "yaw": 2.7001,
+  "base": [
+   -0.3336,
+   -0.0229,
+   0.8
+  ],
+  "bg_ids": [
+   "polarimeter",
+   "molecular_diagnostic_analyzer"
+  ],
+  "op": [
+   -0.0093,
+   -0.0639,
+   0.9815
+  ],
+  "op2": [
+   0.0922,
+   -0.0995,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.41664,
+   0.39941,
+   1.48345
+  ],
+  "quat": [
+   -0.47861,
+   -0.33851,
+   0.46782,
+   0.66143
+  ],
+  "fovy": 49.225,
+  "azimuth": 2.8236,
+  "elevation": 0.3396,
+  "distance": 1.5714
+ },
+ "path": "ep_000591",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fc38fafc21bdf7ceab3a91d1e603449796bba40196d3e0a456efa803fccf1c40",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00237,
+ "success": true
+}

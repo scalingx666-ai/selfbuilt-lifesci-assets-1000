@@ -1,0 +1,77 @@
+{
+ "seed": 799,
+ "asset_id": "rotational_viscometer",
+ "name_en": "rotational_viscometer",
+ "name_zh": "旋转粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.61389,
+  "main_pos": [
+   0.0742,
+   0.0719,
+   0.8
+  ],
+  "yaw": -2.496,
+  "base": [
+   -0.1861,
+   0.0876,
+   0.8
+  ],
+  "bg_ids": [
+   "hematology_analyzer",
+   "liquid_nitrogen_monitoring_system"
+  ],
+  "op": [
+   0.0742,
+   0.0719,
+   0.9784
+  ],
+  "op2": [
+   0.2143,
+   0.0301,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.99776,
+   -0.1312,
+   1.3155
+  ],
+  "quat": [
+   0.62323,
+   0.4524,
+   -0.37473,
+   -0.51623
+  ],
+  "fovy": 57.336,
+  "azimuth": -2.9543,
+  "elevation": 0.315,
+  "distance": 1.1475
+ },
+ "path": "ep_000799",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0e0300a6c54e265d804c08ff30ba4c109767a09d5e6f6b058b4ed4a5dc444add",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0026,
+ "success": true
+}

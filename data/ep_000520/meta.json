@@ -1,0 +1,78 @@
+{
+ "seed": 520,
+ "asset_id": "gmo_detector",
+ "name_en": "gmo_detector",
+ "name_zh": "转基因检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.53232,
+  "main_pos": [
+   0.003,
+   -0.0715,
+   0.8
+  ],
+  "yaw": -1.3029,
+  "base": [
+   -0.3064,
+   -0.0458,
+   0.8
+  ],
+  "bg_ids": [
+   "barcode_scanning_station",
+   "real_time_pcr_system"
+  ],
+  "op": [
+   0.003,
+   -0.0715,
+   0.9212
+  ],
+  "op2": [
+   0.1324,
+   -0.1224,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50234,
+   -1.40104,
+   1.58924
+  ],
+  "quat": [
+   0.82424,
+   0.53666,
+   -0.09855,
+   -0.15135
+  ],
+  "fovy": 53.748,
+  "azimuth": -1.934,
+  "elevation": 0.4165,
+  "distance": 1.5553
+ },
+ "path": "ep_000520",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fd1aede35d4eda264c9a246db382977bf97d51858ed7a696b3277713f89dc7d2",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00229,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 445,
+ "asset_id": "refractometer",
+ "name_en": "refractometer",
+ "name_zh": "折光仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.54937,
+  "main_pos": [
+   -0.094,
+   0.0442,
+   0.8
+  ],
+  "yaw": -0.1498,
+  "base": [
+   -0.4292,
+   0.0051,
+   0.8
+  ],
+  "bg_ids": [
+   "hazardous_cabinet",
+   "magnetic_particle_flaw_detector"
+  ],
+  "op": [
+   -0.094,
+   0.0442,
+   0.9871
+  ],
+  "op2": [
+   0.0159,
+   0.072,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.88255,
+   -0.3451,
+   1.34985
+  ],
+  "quat": [
+   0.71194,
+   0.46314,
+   -0.28785,
+   -0.44248
+  ],
+  "fovy": 44.413,
+  "azimuth": -2.683,
+  "elevation": 0.4173,
+  "distance": 0.9619
+ },
+ "path": "ep_000445",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fa78029fb46d9ca49407aebce7295f22bb2d523c006a7e502f8bb7355069a253",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00205,
+ "success": true
+}

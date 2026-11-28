@@ -1,0 +1,76 @@
+{
+ "seed": 155,
+ "asset_id": "universal_material_testing_machine",
+ "name_en": "universal_material_testing_machine",
+ "name_zh": "万能材料试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.29911,
+  "main_pos": [
+   0.116,
+   -0.0276,
+   0.8
+  ],
+  "yaw": 0.9019,
+  "base": [
+   -0.084,
+   -0.0876,
+   0.8
+  ],
+  "bg_ids": [
+   "portable_gas_detector",
+   "anaerobic_chamber_incubator"
+  ],
+  "op": [
+   0.116,
+   -0.0276,
+   0.86
+  ],
+  "op2": [
+   0.2057,
+   0.0173,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.11489,
+   -0.92093,
+   2.19595
+  ],
+  "quat": [
+   0.94146,
+   0.31265,
+   -0.03974,
+   -0.11968
+  ],
+  "fovy": 44.819,
+  "azimuth": -1.8237,
+  "elevation": 0.9295,
+  "distance": 1.5424
+ },
+ "path": "ep_000155",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "47468c8c7631970c2a95a977da18b5555490ffa38d51fa7cfcc87bcb027732d8",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00811,
+ "success": true
+}

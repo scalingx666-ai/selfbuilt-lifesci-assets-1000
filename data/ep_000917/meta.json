@@ -1,0 +1,78 @@
+{
+ "seed": 917,
+ "asset_id": "rinsing_machine",
+ "name_en": "rinsing_machine",
+ "name_zh": "漂洗机",
+ "archetype": "washer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.33952,
+  "main_pos": [
+   0.0539,
+   -0.0456,
+   0.8
+  ],
+  "yaw": -0.0219,
+  "base": [
+   -0.2463,
+   -0.0915,
+   0.8
+  ],
+  "bg_ids": [
+   "dental_cadcam_furnace",
+   "continuous_density_gradient_centrifuge"
+  ],
+  "op": [
+   0.0539,
+   -0.0456,
+   1.1142
+  ],
+  "op2": [
+   0.1522,
+   -0.1096,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.68237,
+   -0.67908,
+   1.43476
+  ],
+  "quat": [
+   0.771,
+   0.48132,
+   -0.22082,
+   -0.35372
+  ],
+  "fovy": 48.502,
+  "azimuth": -2.4311,
+  "elevation": 0.4546,
+  "distance": 1.0811
+ },
+ "path": "ep_000917",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f71be9ffdf708b56d6bd4f283e63f1a5a18fd1d6c425953bd5085e11a4714bb2",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00259,
+ "success": true
+}

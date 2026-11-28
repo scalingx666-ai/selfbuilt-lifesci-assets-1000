@@ -1,0 +1,76 @@
+{
+ "seed": 222,
+ "asset_id": "single_cell_suspension_prep_system",
+ "name_en": "single_cell_suspension_prep_system",
+ "name_zh": "单细胞悬液制备仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.49513,
+  "main_pos": [
+   0.0829,
+   0.0444,
+   0.8
+  ],
+  "yaw": 2.3026,
+  "base": [
+   0.0829,
+   0.0444,
+   0.8
+  ],
+  "bg_ids": [
+   "burette",
+   "slide_stainer"
+  ],
+  "op": [
+   0.0829,
+   0.0444,
+   0.92
+  ],
+  "op2": [
+   0.2246,
+   -0.0396,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72268,
+   0.51084,
+   1.74048
+  ],
+  "quat": [
+   0.41813,
+   0.17495,
+   0.34405,
+   0.82231
+  ],
+  "fovy": 55.787,
+  "azimuth": 0.63,
+  "elevation": 0.7783,
+  "distance": 1.1117
+ },
+ "path": "ep_000222",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6bd0eb1ec2a6cc2f36217b9c54c5422f707397765bb725961e2b30f0e95f5150",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 519,
+ "asset_id": "benchtop_centrifuge",
+ "name_en": "benchtop_centrifuge",
+ "name_zh": "台式离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.70044,
+  "main_pos": [
+   -0.0963,
+   0.002,
+   0.8
+  ],
+  "yaw": -0.3592,
+  "base": [
+   -0.3811,
+   0.0572,
+   0.8
+  ],
+  "bg_ids": [
+   "colony_counter",
+   "microplate_shaker"
+  ],
+  "op": [
+   -0.0963,
+   0.002,
+   1.0069
+  ],
+  "op2": [
+   -0.0031,
+   0.0901,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72382,
+   0.23191,
+   1.93685
+  ],
+  "quat": [
+   0.56577,
+   0.21202,
+   0.27962,
+   0.74617
+  ],
+  "fovy": 57.855,
+  "azimuth": 0.2733,
+  "elevation": 0.8537,
+  "distance": 1.296
+ },
+ "path": "ep_000519",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "930a75744c2d54c42ed58a2f478c03188fa9afb9db2bb9162bdb7df428faa8a0",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00283,
+ "success": true
+}

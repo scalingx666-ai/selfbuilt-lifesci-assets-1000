@@ -1,0 +1,78 @@
+{
+ "seed": 326,
+ "asset_id": "glycated_hemoglobin_analyzer",
+ "name_en": "glycated_hemoglobin_analyzer",
+ "name_zh": "糖化血红蛋白分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.22358,
+  "main_pos": [
+   0.0372,
+   0.074,
+   0.8
+  ],
+  "yaw": 2.7002,
+  "base": [
+   -0.2484,
+   0.0661,
+   0.8
+  ],
+  "bg_ids": [
+   "pcr_product_sequencer",
+   "tension_tester"
+  ],
+  "op": [
+   0.0372,
+   0.074,
+   1.1142
+  ],
+  "op2": [
+   0.1423,
+   0.1092,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.78348,
+   0.0591,
+   2.10416
+  ],
+  "quat": [
+   0.67925,
+   0.21844,
+   -0.2145,
+   -0.667
+  ],
+  "fovy": 55.125,
+  "azimuth": -3.1234,
+  "elevation": 0.9485,
+  "distance": 1.4081
+ },
+ "path": "ep_000326",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "74d877e7906c43c512e7c601ca22d74191855f99b647a72c385d51a9d7cbed9d",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00264,
+ "success": true
+}

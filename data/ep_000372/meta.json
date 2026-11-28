@@ -1,0 +1,76 @@
+{
+ "seed": 372,
+ "asset_id": "level",
+ "name_en": "level",
+ "name_zh": "水准仪",
+ "archetype": "bench_rig",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.30915,
+  "main_pos": [
+   0.0679,
+   -0.0614,
+   0.8
+  ],
+  "yaw": -2.8342,
+  "base": [
+   0.0679,
+   -0.0614,
+   0.8
+  ],
+  "bg_ids": [
+   "ultrasonic_surgical_scalpel",
+   "stable_isotope_ratio_ms"
+  ],
+  "op": [
+   0.0679,
+   -0.0614,
+   0.92
+  ],
+  "op2": [
+   0.2145,
+   -0.0152,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.02896,
+   0.24991,
+   1.37476
+  ],
+  "quat": [
+   0.48851,
+   0.32752,
+   0.45038,
+   0.67175
+  ],
+  "fovy": 61.628,
+  "azimuth": 0.3133,
+  "elevation": 0.3896,
+  "distance": 1.0921
+ },
+ "path": "ep_000372",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d3624e4a03e4e948e10bc7a55896483c5105e7d134a77e3ad3aa8081665ddf8b",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

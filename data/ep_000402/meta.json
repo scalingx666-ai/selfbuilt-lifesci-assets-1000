@@ -1,0 +1,76 @@
+{
+ "seed": 402,
+ "asset_id": "insulation_resistance_tester",
+ "name_en": "insulation_resistance_tester",
+ "name_zh": "绝缘电阻测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.52211,
+  "main_pos": [
+   0.1259,
+   -0.0517,
+   0.8
+  ],
+  "yaw": -1.1633,
+  "base": [
+   0.1259,
+   -0.0517,
+   0.8
+  ],
+  "bg_ids": [
+   "diagnostic_display",
+   "culture_flask"
+  ],
+  "op": [
+   0.1259,
+   -0.0517,
+   0.92
+  ],
+  "op2": [
+   0.2652,
+   -0.1457,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.54048,
+   0.27225,
+   1.57128
+  ],
+  "quat": [
+   -0.47985,
+   -0.22619,
+   0.36144,
+   0.76677
+  ],
+  "fovy": 54.971,
+  "azimuth": 2.6891,
+  "elevation": 0.6898,
+  "distance": 0.9605
+ },
+ "path": "ep_000402",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c1d856c70e3b8d72f2c6074bf52c34a210add6d02c13bc15a16ba177c859c515",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

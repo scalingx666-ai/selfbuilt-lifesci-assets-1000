@@ -1,0 +1,79 @@
+{
+ "seed": 224,
+ "asset_id": "pacs_imaging_workstation",
+ "name_en": "pacs_imaging_workstation",
+ "name_zh": "PACS 影像工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.5093,
+  "main_pos": [
+   -0.0342,
+   0.0229,
+   0.8
+  ],
+  "yaw": -2.4535,
+  "base": [
+   -0.2997,
+   -0.0284,
+   0.8
+  ],
+  "bg_ids": [
+   "heated_water_bath",
+   "pcr_product_sequencer"
+  ],
+  "op": [
+   -0.0342,
+   0.0229,
+   1.031
+  ],
+  "op2": [
+   0.0992,
+   0.0499,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.8792,
+   0.73131,
+   1.71258
+  ],
+  "quat": [
+   -0.37386,
+   -0.19748,
+   0.42326,
+   0.8013
+  ],
+  "fovy": 55.384,
+  "azimuth": 2.4439,
+  "elevation": 0.5989,
+  "distance": 1.3351
+ },
+ "path": "ep_000224",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c4bd3301a575f7abc6d8a29bcd61fc9f95c4f4fcf99991272aaf3c01de71a84e",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0026,
+ "success": true
+}

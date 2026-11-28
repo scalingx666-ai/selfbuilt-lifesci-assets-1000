@@ -1,0 +1,78 @@
+{
+ "seed": 330,
+ "asset_id": "laparoscopy_system",
+ "name_en": "laparoscopy_system",
+ "name_zh": "腹腔镜系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.16872,
+  "main_pos": [
+   0.14,
+   0.0649,
+   0.8
+  ],
+  "yaw": -1.4086,
+  "base": [
+   -0.1176,
+   0.1066,
+   0.8
+  ],
+  "bg_ids": [
+   "forced_air_drying_oven",
+   "pathology_slide_scanner"
+  ],
+  "op": [
+   0.14,
+   0.0649,
+   1.1142
+  ],
+  "op2": [
+   0.2784,
+   0.0061,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.62878,
+   -1.08017,
+   1.85122
+  ],
+  "quat": [
+   0.87137,
+   0.44785,
+   0.09158,
+   0.17819
+  ],
+  "fovy": 56.969,
+  "azimuth": -1.1674,
+  "elevation": 0.6213,
+  "distance": 1.5311
+ },
+ "path": "ep_000330",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cc4de041f979625f41634803d2838c6e89e7d102c2f92715d9bdc48e406b4912",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00245,
+ "success": true
+}

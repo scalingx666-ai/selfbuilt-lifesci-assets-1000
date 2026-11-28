@@ -1,0 +1,77 @@
+{
+ "seed": 678,
+ "asset_id": "freezer_minus20",
+ "name_en": "freezer_minus20",
+ "name_zh": "-20℃ 冷冻冰箱",
+ "archetype": "freezer",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.22797,
+  "main_pos": [
+   0.0693,
+   -0.0936,
+   0.8
+  ],
+  "yaw": 0.9637,
+  "base": [
+   -0.1769,
+   -0.1201,
+   0.8
+  ],
+  "bg_ids": [
+   "laparoscopy_system",
+   "mic_mic_measurement_instrument"
+  ],
+  "op": [
+   0.0693,
+   -0.0936,
+   1.1142
+  ],
+  "op2": [
+   0.2192,
+   -0.0137,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.41171,
+   0.77819,
+   1.37345
+  ],
+  "quat": [
+   -0.20743,
+   -0.13847,
+   0.53766,
+   0.80543
+  ],
+  "fovy": 42.085,
+  "azimuth": 2.0749,
+  "elevation": 0.3936,
+  "distance": 1.0781
+ },
+ "path": "ep_000678",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f13f208798118c62503feae13beceaeb1dd261efff10ad3ccd5a16577d6885d9",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00249,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 487,
+ "asset_id": "centrifuge",
+ "name_en": "centrifuge",
+ "name_zh": "离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.92517,
+  "main_pos": [
+   -0.0395,
+   0.0757,
+   0.8
+  ],
+  "yaw": -0.5788,
+  "base": [
+   -0.0395,
+   0.0757,
+   0.8
+  ],
+  "bg_ids": [
+   "acidity_meter",
+   "digestion_unit"
+  ],
+  "op": [
+   -0.0395,
+   0.0757,
+   0.92
+  ],
+  "op2": [
+   0.0463,
+   0.0721,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.07689,
+   -0.29365,
+   1.40003
+  ],
+  "quat": [
+   0.67655,
+   0.45822,
+   -0.32327,
+   -0.4773
+  ],
+  "fovy": 44.811,
+  "azimuth": -2.7996,
+  "elevation": 0.3802,
+  "distance": 1.1859
+ },
+ "path": "ep_000487",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "393d3a2c50e9155725d8736c1d854f8d26afd0c9ffcc15ae6b3d958eb887dcb9",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

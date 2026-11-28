@@ -1,0 +1,77 @@
+{
+ "seed": 884,
+ "asset_id": "biacore_spr_analyzer",
+ "name_en": "biacore_spr_analyzer",
+ "name_zh": "Biacore 分子相互作用分析仪",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.18253,
+  "main_pos": [
+   0.0751,
+   0.0872,
+   0.8
+  ],
+  "yaw": 0.0621,
+  "base": [
+   -0.2427,
+   0.0535,
+   0.8
+  ],
+  "bg_ids": [
+   "torque_wrench",
+   "anesthesia_machine"
+  ],
+  "op": [
+   0.0751,
+   0.0872,
+   1.1142
+  ],
+  "op2": [
+   0.2041,
+   0.1324,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.63044,
+   -0.9865,
+   1.88717
+  ],
+  "quat": [
+   0.85294,
+   0.43631,
+   -0.13052,
+   -0.25514
+  ],
+  "fovy": 61.796,
+  "azimuth": -2.1521,
+  "elevation": 0.6251,
+  "distance": 1.5844
+ },
+ "path": "ep_000884",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e0e5ddf18a72df8ea5dfebb03618cdee5087adc319e5fa82098ac79d7d238bdf",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00114,
+ "success": true
+}

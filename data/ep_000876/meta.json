@@ -1,0 +1,76 @@
+{
+ "seed": 876,
+ "asset_id": "profilometer",
+ "name_en": "profilometer",
+ "name_zh": "轮廓仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.39613,
+  "main_pos": [
+   -0.0471,
+   -0.0119,
+   0.8
+  ],
+  "yaw": 0.0981,
+  "base": [
+   -0.2471,
+   -0.0719,
+   0.8
+  ],
+  "bg_ids": [
+   "microwave_therapy_unit",
+   "metrology_calibration_system"
+  ],
+  "op": [
+   -0.0471,
+   -0.0119,
+   0.86
+  ],
+  "op2": [
+   0.0677,
+   -0.0826,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63044,
+   -0.64612,
+   1.31502
+  ],
+  "quat": [
+   0.75579,
+   0.52008,
+   0.22554,
+   0.32776
+  ],
+  "fovy": 57.258,
+  "azimuth": -0.7524,
+  "elevation": 0.3654,
+  "distance": 0.9936
+ },
+ "path": "ep_000876",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "387c50474effc8dd75df49424092a678623846f00e4c198f1f4fbb50f6ab3e0d",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01498,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 589,
+ "asset_id": "capsule_filling_machine",
+ "name_en": "capsule_filling_machine",
+ "name_zh": "胶囊填充机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.61844,
+  "main_pos": [
+   -0.031,
+   0.0566,
+   0.8
+  ],
+  "yaw": 2.4987,
+  "base": [
+   -0.2992,
+   0.001,
+   0.8
+  ],
+  "bg_ids": [
+   "endotracheal_intubator",
+   "micromanipulator"
+  ],
+  "op": [
+   -0.031,
+   0.0566,
+   0.9597
+  ],
+  "op2": [
+   0.0575,
+   0.0612,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.92187,
+   0.61791,
+   1.70133
+  ],
+  "quat": [
+   0.43777,
+   0.23357,
+   0.4087,
+   0.766
+  ],
+  "fovy": 42.985,
+  "azimuth": 0.5324,
+  "elevation": 0.5905,
+  "distance": 1.3314
+ },
+ "path": "ep_000589",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d695d32df03aed1934ea85d8474c8e726e35a44f8193a36c0772a052273d3fb4",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00271,
+ "success": true
+}

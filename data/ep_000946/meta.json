@@ -1,0 +1,76 @@
+{
+ "seed": 946,
+ "asset_id": "tissue_dehydrator",
+ "name_en": "tissue_dehydrator",
+ "name_zh": "组织脱水机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.15008,
+  "main_pos": [
+   0.1321,
+   -0.0888,
+   0.8
+  ],
+  "yaw": -2.8604,
+  "base": [
+   -0.0679,
+   -0.1488,
+   0.8
+  ],
+  "bg_ids": [
+   "micro_balance",
+   "leukocyte_differential_counter"
+  ],
+  "op": [
+   0.1321,
+   -0.0888,
+   0.86
+  ],
+  "op2": [
+   0.2372,
+   -0.1374,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.76241,
+   -0.89486,
+   1.65319
+  ],
+  "quat": [
+   0.79094,
+   0.45731,
+   -0.2035,
+   -0.35196
+  ],
+  "fovy": 60.494,
+  "azimuth": -2.4082,
+  "elevation": 0.5223,
+  "distance": 1.3894
+ },
+ "path": "ep_000946",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e8504b226448686b42330fae37976ce445c4f79afa8c924ed00c9ae1fec2b760",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00553,
+ "success": true
+}

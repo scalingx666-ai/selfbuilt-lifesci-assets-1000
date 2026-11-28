@@ -1,0 +1,78 @@
+{
+ "seed": 286,
+ "asset_id": "joint_range_motion_measure",
+ "name_en": "joint_range_motion_measure",
+ "name_zh": "关节活动度测量仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.43268,
+  "main_pos": [
+   0.1008,
+   -0.0838,
+   0.8
+  ],
+  "yaw": -1.3063,
+  "base": [
+   -0.1781,
+   -0.0549,
+   0.8
+  ],
+  "bg_ids": [
+   "hand_wash_sink",
+   "cardiac_pacemaker"
+  ],
+  "op": [
+   0.1008,
+   -0.0838,
+   0.9418
+  ],
+  "op2": [
+   0.2215,
+   -0.0111,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81102,
+   -0.46844,
+   1.32813
+  ],
+  "quat": [
+   0.68425,
+   0.47552,
+   -0.31552,
+   -0.45402
+  ],
+  "fovy": 42.93,
+  "azimuth": -2.7424,
+  "elevation": 0.3561,
+  "distance": 1.0559
+ },
+ "path": "ep_000286",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0f4b73e5a063f288d31b641a8a897486c48f26110a8bdedce6204badda22bd54",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00242,
+ "success": true
+}

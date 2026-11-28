@@ -1,0 +1,78 @@
+{
+ "seed": 496,
+ "asset_id": "auto_pathology_slide_stainer",
+ "name_en": "auto_pathology_slide_stainer",
+ "name_zh": "全自动病理切片染色机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17607,
+  "main_pos": [
+   -0.0159,
+   -0.0401,
+   0.8
+  ],
+  "yaw": 3.0657,
+  "base": [
+   -0.3105,
+   -0.0543,
+   0.8
+  ],
+  "bg_ids": [
+   "cleanroom_validation_system",
+   "pcr_thermal_cycler"
+  ],
+  "op": [
+   -0.0159,
+   -0.0401,
+   1.1142
+  ],
+  "op2": [
+   0.1193,
+   -0.1232,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.61671,
+   -1.26995,
+   1.52132
+  ],
+  "quat": [
+   0.80619,
+   0.54285,
+   0.13143,
+   0.19518
+  ],
+  "fovy": 46.285,
+  "azimuth": -1.0957,
+  "elevation": 0.3856,
+  "distance": 1.4926
+ },
+ "path": "ep_000496",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "17d0c5c3d201361befefa8ccbb80947cf29fef3f24a15a89ad9cbf51afd62ae1",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00233,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 978,
+ "asset_id": "urine_culture_quantitative_analyzer",
+ "name_en": "urine_culture_quantitative_analyzer",
+ "name_zh": "尿培养定量分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.54419,
+  "main_pos": [
+   0.1302,
+   0.043,
+   0.8
+  ],
+  "yaw": -0.8782,
+  "base": [
+   0.1302,
+   0.043,
+   0.8
+  ],
+  "bg_ids": [
+   "ultra_low_volume_sprayer",
+   "airlock_buffer_room"
+  ],
+  "op": [
+   0.1302,
+   0.043,
+   0.92
+  ],
+  "op2": [
+   0.2068,
+   0.0812,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.91643,
+   -0.39744,
+   2.11826
+  ],
+  "quat": [
+   0.81604,
+   0.28006,
+   0.16413,
+   0.47823
+  ],
+  "fovy": 58.105,
+  "azimuth": -0.5106,
+  "elevation": 0.9096,
+  "distance": 1.4675
+ },
+ "path": "ep_000978",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fbf324982b7d4d4572fe0e5e9a73c219207d014708b6edc99f8c28ccce193e34",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 807,
+ "asset_id": "treatment_planning_system",
+ "name_en": "treatment_planning_system",
+ "name_zh": "剂量计划系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.5864,
+  "main_pos": [
+   0.1229,
+   -0.014,
+   0.8
+  ],
+  "yaw": 1.8429,
+  "base": [
+   -0.1925,
+   -0.0165,
+   0.8
+  ],
+  "bg_ids": [
+   "cardiac_pacemaker",
+   "phacoemulsification_machine"
+  ],
+  "op": [
+   0.1229,
+   -0.014,
+   1.0398
+  ],
+  "op2": [
+   0.2343,
+   0.0832,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.12282,
+   -0.37984,
+   1.65005
+  ],
+  "quat": [
+   0.72011,
+   0.39142,
+   0.2736,
+   0.50335
+  ],
+  "fovy": 43.328,
+  "azimuth": -0.3507,
+  "elevation": 0.575,
+  "distance": 1.2688
+ },
+ "path": "ep_000807",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ebabcc34989ff4335a11cf420492a9d7eb52eaac699065a7c5151ab4313ad668",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00149,
+ "success": true
+}

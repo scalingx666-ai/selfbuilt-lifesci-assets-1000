@@ -1,0 +1,76 @@
+{
+ "seed": 898,
+ "asset_id": "oxygen_index_tester",
+ "name_en": "oxygen_index_tester",
+ "name_zh": "氧指数测定仪",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.46697,
+  "main_pos": [
+   -0.0668,
+   0.0478,
+   0.8
+  ],
+  "yaw": -1.1089,
+  "base": [
+   -0.0668,
+   0.0478,
+   0.8
+  ],
+  "bg_ids": [
+   "total_station",
+   "blood_gas_analyzer"
+  ],
+  "op": [
+   -0.0668,
+   0.0478,
+   0.92
+  ],
+  "op2": [
+   0.0427,
+   0.1035,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.82132,
+   -0.46091,
+   1.26854
+  ],
+  "quat": [
+   0.71758,
+   0.51441,
+   -0.27356,
+   -0.38161
+  ],
+  "fovy": 44.715,
+  "azimuth": -2.5483,
+  "elevation": 0.3269,
+  "distance": 0.9609
+ },
+ "path": "ep_000898",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "46af37a994412524c44077db7f3529f758ae9bae918263e9be1d530c2f52db71",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

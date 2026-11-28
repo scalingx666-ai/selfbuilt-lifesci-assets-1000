@@ -1,0 +1,78 @@
+{
+ "seed": 615,
+ "asset_id": "lead_apron_skirt",
+ "name_en": "lead_apron_skirt",
+ "name_zh": "铅围裙",
+ "archetype": "soft_gear",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.63209,
+  "main_pos": [
+   -0.0167,
+   -0.0187,
+   0.8
+  ],
+  "yaw": -1.1464,
+  "base": [
+   -0.2838,
+   -0.0015,
+   0.8
+  ],
+  "bg_ids": [
+   "mycoplasma_naat_system",
+   "vacuum_drying_oven"
+  ],
+  "op": [
+   -0.0167,
+   -0.0187,
+   1.1142
+  ],
+  "op2": [
+   0.0854,
+   0.0403,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.37337,
+   -0.20035,
+   1.48876
+  ],
+  "quat": [
+   0.61811,
+   0.42748,
+   0.37524,
+   0.54258
+  ],
+  "fovy": 43.749,
+  "azimuth": -0.13,
+  "elevation": 0.3607,
+  "distance": 1.4983
+ },
+ "path": "ep_000615",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fb7b1bf20e2d596c333b96e3a2a5103dd914517c738af0cf731f237aee63e19f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00348,
+ "success": true
+}

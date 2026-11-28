@@ -1,0 +1,77 @@
+{
+ "seed": 283,
+ "asset_id": "grossing_station",
+ "name_en": "grossing_station",
+ "name_zh": "取材台",
+ "archetype": "cart",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.25986,
+  "main_pos": [
+   -0.0168,
+   -0.0086,
+   0.8
+  ],
+  "yaw": -3.1359,
+  "base": [
+   -0.3464,
+   0.0069,
+   0.8
+  ],
+  "bg_ids": [
+   "indirect_calorimetry_system",
+   "medical_waste_microwave_disinfector"
+  ],
+  "op": [
+   -0.0168,
+   -0.0086,
+   1.0111
+  ],
+  "op2": [
+   0.1033,
+   -0.0296,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75573,
+   0.41465,
+   1.33701
+  ],
+  "quat": [
+   0.42542,
+   0.28066,
+   0.4738,
+   0.71817
+  ],
+  "fovy": 43.469,
+  "azimuth": 0.5012,
+  "elevation": 0.4044,
+  "distance": 0.9581
+ },
+ "path": "ep_000283",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "df18b137fd192da6909c916562c4c0b5343e47405515ab0632bf8b2c67f1e34d",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00213,
+ "success": true
+}

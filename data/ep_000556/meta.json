@@ -1,0 +1,78 @@
+{
+ "seed": 556,
+ "asset_id": "inkjet_coder",
+ "name_en": "inkjet_coder",
+ "name_zh": "喷码机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.59089,
+  "main_pos": [
+   -0.0659,
+   -0.0789,
+   0.8
+  ],
+  "yaw": -2.8863,
+  "base": [
+   -0.3259,
+   -0.03,
+   0.8
+  ],
+  "bg_ids": [
+   "chromatography_data_system",
+   "medical_gas_terminal"
+  ],
+  "op": [
+   -0.0659,
+   -0.0789,
+   0.96
+  ],
+  "op2": [
+   0.0757,
+   -0.0197,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.2348,
+   -1.04837,
+   2.13866
+  ],
+  "quat": [
+   0.93662,
+   0.33959,
+   -0.02937,
+   -0.08099
+  ],
+  "fovy": 58.485,
+  "azimuth": -1.7433,
+  "elevation": 0.8751,
+  "distance": 1.5355
+ },
+ "path": "ep_000556",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b8ef49609daf6c0e91dd59348d6e9fd39404e72e40ed867a48537fe64e138131",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00254,
+ "success": true
+}

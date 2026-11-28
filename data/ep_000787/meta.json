@@ -1,0 +1,78 @@
+{
+ "seed": 787,
+ "asset_id": "body_composition_analyzer",
+ "name_en": "body_composition_analyzer",
+ "name_zh": "人体成分分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.46094,
+  "main_pos": [
+   0.0162,
+   0.0147,
+   0.8
+  ],
+  "yaw": 1.9129,
+  "base": [
+   -0.2934,
+   -0.0066,
+   0.8
+  ],
+  "bg_ids": [
+   "rotary_evaporator",
+   "metal_block_heater"
+  ],
+  "op": [
+   0.0162,
+   0.0147,
+   0.9318
+  ],
+  "op2": [
+   0.1349,
+   0.0577,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.25856,
+   0.62563,
+   1.63967
+  ],
+  "quat": [
+   -0.45108,
+   -0.28363,
+   0.45043,
+   0.71637
+  ],
+  "fovy": 45.415,
+  "azimuth": 2.6947,
+  "elevation": 0.4482,
+  "distance": 1.5685
+ },
+ "path": "ep_000787",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "608fa46d7659fae508a2e305748602084dbf0902954efc8618a3b29a39c5901f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00223,
+ "success": true
+}

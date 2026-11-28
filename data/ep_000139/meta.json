@@ -1,0 +1,79 @@
+{
+ "seed": 139,
+ "asset_id": "haze_meter",
+ "name_en": "haze_meter",
+ "name_zh": "透射比雾度计",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.18782,
+  "main_pos": [
+   0.0503,
+   -0.0716,
+   0.8
+  ],
+  "yaw": -2.676,
+  "base": [
+   -0.2667,
+   -0.0392,
+   0.8
+  ],
+  "bg_ids": [
+   "culture_flask",
+   "air_sampler"
+  ],
+  "op": [
+   0.0503,
+   -0.0716,
+   1.1142
+  ],
+  "op2": [
+   0.1963,
+   -0.1542,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.11927,
+   0.06659,
+   1.40539
+  ],
+  "quat": [
+   0.54655,
+   0.37763,
+   -0.42489,
+   -0.61494
+  ],
+  "fovy": 42.546,
+  "azimuth": 3.024,
+  "elevation": 0.3616,
+  "distance": 1.2591
+ },
+ "path": "ep_000139",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f715d864ecef8fd0627a55bbb317c04e36a41223c52842fd597cde7ee20085d7",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00174,
+ "success": true
+}

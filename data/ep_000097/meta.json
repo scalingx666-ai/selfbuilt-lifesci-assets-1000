@@ -1,0 +1,76 @@
+{
+ "seed": 97,
+ "asset_id": "tims_ms",
+ "name_en": "tims_ms",
+ "name_zh": "飞行时间二次离子质谱",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.17506,
+  "main_pos": [
+   0.0124,
+   0.0039,
+   0.8
+  ],
+  "yaw": 3.0062,
+  "base": [
+   0.0124,
+   0.0039,
+   0.8
+  ],
+  "bg_ids": [
+   "thermostatic_water_circulator",
+   "particle_counter"
+  ],
+  "op": [
+   0.0124,
+   0.0039,
+   0.92
+  ],
+  "op2": [
+   0.0968,
+   0.0532,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.00218,
+   0.35657,
+   1.29861
+  ],
+  "quat": [
+   -0.46733,
+   -0.34268,
+   0.48191,
+   0.65721
+  ],
+  "fovy": 54.939,
+  "azimuth": 2.807,
+  "elevation": 0.3054,
+  "distance": 1.1262
+ },
+ "path": "ep_000097",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "760becbc6373692b6f485cec967fa01341c4cafd90057e31f71c034eeff0f48a",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

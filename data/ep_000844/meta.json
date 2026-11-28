@@ -1,0 +1,77 @@
+{
+ "seed": 844,
+ "asset_id": "impact_echo_device",
+ "name_en": "impact_echo_device",
+ "name_zh": "冲击回波仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.56798,
+  "main_pos": [
+   -0.0714,
+   -0.0329,
+   0.8
+  ],
+  "yaw": -1.4222,
+  "base": [
+   -0.4049,
+   -0.0877,
+   0.8
+  ],
+  "bg_ids": [
+   "balance_function_analyzer",
+   "falling_weight_deflectometer"
+  ],
+  "op": [
+   -0.0714,
+   -0.0329,
+   0.9735
+  ],
+  "op2": [
+   0.078,
+   -0.0057,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.863,
+   0.27109,
+   1.97153
+  ],
+  "quat": [
+   0.54451,
+   0.22094,
+   0.30422,
+   0.74976
+  ],
+  "fovy": 54.949,
+  "azimuth": 0.3145,
+  "elevation": 0.7999,
+  "distance": 1.4102
+ },
+ "path": "ep_000844",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1673c9f8a52a0a649fb75aa4d5edb74ccf0269fb51f50662d6dce046a2c4ec7e",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00167,
+ "success": true
+}

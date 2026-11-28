@@ -1,0 +1,76 @@
+{
+ "seed": 272,
+ "asset_id": "implant_device_tester",
+ "name_en": "implant_device_tester",
+ "name_zh": "植入类器械检测设备",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.20555,
+  "main_pos": [
+   -0.0076,
+   0.0307,
+   0.8
+  ],
+  "yaw": 1.1976,
+  "base": [
+   -0.0076,
+   0.0307,
+   0.8
+  ],
+  "bg_ids": [
+   "immunoturbidimetry_analyzer",
+   "negative_pressure_enclosure"
+  ],
+  "op": [
+   -0.0076,
+   0.0307,
+   0.92
+  ],
+  "op2": [
+   0.0816,
+   0.1211,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.86763,
+   0.49092,
+   1.80998
+  ],
+  "quat": [
+   -0.46776,
+   -0.21283,
+   0.35527,
+   0.78082
+  ],
+  "fovy": 59.711,
+  "azimuth": 2.6502,
+  "elevation": 0.7168,
+  "distance": 1.2938
+ },
+ "path": "ep_000272",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c217c124fadd1febb8ea0c217dbde27fa05eebcda6cfd040b24290db6a9ef77b",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

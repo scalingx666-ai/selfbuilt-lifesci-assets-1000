@@ -1,0 +1,79 @@
+{
+ "seed": 569,
+ "asset_id": "multi_parameter_water_analyzer",
+ "name_en": "multi_parameter_water_analyzer",
+ "name_zh": "水质多参数测定仪",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   -0.0546,
+   0.0496,
+   0.8
+  ],
+  "yaw": 1.6049,
+  "base": [
+   -0.3531,
+   0.1014,
+   0.8
+  ],
+  "bg_ids": [
+   "gis_data_collection_terminal",
+   "chromatography_data_system"
+  ],
+  "op": [
+   -0.0546,
+   0.0496,
+   1.1142
+  ],
+  "op2": [
+   0.0945,
+   0.0517,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5105,
+   0.52206,
+   1.82999
+  ],
+  "quat": [
+   -0.35503,
+   -0.11894,
+   0.29455,
+   0.87923
+  ],
+  "fovy": 46.222,
+  "azimuth": 2.3384,
+  "elevation": 0.9243,
+  "distance": 1.09
+ },
+ "path": "ep_000569",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "85959f82b27f35c9d7da33f98a1aae5cef1886d373fb7ebc0e13928ccb28b3ed",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00228,
+ "success": true
+}

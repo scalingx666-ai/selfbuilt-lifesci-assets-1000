@@ -1,0 +1,77 @@
+{
+ "seed": 568,
+ "asset_id": "fatigue_testing_machine",
+ "name_en": "fatigue_testing_machine",
+ "name_zh": "疲劳试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.18306,
+  "main_pos": [
+   0.1454,
+   -0.06,
+   0.8
+  ],
+  "yaw": 0.0047,
+  "base": [
+   -0.1698,
+   -0.0736,
+   0.8
+  ],
+  "bg_ids": [
+   "magnetic_stirrer",
+   "hazardous_cabinet"
+  ],
+  "op": [
+   0.1454,
+   -0.06,
+   1.1142
+  ],
+  "op2": [
+   0.2497,
+   0.0076,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56315,
+   0.97846,
+   1.53108
+  ],
+  "quat": [
+   0.1621,
+   0.09927,
+   0.51274,
+   0.83724
+  ],
+  "fovy": 42.638,
+  "azimuth": 1.1883,
+  "elevation": 0.4718,
+  "distance": 1.2566
+ },
+ "path": "ep_000568",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d413542bf789c3066744bdcf87704322ec8a70bcea35c4855f71715dff25d87d",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00226,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 126,
+ "asset_id": "steel_tape",
+ "name_en": "steel_tape",
+ "name_zh": "钢卷尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.6815,
+  "main_pos": [
+   0.1449,
+   -0.0868,
+   0.8
+  ],
+  "yaw": 3.0099,
+  "base": [
+   -0.1769,
+   -0.1396,
+   0.8
+  ],
+  "bg_ids": [
+   "remote_monitoring_alarm_system",
+   "particulate_matter_sampler"
+  ],
+  "op": [
+   0.1449,
+   -0.0868,
+   1.1142
+  ],
+  "op2": [
+   0.2247,
+   -0.1662,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.32627,
+   1.05615,
+   1.76648
+  ],
+  "quat": [
+   0.0697,
+   0.03638,
+   0.4613,
+   0.88375
+  ],
+  "fovy": 48.655,
+  "azimuth": 1.4134,
+  "elevation": 0.6086,
+  "distance": 1.4105
+ },
+ "path": "ep_000126",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e5af7061b8532e40d5e95454696ddda15fc4128ca71968d2369e20c09c0e22c5",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00256,
+ "success": true
+}

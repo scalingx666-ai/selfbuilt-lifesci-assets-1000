@@ -1,0 +1,77 @@
+{
+ "seed": 688,
+ "asset_id": "culture_flask",
+ "name_en": "culture_flask",
+ "name_zh": "培养瓶",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 2.0306,
+  "main_pos": [
+   0.0249,
+   -0.0194,
+   0.8
+  ],
+  "yaw": -0.2306,
+  "base": [
+   -0.2893,
+   0.0398,
+   0.8
+  ],
+  "bg_ids": [
+   "pathology_specimen_cabinet",
+   "eyewash_station"
+  ],
+  "op": [
+   0.0249,
+   -0.0194,
+   0.9204
+  ],
+  "op2": [
+   0.1346,
+   -0.0852,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.89503,
+   -0.77421,
+   1.66171
+  ],
+  "quat": [
+   0.79317,
+   0.44556,
+   0.20333,
+   0.36197
+  ],
+  "fovy": 46.812,
+  "azimuth": -0.7145,
+  "elevation": 0.5472,
+  "distance": 1.3488
+ },
+ "path": "ep_000688",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a5de2655f05f6dcd8ee4a5209accfa5da6d9beaf88dc3d4954bce8ed6a6cdf51",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00186,
+ "success": true
+}

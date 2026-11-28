@@ -1,0 +1,76 @@
+{
+ "seed": 758,
+ "asset_id": "gel_documentation_system",
+ "name_en": "gel_documentation_system",
+ "name_zh": "凝胶成像分析系统",
+ "archetype": "optical",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.21944,
+  "main_pos": [
+   0.002,
+   0.048,
+   0.8
+  ],
+  "yaw": 0.5648,
+  "base": [
+   0.002,
+   0.048,
+   0.8
+  ],
+  "bg_ids": [
+   "total_colony_counter",
+   "rotational_viscometer"
+  ],
+  "op": [
+   0.002,
+   0.048,
+   0.92
+  ],
+  "op2": [
+   0.0836,
+   0.0893,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.92661,
+   0.22103,
+   1.51748
+  ],
+  "quat": [
+   0.55499,
+   0.31689,
+   -0.38137,
+   -0.66792
+  ],
+  "fovy": 60.449,
+  "azimuth": 2.9574,
+  "elevation": 0.5332,
+  "distance": 1.0968
+ },
+ "path": "ep_000758",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e962ef75b1697e4cce0fa1fbee7f653241763612e64cb8a07e1a3120ed1d5a9c",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

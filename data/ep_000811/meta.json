@@ -1,0 +1,76 @@
+{
+ "seed": 811,
+ "asset_id": "electrolyte_analyzer",
+ "name_en": "electrolyte_analyzer",
+ "name_zh": "电解质分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.56528,
+  "main_pos": [
+   0.0581,
+   -0.0646,
+   0.8
+  ],
+  "yaw": 3.0142,
+  "base": [
+   -0.1419,
+   -0.1246,
+   0.8
+  ],
+  "bg_ids": [
+   "cryo_electron_microscope",
+   "glassware_washer"
+  ],
+  "op": [
+   0.0581,
+   -0.0646,
+   0.86
+  ],
+  "op2": [
+   0.1725,
+   -0.1639,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03277,
+   1.29237,
+   1.78688
+  ],
+  "quat": [
+   -0.00812,
+   -0.00456,
+   0.48973,
+   0.87182
+  ],
+  "fovy": 42.404,
+  "azimuth": 1.5894,
+  "elevation": 0.5472,
+  "distance": 1.5893
+ },
+ "path": "ep_000811",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f552ff6f42b611f33f54d0fee8807e993501f6ba335a2903c792eee118c59ed5",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01685,
+ "success": true
+}

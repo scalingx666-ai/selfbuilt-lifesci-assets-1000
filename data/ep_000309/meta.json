@@ -1,0 +1,79 @@
+{
+ "seed": 309,
+ "asset_id": "isothermal_amplifier",
+ "name_en": "isothermal_amplifier",
+ "name_zh": "恒温扩增仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.45106,
+  "main_pos": [
+   -0.0839,
+   0.0968,
+   0.8
+  ],
+  "yaw": 0.7294,
+  "base": [
+   -0.3767,
+   0.1207,
+   0.8
+  ],
+  "bg_ids": [
+   "cytotoxicity_analyzer",
+   "xenon_aging_chamber"
+  ],
+  "op": [
+   -0.0839,
+   0.0968,
+   0.9266
+  ],
+  "op2": [
+   0.0057,
+   0.1224,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.43177,
+   -1.08606,
+   1.64838
+  ],
+  "quat": [
+   0.8536,
+   0.50105,
+   -0.07214,
+   -0.1229
+  ],
+  "fovy": 57.491,
+  "azimuth": -1.8568,
+  "elevation": 0.5092,
+  "distance": 1.4121
+ },
+ "path": "ep_000309",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ff772ca31837023ec6b4b44993d697dbf092a4059bfec314c201fd1feae404d1",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00255,
+ "success": true
+}

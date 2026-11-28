@@ -1,0 +1,77 @@
+{
+ "seed": 914,
+ "asset_id": "dust_monitor",
+ "name_en": "dust_monitor",
+ "name_zh": "粉尘测定仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   -0.0731,
+   -0.027,
+   0.8
+  ],
+  "yaw": 0.02,
+  "base": [
+   -0.3144,
+   -0.0787,
+   0.8
+  ],
+  "bg_ids": [
+   "pathology_slide_scanner",
+   "biosafety_cabinet"
+  ],
+  "op": [
+   -0.0731,
+   -0.027,
+   1.1142
+  ],
+  "op2": [
+   0.0633,
+   -0.0232,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.15892,
+   1.22448,
+   1.58765
+  ],
+  "quat": [
+   0.07772,
+   0.04833,
+   0.52585,
+   0.84564
+  ],
+  "fovy": 49.058,
+  "azimuth": 1.3875,
+  "elevation": 0.4581,
+  "distance": 1.4191
+ },
+ "path": "ep_000914",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "86e0e323b3873092bbf04732f7cb82a49b16c8f7049eb0b2f358f42c402b9210",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00408,
+ "success": true
+}

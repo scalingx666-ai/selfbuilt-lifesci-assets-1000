@@ -1,0 +1,76 @@
+{
+ "seed": 958,
+ "asset_id": "microfluidic_chip_loader",
+ "name_en": "microfluidic_chip_loader",
+ "name_zh": "微流控芯片上样仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.61916,
+  "main_pos": [
+   0.0951,
+   0.0016,
+   0.8
+  ],
+  "yaw": -2.3198,
+  "base": [
+   0.0951,
+   0.0016,
+   0.8
+  ],
+  "bg_ids": [
+   "refractometer_eye",
+   "pet_ct_scanner"
+  ],
+  "op": [
+   0.0951,
+   0.0016,
+   0.92
+  ],
+  "op2": [
+   0.2116,
+   0.0577,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83165,
+   -0.3205,
+   1.94646
+  ],
+  "quat": [
+   0.78844,
+   0.28057,
+   0.18352,
+   0.51572
+  ],
+  "fovy": 61.158,
+  "azimuth": -0.4123,
+  "elevation": 0.887,
+  "distance": 1.2725
+ },
+ "path": "ep_000958",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "db7090df714a14fd26f31f1b08f75d74cb76a7a64c470cba37c6342facbd937d",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

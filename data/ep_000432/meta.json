@@ -1,0 +1,76 @@
+{
+ "seed": 432,
+ "asset_id": "incubation_chamber",
+ "name_en": "incubation_chamber",
+ "name_zh": "恒温孵育箱",
+ "archetype": "incubator",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.32292,
+  "main_pos": [
+   0.0532,
+   -0.0775,
+   0.8
+  ],
+  "yaw": 1.5891,
+  "base": [
+   0.0532,
+   -0.0775,
+   0.8
+  ],
+  "bg_ids": [
+   "time_of_flight_mass_spectrometer",
+   "bioreactor"
+  ],
+  "op": [
+   0.0532,
+   -0.0775,
+   0.92
+  ],
+  "op2": [
+   0.1438,
+   -0.0937,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34187,
+   -1.14756,
+   1.79493
+  ],
+  "quat": [
+   0.88715,
+   0.44239,
+   0.05862,
+   0.11754
+  ],
+  "fovy": 50.724,
+  "azimuth": -1.3073,
+  "elevation": 0.6456,
+  "distance": 1.3876
+ },
+ "path": "ep_000432",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "460e2dcc797b127c4045698476ce900d08441dfd539057521395c2d30623a0f9",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

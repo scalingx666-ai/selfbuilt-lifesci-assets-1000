@@ -1,0 +1,78 @@
+{
+ "seed": 881,
+ "asset_id": "culture_dish",
+ "name_en": "culture_dish",
+ "name_zh": "培养皿",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.21265,
+  "main_pos": [
+   0.0972,
+   0.0123,
+   0.8
+  ],
+  "yaw": 0.535,
+  "base": [
+   -0.1569,
+   0.056,
+   0.8
+  ],
+  "bg_ids": [
+   "grout_penetration_apparatus",
+   "anaerobic_chamber_incubator"
+  ],
+  "op": [
+   0.0972,
+   0.0123,
+   0.9077
+  ],
+  "op2": [
+   0.2422,
+   0.0783,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.00358,
+   0.73195,
+   1.52344
+  ],
+  "quat": [
+   -0.39722,
+   -0.26196,
+   0.48422,
+   0.73425
+  ],
+  "fovy": 52.09,
+  "azimuth": 2.5626,
+  "elevation": 0.4048,
+  "distance": 1.4307
+ },
+ "path": "ep_000881",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1204e3b087245c339588132b89d0caa17bab0f85ccb7d153f8bde8717ead61ba",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00247,
+ "success": true
+}

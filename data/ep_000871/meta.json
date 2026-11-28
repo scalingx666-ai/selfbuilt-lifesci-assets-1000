@@ -1,0 +1,76 @@
+{
+ "seed": 871,
+ "asset_id": "smoke_sampler",
+ "name_en": "smoke_sampler",
+ "name_zh": "烟尘采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.1106,
+   0.0759,
+   0.8
+  ],
+  "yaw": 3.1192,
+  "base": [
+   -0.0894,
+   0.0159,
+   0.8
+  ],
+  "bg_ids": [
+   "constant_humidity_chamber",
+   "thromboelastograph"
+  ],
+  "op": [
+   0.1106,
+   0.0759,
+   0.86
+  ],
+  "op2": [
+   0.1849,
+   0.0795,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.53737,
+   0.68516,
+   1.42792
+  ],
+  "quat": [
+   -0.33974,
+   -0.20515,
+   0.47446,
+   0.78573
+  ],
+  "fovy": 48.825,
+  "azimuth": 2.387,
+  "elevation": 0.4843,
+  "distance": 1.005
+ },
+ "path": "ep_000871",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8eabdf008f47d195097e23031409695b96b122cd3dab423dc49f5d98dd6efd52",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00053,
+ "success": true
+}

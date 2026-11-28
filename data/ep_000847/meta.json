@@ -1,0 +1,78 @@
+{
+ "seed": 847,
+ "asset_id": "stable_isotope_ratio_ms",
+ "name_en": "stable_isotope_ratio_ms",
+ "name_zh": "稳定同位素比质谱",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.16509,
+  "main_pos": [
+   0.1016,
+   -0.0854,
+   0.8
+  ],
+  "yaw": -0.6979,
+  "base": [
+   -0.2172,
+   -0.1349,
+   0.8
+  ],
+  "bg_ids": [
+   "muffle_furnace",
+   "fragment_size_analyzer"
+  ],
+  "op": [
+   0.1016,
+   -0.0854,
+   1.1142
+  ],
+  "op2": [
+   0.1833,
+   -0.1441,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.87622,
+   0.51225,
+   1.56427
+  ],
+  "quat": [
+   0.38523,
+   0.21486,
+   0.43716,
+   0.78379
+  ],
+  "fovy": 58.117,
+  "azimuth": 0.6572,
+  "elevation": 0.5533,
+  "distance": 1.15
+ },
+ "path": "ep_000847",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4b91730bd9887c1d46ab1211ffdc66adbe7224b9fdf8eb8c9ebcc4324ab48111",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00213,
+ "success": true
+}

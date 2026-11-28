@@ -1,0 +1,76 @@
+{
+ "seed": 232,
+ "asset_id": "sequencing_reagent_kit",
+ "name_en": "sequencing_reagent_kit",
+ "name_zh": "测序试剂盒",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.51325,
+  "main_pos": [
+   0.0737,
+   0.0103,
+   0.8
+  ],
+  "yaw": -1.4467,
+  "base": [
+   0.0737,
+   0.0103,
+   0.8
+  ],
+  "bg_ids": [
+   "gel_documentation_system",
+   "stereo_microscope"
+  ],
+  "op": [
+   0.0737,
+   0.0103,
+   0.92
+  ],
+  "op2": [
+   0.1729,
+   -0.0344,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.82034,
+   1.01672,
+   1.50175
+  ],
+  "quat": [
+   -0.29436,
+   -0.19884,
+   0.52326,
+   0.77461
+  ],
+  "fovy": 55.716,
+  "azimuth": 2.2971,
+  "elevation": 0.3826,
+  "distance": 1.4511
+ },
+ "path": "ep_000232",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9fe06d4662d1b5a15dfa3ec1211edb2f35a1ed0ca182ca0d38314ccfc8e85a08",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 262,
+ "asset_id": "acidity_meter",
+ "name_en": "acidity_meter",
+ "name_zh": "酸度计",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 2.02983,
+  "main_pos": [
+   0.0534,
+   0.0775,
+   0.8
+  ],
+  "yaw": 1.8574,
+  "base": [
+   0.0534,
+   0.0775,
+   0.8
+  ],
+  "bg_ids": [
+   "fluorescence_microscope",
+   "airtight_door"
+  ],
+  "op": [
+   0.0534,
+   0.0775,
+   0.92
+  ],
+  "op2": [
+   0.1938,
+   -0.0137,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.32454,
+   0.89513,
+   1.552
+  ],
+  "quat": [
+   -0.18906,
+   -0.10198,
+   0.46366,
+   0.85958
+  ],
+  "fovy": 60.627,
+  "azimuth": 2.0038,
+  "elevation": 0.5814,
+  "distance": 1.0779
+ },
+ "path": "ep_000262",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8fc2f4ab9abed55287b2cc4a718c2eb1b30663e8bab2ba99f77f5796a11c9b0c",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

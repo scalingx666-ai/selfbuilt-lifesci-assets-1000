@@ -1,0 +1,78 @@
+{
+ "seed": 40,
+ "asset_id": "backpack_sprayer",
+ "name_en": "backpack_sprayer",
+ "name_zh": "背负式喷雾器",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17097,
+  "main_pos": [
+   0.0803,
+   0.0884,
+   0.8
+  ],
+  "yaw": -2.7668,
+  "base": [
+   -0.2073,
+   0.1078,
+   0.8
+  ],
+  "bg_ids": [
+   "vernier_caliper",
+   "tension_tester"
+  ],
+  "op": [
+   0.0803,
+   0.0884,
+   1.1142
+  ],
+  "op2": [
+   0.2055,
+   0.1729,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.03884,
+   0.80422,
+   1.73493
+  ],
+  "quat": [
+   -0.0766,
+   -0.03027,
+   0.36623,
+   0.92687
+  ],
+  "fovy": 44.8,
+  "azimuth": 1.7357,
+  "elevation": 0.8182,
+  "distance": 1.0617
+ },
+ "path": "ep_000040",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e021c54a58e3f39fcfda2fcb242a52691acd65cf5000eadeb925ec399cebc2e5",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00246,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 199,
+ "asset_id": "isoflurane_vaporizer",
+ "name_en": "isoflurane_vaporizer",
+ "name_zh": "异氟烷蒸发罐",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.47332,
+  "main_pos": [
+   0.0578,
+   -0.0849,
+   0.8
+  ],
+  "yaw": -2.3001,
+  "base": [
+   -0.2079,
+   -0.0333,
+   0.8
+  ],
+  "bg_ids": [
+   "microarray_hybridizer",
+   "traction_table"
+  ],
+  "op": [
+   0.0578,
+   -0.0849,
+   0.928
+  ],
+  "op2": [
+   0.1717,
+   0.0147,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.54398,
+   -0.60137,
+   1.88989
+  ],
+  "quat": [
+   0.88065,
+   0.29754,
+   0.11801,
+   0.34928
+  ],
+  "fovy": 44.415,
+  "azimuth": -0.8156,
+  "elevation": 0.9192,
+  "distance": 1.1695
+ },
+ "path": "ep_000199",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "097a94966457e98df26cf997bde3d6393add3d4ea2bdd63339bf34c98ed3107b",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00274,
+ "success": true
+}

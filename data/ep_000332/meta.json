@@ -1,0 +1,76 @@
+{
+ "seed": 332,
+ "asset_id": "colony_counter",
+ "name_en": "colony_counter",
+ "name_zh": "菌落计数仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.43307,
+  "main_pos": [
+   0.0986,
+   -0.0411,
+   0.8
+  ],
+  "yaw": 0.9919,
+  "base": [
+   0.0986,
+   -0.0411,
+   0.8
+  ],
+  "bg_ids": [
+   "reference_glassware_set",
+   "pathology_image_analysis_software"
+  ],
+  "op": [
+   0.0986,
+   -0.0411,
+   0.9164
+  ],
+  "op2": [
+   0.1905,
+   -0.0799,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52293,
+   0.77765,
+   1.33727
+  ],
+  "quat": [
+   -0.26154,
+   -0.1826,
+   0.54257,
+   0.77709
+  ],
+  "fovy": 45.318,
+  "azimuth": 2.2201,
+  "elevation": 0.3518,
+  "distance": 1.0949
+ },
+ "path": "ep_000332",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "980653af44a5aaf4b02855cd0d66442dd5ef9fdeb5b9a7815c25c8dd28ccaede",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 201,
+ "asset_id": "eyewash_station",
+ "name_en": "eyewash_station",
+ "name_zh": "洗眼器",
+ "archetype": "safety_fixture",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.25373,
+  "main_pos": [
+   0.0395,
+   -0.0023,
+   0.8
+  ],
+  "yaw": 0.5779,
+  "base": [
+   -0.2156,
+   -0.0075,
+   0.8
+  ],
+  "bg_ids": [
+   "cold_storage_monitoring_system",
+   "granulator"
+  ],
+  "op": [
+   0.0395,
+   -0.0023,
+   1.1142
+  ],
+  "op2": [
+   0.1643,
+   0.0016,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.22085,
+   -1.07665,
+   1.49576
+  ],
+  "quat": [
+   0.84141,
+   0.52722,
+   -0.06298,
+   -0.10051
+  ],
+  "fovy": 58.092,
+  "azimuth": -1.8086,
+  "elevation": 0.4513,
+  "distance": 1.2284
+ },
+ "path": "ep_000201",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ef88959c3ad3cd77f647fe4222ae16cde730cd5d6e5e97478e3b82aaae7fd3e1",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00242,
+ "success": true
+}

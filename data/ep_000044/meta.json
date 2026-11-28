@@ -1,0 +1,79 @@
+{
+ "seed": 44,
+ "asset_id": "microscopy_image_analysis_system",
+ "name_en": "microscopy_image_analysis_system",
+ "name_zh": "显微图像分析系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.4646,
+  "main_pos": [
+   -0.0329,
+   -0.0188,
+   0.8
+  ],
+  "yaw": 2.948,
+  "base": [
+   -0.2892,
+   0.0006,
+   0.8
+  ],
+  "bg_ids": [
+   "polarimeter",
+   "cone_calorimeter"
+  ],
+  "op": [
+   -0.0329,
+   -0.0188,
+   0.9861
+  ],
+  "op2": [
+   0.0501,
+   0.0526,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73465,
+   0.48594,
+   1.60431
+  ],
+  "quat": [
+   -0.40765,
+   -0.20459,
+   0.39918,
+   0.79538
+  ],
+  "fovy": 45.616,
+  "azimuth": 2.518,
+  "elevation": 0.6405,
+  "distance": 1.0782
+ },
+ "path": "ep_000044",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a2e9d19d47252724bf97eb8e87df970f70b6db306b6db4bc9b7f30c008a04ffb",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00326,
+ "success": true
+}

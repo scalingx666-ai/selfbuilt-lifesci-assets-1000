@@ -1,0 +1,77 @@
+{
+ "seed": 13,
+ "asset_id": "cold_chain_logger",
+ "name_en": "cold_chain_logger",
+ "name_zh": "冷链温度记录仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 2.02501,
+  "main_pos": [
+   0.1224,
+   0.0622,
+   0.8
+  ],
+  "yaw": -1.4989,
+  "base": [
+   -0.179,
+   0.1219,
+   0.8
+  ],
+  "bg_ids": [
+   "inkjet_coder",
+   "hand_grip_dynamometer"
+  ],
+  "op": [
+   0.1224,
+   0.0622,
+   0.9421
+  ],
+  "op2": [
+   0.1986,
+   0.1515,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.51565,
+   -0.51499,
+   1.89907
+  ],
+  "quat": [
+   0.85189,
+   0.33125,
+   -0.14701,
+   -0.37809
+  ],
+  "fovy": 46.966,
+  "azimuth": -2.4062,
+  "elevation": 0.8291,
+  "distance": 1.2736
+ },
+ "path": "ep_000013",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8a2da087529808b2af4678cf6152dfb51f1d5e5cb19fba1f0cf2e5d987aa7f64",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00265,
+ "success": true
+}

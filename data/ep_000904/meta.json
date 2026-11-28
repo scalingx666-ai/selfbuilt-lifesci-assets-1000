@@ -1,0 +1,77 @@
+{
+ "seed": 904,
+ "asset_id": "ultrapure_water_system",
+ "name_en": "ultrapure_water_system",
+ "name_zh": "纯水/超纯水制备与分配系统",
+ "archetype": "water_system",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.21489,
+  "main_pos": [
+   0.0628,
+   -0.0026,
+   0.8
+  ],
+  "yaw": -1.7277,
+  "base": [
+   -0.2017,
+   0.0449,
+   0.8
+  ],
+  "bg_ids": [
+   "automated_microbiology_identification_system",
+   "microarray_hybridizer"
+  ],
+  "op": [
+   0.0628,
+   -0.0026,
+   1.1142
+  ],
+  "op2": [
+   0.1677,
+   -0.0989,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.06231,
+   0.79972,
+   1.67154
+  ],
+  "quat": [
+   -0.39095,
+   -0.23843,
+   0.46288,
+   0.75898
+  ],
+  "fovy": 52.761,
+  "azimuth": 2.5221,
+  "elevation": 0.4755,
+  "distance": 1.5543
+ },
+ "path": "ep_000904",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cf5647546df96f05a68e2e9757828d5633572cbc51d32878dda9bb62cf3b5154",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00258,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 714,
+ "asset_id": "molecular_diagnostics_prep_area",
+ "name_en": "molecular_diagnostics_prep_area",
+ "name_zh": "分子诊断前处理区",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.21222,
+  "main_pos": [
+   -0.0764,
+   -0.0586,
+   0.8
+  ],
+  "yaw": 1.9756,
+  "base": [
+   -0.3728,
+   -0.1129,
+   0.8
+  ],
+  "bg_ids": [
+   "straight_edge",
+   "shock_wave_therapy_unit"
+  ],
+  "op": [
+   -0.0764,
+   -0.0586,
+   1.0634
+  ],
+  "op2": [
+   0.0149,
+   -0.1352,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.9802,
+   -0.16927,
+   2.19494
+  ],
+  "quat": [
+   0.71139,
+   0.23391,
+   -0.20701,
+   -0.62957
+  ],
+  "fovy": 42.032,
+  "azimuth": -3.0197,
+  "elevation": 0.9354,
+  "distance": 1.5343
+ },
+ "path": "ep_000714",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cb102c8b75a22c1317433fffbe70048b1e418a4ee51f64b974b9d94d834cf6ff",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00216,
+ "success": true
+}

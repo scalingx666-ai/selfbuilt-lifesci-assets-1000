@@ -1,0 +1,78 @@
+{
+ "seed": 366,
+ "asset_id": "weather_station",
+ "name_en": "weather_station",
+ "name_zh": "气象观测设备",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17143,
+  "main_pos": [
+   0.0604,
+   -0.0949,
+   0.8
+  ],
+  "yaw": 0.0337,
+  "base": [
+   -0.2619,
+   -0.1436,
+   0.8
+  ],
+  "bg_ids": [
+   "protein_chromatography_workstation",
+   "uv_aging_chamber"
+  ],
+  "op": [
+   0.0604,
+   -0.0949,
+   1.1142
+  ],
+  "op2": [
+   0.2033,
+   -0.0944,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.05305,
+   -1.11076,
+   1.53564
+  ],
+  "quat": [
+   0.862,
+   0.50386,
+   -0.02805,
+   -0.04799
+  ],
+  "fovy": 59.54,
+  "azimuth": -1.682,
+  "elevation": 0.5129,
+  "distance": 1.1731
+ },
+ "path": "ep_000366",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0997b738d9c9f845f1757c3db6c78be4a2a5a25d808816afc55f6fcb64ec72cd",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0021,
+ "success": true
+}

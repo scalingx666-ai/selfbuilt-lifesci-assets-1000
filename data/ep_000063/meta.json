@@ -1,0 +1,77 @@
+{
+ "seed": 63,
+ "asset_id": "mosquito_netting_cage",
+ "name_en": "mosquito_netting_cage",
+ "name_zh": "捕蚊帐",
+ "archetype": "rack",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.56846,
+  "main_pos": [
+   0.158,
+   -0.0607,
+   0.8
+  ],
+  "yaw": 0.0332,
+  "base": [
+   -0.1188,
+   -0.0352,
+   0.8
+  ],
+  "bg_ids": [
+   "stereo_microscope",
+   "automated_susceptibility_tester"
+  ],
+  "op": [
+   0.158,
+   -0.0607,
+   1.0759
+  ],
+  "op2": [
+   0.244,
+   -0.1262,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57372,
+   -0.45061,
+   1.82561
+  ],
+  "quat": [
+   0.79563,
+   0.31957,
+   -0.19181,
+   -0.47755
+  ],
+  "fovy": 49.634,
+  "azimuth": -2.652,
+  "elevation": 0.8069,
+  "distance": 1.1986
+ },
+ "path": "ep_000063",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1c8401e558f27c82e9a5fb3e95eb8feb403cf0b21efc98410892543e1d6c1b9a",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00235,
+ "success": true
+}

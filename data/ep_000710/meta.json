@@ -1,0 +1,78 @@
+{
+ "seed": 710,
+ "asset_id": "liquid_based_cytology_system",
+ "name_en": "liquid_based_cytology_system",
+ "name_zh": "液基薄层细胞学制片系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.19177,
+  "main_pos": [
+   -0.0767,
+   0.0481,
+   0.8
+  ],
+  "yaw": -1.2974,
+  "base": [
+   -0.4107,
+   0.0971,
+   0.8
+  ],
+  "bg_ids": [
+   "single_cell_sequencing_platform",
+   "vacuum_concentrator"
+  ],
+  "op": [
+   -0.0767,
+   0.0481,
+   1.1142
+  ],
+  "op2": [
+   0.07,
+   -0.048,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.0566,
+   -0.66631,
+   1.41512
+  ],
+  "quat": [
+   0.73271,
+   0.50764,
+   -0.25813,
+   -0.37257
+  ],
+  "fovy": 44.486,
+  "azimuth": -2.5116,
+  "elevation": 0.359,
+  "distance": 1.2953
+ },
+ "path": "ep_000710",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "126ddf2fd3b5d0f5fb0600d1e022e17bd44c3e89392aa73f2766de188d347cca",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00162,
+ "success": true
+}

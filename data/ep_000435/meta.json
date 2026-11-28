@@ -1,0 +1,78 @@
+{
+ "seed": 435,
+ "asset_id": "gel_permeation_chromatography_system",
+ "name_en": "gel_permeation_chromatography_system",
+ "name_zh": "凝胶渗透色谱系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.20198,
+  "main_pos": [
+   0.0054,
+   -0.0597,
+   0.8
+  ],
+  "yaw": -0.0299,
+  "base": [
+   -0.3076,
+   -0.0731,
+   0.8
+  ],
+  "bg_ids": [
+   "molecular_prep_workstation",
+   "optical_microscope"
+  ],
+  "op": [
+   0.0054,
+   -0.0597,
+   1.1142
+  ],
+  "op2": [
+   0.1061,
+   0.0183,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.31534,
+   -0.14341,
+   1.42677
+  ],
+  "quat": [
+   0.59586,
+   0.42052,
+   0.3945,
+   0.55899
+  ],
+  "fovy": 59.534,
+  "azimuth": -0.0638,
+  "elevation": 0.3417,
+  "distance": 1.3931
+ },
+ "path": "ep_000435",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "57df7904651af343e1bd480e669395d37882ce41d646859e36aff7ae499eaa73",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00248,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 120,
+ "asset_id": "laser_plummet",
+ "name_en": "laser_plummet",
+ "name_zh": "激光垂准仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.29806,
+  "main_pos": [
+   -0.0852,
+   -0.0498,
+   0.8
+  ],
+  "yaw": 0.9678,
+  "base": [
+   -0.3795,
+   -0.0346,
+   0.8
+  ],
+  "bg_ids": [
+   "thermogravimetric_analyzer",
+   "automated_susceptibility_tester"
+  ],
+  "op": [
+   -0.0852,
+   -0.0498,
+   1.1142
+  ],
+  "op2": [
+   0.0311,
+   -0.0373,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.30982,
+   -0.7504,
+   1.52088
+  ],
+  "quat": [
+   0.71579,
+   0.48573,
+   -0.28172,
+   -0.41515
+  ],
+  "fovy": 44.772,
+  "azimuth": -2.6219,
+  "elevation": 0.3784,
+  "distance": 1.5183
+ },
+ "path": "ep_000120",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "105023f568162b66551ca60dd8ab064e9ae496cfb78bc7e3df991c2b11f30acd",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00252,
+ "success": true
+}

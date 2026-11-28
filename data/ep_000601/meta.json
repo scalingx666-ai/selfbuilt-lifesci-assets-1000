@@ -1,0 +1,78 @@
+{
+ "seed": 601,
+ "asset_id": "pathogen_quant_reader",
+ "name_en": "pathogen_quant_reader",
+ "name_zh": "致病菌定量检测试剂盒读数仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.48519,
+  "main_pos": [
+   -0.0993,
+   0.0339,
+   0.8
+  ],
+  "yaw": 1.8321,
+  "base": [
+   -0.3981,
+   -0.0143,
+   0.8
+  ],
+  "bg_ids": [
+   "laminar_flow_hood",
+   "mycoplasma_naat_system"
+  ],
+  "op": [
+   -0.0993,
+   0.0339,
+   0.9057
+  ],
+  "op2": [
+   0.041,
+   0.0541,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.07069,
+   0.7213,
+   1.76194
+  ],
+  "quat": [
+   -0.4057,
+   -0.21583,
+   0.41714,
+   0.78411
+  ],
+  "fovy": 55.606,
+  "azimuth": 2.5257,
+  "elevation": 0.593,
+  "distance": 1.435
+ },
+ "path": "ep_000601",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "96f9fefb5bc2e3852853080221cab06a70e80f0f9ca8ec6ededfe9db86596387",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00227,
+ "success": true
+}

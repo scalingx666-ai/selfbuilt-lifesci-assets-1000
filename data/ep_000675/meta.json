@@ -1,0 +1,78 @@
+{
+ "seed": 675,
+ "asset_id": "drying_oven",
+ "name_en": "drying_oven",
+ "name_zh": "干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.35009,
+  "main_pos": [
+   0.1523,
+   -0.0143,
+   0.8
+  ],
+  "yaw": -0.1672,
+  "base": [
+   -0.1679,
+   -0.0212,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_weathering_chamber",
+   "microscopy_image_analysis_system"
+  ],
+  "op": [
+   0.1523,
+   -0.0143,
+   0.9673
+  ],
+  "op2": [
+   0.2554,
+   0.0459,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25572,
+   -0.54734,
+   1.82851
+  ],
+  "quat": [
+   0.89631,
+   0.30602,
+   -0.10369,
+   -0.3037
+  ],
+  "fovy": 43.671,
+  "azimuth": -2.2242,
+  "elevation": 0.9128,
+  "distance": 1.0977
+ },
+ "path": "ep_000675",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "eb60c5ae887503dadecd4363cc7b2b3efd479adadb02b5ec3e3fd1d7fbc15a8a",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00226,
+ "success": true
+}

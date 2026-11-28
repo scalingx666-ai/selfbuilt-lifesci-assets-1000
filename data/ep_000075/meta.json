@@ -1,0 +1,78 @@
+{
+ "seed": 75,
+ "asset_id": "sampling_bottles_case",
+ "name_en": "sampling_bottles_case",
+ "name_zh": "采样瓶与保存箱",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.01563,
+  "main_pos": [
+   -0.0602,
+   0.0329,
+   0.8
+  ],
+  "yaw": 1.1582,
+  "base": [
+   -0.3929,
+   -0.0208,
+   0.8
+  ],
+  "bg_ids": [
+   "disinfection_cabinet",
+   "sand_replacement_cylinder"
+  ],
+  "op": [
+   -0.0602,
+   0.0329,
+   0.8835
+  ],
+  "op2": [
+   0.0845,
+   0.0831,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.70826,
+   1.00896,
+   1.69597
+  ],
+  "quat": [
+   -0.25282,
+   -0.13975,
+   0.46316,
+   0.83788
+  ],
+  "fovy": 58.747,
+  "azimuth": 2.1569,
+  "elevation": 0.5609,
+  "distance": 1.3836
+ },
+ "path": "ep_000075",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "50d82ba08c53d937d56d29ec8f7e17f4b4da6861e22aa0b2d9bbfaa0ef0ec74f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00084,
+ "success": true
+}

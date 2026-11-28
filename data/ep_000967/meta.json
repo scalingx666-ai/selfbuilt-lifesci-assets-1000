@@ -1,0 +1,78 @@
+{
+ "seed": 967,
+ "asset_id": "digital_pathology_workstation",
+ "name_en": "digital_pathology_workstation",
+ "name_zh": "数字化病理工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.52966,
+  "main_pos": [
+   -0.0386,
+   -0.0705,
+   0.8
+  ],
+  "yaw": 0.1717,
+  "base": [
+   -0.3775,
+   -0.0508,
+   0.8
+  ],
+  "bg_ids": [
+   "tonometer",
+   "surgical_microscope"
+  ],
+  "op": [
+   -0.0386,
+   -0.0705,
+   1.0325
+  ],
+  "op2": [
+   0.0701,
+   -0.0633,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.21688,
+   0.46806,
+   1.82533
+  ],
+  "quat": [
+   -0.47667,
+   -0.25483,
+   0.39666,
+   0.74196
+  ],
+  "fovy": 45.084,
+  "azimuth": 2.7129,
+  "elevation": 0.5889,
+  "distance": 1.5579
+ },
+ "path": "ep_000967",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1842e43022eb7ef9ed23054a8bf1201ad8be4507417c9add98ae9e56f15b0aa1",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00217,
+ "success": true
+}

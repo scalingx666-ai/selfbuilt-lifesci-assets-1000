@@ -1,0 +1,79 @@
+{
+ "seed": 49,
+ "asset_id": "feeler_gauge",
+ "name_en": "feeler_gauge",
+ "name_zh": "塞尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.92268,
+  "main_pos": [
+   0.0542,
+   -0.0216,
+   0.8
+  ],
+  "yaw": 0.7772,
+  "base": [
+   -0.2634,
+   -0.0811,
+   0.8
+  ],
+  "bg_ids": [
+   "automated_biobank_access_system",
+   "reagent_cabinet"
+  ],
+  "op": [
+   0.0542,
+   -0.0216,
+   1.081
+  ],
+  "op2": [
+   0.1767,
+   -0.1189,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.36928,
+   -0.54128,
+   1.66908
+  ],
+  "quat": [
+   0.87537,
+   0.3483,
+   -0.12395,
+   -0.31153
+  ],
+  "fovy": 59.036,
+  "azimuth": -2.2546,
+  "elevation": 0.8134,
+  "distance": 0.9758
+ },
+ "path": "ep_000049",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f1463a828bc0ab794de2cad9bcf6b400c1a2aa1578744eaac49476b1e6c06de0",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00187,
+ "success": true
+}

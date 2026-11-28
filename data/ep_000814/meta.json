@@ -1,0 +1,77 @@
+{
+ "seed": 814,
+ "asset_id": "constant_temperature_incubator",
+ "name_en": "constant_temperature_incubator",
+ "name_zh": "恒温培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.40566,
+  "main_pos": [
+   -0.0726,
+   0.0162,
+   0.8
+  ],
+  "yaw": -1.0817,
+  "base": [
+   -0.3303,
+   0.0393,
+   0.8
+  ],
+  "bg_ids": [
+   "single_cell_suspension_prep_system",
+   "sterilization_validation_thermo"
+  ],
+  "op": [
+   -0.0726,
+   0.0162,
+   1.002
+  ],
+  "op2": [
+   0.0095,
+   0.1043,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.23855,
+   -0.82459,
+   1.79207
+  ],
+  "quat": [
+   0.90223,
+   0.39357,
+   0.07049,
+   0.16159
+  ],
+  "fovy": 52.626,
+  "azimuth": -1.2164,
+  "elevation": 0.7481,
+  "distance": 1.2231
+ },
+ "path": "ep_000814",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1013c29952a28b3b34149cab3d1c1e9c3984a8325d35d57c51337638b4e5affd",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00306,
+ "success": true
+}

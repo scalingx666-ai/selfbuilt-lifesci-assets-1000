@@ -1,0 +1,77 @@
+{
+ "seed": 658,
+ "asset_id": "pipette",
+ "name_en": "pipette",
+ "name_zh": "移液器",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.65935,
+  "main_pos": [
+   -0.0949,
+   0.0335,
+   0.8
+  ],
+  "yaw": 0.234,
+  "base": [
+   -0.4349,
+   0.0682,
+   0.8
+  ],
+  "bg_ids": [
+   "powder_characterization_system",
+   "primer_synthesis_system"
+  ],
+  "op": [
+   -0.0949,
+   0.0335,
+   1.1142
+  ],
+  "op2": [
+   0.0523,
+   0.1262,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67837,
+   0.92555,
+   1.54116
+  ],
+  "quat": [
+   0.2968,
+   0.18471,
+   0.49503,
+   0.79545
+  ],
+  "fovy": 60.081,
+  "azimuth": 0.8565,
+  "elevation": 0.4575,
+  "distance": 1.3158
+ },
+ "path": "ep_000658",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fa2fee1be8ea2b2e2204d88ef7d5740218042982d3c1fb7a61be90a15f541e4f",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00188,
+ "success": true
+}

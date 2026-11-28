@@ -1,0 +1,76 @@
+{
+ "seed": 893,
+ "asset_id": "instrument_drying_cabinet",
+ "name_en": "instrument_drying_cabinet",
+ "name_zh": "清洗器皿烘干机",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.54139,
+  "main_pos": [
+   0.0375,
+   0.0745,
+   0.8
+  ],
+  "yaw": 2.7085,
+  "base": [
+   0.0375,
+   0.0745,
+   0.8
+  ],
+  "bg_ids": [
+   "traffic_sign_inspection_system",
+   "liquid_handler"
+  ],
+  "op": [
+   0.0375,
+   0.0745,
+   0.92
+  ],
+  "op2": [
+   0.161,
+   0.1478,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.88161,
+   0.41532,
+   1.59537
+  ],
+  "quat": [
+   0.49589,
+   0.25863,
+   0.38334,
+   0.73502
+  ],
+  "fovy": 57.125,
+  "azimuth": 0.3838,
+  "elevation": 0.6093,
+  "distance": 1.1102
+ },
+ "path": "ep_000893",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6aaea06458d9b17461c0285915b588c92b2929c9171fe3d944944afcbd450e85",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

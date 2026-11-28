@@ -1,0 +1,76 @@
+{
+ "seed": 818,
+ "asset_id": "vacuum_concentrator",
+ "name_en": "vacuum_concentrator",
+ "name_zh": "真空浓缩仪",
+ "archetype": "vacuum_dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.33129,
+  "main_pos": [
+   -0.0601,
+   -0.0576,
+   0.8
+  ],
+  "yaw": 2.2373,
+  "base": [
+   -0.0601,
+   -0.0576,
+   0.8
+  ],
+  "bg_ids": [
+   "beams_ deflectometer",
+   "feeler_gauge"
+  ],
+  "op": [
+   -0.0601,
+   -0.0576,
+   0.92
+  ],
+  "op2": [
+   0.0549,
+   0.005,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.16629,
+   0.42036,
+   1.82746
+  ],
+  "quat": [
+   -0.48883,
+   -0.25043,
+   0.38102,
+   0.74374
+  ],
+  "fovy": 49.883,
+  "azimuth": 2.7337,
+  "elevation": 0.6239,
+  "distance": 1.4848
+ },
+ "path": "ep_000818",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0e192e087f9370cc9a7226d39e9be05b3ce4e454922bd89be08fe938c5f00041",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

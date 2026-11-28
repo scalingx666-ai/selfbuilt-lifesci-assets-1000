@@ -1,0 +1,76 @@
+{
+ "seed": 182,
+ "asset_id": "vitamin_d_immunoassay_analyzer",
+ "name_en": "vitamin_d_immunoassay_analyzer",
+ "name_zh": "25-OH-VD 免疫检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.39145,
+  "main_pos": [
+   -0.0172,
+   -0.005,
+   0.8
+  ],
+  "yaw": -1.2704,
+  "base": [
+   -0.0172,
+   -0.005,
+   0.8
+  ],
+  "bg_ids": [
+   "pathogen_quant_reader",
+   "gas_chromatograph"
+  ],
+  "op": [
+   -0.0172,
+   -0.005,
+   0.92
+  ],
+  "op2": [
+   0.1159,
+   -0.0469,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.00425,
+   0.03071,
+   1.81958
+  ],
+  "quat": [
+   0.62973,
+   0.29322,
+   0.30364,
+   0.65212
+  ],
+  "fovy": 55.866,
+  "azimuth": 0.0349,
+  "elevation": 0.6993,
+  "distance": 1.3355
+ },
+ "path": "ep_000182",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "eda4a375dc7cfedb5ca58e0bede45fdbca98178a96eff7bd1fd11e1afbdebdce",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

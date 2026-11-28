@@ -1,0 +1,79 @@
+{
+ "seed": 174,
+ "asset_id": "medical_waste_microwave_disinfector",
+ "name_en": "medical_waste_microwave_disinfector",
+ "name_zh": "微波消毒处理装置",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.18396,
+  "main_pos": [
+   0.1164,
+   0.0845,
+   0.8
+  ],
+  "yaw": -0.5528,
+  "base": [
+   -0.2205,
+   0.037,
+   0.8
+  ],
+  "bg_ids": [
+   "diaphragm_vacuum_pump",
+   "medicine_refrigerator"
+  ],
+  "op": [
+   0.1164,
+   0.0845,
+   1.1142
+  ],
+  "op2": [
+   0.1955,
+   0.0925,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64545,
+   -0.95335,
+   1.41275
+  ],
+  "quat": [
+   0.77545,
+   0.54931,
+   -0.17998,
+   -0.25407
+  ],
+  "fovy": 56.351,
+  "azimuth": -2.204,
+  "elevation": 0.3381,
+  "distance": 1.3648
+ },
+ "path": "ep_000174",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8e302e08734f969d3a7189f9b685b126afdd961c5d97dcbe9a049c9ec36e11e1",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00255,
+ "success": true
+}

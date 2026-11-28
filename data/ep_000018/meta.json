@@ -1,0 +1,77 @@
+{
+ "seed": 18,
+ "asset_id": "virus_amplification_system",
+ "name_en": "virus_amplification_system",
+ "name_zh": "病毒扩增培养装置",
+ "archetype": "bioreactor",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.22554,
+  "main_pos": [
+   0.0865,
+   -0.0438,
+   0.8
+  ],
+  "yaw": -2.6218,
+  "base": [
+   -0.2179,
+   -0.0531,
+   0.8
+  ],
+  "bg_ids": [
+   "co2_inhalation_cabinet",
+   "brachytherapy_treatment_machine"
+  ],
+  "op": [
+   0.0865,
+   -0.0438,
+   1.1142
+  ],
+  "op2": [
+   0.2341,
+   -0.031,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57165,
+   0.87379,
+   1.84564
+  ],
+  "quat": [
+   0.21863,
+   0.10085,
+   0.40656,
+   0.88133
+  ],
+  "fovy": 44.525,
+  "azimuth": 1.0845,
+  "elevation": 0.7064,
+  "distance": 1.3645
+ },
+ "path": "ep_000018",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b29fb911cc3b2e2693ab7697c3a174bec3c5d8b86fe8f825541d7521513773bd",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00216,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 39,
+ "asset_id": "small_animal_ventilator",
+ "name_en": "small_animal_ventilator",
+ "name_zh": "小动物呼吸机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.16213,
+  "main_pos": [
+   0.0402,
+   -0.0728,
+   0.8
+  ],
+  "yaw": -1.2165,
+  "base": [
+   -0.2149,
+   -0.0403,
+   0.8
+  ],
+  "bg_ids": [
+   "molecular_diagnostic_analyzer",
+   "total_station"
+  ],
+  "op": [
+   0.0402,
+   -0.0728,
+   1.1142
+  ],
+  "op2": [
+   0.1566,
+   -0.0146,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.65537,
+   0.03248,
+   1.70805
+  ],
+  "quat": [
+   0.60616,
+   0.24026,
+   -0.27937,
+   -0.70484
+  ],
+  "fovy": 59.065,
+  "azimuth": 2.9913,
+  "elevation": 0.8161,
+  "distance": 1.0269
+ },
+ "path": "ep_000039",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cee8f6466f46fa6d5759f3f7cb6dfd686d566143d7c13aca7f44a431763e02e0",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00334,
+ "success": true
+}

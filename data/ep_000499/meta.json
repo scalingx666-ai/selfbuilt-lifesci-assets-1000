@@ -1,0 +1,79 @@
+{
+ "seed": 499,
+ "asset_id": "food_sampling_tools",
+ "name_en": "food_sampling_tools",
+ "name_zh": "食品采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.26043,
+  "main_pos": [
+   0.0294,
+   -0.0591,
+   0.8
+  ],
+  "yaw": -2.5549,
+  "base": [
+   -0.2839,
+   -0.0672,
+   0.8
+  ],
+  "bg_ids": [
+   "flash_point_tester",
+   "vacuum_lyophilizer"
+  ],
+  "op": [
+   0.0294,
+   -0.0591,
+   0.9158
+  ],
+  "op2": [
+   0.1286,
+   0.0324,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.04326,
+   0.2962,
+   1.43926
+  ],
+  "quat": [
+   -0.48818,
+   -0.32322,
+   0.44754,
+   0.67596
+  ],
+  "fovy": 47.439,
+  "azimuth": 2.8217,
+  "elevation": 0.4011,
+  "distance": 1.2274
+ },
+ "path": "ep_000499",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b0bd83b2cff3f0f9d999aa264b0b7c2cd5e5ea978a212171eeec59d15ac4d62d",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00168,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 468,
+ "asset_id": "hpv_genotyping_system",
+ "name_en": "hpv_genotyping_system",
+ "name_zh": "HPV 分型检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.4859,
+  "main_pos": [
+   0.1361,
+   -0.0198,
+   0.8
+  ],
+  "yaw": -2.7439,
+  "base": [
+   -0.1053,
+   -0.0756,
+   0.8
+  ],
+  "bg_ids": [
+   "audit_trail_system",
+   "spin_column_dna_extractor"
+  ],
+  "op": [
+   0.1361,
+   -0.0198,
+   0.9328
+  ],
+  "op2": [
+   0.2466,
+   0.0151,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.12584,
+   0.9484,
+   1.42051
+  ],
+  "quat": [
+   -0.1109,
+   -0.07112,
+   0.53509,
+   0.83446
+  ],
+  "fovy": 50.303,
+  "azimuth": 1.8351,
+  "elevation": 0.4304,
+  "distance": 1.1037
+ },
+ "path": "ep_000468",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2517d73e26b38a994527ddb1de2460e55c73e9b6e13752445aa7342dc5b8b58f",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00286,
+ "success": true
+}

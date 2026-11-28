@@ -1,0 +1,79 @@
+{
+ "seed": 469,
+ "asset_id": "fluorometer",
+ "name_en": "fluorometer",
+ "name_zh": "荧光分光光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.18401,
+  "main_pos": [
+   0.153,
+   -0.0553,
+   0.8
+  ],
+  "yaw": -1.721,
+  "base": [
+   -0.1791,
+   -0.0553,
+   0.8
+  ],
+  "bg_ids": [
+   "blood_culture_incubator",
+   "slide_sealer"
+  ],
+  "op": [
+   0.153,
+   -0.0553,
+   1.1142
+  ],
+  "op2": [
+   0.2762,
+   -0.0742,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.95393,
+   0.93923,
+   1.67403
+  ],
+  "quat": [
+   0.28683,
+   0.16824,
+   0.47715,
+   0.81348
+  ],
+  "fovy": 51.406,
+  "azimuth": 0.8928,
+  "elevation": 0.5098,
+  "distance": 1.4631
+ },
+ "path": "ep_000469",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "05dea45675b3f19d9c65a03b5e016453f55c9bcf19aca2847d2eebe3473fb2ba",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00236,
+ "success": true
+}

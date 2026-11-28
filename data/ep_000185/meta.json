@@ -1,0 +1,76 @@
+{
+ "seed": 185,
+ "asset_id": "sediment_thickness_profiler",
+ "name_en": "sediment_thickness_profiler",
+ "name_zh": "沉积物厚度检测设备",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0395,
+   -0.0278,
+   0.8
+  ],
+  "yaw": -0.7252,
+  "base": [
+   -0.1605,
+   -0.0878,
+   0.8
+  ],
+  "bg_ids": [
+   "lead_apron_skirt",
+   "torque_tester"
+  ],
+  "op": [
+   0.0395,
+   -0.0278,
+   0.86
+  ],
+  "op2": [
+   0.1354,
+   -0.0915,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.08395,
+   -0.97018,
+   1.86845
+  ],
+  "quat": [
+   0.91755,
+   0.39225,
+   -0.02559,
+   -0.05986
+  ],
+  "fovy": 54.851,
+  "azimuth": -1.7011,
+  "elevation": 0.7628,
+  "distance": 1.3147
+ },
+ "path": "ep_000185",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "125dfe14db7a01453933207667cbfea731b1039e32de6e59b0e0263ed891e091",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0021,
+ "success": true
+}

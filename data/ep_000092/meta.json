@@ -1,0 +1,76 @@
+{
+ "seed": 92,
+ "asset_id": "iv_catheter",
+ "name_en": "iv_catheter",
+ "name_zh": "静脉留置针",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.89737,
+  "main_pos": [
+   -0.0803,
+   -0.0299,
+   0.8
+  ],
+  "yaw": -1.0454,
+  "base": [
+   -0.0803,
+   -0.0299,
+   0.8
+  ],
+  "bg_ids": [
+   "auto_sampler",
+   "air_microbe_sampler"
+  ],
+  "op": [
+   -0.0803,
+   -0.0299,
+   0.92
+  ],
+  "op2": [
+   -0.0072,
+   0.0416,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.26676,
+   0.73956,
+   1.43392
+  ],
+  "quat": [
+   0.18145,
+   0.10622,
+   0.49391,
+   0.84371
+  ],
+  "fovy": 52.069,
+  "azimuth": 1.1471,
+  "elevation": 0.5116,
+  "distance": 0.9681
+ },
+ "path": "ep_000092",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "201a853b66e70d64be9b9865cba121d62a9aaca5aa49418362c4ce96e70d70ab",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

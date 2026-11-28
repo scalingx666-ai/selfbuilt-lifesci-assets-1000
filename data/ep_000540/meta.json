@@ -1,0 +1,78 @@
+{
+ "seed": 540,
+ "asset_id": "barcode_printer",
+ "name_en": "barcode_printer",
+ "name_zh": "条码打印机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.51711,
+  "main_pos": [
+   -0.0186,
+   -0.0924,
+   0.8
+  ],
+  "yaw": 3.0798,
+  "base": [
+   -0.3015,
+   -0.1283,
+   0.8
+  ],
+  "bg_ids": [
+   "glassware_verification_system",
+   "oct_scanner"
+  ],
+  "op": [
+   -0.0186,
+   -0.0924,
+   0.9779
+  ],
+  "op2": [
+   0.1154,
+   -0.188,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75443,
+   0.18808,
+   1.50844
+  ],
+  "quat": [
+   0.50611,
+   0.2708,
+   0.38631,
+   0.722
+  ],
+  "fovy": 52.51,
+  "azimuth": 0.348,
+  "elevation": 0.5882,
+  "distance": 0.9884
+ },
+ "path": "ep_000540",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "255fe98e58d8b44e803b1549a53d552b331dcc5433eddd77cb0e6145378c7ca3",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00172,
+ "success": true
+}

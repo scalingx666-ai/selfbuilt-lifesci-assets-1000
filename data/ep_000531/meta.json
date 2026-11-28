@@ -1,0 +1,78 @@
+{
+ "seed": 531,
+ "asset_id": "dial_indicator",
+ "name_en": "dial_indicator",
+ "name_zh": "百分表",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.7427,
+  "main_pos": [
+   0.1425,
+   -0.0005,
+   0.8
+  ],
+  "yaw": 1.8319,
+  "base": [
+   -0.1757,
+   -0.0428,
+   0.8
+  ],
+  "bg_ids": [
+   "magnetic_separation_plate",
+   "peel_strength_tester"
+  ],
+  "op": [
+   0.1425,
+   -0.0005,
+   1.1142
+  ],
+  "op2": [
+   0.2401,
+   -0.0199,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.16913,
+   -1.06545,
+   1.56015
+  ],
+  "quat": [
+   0.76918,
+   0.518,
+   0.20903,
+   0.31039
+  ],
+  "fovy": 61.504,
+  "azimuth": -0.8037,
+  "elevation": 0.3854,
+  "distance": 1.5963
+ },
+ "path": "ep_000531",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "70aaa64579126f90075c54f340703e83d0fd63ac55b352885a7e728fab2eae71",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00244,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 853,
+ "asset_id": "concrete_permeability_apparatus",
+ "name_en": "concrete_permeability_apparatus",
+ "name_zh": "混凝土抗渗仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.5518,
+  "main_pos": [
+   -0.0322,
+   0.0318,
+   0.8
+  ],
+  "yaw": -2.9994,
+  "base": [
+   -0.0322,
+   0.0318,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_weathering_chamber",
+   "high_speed_refrigerated_centrifuge"
+  ],
+  "op": [
+   -0.0322,
+   0.0318,
+   0.92
+  ],
+  "op2": [
+   0.041,
+   0.0314,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.23868,
+   -1.37039,
+   1.51426
+  ],
+  "quat": [
+   0.82369,
+   0.56232,
+   -0.04118,
+   -0.06031
+  ],
+  "fovy": 47.222,
+  "azimuth": -1.717,
+  "elevation": 0.3728,
+  "distance": 1.5218
+ },
+ "path": "ep_000853",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1b90d789ff492385ef339139117778f3ed08430d1828f974671f39ebc593a293",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

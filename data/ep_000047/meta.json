@@ -1,0 +1,76 @@
+{
+ "seed": 47,
+ "asset_id": "tcid50_micromanipulator",
+ "name_en": "tcid50_micromanipulator",
+ "name_zh": "TCID50 显微操作装置",
+ "archetype": "microscope",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.61572,
+  "main_pos": [
+   0.096,
+   -0.007,
+   0.8
+  ],
+  "yaw": -2.4899,
+  "base": [
+   0.096,
+   -0.007,
+   0.8
+  ],
+  "bg_ids": [
+   "molecular_interaction_reader",
+   "indirect_calorimetry_system"
+  ],
+  "op": [
+   0.096,
+   -0.007,
+   0.92
+  ],
+  "op2": [
+   0.2433,
+   -0.0428,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.22994,
+   -0.50881,
+   1.64022
+  ],
+  "quat": [
+   0.72115,
+   0.42695,
+   0.27794,
+   0.46947
+  ],
+  "fovy": 60.043,
+  "azimuth": -0.4166,
+  "elevation": 0.5017,
+  "distance": 1.4144
+ },
+ "path": "ep_000047",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "86bec4a27dbab24d3c3a0412eb15d6b3b611c3283d350a0a866ee54f3b9d2ac1",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

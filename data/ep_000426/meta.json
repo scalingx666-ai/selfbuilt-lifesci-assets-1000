@@ -1,0 +1,78 @@
+{
+ "seed": 426,
+ "asset_id": "audit_trail_system",
+ "name_en": "audit_trail_system",
+ "name_zh": "审计追踪系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.57035,
+  "main_pos": [
+   -0.0584,
+   -0.0792,
+   0.8
+  ],
+  "yaw": -0.8965,
+  "base": [
+   -0.3551,
+   -0.1141,
+   0.8
+  ],
+  "bg_ids": [
+   "window_thermal_performance_tester",
+   "moisture_analyzer"
+  ],
+  "op": [
+   -0.0584,
+   -0.0792,
+   1.046
+  ],
+  "op2": [
+   0.0521,
+   -0.0203,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.09582,
+   0.90945,
+   1.60028
+  ],
+  "quat": [
+   0.0678,
+   0.03711,
+   0.47867,
+   0.87459
+  ],
+  "fovy": 54.92,
+  "azimuth": 1.4161,
+  "elevation": 0.5692,
+  "distance": 1.1879
+ },
+ "path": "ep_000426",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f82f3e4792d6e6f173f57ac2eb08bc4febcf12b3bbfe12e94bb6857fa484dd88",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00188,
+ "success": true
+}

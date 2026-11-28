@@ -1,0 +1,76 @@
+{
+ "seed": 660,
+ "asset_id": "tissue_grinder",
+ "name_en": "tissue_grinder",
+ "name_zh": "组织研磨仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.43645,
+  "main_pos": [
+   0.1275,
+   -0.0113,
+   0.8
+  ],
+  "yaw": 0.4888,
+  "base": [
+   -0.0725,
+   -0.0713,
+   0.8
+  ],
+  "bg_ids": [
+   "road_roughness_profilometer",
+   "spinal_cord_injury_instrument"
+  ],
+  "op": [
+   0.1275,
+   -0.0113,
+   0.86
+  ],
+  "op2": [
+   0.2325,
+   -0.0034,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34516,
+   1.01649,
+   2.01108
+  ],
+  "quat": [
+   0.09625,
+   0.03986,
+   0.38049,
+   0.9189
+  ],
+  "fovy": 56.822,
+  "azimuth": 1.3621,
+  "elevation": 0.7856,
+  "distance": 1.4861
+ },
+ "path": "ep_000660",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "09fb2c15fd734c50ee97eb5642675f23dca87f58b20e881a023d36771e4300b6",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01247,
+ "success": true
+}

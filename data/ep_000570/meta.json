@@ -1,0 +1,76 @@
+{
+ "seed": 570,
+ "asset_id": "friction_coefficient_tester",
+ "name_en": "friction_coefficient_tester",
+ "name_zh": "摩擦系数测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.67897,
+  "main_pos": [
+   -0.0956,
+   -0.0237,
+   0.8
+  ],
+  "yaw": -2.3625,
+  "base": [
+   -0.2956,
+   -0.0837,
+   0.8
+  ],
+  "bg_ids": [
+   "radiation_shield",
+   "spiral_plating_inoculator"
+  ],
+  "op": [
+   -0.0956,
+   -0.0237,
+   0.86
+  ],
+  "op2": [
+   -0.0194,
+   0.0257,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.04988,
+   -0.89976,
+   2.17023
+  ],
+  "quat": [
+   0.9509,
+   0.30839,
+   0.00805,
+   0.02482
+  ],
+  "fovy": 53.034,
+  "azimuth": -1.5186,
+  "elevation": 0.9436,
+  "distance": 1.4947
+ },
+ "path": "ep_000570",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "35315d7d2b34f9a6dd2fbeec2afbd88532c736adf5f86112c36aef1d94f762d8",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0025,
+ "success": true
+}

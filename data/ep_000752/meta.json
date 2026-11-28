@@ -1,0 +1,78 @@
+{
+ "seed": 752,
+ "asset_id": "retroreflectometer",
+ "name_en": "retroreflectometer",
+ "name_zh": "反射式逆反射仪",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.16999,
+  "main_pos": [
+   0.0828,
+   -0.0058,
+   0.8
+  ],
+  "yaw": -3.0476,
+  "base": [
+   -0.2294,
+   -0.0523,
+   0.8
+  ],
+  "bg_ids": [
+   "lead_apron",
+   "barcode_printer"
+  ],
+  "op": [
+   0.0828,
+   -0.0058,
+   1.1142
+  ],
+  "op2": [
+   0.2293,
+   0.0148,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.48557,
+   0.63321,
+   2.14979
+  ],
+  "quat": [
+   -0.3384,
+   -0.109,
+   0.28656,
+   0.88966
+  ],
+  "fovy": 50.005,
+  "azimuth": 2.2977,
+  "elevation": 0.9476,
+  "distance": 1.4653
+ },
+ "path": "ep_000752",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "857f9375c6af398e3ff81876af9ebe89418930a1fdcd395f5e7c3daa69223bfd",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00222,
+ "success": true
+}

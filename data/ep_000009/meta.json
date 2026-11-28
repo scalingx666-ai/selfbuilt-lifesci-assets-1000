@@ -1,0 +1,79 @@
+{
+ "seed": 9,
+ "asset_id": "ventilator",
+ "name_en": "ventilator",
+ "name_zh": "呼吸机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.14667,
+  "main_pos": [
+   -0.0254,
+   0.0206,
+   0.8
+  ],
+  "yaw": 1.7438,
+  "base": [
+   -0.3515,
+   -0.0296,
+   0.8
+  ],
+  "bg_ids": [
+   "ultrapure_water_system",
+   "uv_disinfection_unit"
+  ],
+  "op": [
+   -0.0254,
+   0.0206,
+   1.1142
+  ],
+  "op2": [
+   0.1019,
+   0.1037,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.32357,
+   1.23136,
+   1.63933
+  ],
+  "quat": [
+   0.12009,
+   0.07169,
+   0.50752,
+   0.85021
+  ],
+  "fovy": 47.595,
+  "azimuth": 1.2901,
+  "elevation": 0.4945,
+  "distance": 1.4315
+ },
+ "path": "ep_000009",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "51a408b09a43b9897828bdb1fa416e3ea6dbe16de09b7160525b78250a92896b",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00186,
+ "success": true
+}

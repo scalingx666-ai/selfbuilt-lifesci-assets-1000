@@ -1,0 +1,79 @@
+{
+ "seed": 59,
+ "asset_id": "sequencer_analyzer",
+ "name_en": "sequencer_analyzer",
+ "name_zh": "序列分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.20127,
+  "main_pos": [
+   0.1148,
+   -0.0766,
+   0.8
+  ],
+  "yaw": -0.7701,
+  "base": [
+   -0.1258,
+   -0.1333,
+   0.8
+  ],
+  "bg_ids": [
+   "air_change_rate_meter",
+   "magnetic_separator_rack"
+  ],
+  "op": [
+   0.1148,
+   -0.0766,
+   1.1142
+  ],
+  "op2": [
+   0.1997,
+   -0.1446,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67131,
+   -0.72535,
+   1.5506
+  ],
+  "quat": [
+   0.78374,
+   0.45167,
+   -0.21286,
+   -0.36937
+  ],
+  "fovy": 45.822,
+  "azimuth": -2.4516,
+  "elevation": 0.5252,
+  "distance": 1.178
+ },
+ "path": "ep_000059",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "dbddca6cd2f44beb85d1452d6758a580b2e907ad0509a138b99659d2a4759b1f",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00338,
+ "success": true
+}

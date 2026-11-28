@@ -1,0 +1,76 @@
+{
+ "seed": 941,
+ "asset_id": "soil_moisture_meter",
+ "name_en": "soil_moisture_meter",
+ "name_zh": "土壤水分测定仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.75711,
+  "main_pos": [
+   0.1516,
+   0.0483,
+   0.8
+  ],
+  "yaw": 0.1252,
+  "base": [
+   -0.0484,
+   -0.0117,
+   0.8
+  ],
+  "bg_ids": [
+   "open_field_behavior_system",
+   "asphalt_mixing_plant"
+  ],
+  "op": [
+   0.1516,
+   0.0483,
+   0.86
+  ],
+  "op2": [
+   0.2279,
+   0.0784,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.9795,
+   -1.08091,
+   1.52709
+  ],
+  "quat": [
+   0.78813,
+   0.53112,
+   0.17384,
+   0.25797
+  ],
+  "fovy": 60.819,
+  "azimuth": -0.9381,
+  "elevation": 0.3848,
+  "distance": 1.5107
+ },
+ "path": "ep_000941",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "013de8150c5744718babe7b9fcc1e7cc9129454b3294590181e126bd42b0e0bc",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00099,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 702,
+ "asset_id": "paraffin_microtome",
+ "name_en": "paraffin_microtome",
+ "name_zh": "石蜡切片机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.17886,
+  "main_pos": [
+   -0.0502,
+   0.0163,
+   0.8
+  ],
+  "yaw": 2.2527,
+  "base": [
+   -0.0502,
+   0.0163,
+   0.8
+  ],
+  "bg_ids": [
+   "grout_penetration_apparatus",
+   "automated_microbiology_identification_system"
+  ],
+  "op": [
+   -0.0502,
+   0.0163,
+   0.92
+  ],
+  "op2": [
+   0.0637,
+   -0.0717,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.41237,
+   1.26118,
+   1.46753
+  ],
+  "quat": [
+   -0.11653,
+   -0.07952,
+   0.55805,
+   0.81773
+  ],
+  "fovy": 42.725,
+  "azimuth": 1.8539,
+  "elevation": 0.3731,
+  "distance": 1.3923
+ },
+ "path": "ep_000702",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "5efcf81abce8b30fc07e3e0044f32087f221a77f518b93f1be4549811106822b",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 630,
+ "asset_id": "conductivity_meter",
+ "name_en": "conductivity_meter",
+ "name_zh": "电导率仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.70512,
+  "main_pos": [
+   -0.0978,
+   -0.0787,
+   0.8
+  ],
+  "yaw": 1.5684,
+  "base": [
+   -0.3939,
+   -0.0901,
+   0.8
+  ],
+  "bg_ids": [
+   "small_animal_live_imaging_system",
+   "nitrogen_evaporator"
+  ],
+  "op": [
+   -0.0978,
+   -0.0787,
+   1.1142
+  ],
+  "op2": [
+   0.0396,
+   -0.0665,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.15804,
+   -0.1969,
+   1.43234
+  ],
+  "quat": [
+   0.60772,
+   0.42136,
+   0.38355,
+   0.55319
+  ],
+  "fovy": 54.698,
+  "azimuth": -0.0939,
+  "elevation": 0.3583,
+  "distance": 1.3469
+ },
+ "path": "ep_000630",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "feef133e689a82ad7e8c684ce273524575badba96606047fb91b4e985a90d10d",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00239,
+ "success": true
+}

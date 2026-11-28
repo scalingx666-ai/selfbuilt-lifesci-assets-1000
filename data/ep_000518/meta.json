@@ -1,0 +1,77 @@
+{
+ "seed": 518,
+ "asset_id": "ftir_spectrometer",
+ "name_en": "ftir_spectrometer",
+ "name_zh": "红外光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.17695,
+  "main_pos": [
+   0.1404,
+   -0.0115,
+   0.8
+  ],
+  "yaw": 1.547,
+  "base": [
+   -0.1871,
+   -0.0115,
+   0.8
+  ],
+  "bg_ids": [
+   "water_sampler",
+   "audit_trail_system"
+  ],
+  "op": [
+   0.1404,
+   -0.0115,
+   1.1142
+  ],
+  "op2": [
+   0.2338,
+   -0.06,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.36516,
+   0.1948,
+   1.92319
+  ],
+  "quat": [
+   0.57986,
+   0.28411,
+   0.33597,
+   0.68569
+  ],
+  "fovy": 44.578,
+  "azimuth": 0.1669,
+  "elevation": 0.6596,
+  "distance": 1.5718
+ },
+ "path": "ep_000518",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0c74b8b704534d3a50eb4f9e6af6c59e63f9a8c81bfce2f0b78c2a8b32ca34a6",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00157,
+ "success": true
+}

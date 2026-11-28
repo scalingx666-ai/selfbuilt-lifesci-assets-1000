@@ -1,0 +1,79 @@
+{
+ "seed": 339,
+ "asset_id": "medicine_refrigerator",
+ "name_en": "medicine_refrigerator",
+ "name_zh": "药物冷藏柜",
+ "archetype": "freezer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.297,
+  "main_pos": [
+   0.1348,
+   0.0854,
+   0.8
+  ],
+  "yaw": 2.2404,
+  "base": [
+   -0.1296,
+   0.0799,
+   0.8
+  ],
+  "bg_ids": [
+   "metabolic_analyzer",
+   "thermocouple_logger"
+  ],
+  "op": [
+   0.1348,
+   0.0854,
+   1.1142
+  ],
+  "op2": [
+   0.2201,
+   0.102,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.14715,
+   -1.05691,
+   1.87177
+  ],
+  "quat": [
+   0.90105,
+   0.43369,
+   0.00235,
+   0.00488
+  ],
+  "fovy": 57.585,
+  "azimuth": -1.56,
+  "elevation": 0.6736,
+  "distance": 1.4616
+ },
+ "path": "ep_000339",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9a74c09ab7c0516f5528ab3e24a25cab728dc417778a9f2fc9c354b90f9a0e70",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00147,
+ "success": true
+}

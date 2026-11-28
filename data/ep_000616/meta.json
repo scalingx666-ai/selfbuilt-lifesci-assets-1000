@@ -1,0 +1,78 @@
+{
+ "seed": 616,
+ "asset_id": "nutrition_pump",
+ "name_en": "nutrition_pump",
+ "name_zh": "营养泵",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.51228,
+  "main_pos": [
+   0.1251,
+   -0.0079,
+   0.8
+  ],
+  "yaw": -1.2189,
+  "base": [
+   -0.2031,
+   -0.0358,
+   0.8
+  ],
+  "bg_ids": [
+   "supercritical_fluid_chromatograph",
+   "anesthesia_monitor"
+  ],
+  "op": [
+   0.1251,
+   -0.0079,
+   0.9914
+  ],
+  "op2": [
+   0.241,
+   -0.0901,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.19136,
+   0.92513,
+   1.31846
+  ],
+  "quat": [
+   -0.13332,
+   -0.09336,
+   0.56598,
+   0.80819
+  ],
+  "fovy": 59.937,
+  "azimuth": 1.8978,
+  "elevation": 0.3489,
+  "distance": 1.0484
+ },
+ "path": "ep_000616",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "07df59fd118e1c6643e87bd90a4729dfe6634e17a302e5efc2940fe283509852",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0022,
+ "success": true
+}

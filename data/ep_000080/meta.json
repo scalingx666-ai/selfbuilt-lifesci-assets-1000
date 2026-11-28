@@ -1,0 +1,76 @@
+{
+ "seed": 80,
+ "asset_id": "stool_culture_analyzer",
+ "name_en": "stool_culture_analyzer",
+ "name_zh": "粪便培养分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.6495,
+  "main_pos": [
+   -0.0952,
+   -0.0927,
+   0.8
+  ],
+  "yaw": 0.5951,
+  "base": [
+   -0.2952,
+   -0.1527,
+   0.8
+  ],
+  "bg_ids": [
+   "negative_pressure_airlock",
+   "mortar_segregation_measuring_device"
+  ],
+  "op": [
+   -0.0952,
+   -0.0927,
+   0.86
+  ],
+  "op2": [
+   0.0216,
+   -0.1479,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22654,
+   -1.09954,
+   1.76516
+  ],
+  "quat": [
+   0.8854,
+   0.43858,
+   0.06837,
+   0.13803
+  ],
+  "fovy": 55.123,
+  "azimuth": -1.2615,
+  "elevation": 0.651,
+  "distance": 1.3288
+ },
+ "path": "ep_000080",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "793b519336b5e9482c7144ae56c369086c98cafd301e52a8f21ddfb761b22af9",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01684,
+ "success": true
+}

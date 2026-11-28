@@ -1,0 +1,76 @@
+{
+ "seed": 482,
+ "asset_id": "western_blot_imager",
+ "name_en": "western_blot_imager",
+ "name_zh": "免疫印迹自动成像仪",
+ "archetype": "optical",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.20736,
+  "main_pos": [
+   -0.0439,
+   0.0534,
+   0.8
+  ],
+  "yaw": 2.2258,
+  "base": [
+   -0.0439,
+   0.0534,
+   0.8
+  ],
+  "bg_ids": [
+   "fluorescent_protein_quantifier",
+   "automated_microbiology_detection_system"
+  ],
+  "op": [
+   -0.0439,
+   0.0534,
+   0.92
+  ],
+  "op2": [
+   0.028,
+   0.1174,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.62564,
+   -1.21238,
+   1.42465
+  ],
+  "quat": [
+   0.79255,
+   0.57113,
+   -0.12495,
+   -0.17339
+  ],
+  "fovy": 58.912,
+  "azimuth": -2.0016,
+  "elevation": 0.3219,
+  "distance": 1.4685
+ },
+ "path": "ep_000482",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "934d229236a44add4ecb3139f4743f2b38f71d06d31bb362ca358603588bbd6a",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

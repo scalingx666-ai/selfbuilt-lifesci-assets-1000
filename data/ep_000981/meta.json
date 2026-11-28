@@ -1,0 +1,76 @@
+{
+ "seed": 981,
+ "asset_id": "micro_ct_scanner",
+ "name_en": "micro_ct_scanner",
+ "name_zh": "Micro-CT",
+ "archetype": "imager",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.23243,
+  "main_pos": [
+   0.05,
+   0.0071,
+   0.8
+  ],
+  "yaw": -1.7404,
+  "base": [
+   -0.15,
+   -0.0529,
+   0.8
+  ],
+  "bg_ids": [
+   "audiology_test_system",
+   "data_integrity_system"
+  ],
+  "op": [
+   0.05,
+   0.0071,
+   0.86
+  ],
+  "op2": [
+   0.1268,
+   -0.0194,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.05255,
+   0.16727,
+   1.94868
+  ],
+  "quat": [
+   0.59679,
+   0.26829,
+   -0.31007,
+   -0.68972
+  ],
+  "fovy": 43.491,
+  "azimuth": 2.9974,
+  "elevation": 0.7258,
+  "distance": 1.4895
+ },
+ "path": "ep_000981",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cfe36774ed6359b122028d653853b107d18deea5ad17c08d10b66a087981aec7",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00038,
+ "success": true
+}

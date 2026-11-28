@@ -1,0 +1,76 @@
+{
+ "seed": 858,
+ "asset_id": "sterile_operating_table",
+ "name_en": "sterile_operating_table",
+ "name_zh": "无菌手术台",
+ "archetype": "bed",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.16294,
+  "main_pos": [
+   0.07,
+   -0.0674,
+   0.8
+  ],
+  "yaw": 1.4084,
+  "base": [
+   0.07,
+   -0.0674,
+   0.8
+  ],
+  "bg_ids": [
+   "aerosol_monitor",
+   "pcr_reagent_aliquoter"
+  ],
+  "op": [
+   0.07,
+   -0.0674,
+   0.9198
+  ],
+  "op2": [
+   0.2172,
+   -0.11,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78885,
+   -0.56934,
+   1.39698
+  ],
+  "quat": [
+   0.75398,
+   0.46666,
+   0.24331,
+   0.39311
+  ],
+  "fovy": 50.429,
+  "azimuth": -0.6096,
+  "elevation": 0.4624,
+  "distance": 0.9797
+ },
+ "path": "ep_000858",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "39b9568e182d34b9ec8f5cab1c2aba74be3417f7f966303e4bff60ec6c9b655a",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

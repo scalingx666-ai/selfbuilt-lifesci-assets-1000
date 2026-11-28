@@ -1,0 +1,77 @@
+{
+ "seed": 198,
+ "asset_id": "vibration_meter",
+ "name_en": "vibration_meter",
+ "name_zh": "测振仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.1136,
+   -0.0825,
+   0.8
+  ],
+  "yaw": 0.4363,
+  "base": [
+   -0.1723,
+   -0.0442,
+   0.8
+  ],
+  "bg_ids": [
+   "illuminance_meter",
+   "urinalysis_analyzer"
+  ],
+  "op": [
+   0.1136,
+   -0.0825,
+   1.1142
+  ],
+  "op2": [
+   0.2464,
+   -0.0024,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.82164,
+   -0.40435,
+   1.27112
+  ],
+  "quat": [
+   0.65633,
+   0.48158,
+   -0.34358,
+   -0.46826
+  ],
+  "fovy": 42.36,
+  "azimuth": -2.8102,
+  "elevation": 0.3048,
+  "distance": 1.0368
+ },
+ "path": "ep_000198",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "50384c8acf78cb77aea5ff8530c6bbe1d8a4e5d2b31a3d4d1dbaa3210f8aecdd",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00166,
+ "success": true
+}

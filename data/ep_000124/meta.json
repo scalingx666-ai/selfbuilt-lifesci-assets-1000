@@ -1,0 +1,79 @@
+{
+ "seed": 124,
+ "asset_id": "inverted_biological_microscope",
+ "name_en": "inverted_biological_microscope",
+ "name_zh": "倒置生物显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.76819,
+  "main_pos": [
+   0.1043,
+   0.0938,
+   0.8
+  ],
+  "yaw": 1.5586,
+  "base": [
+   -0.1535,
+   0.0832,
+   0.8
+  ],
+  "bg_ids": [
+   "specimen_station",
+   "iv_catheter"
+  ],
+  "op": [
+   0.1043,
+   0.0938,
+   1.1142
+  ],
+  "op2": [
+   0.2268,
+   0.1816,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.37997,
+   0.9867,
+   1.2841
+  ],
+  "quat": [
+   0.12153,
+   0.08648,
+   0.5733,
+   0.80565
+  ],
+  "fovy": 60.907,
+  "azimuth": 1.2714,
+  "elevation": 0.3339,
+  "distance": 0.9891
+ },
+ "path": "ep_000124",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ac39f6da8d34febc6e453bc7b42d9262885d154924b24d7e8507e2eb0c7a9712",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00221,
+ "success": true
+}

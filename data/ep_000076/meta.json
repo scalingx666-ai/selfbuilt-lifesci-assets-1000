@@ -1,0 +1,78 @@
+{
+ "seed": 76,
+ "asset_id": "confocal_raman_microscope",
+ "name_en": "confocal_raman_microscope",
+ "name_zh": "共聚焦拉曼显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.64688,
+  "main_pos": [
+   0.1562,
+   0.0365,
+   0.8
+  ],
+  "yaw": 1.3879,
+  "base": [
+   -0.1399,
+   -0.0195,
+   0.8
+  ],
+  "bg_ids": [
+   "capsule_machine",
+   "autoclave"
+  ],
+  "op": [
+   0.1562,
+   0.0365,
+   1.1142
+  ],
+  "op2": [
+   0.2325,
+   -0.0017,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01658,
+   -0.95651,
+   2.1378
+  ],
+  "quat": [
+   0.93617,
+   0.34454,
+   -0.02411,
+   -0.06551
+  ],
+  "fovy": 56.794,
+  "azimuth": -1.7105,
+  "elevation": 0.8655,
+  "distance": 1.5469
+ },
+ "path": "ep_000076",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "7cdba5883ff7b128a2de66976845281dc9b4116d8e49d827e5f03f992a663d37",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00237,
+ "success": true
+}

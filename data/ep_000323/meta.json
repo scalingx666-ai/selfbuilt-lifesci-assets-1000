@@ -1,0 +1,77 @@
+{
+ "seed": 323,
+ "asset_id": "vaporizer_anesthesia_machine",
+ "name_en": "vaporizer_anesthesia_machine",
+ "name_zh": "吸入式麻醉机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.14475,
+  "main_pos": [
+   0.1171,
+   0.0948,
+   0.8
+  ],
+  "yaw": 1.5267,
+  "base": [
+   -0.1835,
+   0.0402,
+   0.8
+  ],
+  "bg_ids": [
+   "mammography_system",
+   "tissue_grinder"
+  ],
+  "op": [
+   0.1171,
+   0.0948,
+   1.1142
+  ],
+  "op2": [
+   0.1969,
+   0.1365,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.79941,
+   0.47525,
+   1.66941
+  ],
+  "quat": [
+   -0.49376,
+   -0.25398,
+   0.38042,
+   0.73958
+  ],
+  "fovy": 61.43,
+  "azimuth": 2.7481,
+  "elevation": 0.6206,
+  "distance": 1.2199
+ },
+ "path": "ep_000323",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ad2e732eb08df9d669122b3f203e92dc119f50b6302b030b1fb608d69ddb875c",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00268,
+ "success": true
+}

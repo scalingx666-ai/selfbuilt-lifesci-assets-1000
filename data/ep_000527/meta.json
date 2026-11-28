@@ -1,0 +1,76 @@
+{
+ "seed": 527,
+ "asset_id": "argon_beam_coagulator",
+ "name_en": "argon_beam_coagulator",
+ "name_zh": "氩气刀",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.61326,
+  "main_pos": [
+   0.023,
+   -0.0337,
+   0.8
+  ],
+  "yaw": 0.1724,
+  "base": [
+   0.023,
+   -0.0337,
+   0.8
+  ],
+  "bg_ids": [
+   "membrane_filtration_unit",
+   "bsc_performance_tester"
+  ],
+  "op": [
+   0.023,
+   -0.0337,
+   0.92
+  ],
+  "op2": [
+   0.1261,
+   -0.0104,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.23806,
+   -0.86311,
+   1.59208
+  ],
+  "quat": [
+   0.88073,
+   0.4486,
+   -0.06893,
+   -0.13532
+  ],
+  "fovy": 54.68,
+  "azimuth": -1.8757,
+  "elevation": 0.6286,
+  "distance": 1.075
+ },
+ "path": "ep_000527",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "490412707da66cd4d8f19c749d23066111fbece4518bd317e3ece841aa2c3ba5",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

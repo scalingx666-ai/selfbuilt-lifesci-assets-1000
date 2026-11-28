@@ -1,0 +1,77 @@
+{
+ "seed": 548,
+ "asset_id": "bending_testing_machine",
+ "name_en": "bending_testing_machine",
+ "name_zh": "弯曲试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.19045,
+  "main_pos": [
+   0.054,
+   0.0363,
+   0.8
+  ],
+  "yaw": 0.1373,
+  "base": [
+   -0.215,
+   0.0794,
+   0.8
+  ],
+  "bg_ids": [
+   "smoke_sampler",
+   "integrating_sphere"
+  ],
+  "op": [
+   0.054,
+   0.0363,
+   1.1142
+  ],
+  "op2": [
+   0.1596,
+   -0.0307,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7506,
+   -0.74819,
+   1.60891
+  ],
+  "quat": [
+   0.81656,
+   0.45508,
+   0.17289,
+   0.31022
+  ],
+  "fovy": 46.526,
+  "azimuth": -0.8447,
+  "elevation": 0.5539,
+  "distance": 1.2336
+ },
+ "path": "ep_000548",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4dc58e4686eaf694e6013a787e9ae3b7f23c7214bb30ccc98f2b3867b28ea4df",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0019,
+ "success": true
+}

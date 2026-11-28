@@ -1,0 +1,78 @@
+{
+ "seed": 216,
+ "asset_id": "soil_moisture_meter",
+ "name_en": "soil_moisture_meter",
+ "name_zh": "土壤水分测定仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.75711,
+  "main_pos": [
+   0.0898,
+   -0.0297,
+   0.8
+  ],
+  "yaw": 0.6019,
+  "base": [
+   -0.2051,
+   -0.0255,
+   0.8
+  ],
+  "bg_ids": [
+   "co2_sensor",
+   "chlamydia_naat_system"
+  ],
+  "op": [
+   0.0898,
+   -0.0297,
+   1.1142
+  ],
+  "op2": [
+   0.2134,
+   0.0642,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.2338,
+   -0.56501,
+   1.88479
+  ],
+  "quat": [
+   0.75249,
+   0.38166,
+   0.24279,
+   0.47869
+  ],
+  "fovy": 49.605,
+  "azimuth": -0.4377,
+  "elevation": 0.632,
+  "distance": 1.5654
+ },
+ "path": "ep_000216",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1aa6505d76ff6e76bd270a50c31ba0b9d5787d272e119a969f5715500ca55a85",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00385,
+ "success": true
+}

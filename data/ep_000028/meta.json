@@ -1,0 +1,77 @@
+{
+ "seed": 28,
+ "asset_id": "thromboelastograph",
+ "name_en": "thromboelastograph",
+ "name_zh": "血栓弹力图仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.51275,
+  "main_pos": [
+   0.1301,
+   0.0531,
+   0.8
+  ],
+  "yaw": -2.9393,
+  "base": [
+   -0.1975,
+   -0.001,
+   0.8
+  ],
+  "bg_ids": [
+   "automated_susceptibility_tester",
+   "dust_monitor"
+  ],
+  "op": [
+   0.1301,
+   0.0531,
+   0.9399
+  ],
+  "op2": [
+   0.2041,
+   0.019,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85667,
+   0.14378,
+   1.58225
+  ],
+  "quat": [
+   0.60075,
+   0.27785,
+   0.31467,
+   0.68035
+  ],
+  "fovy": 44.973,
+  "azimuth": 0.1241,
+  "elevation": 0.7044,
+  "distance": 0.9609
+ },
+ "path": "ep_000028",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d2c7e35e2772bb464da39a3034b17371327e6287dda878f97e47e67ce46c4d93",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00261,
+ "success": true
+}

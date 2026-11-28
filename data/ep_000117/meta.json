@@ -1,0 +1,76 @@
+{
+ "seed": 117,
+ "asset_id": "pet_mr_scanner",
+ "name_en": "pet_mr_scanner",
+ "name_zh": "PET/MR",
+ "archetype": "imager",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.30217,
+  "main_pos": [
+   -0.059,
+   0.0208,
+   0.8
+  ],
+  "yaw": -0.8767,
+  "base": [
+   -0.059,
+   0.0208,
+   0.8
+  ],
+  "bg_ids": [
+   "proctor_compaction_apparatus",
+   "servo_fatigue_testing_machine"
+  ],
+  "op": [
+   -0.059,
+   0.0208,
+   0.92
+  ],
+  "op2": [
+   0.0521,
+   -0.0187,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5446,
+   0.73398,
+   1.73533
+  ],
+  "quat": [
+   -0.26897,
+   -0.11991,
+   0.38914,
+   0.87284
+  ],
+  "fovy": 51.486,
+  "azimuth": 2.1686,
+  "elevation": 0.732,
+  "distance": 1.16
+ },
+ "path": "ep_000117",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8e0c65eec85a75f06779d10e2cc01ca0fee8865b7cd166ce6e04d4446f1e090b",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

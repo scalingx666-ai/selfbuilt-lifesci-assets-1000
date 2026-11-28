@@ -1,0 +1,76 @@
+{
+ "seed": 67,
+ "asset_id": "heat_transfer_coefficient_meter",
+ "name_en": "heat_transfer_coefficient_meter",
+ "name_zh": "传热系数测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.48361,
+  "main_pos": [
+   -0.067,
+   0.0028,
+   0.8
+  ],
+  "yaw": -1.274,
+  "base": [
+   -0.067,
+   0.0028,
+   0.8
+  ],
+  "bg_ids": [
+   "microbial_id_ms_system",
+   "diagnostic_display"
+  ],
+  "op": [
+   -0.067,
+   0.0028,
+   0.9179
+  ],
+  "op2": [
+   0.0508,
+   -0.0109,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13549,
+   1.02008,
+   1.55385
+  ],
+  "quat": [
+   0.08485,
+   0.04919,
+   0.49915,
+   0.86095
+  ],
+  "fovy": 46.557,
+  "azimuth": 1.3743,
+  "elevation": 0.52,
+  "distance": 1.1952
+ },
+ "path": "ep_000067",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3193b23b0af35e47334d86b7b61897937ba677805ae6326352a22636bfba6bce",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

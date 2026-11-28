@@ -1,0 +1,79 @@
+{
+ "seed": 850,
+ "asset_id": "swab",
+ "name_en": "swab",
+ "name_zh": "擦拭棒",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.92131,
+  "main_pos": [
+   -0.0034,
+   -0.0327,
+   0.8
+  ],
+  "yaw": 0.2508,
+  "base": [
+   -0.3426,
+   -0.0732,
+   0.8
+  ],
+  "bg_ids": [
+   "dry_chemistry_analyzer",
+   "media_plate_pourer"
+  ],
+  "op": [
+   -0.0034,
+   -0.0327,
+   0.8552
+  ],
+  "op2": [
+   0.1025,
+   0.0127,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.37527,
+   1.26942,
+   1.61991
+  ],
+  "quat": [
+   0.11957,
+   0.07479,
+   0.52499,
+   0.83934
+  ],
+  "fovy": 57.155,
+  "azimuth": 1.2878,
+  "elevation": 0.4529,
+  "distance": 1.5081
+ },
+ "path": "ep_000850",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "166c7d8506776f9f538838b51cf15a536b3ddbf61c7b16f7688085cbd9934287",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.002,
+ "success": true
+}

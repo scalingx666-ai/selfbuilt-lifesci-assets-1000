@@ -1,0 +1,78 @@
+{
+ "seed": 786,
+ "asset_id": "microaerophilic_incubator",
+ "name_en": "microaerophilic_incubator",
+ "name_zh": "微需氧培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.33042,
+  "main_pos": [
+   -0.0779,
+   0.0816,
+   0.8
+  ],
+  "yaw": 3.0472,
+  "base": [
+   -0.396,
+   0.1065,
+   0.8
+  ],
+  "bg_ids": [
+   "nutrition_pump",
+   "erythrocyte_sedimentation_analyzer"
+  ],
+  "op": [
+   -0.0779,
+   0.0816,
+   1.1142
+  ],
+  "op2": [
+   0.0405,
+   0.094,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.21954,
+   1.03158,
+   1.38529
+  ],
+  "quat": [
+   0.12614,
+   0.08328,
+   0.54463,
+   0.82494
+  ],
+  "fovy": 49.321,
+  "azimuth": 1.2673,
+  "elevation": 0.4038,
+  "distance": 1.0825
+ },
+ "path": "ep_000786",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "97d92fb341bad485ce08b50cf2da547f197bac5729d6090c6c848c767c1851c7",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00226,
+ "success": true
+}

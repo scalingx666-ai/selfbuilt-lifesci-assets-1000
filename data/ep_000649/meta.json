@@ -1,0 +1,79 @@
+{
+ "seed": 649,
+ "asset_id": "elisa_plate_washer",
+ "name_en": "elisa_plate_washer",
+ "name_zh": "酶联免疫吸附试验洗板机",
+ "archetype": "washer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.30387,
+  "main_pos": [
+   0.1112,
+   -0.0433,
+   0.8
+  ],
+  "yaw": 3.1305,
+  "base": [
+   -0.2032,
+   -0.0376,
+   0.8
+  ],
+  "bg_ids": [
+   "automated_biobank_access_system",
+   "refractometer"
+  ],
+  "op": [
+   0.1112,
+   -0.0433,
+   1.1142
+  ],
+  "op2": [
+   0.1821,
+   -0.1002,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.80647,
+   0.55034,
+   1.33799
+  ],
+  "quat": [
+   -0.38927,
+   -0.27726,
+   0.50961,
+   0.71547
+  ],
+  "fovy": 52.15,
+  "azimuth": 2.5674,
+  "elevation": 0.333,
+  "distance": 1.1565
+ },
+ "path": "ep_000649",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "17a34b6976d1b1ff5f01d170d86de5d953b833e11104f20d7395966f24707ccf",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00093,
+ "success": true
+}

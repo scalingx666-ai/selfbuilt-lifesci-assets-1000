@@ -1,0 +1,76 @@
+{
+ "seed": 392,
+ "asset_id": "drop_test_machine",
+ "name_en": "drop_test_machine",
+ "name_zh": "跌落试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.2391,
+  "main_pos": [
+   0.0094,
+   0.0828,
+   0.8
+  ],
+  "yaw": -1.9313,
+  "base": [
+   0.0094,
+   0.0828,
+   0.8
+  ],
+  "bg_ids": [
+   "microbial_maldi_tof_ms",
+   "coating_thickness_gauge"
+  ],
+  "op": [
+   0.0094,
+   0.0828,
+   0.92
+  ],
+  "op2": [
+   0.1269,
+   0.0028,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.01123,
+   0.16092,
+   1.70991
+  ],
+  "quat": [
+   0.60612,
+   0.30732,
+   -0.33175,
+   -0.65431
+  ],
+  "fovy": 57.599,
+  "azimuth": 3.0652,
+  "elevation": 0.6323,
+  "distance": 1.2689
+ },
+ "path": "ep_000392",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "02fee20d80fd0faa8b56261021830ed38c1bdb0cbc2e364dd896b42f77f56cb7",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

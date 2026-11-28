@@ -1,0 +1,78 @@
+{
+ "seed": 836,
+ "asset_id": "formaldehyde_detector",
+ "name_en": "formaldehyde_detector",
+ "name_zh": "甲醛检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0385,
+   -0.0222,
+   0.8
+  ],
+  "yaw": 0.0676,
+  "base": [
+   -0.2943,
+   -0.0155,
+   0.8
+  ],
+  "bg_ids": [
+   "hpv_genotyping_system",
+   "molecular_prep_workstation"
+  ],
+  "op": [
+   0.0385,
+   -0.0222,
+   1.1142
+  ],
+  "op2": [
+   0.1223,
+   0.0774,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.28488,
+   -0.5095,
+   1.69403
+  ],
+  "quat": [
+   0.70121,
+   0.42553,
+   -0.29677,
+   -0.48903
+  ],
+  "fovy": 50.124,
+  "azimuth": -2.7888,
+  "elevation": 0.4799,
+  "distance": 1.5898
+ },
+ "path": "ep_000836",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "96a4556a87fd694d84eaa589817c03fb3e5ac47f0508c9c030a265b7a5255c5b",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00237,
+ "success": true
+}

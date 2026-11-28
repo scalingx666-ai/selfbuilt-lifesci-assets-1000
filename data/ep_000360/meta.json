@@ -1,0 +1,76 @@
+{
+ "seed": 360,
+ "asset_id": "protein_chromatography_workstation",
+ "name_en": "protein_chromatography_workstation",
+ "name_zh": "蛋白层析工作站",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.16961,
+  "main_pos": [
+   0.1299,
+   0.0792,
+   0.8
+  ],
+  "yaw": 0.8254,
+  "base": [
+   -0.0701,
+   0.0192,
+   0.8
+  ],
+  "bg_ids": [
+   "ftir_spectrometer",
+   "digestion_unit"
+  ],
+  "op": [
+   0.1299,
+   0.0792,
+   0.86
+  ],
+  "op2": [
+   0.2362,
+   0.0309,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72208,
+   -0.31201,
+   1.5995
+  ],
+  "quat": [
+   0.74431,
+   0.39326,
+   -0.25216,
+   -0.47725
+  ],
+  "fovy": 53.57,
+  "azimuth": -2.7111,
+  "elevation": 0.5987,
+  "distance": 1.1348
+ },
+ "path": "ep_000360",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3e24753c58290851af50d8a934a36dd0e044ae91fed1abcbca5429644a7d15ec",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00652,
+ "success": true
+}

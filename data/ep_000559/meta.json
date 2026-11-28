@@ -1,0 +1,79 @@
+{
+ "seed": 559,
+ "asset_id": "live_cell_imaging_system",
+ "name_en": "live_cell_imaging_system",
+ "name_zh": "视频活细胞成像系统",
+ "archetype": "microscope",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.65713,
+  "main_pos": [
+   0.0961,
+   0.0662,
+   0.8
+  ],
+  "yaw": 0.6365,
+  "base": [
+   -0.2105,
+   0.068,
+   0.8
+  ],
+  "bg_ids": [
+   "burette",
+   "immune_cell_selection_magnet"
+  ],
+  "op": [
+   0.0961,
+   0.0662,
+   1.1142
+  ],
+  "op2": [
+   0.2453,
+   0.1326,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.54254,
+   -0.06964,
+   1.59176
+  ],
+  "quat": [
+   0.61838,
+   0.40541,
+   0.36912,
+   0.56303
+  ],
+  "fovy": 60.07,
+  "azimuth": -0.0936,
+  "elevation": 0.4102,
+  "distance": 1.5842
+ },
+ "path": "ep_000559",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "dac474dfa0f0574e02aee7d94954428dc8287b26b085f7587c8d506c28c0fdde",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0019,
+ "success": true
+}

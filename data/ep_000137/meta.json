@@ -1,0 +1,76 @@
+{
+ "seed": 137,
+ "asset_id": "microsurgical_instruments",
+ "name_en": "microsurgical_instruments",
+ "name_zh": "显微外科手术器械",
+ "archetype": "consumable_box",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.36687,
+  "main_pos": [
+   -0.0285,
+   -0.0146,
+   0.8
+  ],
+  "yaw": 0.7874,
+  "base": [
+   -0.0285,
+   -0.0146,
+   0.8
+  ],
+  "bg_ids": [
+   "amino_acid_analyzer",
+   "anaerobic_gas_generator"
+  ],
+  "op": [
+   -0.0285,
+   -0.0146,
+   0.9166
+  ],
+  "op2": [
+   0.0789,
+   -0.0195,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79134,
+   -0.17553,
+   1.72075
+  ],
+  "quat": [
+   0.70632,
+   0.31211,
+   0.25681,
+   0.58116
+  ],
+  "fovy": 61.98,
+  "azimuth": -0.1938,
+  "elevation": 0.7386,
+  "distance": 1.1299
+ },
+ "path": "ep_000137",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "155be511c92b166f27fbb6ec47c340ab7a3fc2c89cd484ce12135bc45b75050b",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 65,
+ "asset_id": "temperature_rise_test_chamber",
+ "name_en": "temperature_rise_test_chamber",
+ "name_zh": "温升测试箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.5764,
+  "main_pos": [
+   0.0347,
+   -0.025,
+   0.8
+  ],
+  "yaw": -1.7048,
+  "base": [
+   -0.2331,
+   0.0298,
+   0.8
+  ],
+  "bg_ids": [
+   "personal_dosimeter",
+   "automatic_cell_counter"
+  ],
+  "op": [
+   0.0347,
+   -0.025,
+   0.9843
+  ],
+  "op2": [
+   0.1801,
+   -0.0061,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.77714,
+   -0.10177,
+   1.88212
+  ],
+  "quat": [
+   0.70001,
+   0.24779,
+   0.2235,
+   0.63138
+  ],
+  "fovy": 53.089,
+  "azimuth": -0.103,
+  "elevation": 0.8904,
+  "distance": 1.1863
+ },
+ "path": "ep_000065",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "43ec06bf3ec8fd8733aa091f87400774e5784f2d2903af29c672014e82c94922",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00246,
+ "success": true
+}

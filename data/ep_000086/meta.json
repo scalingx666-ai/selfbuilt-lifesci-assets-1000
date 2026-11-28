@@ -1,0 +1,78 @@
+{
+ "seed": 86,
+ "asset_id": "electrolyte_analyzer",
+ "name_en": "electrolyte_analyzer",
+ "name_zh": "电解质分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.53654,
+  "main_pos": [
+   -0.0544,
+   0.0231,
+   0.8
+  ],
+  "yaw": -0.8008,
+  "base": [
+   -0.3904,
+   0.0673,
+   0.8
+  ],
+  "bg_ids": [
+   "nerve_conduction_tester",
+   "process_nir_spectrometer"
+  ],
+  "op": [
+   -0.0544,
+   0.0231,
+   0.9997
+  ],
+  "op2": [
+   0.0451,
+   0.0818,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.07084,
+   1.36462,
+   1.58292
+  ],
+  "quat": [
+   -0.00516,
+   -0.00329,
+   0.53798,
+   0.84293
+  ],
+  "fovy": 57.319,
+  "azimuth": 1.583,
+  "elevation": 0.4347,
+  "distance": 1.4792
+ },
+ "path": "ep_000086",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "29db538e63493fcecd0e2a227fabdb32cddf048bf4180003b71c9a304302de0f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00232,
+ "success": true
+}

@@ -1,0 +1,79 @@
+{
+ "seed": 154,
+ "asset_id": "endurance_testing_machine",
+ "name_en": "endurance_testing_machine",
+ "name_zh": "持久试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.21024,
+  "main_pos": [
+   0.0715,
+   -0.0591,
+   0.8
+  ],
+  "yaw": -1.8895,
+  "base": [
+   -0.2211,
+   -0.1042,
+   0.8
+  ],
+  "bg_ids": [
+   "inverted_microscope",
+   "spray_dryer"
+  ],
+  "op": [
+   0.0715,
+   -0.0591,
+   1.1142
+  ],
+  "op2": [
+   0.214,
+   -0.1433,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.0013,
+   -0.85867,
+   1.96091
+  ],
+  "quat": [
+   0.94244,
+   0.33127,
+   -0.01504,
+   -0.0428
+  ],
+  "fovy": 54.593,
+  "azimuth": -1.6616,
+  "elevation": 0.8948,
+  "distance": 1.2831
+ },
+ "path": "ep_000154",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e67e93c075b8fc05ccc0176bcfd6cc8543d4154316d2fcb76f29bfb50e274e1b",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0029,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 122,
+ "asset_id": "stable_isotope_ratio_ms",
+ "name_en": "stable_isotope_ratio_ms",
+ "name_zh": "稳定同位素比质谱",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.16509,
+  "main_pos": [
+   -0.0543,
+   -0.0245,
+   0.8
+  ],
+  "yaw": -1.8264,
+  "base": [
+   -0.0543,
+   -0.0245,
+   0.8
+  ],
+  "bg_ids": [
+   "gamma_camera_spect",
+   "heat_sealer"
+  ],
+  "op": [
+   -0.0543,
+   -0.0245,
+   0.92
+  ],
+  "op2": [
+   0.0815,
+   -0.0234,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.13251,
+   0.00479,
+   1.55071
+  ],
+  "quat": [
+   0.59368,
+   0.36772,
+   0.3769,
+   0.6085
+  ],
+  "fovy": 44.031,
+  "azimuth": 0.0247,
+  "elevation": 0.4617,
+  "distance": 1.326
+ },
+ "path": "ep_000122",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "35b33de7eeb34bb03691a1730742d5ae1e9bcd32e1020d11ffdeba4885c29612",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

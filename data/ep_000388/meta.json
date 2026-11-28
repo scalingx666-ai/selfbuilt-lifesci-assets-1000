@@ -1,0 +1,77 @@
+{
+ "seed": 388,
+ "asset_id": "media_dispenser",
+ "name_en": "media_dispenser",
+ "name_zh": "培养基自动分配机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.45843,
+  "main_pos": [
+   0.1229,
+   0.0585,
+   0.8
+  ],
+  "yaw": -1.8514,
+  "base": [
+   -0.1897,
+   0.1121,
+   0.8
+  ],
+  "bg_ids": [
+   "mycoplasma_naat_system",
+   "rotational_viscometer"
+  ],
+  "op": [
+   0.1229,
+   0.0585,
+   0.9253
+  ],
+  "op2": [
+   0.2375,
+   0.1475,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.19716,
+   -1.25021,
+   1.86733
+  ],
+  "quat": [
+   0.8854,
+   0.46396,
+   0.01316,
+   0.02511
+  ],
+  "fovy": 49.667,
+  "azimuth": -1.5141,
+  "elevation": 0.6055,
+  "distance": 1.5942
+ },
+ "path": "ep_000388",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "017ee5515d5fcd6d9ebd51b3187e6b0bd36f7529326992f16e2302430012ba58",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00232,
+ "success": true
+}

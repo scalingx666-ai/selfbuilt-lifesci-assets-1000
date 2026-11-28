@@ -1,0 +1,78 @@
+{
+ "seed": 375,
+ "asset_id": "chromatography_data_system",
+ "name_en": "chromatography_data_system",
+ "name_zh": "色谱数据处理系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.75509,
+  "main_pos": [
+   0.1379,
+   0.0003,
+   0.8
+  ],
+  "yaw": -1.6578,
+  "base": [
+   -0.1222,
+   -0.0572,
+   0.8
+  ],
+  "bg_ids": [
+   "ihc_autostainer",
+   "wet_granulator"
+  ],
+  "op": [
+   0.1379,
+   0.0003,
+   1.0863
+  ],
+  "op2": [
+   0.2624,
+   0.0832,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34166,
+   1.08818,
+   1.58623
+  ],
+  "quat": [
+   0.07986,
+   0.04657,
+   0.5016,
+   0.86015
+  ],
+  "fovy": 57.733,
+  "azimuth": 1.3856,
+  "elevation": 0.5149,
+  "distance": 1.2717
+ },
+ "path": "ep_000375",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "36ae8f70919ff160e1b99bd10670aa26c5c8a72e79a68246a0871b60344c39ab",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00189,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 357,
+ "asset_id": "slit_lamp",
+ "name_en": "slit_lamp",
+ "name_zh": "裂隙灯",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.1995,
+  "main_pos": [
+   -0.0285,
+   -0.0736,
+   0.8
+  ],
+  "yaw": 3.1287,
+  "base": [
+   -0.0285,
+   -0.0736,
+   0.8
+  ],
+  "bg_ids": [
+   "immunofluorescence_analyzer",
+   "emergency_shower"
+  ],
+  "op": [
+   -0.0285,
+   -0.0736,
+   0.92
+  ],
+  "op2": [
+   0.0504,
+   -0.1326,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.78436,
+   0.63865,
+   1.90335
+  ],
+  "quat": [
+   -0.36246,
+   -0.16043,
+   0.37159,
+   0.83952
+  ],
+  "fovy": 47.448,
+  "azimuth": 2.3859,
+  "elevation": 0.7374,
+  "distance": 1.403
+ },
+ "path": "ep_000357",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f8b6e0ac56e9cc359d41f0e41abdd9aa5af409391d7420c7bcb43b5c5689f030",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

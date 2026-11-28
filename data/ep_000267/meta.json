@@ -1,0 +1,76 @@
+{
+ "seed": 267,
+ "asset_id": "sterility_testing_system",
+ "name_en": "sterility_testing_system",
+ "name_zh": "无菌检查设备",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.17049,
+  "main_pos": [
+   0.0005,
+   0.064,
+   0.8
+  ],
+  "yaw": -2.9981,
+  "base": [
+   0.0005,
+   0.064,
+   0.8
+  ],
+  "bg_ids": [
+   "asphalt_ductility_apparatus",
+   "tissue_homogenizer"
+  ],
+  "op": [
+   0.0005,
+   0.064,
+   0.92
+  ],
+  "op2": [
+   0.1133,
+   0.1169,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.13271,
+   0.89085,
+   1.76974
+  ],
+  "quat": [
+   -0.07344,
+   -0.03115,
+   0.38921,
+   0.91769
+  ],
+  "fovy": 43.626,
+  "azimuth": 1.7305,
+  "elevation": 0.7685,
+  "distance": 1.165
+ },
+ "path": "ep_000267",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b7a9593a2b4b5af4fc51c6b8d58bd2fd72dcded28ca5b5a92a6e0df816fc1e26",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

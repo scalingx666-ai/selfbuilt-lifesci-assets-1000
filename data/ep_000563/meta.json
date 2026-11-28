@@ -1,0 +1,77 @@
+{
+ "seed": 563,
+ "asset_id": "focused_ultrasound_therapy_system",
+ "name_en": "focused_ultrasound_therapy_system",
+ "name_zh": "超声聚焦刀",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.17845,
+  "main_pos": [
+   0.1354,
+   0.0683,
+   0.8
+  ],
+  "yaw": 1.2572,
+  "base": [
+   -0.1801,
+   0.0725,
+   0.8
+  ],
+  "bg_ids": [
+   "chromatography_system",
+   "window_thermal_performance_tester"
+  ],
+  "op": [
+   0.1354,
+   0.0683,
+   1.1142
+  ],
+  "op2": [
+   0.2236,
+   -0.0112,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.93953,
+   0.01745,
+   1.46569
+  ],
+  "quat": [
+   0.61086,
+   0.38789,
+   -0.36999,
+   -0.58267
+  ],
+  "fovy": 52.977,
+  "azimuth": -3.0944,
+  "elevation": 0.4393,
+  "distance": 1.189
+ },
+ "path": "ep_000563",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "19a585c24f7d147e231cd1a4c9d1314ffd041b5f4d3723f8e0061fd76176d22a",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00245,
+ "success": true
+}

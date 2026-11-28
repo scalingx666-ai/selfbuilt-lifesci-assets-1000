@@ -1,0 +1,76 @@
+{
+ "seed": 177,
+ "asset_id": "digestion_unit",
+ "name_en": "digestion_unit",
+ "name_zh": "消解仪",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.5459,
+  "main_pos": [
+   -0.0185,
+   0.0186,
+   0.8
+  ],
+  "yaw": 0.2441,
+  "base": [
+   -0.0185,
+   0.0186,
+   0.8
+  ],
+  "bg_ids": [
+   "treatment_planning_system",
+   "defibrillator"
+  ],
+  "op": [
+   -0.0185,
+   0.0186,
+   0.92
+  ],
+  "op2": [
+   0.1172,
+   -0.0478,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.08972,
+   -0.26151,
+   1.56921
+  ],
+  "quat": [
+   0.6765,
+   0.40603,
+   0.31618,
+   0.5268
+  ],
+  "fovy": 55.74,
+  "azimuth": -0.2475,
+  "elevation": 0.4897,
+  "distance": 1.2953
+ },
+ "path": "ep_000177",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "5a8a4206e195d6d27411e8c86f8ec0c1b11a5aa9a800ab2cf771c69fae559ab7",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

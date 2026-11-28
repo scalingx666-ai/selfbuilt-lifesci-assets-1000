@@ -1,0 +1,78 @@
+{
+ "seed": 685,
+ "asset_id": "survey_winch",
+ "name_en": "survey_winch",
+ "name_zh": "绞车",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.14709,
+  "main_pos": [
+   0.0728,
+   0.0387,
+   0.8
+  ],
+  "yaw": -1.0997,
+  "base": [
+   -0.1781,
+   0.0636,
+   0.8
+  ],
+  "bg_ids": [
+   "remote_monitoring_alarm_system",
+   "phase_contrast_microscope"
+  ],
+  "op": [
+   0.0728,
+   0.0387,
+   1.1142
+  ],
+  "op2": [
+   0.2026,
+   0.0017,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69392,
+   -1.13377,
+   1.59584
+  ],
+  "quat": [
+   0.82124,
+   0.51711,
+   0.12851,
+   0.20409
+  ],
+  "fovy": 45.309,
+  "azimuth": -1.0836,
+  "elevation": 0.4469,
+  "distance": 1.4713
+ },
+ "path": "ep_000685",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "13dbb45b53beea96df2b08a555d1bc16222d9036b95b5555d935ee8856e2e3ab",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00281,
+ "success": true
+}

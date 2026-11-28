@@ -1,0 +1,77 @@
+{
+ "seed": 969,
+ "asset_id": "vebe_consolidometer",
+ "name_en": "vebe_consolidometer",
+ "name_zh": "维勃稠度仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.5901,
+  "main_pos": [
+   -0.0546,
+   -0.031,
+   0.8
+  ],
+  "yaw": 0.3035,
+  "base": [
+   -0.3944,
+   -0.0142,
+   0.8
+  ],
+  "bg_ids": [
+   "gel_documentation_system",
+   "impact_test_table"
+  ],
+  "op": [
+   -0.0546,
+   -0.031,
+   0.9439
+  ],
+  "op2": [
+   0.0492,
+   -0.1063,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.86434,
+   0.44502,
+   2.09371
+  ],
+  "quat": [
+   0.48447,
+   0.18787,
+   0.30891,
+   0.7966
+  ],
+  "fovy": 56.046,
+  "azimuth": 0.478,
+  "elevation": 0.8309,
+  "distance": 1.535
+ },
+ "path": "ep_000969",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0719f22e1e0fdaf35230d859d2859121ec199d80e856ca55bca3eb63c40a5326",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00186,
+ "success": true
+}

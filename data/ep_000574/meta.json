@@ -1,0 +1,79 @@
+{
+ "seed": 574,
+ "asset_id": "asphalt_mixing_plant",
+ "name_en": "asphalt_mixing_plant",
+ "name_zh": "沥青混合料拌合站",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.15688,
+  "main_pos": [
+   0.1186,
+   -0.0679,
+   0.8
+  ],
+  "yaw": -0.1432,
+  "base": [
+   -0.2187,
+   -0.0109,
+   0.8
+  ],
+  "bg_ids": [
+   "microsurgical_instruments",
+   "rebar_scanner"
+  ],
+  "op": [
+   0.1186,
+   -0.0679,
+   1.1142
+  ],
+  "op2": [
+   0.2246,
+   0.0151,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.49988,
+   -0.01398,
+   1.73194
+  ],
+  "quat": [
+   0.63734,
+   0.22447,
+   -0.24489,
+   -0.6953
+  ],
+  "fovy": 60.018,
+  "azimuth": 3.0547,
+  "elevation": 0.8935,
+  "distance": 0.9906
+ },
+ "path": "ep_000574",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9de987b8c54408920fe2b524b5582c51acf7074254c959017b1d636baafc7df2",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00214,
+ "success": true
+}

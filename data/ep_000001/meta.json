@@ -1,0 +1,78 @@
+{
+ "seed": 1,
+ "asset_id": "microbial_maldi_tof_ms",
+ "name_en": "microbial_maldi_tof_ms",
+ "name_zh": "微生物 MALDI-TOF 质谱",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17036,
+  "main_pos": [
+   0.1471,
+   -0.0712,
+   0.8
+  ],
+  "yaw": 2.8189,
+  "base": [
+   -0.1756,
+   -0.0603,
+   0.8
+  ],
+  "bg_ids": [
+   "protein_extract_aliquoter",
+   "mortar_mixer"
+  ],
+  "op": [
+   0.1471,
+   -0.0712,
+   1.1142
+  ],
+  "op2": [
+   0.2421,
+   -0.0865,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.98179,
+   -0.653,
+   1.42939
+  ],
+  "quat": [
+   0.74671,
+   0.47786,
+   0.2494,
+   0.38971
+  ],
+  "fovy": 57.007,
+  "azimuth": -0.6088,
+  "elevation": 0.4322,
+  "distance": 1.1205
+ },
+ "path": "ep_000001",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "5bfb63e1b2153f86954f976124e98f941f58f28d2fbfda0d47d1d3aa53590835",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00176,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 403,
+ "asset_id": "medical_linear_accelerator",
+ "name_en": "medical_linear_accelerator",
+ "name_zh": "医用直线加速器",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.14914,
+  "main_pos": [
+   0.1437,
+   -0.0446,
+   0.8
+  ],
+  "yaw": 2.4782,
+  "base": [
+   -0.1925,
+   -0.0897,
+   0.8
+  ],
+  "bg_ids": [
+   "muffle_furnace_2",
+   "fume_hood"
+  ],
+  "op": [
+   0.1437,
+   -0.0446,
+   1.1142
+  ],
+  "op2": [
+   0.2629,
+   -0.0816,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.88456,
+   0.3036,
+   1.74633
+  ],
+  "quat": [
+   0.49314,
+   0.21009,
+   0.33087,
+   0.77666
+  ],
+  "fovy": 56.445,
+  "azimuth": 0.4393,
+  "elevation": 0.7653,
+  "distance": 1.1351
+ },
+ "path": "ep_000403",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "7bd4839114ea27ea465752f581e3216bc26ebd71b63a3c6218da61a4985aa602",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00218,
+ "success": true
+}

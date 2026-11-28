@@ -1,0 +1,78 @@
+{
+ "seed": 721,
+ "asset_id": "phase_contrast_microscope",
+ "name_en": "phase_contrast_microscope",
+ "name_zh": "相差显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.53075,
+  "main_pos": [
+   -0.0392,
+   0.0892,
+   0.8
+  ],
+  "yaw": 2.824,
+  "base": [
+   -0.2957,
+   0.0334,
+   0.8
+  ],
+  "bg_ids": [
+   "stainer",
+   "impact_test_table"
+  ],
+  "op": [
+   -0.0392,
+   0.0892,
+   1.1142
+  ],
+  "op2": [
+   0.0924,
+   0.031,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.36332,
+   -1.02501,
+   1.72348
+  ],
+  "quat": [
+   0.87144,
+   0.46978,
+   -0.06694,
+   -0.12418
+  ],
+  "fovy": 53.754,
+  "azimuth": -1.8539,
+  "elevation": 0.582,
+  "distance": 1.389
+ },
+ "path": "ep_000721",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "12bd8b3f46854ee1f06c53e1c0f0b1f3bb128679579399662a4cc40e58479f4c",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00264,
+ "success": true
+}

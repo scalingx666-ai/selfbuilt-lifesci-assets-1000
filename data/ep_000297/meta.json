@@ -1,0 +1,76 @@
+{
+ "seed": 297,
+ "asset_id": "microbe_sampling_transport_case",
+ "name_en": "microbe_sampling_transport_case",
+ "name_zh": "微生物采样运输箱",
+ "archetype": "cooler_box",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.66038,
+  "main_pos": [
+   -0.0284,
+   -0.0399,
+   0.8
+  ],
+  "yaw": -1.2295,
+  "base": [
+   -0.0284,
+   -0.0399,
+   0.8
+  ],
+  "bg_ids": [
+   "fluidized_bed_dryer_2",
+   "temp_humidity_chamber"
+  ],
+  "op": [
+   -0.0284,
+   -0.0399,
+   0.92
+  ],
+  "op2": [
+   0.053,
+   -0.1341,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.01234,
+   -0.16946,
+   1.60187
+  ],
+  "quat": [
+   0.66039,
+   0.35936,
+   -0.31516,
+   -0.57916
+  ],
+  "fovy": 46.476,
+  "azimuth": -3.0107,
+  "elevation": 0.5741,
+  "distance": 1.1819
+ },
+ "path": "ep_000297",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e44e26934ef3d75971f5ed00530ebb479671a7140f8fd133840826e73e01e7d2",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 448,
+ "asset_id": "cell_counting_viability_analyzer",
+ "name_en": "cell_counting_viability_analyzer",
+ "name_zh": "细胞计数与活率检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.38797,
+  "main_pos": [
+   -0.0711,
+   -0.0127,
+   0.8
+  ],
+  "yaw": -0.4971,
+  "base": [
+   -0.3281,
+   -0.0254,
+   0.8
+  ],
+  "bg_ids": [
+   "cleanroom_validation_system",
+   "tube_sorter"
+  ],
+  "op": [
+   -0.0711,
+   -0.0127,
+   0.942
+  ],
+  "op2": [
+   0.0147,
+   0.0435,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.44047,
+   0.49222,
+   1.80959
+  ],
+  "quat": [
+   0.36218,
+   0.13266,
+   0.31733,
+   0.86633
+  ],
+  "fovy": 55.368,
+  "azimuth": 0.7788,
+  "elevation": 0.8686,
+  "distance": 1.1129
+ },
+ "path": "ep_000448",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "aeed5994b13f0f4bce359a7d576ca593e012d49911ea08c9ebb8681b597b13c5",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00272,
+ "success": true
+}

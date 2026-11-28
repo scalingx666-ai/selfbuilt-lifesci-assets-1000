@@ -1,0 +1,77 @@
+{
+ "seed": 723,
+ "asset_id": "electric_sprayer",
+ "name_en": "electric_sprayer",
+ "name_zh": "电动喷雾器",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.14858,
+  "main_pos": [
+   0.0183,
+   -0.0623,
+   0.8
+  ],
+  "yaw": 1.8166,
+  "base": [
+   -0.3025,
+   -0.0131,
+   0.8
+  ],
+  "bg_ids": [
+   "animal_room_cleanliness_monitor",
+   "vibration_test_table"
+  ],
+  "op": [
+   0.0183,
+   -0.0623,
+   1.1142
+  ],
+  "op2": [
+   0.1221,
+   -0.0159,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.12888,
+   -0.78647,
+   1.81977
+  ],
+  "quat": [
+   0.77258,
+   0.41981,
+   0.22742,
+   0.41853
+  ],
+  "fovy": 47.494,
+  "azimuth": -0.5778,
+  "elevation": 0.5753,
+  "distance": 1.5802
+ },
+ "path": "ep_000723",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cbdafebc50bf22de2ab055a58078105b0526ad963a98e55b43afe688ae9e1487",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00127,
+ "success": true
+}

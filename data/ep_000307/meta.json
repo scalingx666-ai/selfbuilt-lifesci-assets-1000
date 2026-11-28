@@ -1,0 +1,76 @@
+{
+ "seed": 307,
+ "asset_id": "side_scan_sounder",
+ "name_en": "side_scan_sounder",
+ "name_zh": "扫测仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.15936,
+  "main_pos": [
+   0.0752,
+   0.0314,
+   0.8
+  ],
+  "yaw": 2.5333,
+  "base": [
+   0.0752,
+   0.0314,
+   0.8
+  ],
+  "bg_ids": [
+   "vebe_consolidometer",
+   "aerosol_monitor"
+  ],
+  "op": [
+   0.0752,
+   0.0314,
+   0.92
+  ],
+  "op2": [
+   0.1637,
+   -0.0446,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.94757,
+   0.42561,
+   1.8171
+  ],
+  "quat": [
+   0.50864,
+   0.24794,
+   -0.36128,
+   -0.74114
+  ],
+  "fovy": 58.911,
+  "azimuth": 2.7737,
+  "elevation": 0.6637,
+  "distance": 1.3914
+ },
+ "path": "ep_000307",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f98708ed8fcd6cc5721bc718c42efbe99c837535d238bc20c2607a87ca9e2158",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

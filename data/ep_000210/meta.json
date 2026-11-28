@@ -1,0 +1,76 @@
+{
+ "seed": 210,
+ "asset_id": "disinfection_cabinet",
+ "name_en": "disinfection_cabinet",
+ "name_zh": "消毒灭菌柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.25013,
+  "main_pos": [
+   0.0778,
+   -0.017,
+   0.8
+  ],
+  "yaw": 0.7336,
+  "base": [
+   -0.1222,
+   -0.077,
+   0.8
+  ],
+  "bg_ids": [
+   "airtight_door",
+   "scanning_electron_microscope"
+  ],
+  "op": [
+   0.0778,
+   -0.017,
+   0.86
+  ],
+  "op2": [
+   0.149,
+   -0.0038,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73993,
+   -0.26736,
+   1.80262
+  ],
+  "quat": [
+   0.74163,
+   0.31041,
+   -0.2296,
+   -0.54855
+  ],
+  "fovy": 61.641,
+  "azimuth": -2.8445,
+  "elevation": 0.778,
+  "distance": 1.2005
+ },
+ "path": "ep_000210",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6553361fbbe7d3bb6d6c2263d4f32d6d2b5e68998c53b19e1cddd805549560c9",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00048,
+ "success": true
+}

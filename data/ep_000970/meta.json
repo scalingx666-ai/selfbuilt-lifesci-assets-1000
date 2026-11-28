@@ -1,0 +1,79 @@
+{
+ "seed": 970,
+ "asset_id": "primer_synthesis_system",
+ "name_en": "primer_synthesis_system",
+ "name_zh": "引物合成设备",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.13716,
+  "main_pos": [
+   0.0763,
+   -0.0924,
+   0.8
+  ],
+  "yaw": -1.0964,
+  "base": [
+   -0.2217,
+   -0.0662,
+   0.8
+  ],
+  "bg_ids": [
+   "slit_lamp",
+   "paraffin_embedding_station"
+  ],
+  "op": [
+   0.0763,
+   -0.0924,
+   1.1142
+  ],
+  "op2": [
+   0.1672,
+   -0.1516,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.0648,
+   -0.07895,
+   2.07923
+  ],
+  "quat": [
+   0.64811,
+   0.27215,
+   -0.27538,
+   -0.65579
+  ],
+  "fovy": 44.511,
+  "azimuth": 3.1298,
+  "elevation": 0.7757,
+  "distance": 1.5984
+ },
+ "path": "ep_000970",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "bc16fe4a645f11956ec44343d862ee7531ab787f1886b3d7f57783726b51640a",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00257,
+ "success": true
+}

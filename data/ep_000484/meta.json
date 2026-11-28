@@ -1,0 +1,79 @@
+{
+ "seed": 484,
+ "asset_id": "animal_barrier_system",
+ "name_en": "animal_barrier_system",
+ "name_zh": "动物实验屏障系统",
+ "archetype": "room_shell",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.07655,
+  "main_pos": [
+   0.1382,
+   0.075,
+   0.8
+  ],
+  "yaw": -1.7131,
+  "base": [
+   -0.1951,
+   0.1285,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_disinfection_lamp",
+   "electronic_pipette"
+  ],
+  "op": [
+   0.1382,
+   0.075,
+   0.9866
+  ],
+  "op2": [
+   0.2465,
+   0.1103,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.82774,
+   0.83804,
+   1.27998
+  ],
+  "quat": [
+   0.28929,
+   0.21296,
+   0.55327,
+   0.75157
+  ],
+  "fovy": 48.036,
+  "azimuth": 0.8359,
+  "elevation": 0.3016,
+  "distance": 1.0771
+ },
+ "path": "ep_000484",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0d99cc8f0d37fcfe113e585f71043e92ca3841e30a03adcf7663947abb6170a9",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0023,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 913,
+ "asset_id": "electrosurgical_unit",
+ "name_en": "electrosurgical_unit",
+ "name_zh": "高频电刀",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.41279,
+  "main_pos": [
+   -0.062,
+   -0.0903,
+   0.8
+  ],
+  "yaw": 2.1962,
+  "base": [
+   -0.062,
+   -0.0903,
+   0.8
+  ],
+  "bg_ids": [
+   "thermal_conductivity_meter",
+   "deflection_measuring_device"
+  ],
+  "op": [
+   -0.062,
+   -0.0903,
+   0.9153
+  ],
+  "op2": [
+   0.0329,
+   -0.0082,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03996,
+   -1.44634,
+   1.61692
+  ],
+  "quat": [
+   0.84645,
+   0.53114,
+   0.01995,
+   0.03179
+  ],
+  "fovy": 48.651,
+  "azimuth": -1.4957,
+  "elevation": 0.45,
+  "distance": 1.5102
+ },
+ "path": "ep_000913",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "00a88bf1ac7ddb4d4312677999ee69d1d28357dedb6ff96f19d6b66c8a518f0e",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

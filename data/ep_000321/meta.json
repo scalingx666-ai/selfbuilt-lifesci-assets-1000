@@ -1,0 +1,78 @@
+{
+ "seed": 321,
+ "asset_id": "nucleic_acid_magnet_rack",
+ "name_en": "nucleic_acid_magnet_rack",
+ "name_zh": "核酸提取磁珠架",
+ "archetype": "rack",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.6598,
+  "main_pos": [
+   0.1362,
+   -0.0033,
+   0.8
+  ],
+  "yaw": 1.4163,
+  "base": [
+   -0.1721,
+   0.0341,
+   0.8
+  ],
+  "bg_ids": [
+   "column_oven",
+   "airflow_hood"
+  ],
+  "op": [
+   0.1362,
+   -0.0033,
+   1.0518
+  ],
+  "op2": [
+   0.2506,
+   0.0768,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61689,
+   0.3917,
+   1.8289
+  ],
+  "quat": [
+   -0.47911,
+   -0.19543,
+   0.3232,
+   0.79234
+  ],
+  "fovy": 48.802,
+  "azimuth": 2.6585,
+  "elevation": 0.7962,
+  "distance": 1.2158
+ },
+ "path": "ep_000321",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a04086a9ed4ee41b5acf1b2cca416af40b4427e762465e3de70f40a591bf025b",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00235,
+ "success": true
+}

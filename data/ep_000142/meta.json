@@ -1,0 +1,76 @@
+{
+ "seed": 142,
+ "asset_id": "antiglobulin_test_system",
+ "name_en": "antiglobulin_test_system",
+ "name_zh": "抗人球蛋白检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.4391,
+  "main_pos": [
+   -0.0721,
+   0.0296,
+   0.8
+  ],
+  "yaw": 2.8947,
+  "base": [
+   -0.0721,
+   0.0296,
+   0.8
+  ],
+  "bg_ids": [
+   "anaerobic_gas_generator",
+   "heat_sealer"
+  ],
+  "op": [
+   -0.0721,
+   0.0296,
+   0.92
+  ],
+  "op2": [
+   0.0596,
+   0.1112,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.02657,
+   -0.6261,
+   1.70507
+  ],
+  "quat": [
+   0.93202,
+   0.35465,
+   0.02652,
+   0.06971
+  ],
+  "fovy": 45.848,
+  "azimuth": -1.4215,
+  "elevation": 0.8436,
+  "distance": 0.9974
+ },
+ "path": "ep_000142",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "738284b8da554a4611e2c3b84812c9a09a99dbfad9759c7d1aac09702784fb1b",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

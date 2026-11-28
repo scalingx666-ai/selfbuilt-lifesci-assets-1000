@@ -1,0 +1,78 @@
+{
+ "seed": 401,
+ "asset_id": "hematology_flow_cytometer",
+ "name_en": "hematology_flow_cytometer",
+ "name_zh": "血液流式分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.18152,
+  "main_pos": [
+   0.0,
+   -0.0883,
+   0.8
+  ],
+  "yaw": 2.2275,
+  "base": [
+   -0.3231,
+   -0.1286,
+   0.8
+  ],
+  "bg_ids": [
+   "food_sampling_tools",
+   "hematology_analyzer"
+  ],
+  "op": [
+   0.0,
+   -0.0883,
+   1.1142
+  ],
+  "op2": [
+   0.1429,
+   -0.0697,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.25854,
+   -0.26873,
+   1.40869
+  ],
+  "quat": [
+   0.61683,
+   0.43643,
+   0.37833,
+   0.53472
+  ],
+  "fovy": 55.011,
+  "azimuth": -0.1424,
+  "elevation": 0.3393,
+  "distance": 1.3483
+ },
+ "path": "ep_000401",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "434b9dca5f28ddbb59951f2b8890066f8777aa921dcd093f4be49bfe80622b67",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00218,
+ "success": true
+}

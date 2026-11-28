@@ -1,0 +1,77 @@
+{
+ "seed": 318,
+ "asset_id": "indoor_formaldehyde_detector",
+ "name_en": "indoor_formaldehyde_detector",
+ "name_zh": "甲醛检测仪_室内",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0986,
+   0.0903,
+   0.8
+  ],
+  "yaw": -2.4912,
+  "base": [
+   -0.2382,
+   0.0915,
+   0.8
+  ],
+  "bg_ids": [
+   "food_colorimeter",
+   "rebar_scanner"
+  ],
+  "op": [
+   0.0986,
+   0.0903,
+   1.1142
+  ],
+  "op2": [
+   0.2049,
+   0.1036,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84613,
+   -0.18155,
+   1.95976
+  ],
+  "quat": [
+   0.73939,
+   0.30262,
+   -0.22781,
+   -0.55662
+  ],
+  "fovy": 51.245,
+  "azimuth": -2.8614,
+  "elevation": 0.7938,
+  "distance": 1.4021
+ },
+ "path": "ep_000318",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "1a6a696bb4d8005b7f89f631e0cedca2e60a42db14a924de17dd675dda5ac826",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00208,
+ "success": true
+}

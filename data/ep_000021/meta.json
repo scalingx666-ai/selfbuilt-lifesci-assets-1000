@@ -1,0 +1,78 @@
+{
+ "seed": 21,
+ "asset_id": "area_dose_monitoring_system",
+ "name_en": "area_dose_monitoring_system",
+ "name_zh": "区域剂量监测系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17984,
+  "main_pos": [
+   0.0575,
+   0.042,
+   0.8
+  ],
+  "yaw": -2.5818,
+  "base": [
+   -0.2248,
+   0.0885,
+   0.8
+  ],
+  "bg_ids": [
+   "lever_compaction_device",
+   "torque_balance"
+  ],
+  "op": [
+   0.0575,
+   0.042,
+   1.1142
+  ],
+  "op2": [
+   0.178,
+   0.1381,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.22515,
+   -0.60869,
+   1.89202
+  ],
+  "quat": [
+   0.92773,
+   0.3129,
+   -0.06503,
+   -0.19282
+  ],
+  "fovy": 50.828,
+  "azimuth": -1.9806,
+  "elevation": 0.9202,
+  "distance": 1.1713
+ },
+ "path": "ep_000021",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b79e8995c7e75d1f442bc997497d290721849f9f546b8e988dec16a7cd730fb4",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00235,
+ "success": true
+}

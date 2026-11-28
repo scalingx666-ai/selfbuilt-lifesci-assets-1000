@@ -1,0 +1,77 @@
+{
+ "seed": 378,
+ "asset_id": "differential_refractive_index_detector",
+ "name_en": "differential_refractive_index_detector",
+ "name_zh": "示差折光检测器",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.17988,
+  "main_pos": [
+   -0.0658,
+   -0.0711,
+   0.8
+  ],
+  "yaw": -3.0971,
+  "base": [
+   -0.4016,
+   -0.0384,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_irradiance_meter_2",
+   "isothermal_amplifier"
+  ],
+  "op": [
+   -0.0658,
+   -0.0711,
+   1.1142
+  ],
+  "op2": [
+   0.0217,
+   -0.0046,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.96837,
+   0.005,
+   1.28769
+  ],
+  "quat": [
+   0.554,
+   0.38872,
+   -0.42285,
+   -0.60265
+  ],
+  "fovy": 50.093,
+  "azimuth": 3.0575,
+  "elevation": 0.3471,
+  "distance": 0.9632
+ },
+ "path": "ep_000378",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "35aba581aa0ba884b9d1c3c97a6ac7df49f5d5e1346cc396ce94146258ec4a2a",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00213,
+ "success": true
+}

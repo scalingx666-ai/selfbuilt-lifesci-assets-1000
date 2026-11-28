@@ -1,0 +1,78 @@
+{
+ "seed": 727,
+ "asset_id": "infrared_thermometer",
+ "name_en": "infrared_thermometer",
+ "name_zh": "红外测温仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 2.00354,
+  "main_pos": [
+   0.1161,
+   -0.065,
+   0.8
+  ],
+  "yaw": -0.6922,
+  "base": [
+   -0.2043,
+   -0.0203,
+   0.8
+  ],
+  "bg_ids": [
+   "vibration_tester",
+   "laboratory_information_management_system"
+  ],
+  "op": [
+   0.1161,
+   -0.065,
+   1.1142
+  ],
+  "op2": [
+   0.1879,
+   0.0321,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.59978,
+   -0.95764,
+   1.41029
+  ],
+  "quat": [
+   0.81258,
+   0.52852,
+   0.13398,
+   0.20599
+  ],
+  "fovy": 53.223,
+  "azimuth": -1.0742,
+  "elevation": 0.4174,
+  "distance": 1.1107
+ },
+ "path": "ep_000727",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ba369366faca80584c6b86e9c58df481764820dd2d4c8e5d6af40101ef248e73",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00278,
+ "success": true
+}

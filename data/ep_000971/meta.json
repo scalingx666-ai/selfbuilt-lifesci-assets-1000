@@ -1,0 +1,76 @@
+{
+ "seed": 971,
+ "asset_id": "dry_chemistry_analyzer",
+ "name_en": "dry_chemistry_analyzer",
+ "name_zh": "干化学生化分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.18888,
+  "main_pos": [
+   0.0673,
+   0.0135,
+   0.8
+  ],
+  "yaw": 0.5022,
+  "base": [
+   -0.1327,
+   -0.0465,
+   0.8
+  ],
+  "bg_ids": [
+   "reagent_dispenser",
+   "ultrasound_diagnostic_system"
+  ],
+  "op": [
+   0.0673,
+   0.0135,
+   0.86
+  ],
+  "op2": [
+   0.1688,
+   0.0474,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.064,
+   0.86764,
+   1.63079
+  ],
+  "quat": [
+   -0.0684,
+   -0.0335,
+   0.43851,
+   0.89549
+  ],
+  "fovy": 52.765,
+  "azimuth": 1.7233,
+  "elevation": 0.6601,
+  "distance": 1.094
+ },
+ "path": "ep_000971",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "86ec7924e2895df4f0ac28e9c623dbed68a66d796f51a4a2a5781533fda61485",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01578,
+ "success": true
+}

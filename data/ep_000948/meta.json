@@ -1,0 +1,76 @@
+{
+ "seed": 948,
+ "asset_id": "microbial_limit_test_system",
+ "name_en": "microbial_limit_test_system",
+ "name_zh": "微生物限度检测设备",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.14334,
+  "main_pos": [
+   0.0157,
+   -0.083,
+   0.8
+  ],
+  "yaw": -0.3666,
+  "base": [
+   0.0157,
+   -0.083,
+   0.8
+  ],
+  "bg_ids": [
+   "dietary_fiber_analyzer",
+   "in_vivo_imaging_system"
+  ],
+  "op": [
+   0.0157,
+   -0.083,
+   0.92
+  ],
+  "op2": [
+   0.0972,
+   -0.0737,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.11231,
+   1.05319,
+   1.91934
+  ],
+  "quat": [
+   -0.0508,
+   -0.02369,
+   0.42196,
+   0.90488
+  ],
+  "fovy": 45.343,
+  "azimuth": 1.683,
+  "elevation": 0.6981,
+  "distance": 1.4925
+ },
+ "path": "ep_000948",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "32bf0c99ded056cf0f736da0e135dee4b3e2e1c76f9032ad098d978c5346a54c",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 550,
+ "asset_id": "operating_table",
+ "name_en": "operating_table",
+ "name_zh": "手术床",
+ "archetype": "bed",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.14424,
+  "main_pos": [
+   0.1361,
+   0.0953,
+   0.8
+  ],
+  "yaw": 1.2035,
+  "base": [
+   -0.1721,
+   0.1043,
+   0.8
+  ],
+  "bg_ids": [
+   "torque_balance",
+   "dissection_table"
+  ],
+  "op": [
+   0.1361,
+   0.0953,
+   0.9274
+  ],
+  "op2": [
+   0.276,
+   0.1819,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.2004,
+   -0.53237,
+   1.70715
+  ],
+  "quat": [
+   0.75636,
+   0.42653,
+   0.24363,
+   0.43203
+  ],
+  "fovy": 48.879,
+  "azimuth": -0.5329,
+  "elevation": 0.5439,
+  "distance": 1.4439
+ },
+ "path": "ep_000550",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6683bba62ee9610e23d77c4e5340809dd7af7d85002a9c652e766799fe0f0cce",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0022,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 874,
+ "asset_id": "qc_beads",
+ "name_en": "qc_beads",
+ "name_zh": "质控微球",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 2.29214,
+  "main_pos": [
+   0.0052,
+   -0.0591,
+   0.8
+  ],
+  "yaw": -2.8276,
+  "base": [
+   -0.3303,
+   -0.0737,
+   0.8
+  ],
+  "bg_ids": [
+   "gas_regulator",
+   "hand_dryer"
+  ],
+  "op": [
+   0.0052,
+   -0.0591,
+   0.9445
+  ],
+  "op2": [
+   0.1053,
+   -0.056,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.80348,
+   -0.14328,
+   1.71413
+  ],
+  "quat": [
+   0.68215,
+   0.29511,
+   0.26564,
+   0.61402
+  ],
+  "fovy": 48.074,
+  "azimuth": -0.105,
+  "elevation": 0.7542,
+  "distance": 1.1014
+ },
+ "path": "ep_000874",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a6c5d1c4e142b3f20a5ce89f1e2f104be219a018d30105dedd7a61dd7ca29211",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0022,
+ "success": true
+}

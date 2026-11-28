@@ -1,0 +1,78 @@
+{
+ "seed": 451,
+ "asset_id": "fiber_photometer",
+ "name_en": "fiber_photometer",
+ "name_zh": "纤维光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17596,
+  "main_pos": [
+   -0.0504,
+   0.0827,
+   0.8
+  ],
+  "yaw": 1.6933,
+  "base": [
+   -0.3081,
+   0.1293,
+   0.8
+  ],
+  "bg_ids": [
+   "retroreflectometer",
+   "refrigerated_centrifuge"
+  ],
+  "op": [
+   -0.0504,
+   0.0827,
+   1.1142
+  ],
+  "op2": [
+   0.063,
+   0.0931,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.79429,
+   -0.04908,
+   1.75035
+  ],
+  "quat": [
+   0.71122,
+   0.28523,
+   -0.23916,
+   -0.59633
+  ],
+  "fovy": 59.766,
+  "azimuth": -2.9663,
+  "elevation": 0.808,
+  "distance": 1.0933
+ },
+ "path": "ep_000451",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "276c3ab97120d0dcbd67225d35106c3b7792f0edb598de795e67d233e2c7bbb0",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00247,
+ "success": true
+}

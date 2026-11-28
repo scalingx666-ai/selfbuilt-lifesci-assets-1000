@@ -1,0 +1,78 @@
+{
+ "seed": 872,
+ "asset_id": "medical_waste_incinerator",
+ "name_en": "medical_waste_incinerator",
+ "name_zh": "焚烧炉",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.53906,
+  "main_pos": [
+   -0.0997,
+   0.0545,
+   0.8
+  ],
+  "yaw": -1.2337,
+  "base": [
+   -0.4158,
+   0.1089,
+   0.8
+  ],
+  "bg_ids": [
+   "hand_wash_sink",
+   "specimen_station"
+  ],
+  "op": [
+   -0.0997,
+   0.0545,
+   1.0402
+  ],
+  "op2": [
+   -0.0099,
+   0.1054,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.70473,
+   -0.61852,
+   2.13647
+  ],
+  "quat": [
+   0.88399,
+   0.30067,
+   -0.11527,
+   -0.33892
+  ],
+  "fovy": 46.381,
+  "azimuth": -2.303,
+  "elevation": 0.9151,
+  "distance": 1.4843
+ },
+ "path": "ep_000872",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b82508ac705f4e98b4bfabad8e8a71263e3f9b1a03eafe5cf6f152ee3fb97c1e",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00262,
+ "success": true
+}

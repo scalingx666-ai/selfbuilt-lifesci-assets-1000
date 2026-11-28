@@ -1,0 +1,79 @@
+{
+ "seed": 429,
+ "asset_id": "heat_sealer",
+ "name_en": "heat_sealer",
+ "name_zh": "封口机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.57414,
+  "main_pos": [
+   -0.0887,
+   0.0383,
+   0.8
+  ],
+  "yaw": 2.457,
+  "base": [
+   -0.4235,
+   0.0975,
+   0.8
+  ],
+  "bg_ids": [
+   "medical_linear_accelerator",
+   "fiber_photometer"
+  ],
+  "op": [
+   -0.0887,
+   0.0383,
+   0.9536
+  ],
+  "op2": [
+   0.018,
+   -0.0019,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64553,
+   -0.92786,
+   1.76112
+  ],
+  "quat": [
+   0.85956,
+   0.44086,
+   -0.11795,
+   -0.22997
+  ],
+  "fovy": 56.17,
+  "azimuth": -2.0936,
+  "elevation": 0.623,
+  "distance": 1.3731
+ },
+ "path": "ep_000429",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "11a67ac8a5df12ccc8fc48e754c4faab0e68ef48a277afc0d4069808566b4299",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00215,
+ "success": true
+}

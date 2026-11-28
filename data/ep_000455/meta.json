@@ -1,0 +1,78 @@
+{
+ "seed": 455,
+ "asset_id": "invasive_ventilator",
+ "name_en": "invasive_ventilator",
+ "name_zh": "有创通气机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.18322,
+  "main_pos": [
+   0.1593,
+   -0.0916,
+   0.8
+  ],
+  "yaw": 3.1338,
+  "base": [
+   -0.081,
+   -0.1073,
+   0.8
+  ],
+  "bg_ids": [
+   "raman_spectrometer",
+   "personal_dosimeter"
+  ],
+  "op": [
+   0.1593,
+   -0.0916,
+   1.1142
+  ],
+  "op2": [
+   0.2858,
+   -0.168,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60602,
+   0.54367,
+   2.08271
+  ],
+  "quat": [
+   -0.39742,
+   -0.15072,
+   0.32097,
+   0.84636
+  ],
+  "fovy": 55.48,
+  "azimuth": 2.4488,
+  "elevation": 0.8458,
+  "distance": 1.4999
+ },
+ "path": "ep_000455",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b215299b11184a68332f7fe564042a8469eb3c418e9422ad4070d2b9fe1b0d67",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00287,
+ "success": true
+}

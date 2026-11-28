@@ -1,0 +1,79 @@
+{
+ "seed": 724,
+ "asset_id": "electrophoresis_transfer_box",
+ "name_en": "electrophoresis_transfer_box",
+ "name_zh": "核酸电泳安全帽转移箱",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.39918,
+  "main_pos": [
+   0.1272,
+   0.0291,
+   0.8
+  ],
+  "yaw": -0.0006,
+  "base": [
+   -0.1685,
+   0.0783,
+   0.8
+  ],
+  "bg_ids": [
+   "time_of_flight_mass_spectrometer",
+   "ion_trap_mass_spectrometer"
+  ],
+  "op": [
+   0.1272,
+   0.0291,
+   0.9178
+  ],
+  "op2": [
+   0.2679,
+   -0.0373,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.77027,
+   0.0388,
+   2.0598
+  ],
+  "quat": [
+   0.66249,
+   0.23602,
+   -0.23858,
+   -0.66968
+  ],
+  "fovy": 58.723,
+  "azimuth": 3.1308,
+  "elevation": 0.8863,
+  "distance": 1.4196
+ },
+ "path": "ep_000724",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4ade84a74a2557d7de1b04b1fef2cf2ad7fbb92c7c11437290ff05b8d5ea0896",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0021,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 886,
+ "asset_id": "hplc_system",
+ "name_en": "hplc_system",
+ "name_zh": "高效液相色谱仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.18581,
+  "main_pos": [
+   -0.0723,
+   -0.0252,
+   0.8
+  ],
+  "yaw": -1.8596,
+  "base": [
+   -0.2723,
+   -0.0852,
+   0.8
+  ],
+  "bg_ids": [
+   "torque_wrench",
+   "rotary_culturer"
+  ],
+  "op": [
+   -0.0723,
+   -0.0252,
+   0.86
+  ],
+  "op2": [
+   0.0265,
+   -0.0346,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.82462,
+   -0.29292,
+   1.51276
+  ],
+  "quat": [
+   0.72375,
+   0.37923,
+   -0.26757,
+   -0.51066
+  ],
+  "fovy": 46.116,
+  "azimuth": -2.7997,
+  "elevation": 0.6055,
+  "distance": 0.9712
+ },
+ "path": "ep_000886",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e0d0fd0c3c0c3ddb5d56e6ec9e9700a936220ca8beb07d3e389689bc9239d593",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00419,
+ "success": true
+}

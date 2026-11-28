@@ -1,0 +1,79 @@
+{
+ "seed": 129,
+ "asset_id": "emergency_shower",
+ "name_en": "emergency_shower",
+ "name_zh": "紧急喷淋装置",
+ "archetype": "safety_fixture",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.25373,
+  "main_pos": [
+   -0.0392,
+   0.0796,
+   0.8
+  ],
+  "yaw": 2.4665,
+  "base": [
+   -0.3702,
+   0.0967,
+   0.8
+  ],
+  "bg_ids": [
+   "mosquito_lure_lamp",
+   "differential_pressure_gauge"
+  ],
+  "op": [
+   -0.0392,
+   0.0796,
+   1.1142
+  ],
+  "op2": [
+   0.0929,
+   0.1381,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72012,
+   -0.94319,
+   1.54336
+  ],
+  "quat": [
+   0.799,
+   0.5129,
+   0.16957,
+   0.26416
+  ],
+  "fovy": 49.434,
+  "azimuth": -0.9322,
+  "elevation": 0.4294,
+  "distance": 1.4011
+ },
+ "path": "ep_000129",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b8bc1aab96d3313b3385e8595b44f8872b58e91cb5fe5594b683e49f966d3753",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00199,
+ "success": true
+}

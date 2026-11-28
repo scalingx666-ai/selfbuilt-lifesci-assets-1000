@@ -1,0 +1,76 @@
+{
+ "seed": 430,
+ "asset_id": "degasser",
+ "name_en": "degasser",
+ "name_zh": "脱气机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.64227,
+  "main_pos": [
+   0.0856,
+   0.0952,
+   0.8
+  ],
+  "yaw": 1.823,
+  "base": [
+   -0.1144,
+   0.0352,
+   0.8
+  ],
+  "bg_ids": [
+   "torque_wrench",
+   "laminar_flow_hood"
+  ],
+  "op": [
+   0.0856,
+   0.0952,
+   0.86
+  ],
+  "op2": [
+   0.1617,
+   0.0135,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34589,
+   -1.08453,
+   1.91914
+  ],
+  "quat": [
+   0.89519,
+   0.4323,
+   0.04713,
+   0.09759
+  ],
+  "fovy": 42.742,
+  "azimuth": -1.3536,
+  "elevation": 0.671,
+  "distance": 1.5426
+ },
+ "path": "ep_000430",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2fb208cc49bdca29a27018a86e28582fa8e418cae2e317e209f545d9c2e59a06",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00031,
+ "success": true
+}

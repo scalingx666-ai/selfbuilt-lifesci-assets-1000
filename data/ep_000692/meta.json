@@ -1,0 +1,76 @@
+{
+ "seed": 692,
+ "asset_id": "non_invasive_ventilator",
+ "name_en": "non_invasive_ventilator",
+ "name_zh": "无创通气机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.14632,
+  "main_pos": [
+   -0.0626,
+   -0.0634,
+   0.8
+  ],
+  "yaw": -0.3133,
+  "base": [
+   -0.0626,
+   -0.0634,
+   0.8
+  ],
+  "bg_ids": [
+   "raman_spectrometer",
+   "exercise_fatigue_meter"
+  ],
+  "op": [
+   -0.0626,
+   -0.0634,
+   0.92
+  ],
+  "op2": [
+   0.0494,
+   -0.1432,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01118,
+   -0.99803,
+   2.01329
+  ],
+  "quat": [
+   0.93387,
+   0.35543,
+   0.014,
+   0.0368
+  ],
+  "fovy": 44.718,
+  "azimuth": -1.492,
+  "elevation": 0.8435,
+  "distance": 1.4101
+ },
+ "path": "ep_000692",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "dc4654f985a7e17ccdb979884be473c22a7a39714efec29e997148e01b5b94ac",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

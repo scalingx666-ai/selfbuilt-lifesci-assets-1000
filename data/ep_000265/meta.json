@@ -1,0 +1,78 @@
+{
+ "seed": 265,
+ "asset_id": "medical_low_temperature_freezer",
+ "name_en": "medical_low_temperature_freezer",
+ "name_zh": "医用高低温冰箱",
+ "archetype": "freezer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.25508,
+  "main_pos": [
+   -0.0768,
+   0.0615,
+   0.8
+  ],
+  "yaw": 1.456,
+  "base": [
+   -0.3208,
+   0.0686,
+   0.8
+  ],
+  "bg_ids": [
+   "auto_sampler",
+   "balance_function_analyzer"
+  ],
+  "op": [
+   -0.0768,
+   0.0615,
+   1.1142
+  ],
+  "op2": [
+   0.058,
+   -0.0024,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79357,
+   -0.81623,
+   1.97272
+  ],
+  "quat": [
+   0.83574,
+   0.3957,
+   0.16293,
+   0.34411
+  ],
+  "fovy": 61.619,
+  "azimuth": -0.7896,
+  "elevation": 0.6864,
+  "distance": 1.598
+ },
+ "path": "ep_000265",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "5abca1dcef853ebd98bd73b12b685626ab7f3f47e77849daae7765ade5ff0ebe",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00256,
+ "success": true
+}

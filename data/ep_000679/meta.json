@@ -1,0 +1,79 @@
+{
+ "seed": 679,
+ "asset_id": "fluorescence_tomography_system",
+ "name_en": "fluorescence_tomography_system",
+ "name_zh": "荧光断层成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.16439,
+  "main_pos": [
+   -0.063,
+   -0.0901,
+   0.8
+  ],
+  "yaw": -2.4953,
+  "base": [
+   -0.4005,
+   -0.1281,
+   0.8
+  ],
+  "bg_ids": [
+   "eyewash_station",
+   "agarose_gel_electrophoresis_tank"
+  ],
+  "op": [
+   -0.063,
+   -0.0901,
+   1.1142
+  ],
+  "op2": [
+   0.02,
+   -0.0372,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.36516,
+   0.58488,
+   1.69585
+  ],
+  "quat": [
+   -0.19288,
+   -0.08018,
+   0.37537,
+   0.90303
+  ],
+  "fovy": 46.938,
+  "azimuth": 1.9917,
+  "elevation": 0.7829,
+  "distance": 1.0433
+ },
+ "path": "ep_000679",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "11ec8cb03bfaf7fd9a72b1cb3558d26cf0d6fd5133db030406f52d5542ec76bb",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00525,
+ "success": true
+}

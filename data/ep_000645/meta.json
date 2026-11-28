@@ -1,0 +1,76 @@
+{
+ "seed": 645,
+ "asset_id": "air_change_rate_meter",
+ "name_en": "air_change_rate_meter",
+ "name_zh": "换气次数检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   -0.0519,
+   0.024,
+   0.8
+  ],
+  "yaw": -1.8909,
+  "base": [
+   -0.2519,
+   -0.036,
+   0.8
+  ],
+  "bg_ids": [
+   "electromyograph",
+   "fragment_size_analyzer"
+  ],
+  "op": [
+   -0.0519,
+   0.024,
+   0.86
+  ],
+  "op2": [
+   0.0502,
+   0.0156,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85829,
+   0.24847,
+   1.95789
+  ],
+  "quat": [
+   0.57334,
+   0.22708,
+   0.28988,
+   0.7319
+  ],
+  "fovy": 54.375,
+  "azimuth": 0.2418,
+  "elevation": 0.8166,
+  "distance": 1.3692
+ },
+ "path": "ep_000645",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "5c557ff823656581f6ef702a7555a66804c10dec751740b1bb3cdc2b36232ec5",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00648,
+ "success": true
+}

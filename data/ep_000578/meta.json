@@ -1,0 +1,77 @@
+{
+ "seed": 578,
+ "asset_id": "fluorescence_spectrometer",
+ "name_en": "fluorescence_spectrometer",
+ "name_zh": "荧光光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.17167,
+  "main_pos": [
+   -0.0452,
+   -0.0528,
+   0.8
+  ],
+  "yaw": 0.9676,
+  "base": [
+   -0.3219,
+   -0.0269,
+   0.8
+  ],
+  "bg_ids": [
+   "ultracentrifuge",
+   "three_meter_straight_edge"
+  ],
+  "op": [
+   -0.0452,
+   -0.0528,
+   1.1142
+  ],
+  "op2": [
+   0.0282,
+   -0.1178,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.26961,
+   0.77256,
+   1.49301
+  ],
+  "quat": [
+   -0.11572,
+   -0.06424,
+   0.48108,
+   0.86663
+  ],
+  "fovy": 60.822,
+  "azimuth": 1.8363,
+  "elevation": 0.5573,
+  "distance": 1.0078
+ },
+ "path": "ep_000578",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "32eee11df6ecb5d31c6f414d54c533c544202eb465d90469086e84603be8ccb7",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00291,
+ "success": true
+}

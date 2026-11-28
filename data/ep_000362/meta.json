@@ -1,0 +1,76 @@
+{
+ "seed": 362,
+ "asset_id": "fluidized_bed_dryer_2",
+ "name_en": "fluidized_bed_dryer_2",
+ "name_zh": "气流干燥机",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.3895,
+  "main_pos": [
+   0.0544,
+   -0.0577,
+   0.8
+  ],
+  "yaw": -2.5887,
+  "base": [
+   0.0544,
+   -0.0577,
+   0.8
+  ],
+  "bg_ids": [
+   "diagnostic_display",
+   "metabolic_cage"
+  ],
+  "op": [
+   0.0544,
+   -0.0577,
+   0.92
+  ],
+  "op2": [
+   0.1644,
+   -0.0282,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.24759,
+   -0.38272,
+   1.58904
+  ],
+  "quat": [
+   0.67736,
+   0.41542,
+   0.31741,
+   0.51755
+  ],
+  "fovy": 43.243,
+  "azimuth": -0.2659,
+  "elevation": 0.4705,
+  "distance": 1.3875
+ },
+ "path": "ep_000362",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f7173d9b74f70eea76667730f3922e99648ac2b4f93e0be32ad51688006d3d85",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

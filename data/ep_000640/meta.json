@@ -1,0 +1,76 @@
+{
+ "seed": 640,
+ "asset_id": "exercise_fatigue_meter",
+ "name_en": "exercise_fatigue_meter",
+ "name_zh": "疲劳性运动测定仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.52267,
+  "main_pos": [
+   0.0438,
+   0.0861,
+   0.8
+  ],
+  "yaw": -2.2532,
+  "base": [
+   -0.1562,
+   0.0261,
+   0.8
+  ],
+  "bg_ids": [
+   "barcode_printer",
+   "auto_sampler_injector"
+  ],
+  "op": [
+   0.0438,
+   0.0861,
+   0.86
+  ],
+  "op2": [
+   0.1398,
+   0.118,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.93409,
+   -0.29701,
+   1.89843
+  ],
+  "quat": [
+   0.75402,
+   0.33744,
+   -0.2302,
+   -0.51439
+  ],
+  "fovy": 50.699,
+  "azimuth": -2.7682,
+  "elevation": 0.7292,
+  "distance": 1.4084
+ },
+ "path": "ep_000640",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "33948173a0e31f7e233af88f788bf20932ad1c4cce794dae8216325acc159ebd",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00994,
+ "success": true
+}

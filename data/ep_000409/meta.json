@@ -1,0 +1,79 @@
+{
+ "seed": 409,
+ "asset_id": "noise_meter",
+ "name_en": "noise_meter",
+ "name_zh": "噪声计",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.61751,
+  "main_pos": [
+   -0.0078,
+   -0.0979,
+   0.8
+  ],
+  "yaw": 2.3354,
+  "base": [
+   -0.2815,
+   -0.1564,
+   0.8
+  ],
+  "bg_ids": [
+   "protein_extract_aliquoter",
+   "micro_balance"
+  ],
+  "op": [
+   -0.0078,
+   -0.0979,
+   1.1142
+  ],
+  "op2": [
+   0.0775,
+   -0.1869,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.1892,
+   -0.96662,
+   1.88486
+  ],
+  "quat": [
+   0.92287,
+   0.37116,
+   -0.03833,
+   -0.09532
+  ],
+  "fovy": 46.26,
+  "azimuth": -1.7766,
+  "elevation": 0.806,
+  "distance": 1.2818
+ },
+ "path": "ep_000409",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0ba0133ef1e1a7d4ad745f5e7d554c03f545c8892281183324f8b816f3ec5602",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00269,
+ "success": true
+}

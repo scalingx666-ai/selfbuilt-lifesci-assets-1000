@@ -1,0 +1,76 @@
+{
+ "seed": 741,
+ "asset_id": "uv_irradiance_meter_2",
+ "name_en": "uv_irradiance_meter_2",
+ "name_zh": "紫外照度计",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 2.1978,
+  "main_pos": [
+   0.0211,
+   -0.0165,
+   0.8
+  ],
+  "yaw": -1.5694,
+  "base": [
+   -0.1789,
+   -0.0765,
+   0.8
+  ],
+  "bg_ids": [
+   "vitamin_d_immunoassay_analyzer",
+   "spiral_plating_inoculator"
+  ],
+  "op": [
+   0.0211,
+   -0.0165,
+   0.86
+  ],
+  "op2": [
+   0.1099,
+   -0.057,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.27912,
+   0.78045,
+   2.02003
+  ],
+  "quat": [
+   0.14729,
+   0.05117,
+   0.32417,
+   0.93306
+  ],
+  "fovy": 61.435,
+  "azimuth": 1.2577,
+  "elevation": 0.902,
+  "distance": 1.3511
+ },
+ "path": "ep_000741",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4aca23582beb5082d9f4bb65f289f67696d26a48f38bf4f357f96efda7ef3a63",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00083,
+ "success": true
+}

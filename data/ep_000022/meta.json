@@ -1,0 +1,76 @@
+{
+ "seed": 22,
+ "asset_id": "simulation_localizer",
+ "name_en": "simulation_localizer",
+ "name_zh": "模拟定位机",
+ "archetype": "imager",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.18952,
+  "main_pos": [
+   -0.0482,
+   -0.0823,
+   0.8
+  ],
+  "yaw": 0.9625,
+  "base": [
+   -0.0482,
+   -0.0823,
+   0.8
+  ],
+  "bg_ids": [
+   "microtome",
+   "pathology_workstation"
+  ],
+  "op": [
+   -0.0482,
+   -0.0823,
+   0.92
+  ],
+  "op2": [
+   0.0586,
+   0.0152,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.2969,
+   0.735,
+   1.51191
+  ],
+  "quat": [
+   -0.12925,
+   -0.07038,
+   0.47299,
+   0.86869
+  ],
+  "fovy": 49.381,
+  "azimuth": 1.8662,
+  "elevation": 0.5736,
+  "distance": 1.0171
+ },
+ "path": "ep_000022",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "42a6e528aafecdc8be11177f03f5a35244e66b0827f839aa19b28d1633cdb377",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

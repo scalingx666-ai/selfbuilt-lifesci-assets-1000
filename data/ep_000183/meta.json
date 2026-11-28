@@ -1,0 +1,77 @@
+{
+ "seed": 183,
+ "asset_id": "electronic_pipette",
+ "name_en": "electronic_pipette",
+ "name_zh": "电动移液器",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.91226,
+  "main_pos": [
+   0.1347,
+   0.0377,
+   0.8
+  ],
+  "yaw": -2.6407,
+  "base": [
+   -0.1912,
+   0.0542,
+   0.8
+  ],
+  "bg_ids": [
+   "nucleic_acid_quantifier",
+   "microbial_maldi_tof_ms"
+  ],
+  "op": [
+   0.1347,
+   0.0377,
+   1.1142
+  ],
+  "op2": [
+   0.2664,
+   0.0869,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.99472,
+   0.50269,
+   1.89987
+  ],
+  "quat": [
+   0.47114,
+   0.20061,
+   0.33651,
+   0.79028
+  ],
+  "fovy": 57.607,
+  "azimuth": 0.4956,
+  "elevation": 0.7657,
+  "distance": 1.3562
+ },
+ "path": "ep_000183",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d5427cfe0802f1a7ac30d9f910e3c2682a2b672e4d9f7b8518a20edf86dd2047",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00213,
+ "success": true
+}

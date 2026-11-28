@@ -1,0 +1,79 @@
+{
+ "seed": 770,
+ "asset_id": "tablet_press",
+ "name_en": "tablet_press",
+ "name_zh": "压片机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.20709,
+  "main_pos": [
+   0.0504,
+   0.079,
+   0.8
+  ],
+  "yaw": 1.8763,
+  "base": [
+   -0.2186,
+   0.1348,
+   0.8
+  ],
+  "bg_ids": [
+   "high_speed_refrigerated_centrifuge",
+   "asphalt_mixing_plant"
+  ],
+  "op": [
+   0.0504,
+   0.079,
+   1.1142
+  ],
+  "op2": [
+   0.1331,
+   0.0475,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67709,
+   -0.26874,
+   1.93534
+  ],
+  "quat": [
+   0.79599,
+   0.28642,
+   -0.18055,
+   -0.50177
+  ],
+  "fovy": 44.237,
+  "azimuth": -2.6957,
+  "elevation": 0.88,
+  "distance": 1.2655
+ },
+ "path": "ep_000770",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8616c87a56b63e22c69f7bd481c47c0a35de31e93e47aea3606f5afdd06d3f44",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00286,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 610,
+ "asset_id": "uv_disinfection_lamp",
+ "name_en": "uv_disinfection_lamp",
+ "name_zh": "紫外消毒灯",
+ "archetype": "lamp",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.14878,
+  "main_pos": [
+   0.0105,
+   -0.0965,
+   0.8
+  ],
+  "yaw": -2.7695,
+  "base": [
+   -0.1895,
+   -0.1565,
+   0.8
+  ],
+  "bg_ids": [
+   "glassware_washer",
+   "primer_synthesis_system"
+  ],
+  "op": [
+   0.0105,
+   -0.0965,
+   0.86
+  ],
+  "op2": [
+   0.0928,
+   -0.0627,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.94769,
+   0.35746,
+   1.58027
+  ],
+  "quat": [
+   -0.46384,
+   -0.26603,
+   0.42042,
+   0.73303
+  ],
+  "fovy": 54.539,
+  "azimuth": 2.6991,
+  "elevation": 0.5293,
+  "distance": 1.2284
+ },
+ "path": "ep_000610",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3513c2bb179b68b64c79fd3099a91ae10aecb73babe6dd44c641f8f13197300f",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00193,
+ "success": true
+}

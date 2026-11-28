@@ -1,0 +1,79 @@
+{
+ "seed": 299,
+ "asset_id": "hemocytometer",
+ "name_en": "hemocytometer",
+ "name_zh": "血球计数板",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.54335,
+  "main_pos": [
+   -0.0006,
+   -0.0944,
+   0.8
+  ],
+  "yaw": 1.3805,
+  "base": [
+   -0.2465,
+   -0.0556,
+   0.8
+  ],
+  "bg_ids": [
+   "gas_chromatograph",
+   "reference_glassware_set"
+  ],
+  "op": [
+   -0.0006,
+   -0.0944,
+   1.1142
+  ],
+  "op2": [
+   0.1202,
+   -0.0932,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.82831,
+   -1.05958,
+   1.8289
+  ],
+  "quat": [
+   0.82939,
+   0.43778,
+   -0.16201,
+   -0.30694
+  ],
+  "fovy": 56.256,
+  "azimuth": -2.2797,
+  "elevation": 0.5995,
+  "distance": 1.54
+ },
+ "path": "ep_000299",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f6b188a43fe109e48526ba7d738df37314c829415ca614251fb479f0fbe7a7f6",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00276,
+ "success": true
+}

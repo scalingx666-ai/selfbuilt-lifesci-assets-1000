@@ -1,0 +1,79 @@
+{
+ "seed": 4,
+ "asset_id": "endotracheal_intubator",
+ "name_en": "endotracheal_intubator",
+ "name_zh": "气管插管机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.53813,
+  "main_pos": [
+   0.0329,
+   0.0952,
+   0.8
+  ],
+  "yaw": -2.6337,
+  "base": [
+   -0.2872,
+   0.1343,
+   0.8
+  ],
+  "bg_ids": [
+   "hand_dryer",
+   "window_thermal_performance_tester"
+  ],
+  "op": [
+   0.0329,
+   0.0952,
+   0.9784
+  ],
+  "op2": [
+   0.1515,
+   0.0705,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.07789,
+   0.62629,
+   1.50321
+  ],
+  "quat": [
+   -0.44672,
+   -0.29118,
+   0.46194,
+   0.7087
+  ],
+  "fovy": 56.097,
+  "azimuth": 2.6957,
+  "elevation": 0.4155,
+  "distance": 1.3458
+ },
+ "path": "ep_000004",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "158f414592bcba0648c5b3d544439198222659a11a8ce94f667e0fadd448f29b",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00244,
+ "success": true
+}

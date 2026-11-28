@@ -1,0 +1,76 @@
+{
+ "seed": 773,
+ "asset_id": "capsule_machine",
+ "name_en": "capsule_machine",
+ "name_zh": "胶囊生产机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.14398,
+  "main_pos": [
+   0.1277,
+   -0.0093,
+   0.8
+  ],
+  "yaw": -0.0338,
+  "base": [
+   0.1277,
+   -0.0093,
+   0.8
+  ],
+  "bg_ids": [
+   "medicine_refrigerator",
+   "plant_sampling_tools"
+  ],
+  "op": [
+   0.1277,
+   -0.0093,
+   0.92
+  ],
+  "op2": [
+   0.2298,
+   -0.052,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46939,
+   -0.44858,
+   1.8131
+  ],
+  "quat": [
+   0.83588,
+   0.31243,
+   -0.15801,
+   -0.42275
+  ],
+  "fovy": 60.351,
+  "azimuth": -2.5073,
+  "elevation": 0.8554,
+  "distance": 1.1302
+ },
+ "path": "ep_000773",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "28c28514505dbff8c28a2fac1e7c1a6a57d6d5b18c7bc30b57f83bb5737fdee2",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 151,
+ "asset_id": "profilometer",
+ "name_en": "profilometer",
+ "name_zh": "轮廓仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.39613,
+  "main_pos": [
+   -0.0064,
+   0.0419,
+   0.8
+  ],
+  "yaw": 1.1907,
+  "base": [
+   -0.247,
+   -0.0067,
+   0.8
+  ],
+  "bg_ids": [
+   "vortex_mixer",
+   "uv_disinfection_lamp"
+  ],
+  "op": [
+   -0.0064,
+   0.0419,
+   1.1142
+  ],
+  "op2": [
+   0.1014,
+   0.0377,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.25795,
+   0.90462,
+   1.4528
+  ],
+  "quat": [
+   -0.3761,
+   -0.27345,
+   0.52061,
+   0.71606
+  ],
+  "fovy": 48.286,
+  "azimuth": 2.5381,
+  "elevation": 0.3135,
+  "distance": 1.598
+ },
+ "path": "ep_000151",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "44ab4f4194c16e2c819089847e5b6ff2b6f1df836f071f79b5b402e5d7845d3d",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00303,
+ "success": true
+}

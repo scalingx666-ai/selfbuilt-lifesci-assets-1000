@@ -1,0 +1,78 @@
+{
+ "seed": 641,
+ "asset_id": "wax_therapy_machine",
+ "name_en": "wax_therapy_machine",
+ "name_zh": "蜡疗机",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.45087,
+  "main_pos": [
+   0.1335,
+   0.0515,
+   0.8
+  ],
+  "yaw": 1.3113,
+  "base": [
+   -0.1212,
+   0.0086,
+   0.8
+  ],
+  "bg_ids": [
+   "video_laryngoscope",
+   "western_blot_electrophoresis_system"
+  ],
+  "op": [
+   0.1335,
+   0.0515,
+   0.9636
+  ],
+  "op2": [
+   0.21,
+   -0.0402,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.92121,
+   0.18929,
+   1.30329
+  ],
+  "quat": [
+   0.53333,
+   0.38829,
+   -0.44233,
+   -0.60756
+  ],
+  "fovy": 50.433,
+  "azimuth": 3.0116,
+  "elevation": 0.3122,
+  "distance": 1.1177
+ },
+ "path": "ep_000641",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2fe0aed2fe1b25e5767c22d69769066b51b17063237a6de227f7e0c0401f4eec",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00297,
+ "success": true
+}

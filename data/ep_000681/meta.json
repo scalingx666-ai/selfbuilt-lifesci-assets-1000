@@ -1,0 +1,78 @@
+{
+ "seed": 681,
+ "asset_id": "bioluminescence_tomography_system",
+ "name_en": "bioluminescence_tomography_system",
+ "name_zh": "生物发光断层成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.18091,
+  "main_pos": [
+   -0.02,
+   0.0587,
+   0.8
+  ],
+  "yaw": 2.6922,
+  "base": [
+   -0.3277,
+   0.01,
+   0.8
+  ],
+  "bg_ids": [
+   "body_composition_analyzer",
+   "liver_function_module"
+  ],
+  "op": [
+   -0.02,
+   0.0587,
+   1.1142
+  ],
+  "op2": [
+   0.1119,
+   0.006,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.86044,
+   -0.37317,
+   2.03945
+  ],
+  "quat": [
+   0.79896,
+   0.3003,
+   -0.18332,
+   -0.48772
+  ],
+  "fovy": 56.075,
+  "azimuth": -2.6669,
+  "elevation": 0.8517,
+  "distance": 1.4346
+ },
+ "path": "ep_000681",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9fa5c9ba8ddf0185a7371eedcc0b6c2b95b702724613c5e8a9b70c266e43fad5",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00226,
+ "success": true
+}

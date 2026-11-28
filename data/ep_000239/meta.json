@@ -1,0 +1,79 @@
+{
+ "seed": 239,
+ "asset_id": "audiology_test_system",
+ "name_en": "audiology_test_system",
+ "name_zh": "听力学检查设备",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.14904,
+  "main_pos": [
+   -0.0368,
+   0.0428,
+   0.8
+  ],
+  "yaw": -0.5615,
+  "base": [
+   -0.3118,
+   0.0951,
+   0.8
+  ],
+  "bg_ids": [
+   "molecular_diagnostic_analyzer",
+   "heat_transfer_coefficient_meter"
+  ],
+  "op": [
+   -0.0368,
+   0.0428,
+   1.1142
+  ],
+  "op2": [
+   0.1045,
+   -0.0072,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.09398,
+   0.7988,
+   1.64686
+  ],
+  "quat": [
+   0.0781,
+   0.03491,
+   0.40656,
+   0.90961
+  ],
+  "fovy": 45.791,
+  "azimuth": 1.3995,
+  "elevation": 0.7302,
+  "distance": 1.0298
+ },
+ "path": "ep_000239",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a329aa17a64f2430897988eb3d0545b781a29da77db484e67dcb8070388aa093",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00238,
+ "success": true
+}

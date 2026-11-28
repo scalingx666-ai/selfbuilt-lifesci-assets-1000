@@ -1,0 +1,78 @@
+{
+ "seed": 651,
+ "asset_id": "intraoral_scanner",
+ "name_en": "intraoral_scanner",
+ "name_zh": "口腔扫描仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.31479,
+  "main_pos": [
+   0.1259,
+   0.0192,
+   0.8
+  ],
+  "yaw": 0.161,
+  "base": [
+   -0.1846,
+   0.0537,
+   0.8
+  ],
+  "bg_ids": [
+   "thermogravimetric_analyzer",
+   "mcf_turbidimeter"
+  ],
+  "op": [
+   0.1259,
+   0.0192,
+   0.9176
+  ],
+  "op2": [
+   0.2647,
+   0.0981,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.07749,
+   0.94128,
+   2.19674
+  ],
+  "quat": [
+   -0.02486,
+   -0.00826,
+   0.31509,
+   0.9487
+  ],
+  "fovy": 56.475,
+  "azimuth": 1.6232,
+  "elevation": 0.9295,
+  "distance": 1.5434
+ },
+ "path": "ep_000651",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b38181d1f2260f79cec54e2bbb459acdfd05749baa4224c17effafdd28ef223c",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00221,
+ "success": true
+}

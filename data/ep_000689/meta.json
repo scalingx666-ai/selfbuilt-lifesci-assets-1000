@@ -1,0 +1,79 @@
+{
+ "seed": 689,
+ "asset_id": "circular_dichroism_spectrometer",
+ "name_en": "circular_dichroism_spectrometer",
+ "name_zh": "圆二色光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.17867,
+  "main_pos": [
+   0.1038,
+   -0.0558,
+   0.8
+  ],
+  "yaw": -2.86,
+  "base": [
+   -0.161,
+   -0.0159,
+   0.8
+  ],
+  "bg_ids": [
+   "heavy_metal_detector",
+   "gis_data_collection_terminal"
+  ],
+  "op": [
+   0.1038,
+   -0.0558,
+   1.1142
+  ],
+  "op2": [
+   0.2533,
+   0.0071,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10328,
+   -0.88371,
+   1.59085
+  ],
+  "quat": [
+   0.88617,
+   0.44695,
+   -0.05504,
+   -0.10913
+  ],
+  "fovy": 46.051,
+  "azimuth": -1.8159,
+  "elevation": 0.6365,
+  "distance": 1.0613
+ },
+ "path": "ep_000689",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d9fc6f35b3e153de3fd828055da1fa72c7d7a6cac2e0502f0eff54c95480387e",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00412,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 340,
+ "asset_id": "automated_dispensing_machine",
+ "name_en": "automated_dispensing_machine",
+ "name_zh": "自动发药机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.16164,
+  "main_pos": [
+   0.0463,
+   0.0552,
+   0.8
+  ],
+  "yaw": 1.0506,
+  "base": [
+   -0.2802,
+   0.1098,
+   0.8
+  ],
+  "bg_ids": [
+   "endotracheal_intubator",
+   "cation_exchange_capacity_titration_unit"
+  ],
+  "op": [
+   0.0463,
+   0.0552,
+   1.1142
+  ],
+  "op2": [
+   0.194,
+   0.0713,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.78369,
+   0.53432,
+   1.69003
+  ],
+  "quat": [
+   -0.44807,
+   -0.22195,
+   0.3844,
+   0.77602
+  ],
+  "fovy": 50.323,
+  "azimuth": 2.6181,
+  "elevation": 0.651,
+  "distance": 1.2048
+ },
+ "path": "ep_000340",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6f5332c5d9a29c737e8edf309c7245c3556a54034104fb92302ea92e7efaa482",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00212,
+ "success": true
+}

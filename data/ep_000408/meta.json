@@ -1,0 +1,77 @@
+{
+ "seed": 408,
+ "asset_id": "automatic_colony_counting_system",
+ "name_en": "automatic_colony_counting_system",
+ "name_zh": "自动菌落计数系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.19793,
+  "main_pos": [
+   -0.0444,
+   -0.0578,
+   0.8
+  ],
+  "yaw": -3.0144,
+  "base": [
+   -0.3509,
+   -0.0767,
+   0.8
+  ],
+  "bg_ids": [
+   "endurance_testing_machine",
+   "bending_testing_machine"
+  ],
+  "op": [
+   -0.0444,
+   -0.0578,
+   1.1142
+  ],
+  "op2": [
+   0.063,
+   -0.0188,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.66198,
+   0.62996,
+   2.23213
+  ],
+  "quat": [
+   -0.34021,
+   -0.11055,
+   0.2886,
+   0.88811
+  ],
+  "fovy": 45.851,
+  "azimuth": 2.3025,
+  "elevation": 0.9424,
+  "distance": 1.5725
+ },
+ "path": "ep_000408",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "244e09cb84bdbd5026741df8976d051c544675cfda686700fcf5fb6f0c1cb13d",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00175,
+ "success": true
+}

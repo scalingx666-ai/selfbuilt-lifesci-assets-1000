@@ -1,0 +1,76 @@
+{
+ "seed": 888,
+ "asset_id": "fluorescence_microscope",
+ "name_en": "fluorescence_microscope",
+ "name_zh": "荧光显微镜",
+ "archetype": "microscope",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.64504,
+  "main_pos": [
+   -0.0929,
+   -0.0935,
+   0.8
+  ],
+  "yaw": -0.8695,
+  "base": [
+   -0.0929,
+   -0.0935,
+   0.8
+  ],
+  "bg_ids": [
+   "sample_dilution_workstation",
+   "shock_wave_therapy_unit"
+  ],
+  "op": [
+   -0.0929,
+   -0.0935,
+   0.92
+  ],
+  "op2": [
+   0.032,
+   -0.0906,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83552,
+   0.28542,
+   1.78595
+  ],
+  "quat": [
+   -0.48204,
+   -0.20099,
+   0.3282,
+   0.7871
+  ],
+  "fovy": 51.348,
+  "azimuth": 2.6698,
+  "elevation": 0.7807,
+  "distance": 1.1736
+ },
+ "path": "ep_000888",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "72bf852cf4058759406ea8122e3715845ab6ffdf97c3c3e0b80bdd71acfd0192",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

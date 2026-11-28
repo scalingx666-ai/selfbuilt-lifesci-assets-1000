@@ -1,0 +1,79 @@
+{
+ "seed": 289,
+ "asset_id": "metal_block_heater",
+ "name_en": "metal_block_heater",
+ "name_zh": "恒温金属浴",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.56775,
+  "main_pos": [
+   -0.075,
+   -0.0409,
+   0.8
+  ],
+  "yaw": -1.8776,
+  "base": [
+   -0.3295,
+   0.0116,
+   0.8
+  ],
+  "bg_ids": [
+   "in_vivo_imaging_system",
+   "vacuum_concentrator"
+  ],
+  "op": [
+   -0.075,
+   -0.0409,
+   0.935
+  ],
+  "op2": [
+   0.0665,
+   -0.0453,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.20669,
+   0.63605,
+   1.7449
+  ],
+  "quat": [
+   -0.42882,
+   -0.2438,
+   0.42992,
+   0.7562
+  ],
+  "fovy": 55.27,
+  "azimuth": 2.6025,
+  "elevation": 0.5369,
+  "distance": 1.5346
+ },
+ "path": "ep_000289",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e243da27dea531fdcb4f24fb5557a75344f48165e9b486c504575ab76874aaec",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00258,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 766,
+ "asset_id": "viscometer",
+ "name_en": "viscometer",
+ "name_zh": "粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.4758,
+  "main_pos": [
+   0.0941,
+   0.0472,
+   0.8
+  ],
+  "yaw": 2.7553,
+  "base": [
+   -0.1059,
+   -0.0128,
+   0.8
+  ],
+  "bg_ids": [
+   "poct_molecular_diagnostic_analyzer",
+   "stainless_steel_pump"
+  ],
+  "op": [
+   0.0941,
+   0.0472,
+   0.86
+  ],
+  "op2": [
+   0.1853,
+   0.0012,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.46673,
+   -1.10492,
+   1.48954
+  ],
+  "quat": [
+   0.82665,
+   0.54072,
+   0.08526,
+   0.13035
+  ],
+  "fovy": 61.246,
+  "azimuth": -1.258,
+  "elevation": 0.4123,
+  "distance": 1.3216
+ },
+ "path": "ep_000766",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3c8578dd473c762b3e90c21e124ed801395d01ea3a6754186e23be5536875268",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00113,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 31,
+ "asset_id": "marshall_compaction_hammer",
+ "name_en": "marshall_compaction_hammer",
+ "name_zh": "马歇尔击实仪",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.97419,
+  "main_pos": [
+   -0.0824,
+   0.0345,
+   0.8
+  ],
+  "yaw": -0.1725,
+  "base": [
+   -0.3275,
+   0.0734,
+   0.8
+  ],
+  "bg_ids": [
+   "granulator",
+   "oxygen_index_tester_2"
+  ],
+  "op": [
+   -0.0824,
+   0.0345,
+   1.0387
+  ],
+  "op2": [
+   0.0418,
+   -0.0575,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.37688,
+   -1.31446,
+   1.4205
+  ],
+  "quat": [
+   0.79769,
+   0.58053,
+   0.09611,
+   0.13207
+  ],
+  "fovy": 59.938,
+  "azimuth": -1.2426,
+  "elevation": 0.3126,
+  "distance": 1.4976
+ },
+ "path": "ep_000031",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fce681ac9d2b916a5b8e3b9a8faaeb6d303fb9e991ae2e51f48f68d39494ba8f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00268,
+ "success": true
+}

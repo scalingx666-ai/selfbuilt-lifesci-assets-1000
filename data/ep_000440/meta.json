@@ -1,0 +1,76 @@
+{
+ "seed": 440,
+ "asset_id": "laboratory_automation_line",
+ "name_en": "laboratory_automation_line",
+ "name_zh": "实验室自动化流水线",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.14116,
+  "main_pos": [
+   -0.0831,
+   -0.0255,
+   0.8
+  ],
+  "yaw": 1.9837,
+  "base": [
+   -0.2831,
+   -0.0855,
+   0.8
+  ],
+  "bg_ids": [
+   "laser_distance_meter",
+   "cryostat"
+  ],
+  "op": [
+   -0.0831,
+   -0.0255,
+   0.86
+  ],
+  "op2": [
+   0.0103,
+   -0.0616,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50758,
+   -0.82241,
+   1.47201
+  ],
+  "quat": [
+   0.83833,
+   0.48836,
+   -0.12195,
+   -0.20935
+  ],
+  "fovy": 58.642,
+  "azimuth": -2.0602,
+  "elevation": 0.5158,
+  "distance": 1.038
+ },
+ "path": "ep_000440",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "6348bc0b318821dd43bc93899acdc29e9b848a6d3e1fb8e560d41836ef527713",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0017,
+ "success": true
+}

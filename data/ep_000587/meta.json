@@ -1,0 +1,76 @@
+{
+ "seed": 587,
+ "asset_id": "airtight_door",
+ "name_en": "airtight_door",
+ "name_zh": "气密门",
+ "archetype": "door_panel",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.16387,
+  "main_pos": [
+   -0.0968,
+   0.0604,
+   0.8
+  ],
+  "yaw": -1.0417,
+  "base": [
+   -0.0968,
+   0.0604,
+   0.8
+  ],
+  "bg_ids": [
+   "sound_level_meter",
+   "sweetener_preservative_detector"
+  ],
+  "op": [
+   -0.0968,
+   0.0604,
+   0.92
+  ],
+  "op2": [
+   0.0507,
+   -0.0085,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.06967,
+   1.14342,
+   1.69585
+  ],
+  "quat": [
+   0.06721,
+   0.03582,
+   0.469,
+   0.87991
+  ],
+  "fovy": 54.289,
+  "azimuth": 1.4183,
+  "elevation": 0.5914,
+  "distance": 1.3199
+ },
+ "path": "ep_000587",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8cdcdc7e251e4f889098fe1b1ca051b20fd3986c85878664225fbe7252a71fc2",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

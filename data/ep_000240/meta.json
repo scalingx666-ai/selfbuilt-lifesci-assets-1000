@@ -1,0 +1,76 @@
+{
+ "seed": 240,
+ "asset_id": "chemiluminescence_detector",
+ "name_en": "chemiluminescence_detector",
+ "name_zh": "发光检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.46117,
+  "main_pos": [
+   -0.0962,
+   -0.0521,
+   0.8
+  ],
+  "yaw": -0.5139,
+  "base": [
+   -0.2962,
+   -0.1121,
+   0.8
+  ],
+  "bg_ids": [
+   "anaerobic_incubator",
+   "air_microbial_sampler"
+  ],
+  "op": [
+   -0.0962,
+   -0.0521,
+   0.86
+  ],
+  "op2": [
+   0.0155,
+   -0.1391,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.73626,
+   -0.74426,
+   1.8053
+  ],
+  "quat": [
+   0.81367,
+   0.397,
+   0.18621,
+   0.38165
+  ],
+  "fovy": 45.116,
+  "azimuth": -0.6936,
+  "elevation": 0.6629,
+  "distance": 1.3735
+ },
+ "path": "ep_000240",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "187e72a6fe7c532da7d4fa0f794f58bd87d46bb46e148d0f4ac05bb3b8ae2c4c",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01287,
+ "success": true
+}

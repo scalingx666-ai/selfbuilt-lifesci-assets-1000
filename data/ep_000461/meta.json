@@ -1,0 +1,78 @@
+{
+ "seed": 461,
+ "asset_id": "plant_sampling_tools",
+ "name_en": "plant_sampling_tools",
+ "name_zh": "植物采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.70489,
+  "main_pos": [
+   0.0196,
+   -0.0989,
+   0.8
+  ],
+  "yaw": -0.2384,
+  "base": [
+   -0.3065,
+   -0.1392,
+   0.8
+  ],
+  "bg_ids": [
+   "hpv_genotyping_system",
+   "ultracentrifuge"
+  ],
+  "op": [
+   0.0196,
+   -0.0989,
+   0.9536
+  ],
+  "op2": [
+   0.1553,
+   -0.1045,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.25598,
+   -1.46759,
+   1.46833
+  ],
+  "quat": [
+   0.81667,
+   0.57076,
+   0.04892,
+   0.06999
+  ],
+  "fovy": 45.657,
+  "azimuth": -1.3998,
+  "elevation": 0.3508,
+  "distance": 1.4791
+ },
+ "path": "ep_000461",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3b094ce729b773df92a907043f774165f1b4cac768c7e000d5c99a7764430ff9",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00213,
+ "success": true
+}

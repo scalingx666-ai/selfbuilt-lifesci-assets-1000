@@ -1,0 +1,77 @@
+{
+ "seed": 103,
+ "asset_id": "dissection_table",
+ "name_en": "dissection_table",
+ "name_zh": "解剖台",
+ "archetype": "bed",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1455,
+  "main_pos": [
+   -0.0417,
+   -0.0636,
+   0.8
+  ],
+  "yaw": 2.2631,
+  "base": [
+   -0.3106,
+   -0.083,
+   0.8
+  ],
+  "bg_ids": [
+   "temperature_rise_test_chamber",
+   "three_meter_straight_edge"
+  ],
+  "op": [
+   -0.0417,
+   -0.0636,
+   0.9377
+  ],
+  "op2": [
+   0.0969,
+   -0.1429,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84299,
+   -0.35705,
+   2.03399
+  ],
+  "quat": [
+   0.77396,
+   0.27005,
+   -0.18869,
+   -0.54079
+  ],
+  "fovy": 45.926,
+  "azimuth": -2.7905,
+  "elevation": 0.8994,
+  "distance": 1.3717
+ },
+ "path": "ep_000103",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d927267896c19c10e8a2ae730926f49cec847717ff392631edccf84c7da57fb9",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00242,
+ "success": true
+}

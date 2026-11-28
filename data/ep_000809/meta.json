@@ -1,0 +1,77 @@
+{
+ "seed": 809,
+ "asset_id": "reagent_refrigerator",
+ "name_en": "reagent_refrigerator",
+ "name_zh": "试剂冷藏柜",
+ "archetype": "freezer",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.19471,
+  "main_pos": [
+   0.1088,
+   -0.0653,
+   0.8
+  ],
+  "yaw": -1.5577,
+  "base": [
+   -0.1835,
+   -0.0804,
+   0.8
+  ],
+  "bg_ids": [
+   "vacuum_drying_oven",
+   "vibration_monitor"
+  ],
+  "op": [
+   0.1088,
+   -0.0653,
+   1.1142
+  ],
+  "op2": [
+   0.1821,
+   0.003,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83375,
+   0.5944,
+   1.47338
+  ],
+  "quat": [
+   0.34592,
+   0.20932,
+   0.47349,
+   0.78251
+  ],
+  "fovy": 57.725,
+  "azimuth": 0.7383,
+  "elevation": 0.4825,
+  "distance": 1.1065
+ },
+ "path": "ep_000809",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f34b51db61b6df59203bd3d1c588450ff4bcaae5e5c4e749f27a1778f8e0d505",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00241,
+ "success": true
+}

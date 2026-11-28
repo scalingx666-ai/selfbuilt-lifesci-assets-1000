@@ -1,0 +1,77 @@
+{
+ "seed": 759,
+ "asset_id": "sanger_sequencer",
+ "name_en": "sanger_sequencer",
+ "name_zh": "Sanger 测序仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.19907,
+  "main_pos": [
+   -0.0062,
+   0.0376,
+   0.8
+  ],
+  "yaw": 0.8707,
+  "base": [
+   -0.3216,
+   0.0286,
+   0.8
+  ],
+  "bg_ids": [
+   "patient_monitor",
+   "thickness_gauge"
+  ],
+  "op": [
+   -0.0062,
+   0.0376,
+   1.1142
+  ],
+  "op2": [
+   0.1344,
+   -0.0557,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.37962,
+   0.67759,
+   1.56767
+  ],
+  "quat": [
+   -0.23597,
+   -0.11165,
+   0.41288,
+   0.87257
+  ],
+  "fovy": 53.467,
+  "azimuth": 2.099,
+  "elevation": 0.6869,
+  "distance": 0.9583
+ },
+ "path": "ep_000759",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e36fd8a7054e691932d993e9e7049774a00b0b926fed55f003d4afe94a0aeb45",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0021,
+ "success": true
+}

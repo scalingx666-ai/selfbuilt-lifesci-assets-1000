@@ -1,0 +1,79 @@
+{
+ "seed": 94,
+ "asset_id": "in_situ_sequencing_tissue_processor",
+ "name_en": "in_situ_sequencing_tissue_processor",
+ "name_zh": "原位测序切片处理设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.53217,
+  "main_pos": [
+   0.1051,
+   0.0444,
+   0.8
+  ],
+  "yaw": -2.854,
+  "base": [
+   -0.1914,
+   -0.002,
+   0.8
+  ],
+  "bg_ids": [
+   "stool_culture_analyzer",
+   "cryo_electron_microscope"
+  ],
+  "op": [
+   0.1051,
+   0.0444,
+   0.9421
+  ],
+  "op2": [
+   0.2014,
+   -0.0032,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46274,
+   -0.86115,
+   1.42684
+  ],
+  "quat": [
+   0.80414,
+   0.52627,
+   -0.15135,
+   -0.23126
+  ],
+  "fovy": 54.336,
+  "azimuth": -2.1308,
+  "elevation": 0.4118,
+  "distance": 1.1663
+ },
+ "path": "ep_000094",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2950db65fe1a843bfa76be0425b58a3071d539768f44b9316570d08299b74372",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00264,
+ "success": true
+}

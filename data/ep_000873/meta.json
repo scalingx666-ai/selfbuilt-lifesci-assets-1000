@@ -1,0 +1,76 @@
+{
+ "seed": 873,
+ "asset_id": "pcr_reagent_aliquoter",
+ "name_en": "pcr_reagent_aliquoter",
+ "name_zh": "PCR 试剂分装机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.50968,
+  "main_pos": [
+   -0.0773,
+   0.03,
+   0.8
+  ],
+  "yaw": 1.5209,
+  "base": [
+   -0.0773,
+   0.03,
+   0.8
+  ],
+  "bg_ids": [
+   "protein_extract_aliquoter",
+   "automated_nucleic_acid_extraction_workstation"
+  ],
+  "op": [
+   -0.0773,
+   0.03,
+   0.92
+  ],
+  "op2": [
+   0.0552,
+   -0.0408,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.11229,
+   1.14844,
+   1.72788
+  ],
+  "quat": [
+   0.07409,
+   0.03932,
+   0.46709,
+   0.88022
+  ],
+  "fovy": 50.744,
+  "azimuth": 1.4028,
+  "elevation": 0.5951,
+  "distance": 1.3699
+ },
+ "path": "ep_000873",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "ea7b30d8e7c2f7927fc4b88a7b9ddac4398388b5bbc8e0ff929df80785929bb7",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

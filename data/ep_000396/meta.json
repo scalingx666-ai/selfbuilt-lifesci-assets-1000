@@ -1,0 +1,78 @@
+{
+ "seed": 396,
+ "asset_id": "sound_insulation_test_system",
+ "name_en": "sound_insulation_test_system",
+ "name_zh": "隔声性能测试系统",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.26965,
+  "main_pos": [
+   -0.0452,
+   0.059,
+   0.8
+  ],
+  "yaw": -2.3066,
+  "base": [
+   -0.3102,
+   0.0759,
+   0.8
+  ],
+  "bg_ids": [
+   "electrophoresis_tank",
+   "temperature_humidity_data_logger"
+  ],
+  "op": [
+   -0.0452,
+   0.059,
+   1.1142
+  ],
+  "op2": [
+   0.0749,
+   0.068,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.30409,
+   -0.39798,
+   1.55223
+  ],
+  "quat": [
+   0.68623,
+   0.44688,
+   -0.31319,
+   -0.48093
+  ],
+  "fovy": 48.239,
+  "azimuth": -2.7934,
+  "elevation": 0.4163,
+  "distance": 1.4644
+ },
+ "path": "ep_000396",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "113dd5e48b8b369830f5d24dd3a09e3d4a7c7a0b4a5ddabe50ba674c6c85e5af",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0027,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 606,
+ "asset_id": "gas_chromatograph",
+ "name_en": "gas_chromatograph",
+ "name_zh": "气相色谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.21119,
+  "main_pos": [
+   0.0902,
+   -0.0946,
+   0.8
+  ],
+  "yaw": -0.4018,
+  "base": [
+   -0.1831,
+   -0.1176,
+   0.8
+  ],
+  "bg_ids": [
+   "microplate_reader",
+   "brachytherapy_treatment_machine"
+  ],
+  "op": [
+   0.0902,
+   -0.0946,
+   1.1142
+  ],
+  "op2": [
+   0.1679,
+   -0.1857,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.36312,
+   -0.5125,
+   1.44363
+  ],
+  "quat": [
+   0.66283,
+   0.46542,
+   0.33707,
+   0.48003
+  ],
+  "fovy": 50.73,
+  "azimuth": -0.3172,
+  "elevation": 0.3464,
+  "distance": 1.4244
+ },
+ "path": "ep_000606",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a65d541676475622f0a709e1b7ded27104bd93e47e41857bd3bf636a1dee231a",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00273,
+ "success": true
+}

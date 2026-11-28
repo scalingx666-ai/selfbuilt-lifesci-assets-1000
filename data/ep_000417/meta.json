@@ -1,0 +1,76 @@
+{
+ "seed": 417,
+ "asset_id": "lever_compaction_device",
+ "name_en": "lever_compaction_device",
+ "name_zh": "杠杆压实仪",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.31964,
+  "main_pos": [
+   0.012,
+   0.062,
+   0.8
+  ],
+  "yaw": -0.6544,
+  "base": [
+   0.012,
+   0.062,
+   0.8
+  ],
+  "bg_ids": [
+   "digital_pathology_workstation",
+   "standard_light_source_box"
+  ],
+  "op": [
+   0.012,
+   0.062,
+   0.92
+  ],
+  "op2": [
+   0.1314,
+   -0.0199,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.25922,
+   -1.00973,
+   2.01997
+  ],
+  "quat": [
+   0.9144,
+   0.38869,
+   0.04425,
+   0.10411
+  ],
+  "fovy": 47.816,
+  "azimuth": -1.3441,
+  "elevation": 0.7669,
+  "distance": 1.5275
+ },
+ "path": "ep_000417",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0a0d6dbbea63b729039c0aefde320492c74f411e77b6bcf364a3abf9fc5c53c6",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

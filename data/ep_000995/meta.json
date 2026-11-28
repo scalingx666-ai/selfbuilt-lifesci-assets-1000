@@ -1,0 +1,79 @@
+{
+ "seed": 995,
+ "asset_id": "magnetic_bead_purifier",
+ "name_en": "magnetic_bead_purifier",
+ "name_zh": "磁珠纯化仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.4097,
+  "main_pos": [
+   0.0475,
+   -0.0183,
+   0.8
+  ],
+  "yaw": 2.5961,
+  "base": [
+   -0.2602,
+   -0.0595,
+   0.8
+  ],
+  "bg_ids": [
+   "paraffin_microtome",
+   "gradient_medium_prep_system"
+  ],
+  "op": [
+   0.0475,
+   -0.0183,
+   0.9528
+  ],
+  "op2": [
+   0.1736,
+   -0.0392,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.0642,
+   0.1284,
+   1.32736
+  ],
+  "quat": [
+   0.53521,
+   0.37701,
+   0.43531,
+   0.61799
+  ],
+  "fovy": 42.194,
+  "azimuth": 0.1433,
+  "elevation": 0.3434,
+  "distance": 1.0909
+ },
+ "path": "ep_000995",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "4fa66cc67eba99bd35fbc27fb742d4f229a9c894be31333d8e623628ab42df26",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0022,
+ "success": true
+}

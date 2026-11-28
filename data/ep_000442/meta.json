@@ -1,0 +1,76 @@
+{
+ "seed": 442,
+ "asset_id": "flash_point_tester",
+ "name_en": "flash_point_tester",
+ "name_zh": "闪点测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.59288,
+  "main_pos": [
+   0.1062,
+   -0.0803,
+   0.8
+  ],
+  "yaw": -1.335,
+  "base": [
+   0.1062,
+   -0.0803,
+   0.8
+  ],
+  "bg_ids": [
+   "cold_chain_transport_box",
+   "medical_waste_microwave_disinfector"
+  ],
+  "op": [
+   0.1062,
+   -0.0803,
+   0.92
+  ],
+  "op2": [
+   0.2322,
+   -0.1063,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.75639,
+   0.06837,
+   1.48576
+  ],
+  "quat": [
+   0.56072,
+   0.31729,
+   -0.37665,
+   -0.66562
+  ],
+  "fovy": 50.65,
+  "azimuth": 2.9709,
+  "elevation": 0.5409,
+  "distance": 1.021
+ },
+ "path": "ep_000442",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d0b4ee0bb044b1c33ac8891c691c6c1999968cc61b1f3d9829bd4d5ab4794955",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

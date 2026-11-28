@@ -1,0 +1,78 @@
+{
+ "seed": 511,
+ "asset_id": "metrology_calibration_system",
+ "name_en": "metrology_calibration_system",
+ "name_zh": "计量校准装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.42236,
+  "main_pos": [
+   0.0164,
+   -0.0454,
+   0.8
+  ],
+  "yaw": 2.463,
+  "base": [
+   -0.233,
+   0.0141,
+   0.8
+  ],
+  "bg_ids": [
+   "thickness_gauge",
+   "hematology_analyzer"
+  ],
+  "op": [
+   0.0164,
+   -0.0454,
+   1.1142
+  ],
+  "op2": [
+   0.1328,
+   -0.0319,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7826,
+   0.15826,
+   1.52273
+  ],
+  "quat": [
+   0.5416,
+   0.27973,
+   0.36378,
+   0.70433
+  ],
+  "fovy": 46.167,
+  "azimuth": 0.2597,
+  "elevation": 0.6173,
+  "distance": 0.9722
+ },
+ "path": "ep_000511",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "12373e6ae1da582a84186d0b8986906769258c75c04e5670c894ae767d63c9ca",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00293,
+ "success": true
+}

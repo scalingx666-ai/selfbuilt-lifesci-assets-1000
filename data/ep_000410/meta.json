@@ -1,0 +1,76 @@
+{
+ "seed": 410,
+ "asset_id": "chlamydia_naat_system",
+ "name_en": "chlamydia_naat_system",
+ "name_zh": "衣原体核酸检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.50397,
+  "main_pos": [
+   0.1286,
+   0.0709,
+   0.8
+  ],
+  "yaw": -0.2964,
+  "base": [
+   -0.0714,
+   0.0109,
+   0.8
+  ],
+  "bg_ids": [
+   "impact_test_table",
+   "millimeter_wave_therapy_unit"
+  ],
+  "op": [
+   0.1286,
+   0.0709,
+   0.86
+  ],
+  "op2": [
+   0.2317,
+   0.1131,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.0,
+   0.66976,
+   1.38611
+  ],
+  "quat": [
+   0.38591,
+   0.26055,
+   0.4952,
+   0.73346
+  ],
+  "fovy": 59.685,
+  "azimuth": 0.6021,
+  "elevation": 0.3831,
+  "distance": 1.14
+ },
+ "path": "ep_000410",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e28191075f9f78d71b76754a9c123b54f732db69b0fccd7ac76c098cf6325e77",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.01987,
+ "success": true
+}

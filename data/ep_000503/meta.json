@@ -1,0 +1,77 @@
+{
+ "seed": 503,
+ "asset_id": "concrete_curing_chamber",
+ "name_en": "concrete_curing_chamber",
+ "name_zh": "砂浆混凝土试块养护箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.60767,
+  "main_pos": [
+   -0.0356,
+   0.0411,
+   0.8
+  ],
+  "yaw": 0.091,
+  "base": [
+   -0.3581,
+   0.0572,
+   0.8
+  ],
+  "bg_ids": [
+   "in_vivo_imaging_system",
+   "xenon_aging_chamber"
+  ],
+  "op": [
+   -0.0356,
+   0.0411,
+   1.1114
+  ],
+  "op2": [
+   0.1065,
+   -0.0286,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.79295,
+   0.71365,
+   1.78837
+  ],
+  "quat": [
+   -0.37036,
+   -0.17555,
+   0.39069,
+   0.82424
+  ],
+  "fovy": 49.435,
+  "azimuth": 2.4154,
+  "elevation": 0.6855,
+  "distance": 1.3085
+ },
+ "path": "ep_000503",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0496a597e0c72c29e68b19771395a4be3cfe17ea5d764bdef64eedf3cdcd77a4",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00205,
+ "success": true
+}

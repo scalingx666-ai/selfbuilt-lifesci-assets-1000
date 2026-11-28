@@ -1,0 +1,78 @@
+{
+ "seed": 411,
+ "asset_id": "digital_subtraction_angiography",
+ "name_en": "digital_subtraction_angiography",
+ "name_zh": "数字减影血管造影机",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.21241,
+  "main_pos": [
+   0.1341,
+   0.0995,
+   0.8
+  ],
+  "yaw": 1.578,
+  "base": [
+   -0.1838,
+   0.0399,
+   0.8
+  ],
+  "bg_ids": [
+   "hemocytometer",
+   "fatigue_testing_machine"
+  ],
+  "op": [
+   0.1341,
+   0.0995,
+   0.9903
+  ],
+  "op2": [
+   0.2755,
+   0.0825,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.82207,
+   -0.13366,
+   1.77325
+  ],
+  "quat": [
+   0.71148,
+   0.33505,
+   -0.26316,
+   -0.55883
+  ],
+  "fovy": 54.006,
+  "azimuth": -2.9024,
+  "elevation": 0.6906,
+  "distance": 1.2767
+ },
+ "path": "ep_000411",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "41c5a8da27b1698a5d0cc3cf5adae9503046b7d81edba2190bf1bd3940f277e6",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00156,
+ "success": true
+}

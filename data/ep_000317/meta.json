@@ -1,0 +1,76 @@
+{
+ "seed": 317,
+ "asset_id": "magnetic_separation_plate",
+ "name_en": "magnetic_separation_plate",
+ "name_zh": "磁力板",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.69751,
+  "main_pos": [
+   -0.0461,
+   0.0969,
+   0.8
+  ],
+  "yaw": 1.9408,
+  "base": [
+   -0.0461,
+   0.0969,
+   0.8
+  ],
+  "bg_ids": [
+   "electrophoresis_power_supply",
+   "compressed_air_tank"
+  ],
+  "op": [
+   -0.0461,
+   0.0969,
+   0.92
+  ],
+  "op2": [
+   0.0357,
+   0.0608,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.77931,
+   -0.15569,
+   1.61891
+  ],
+  "quat": [
+   0.72057,
+   0.35647,
+   0.26371,
+   0.53307
+  ],
+  "fovy": 44.992,
+  "azimuth": -0.2969,
+  "elevation": 0.652,
+  "distance": 1.0859
+ },
+ "path": "ep_000317",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e5a63063634519f121b2991979381f4be2e66690f8ddcd1696daf7a0cdec72ee",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,78 @@
+{
+ "seed": 351,
+ "asset_id": "tonometer",
+ "name_en": "tonometer",
+ "name_zh": "眼压计",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.68703,
+  "main_pos": [
+   0.031,
+   -0.072,
+   0.8
+  ],
+  "yaw": 0.3205,
+  "base": [
+   -0.2267,
+   -0.1033,
+   0.8
+  ],
+  "bg_ids": [
+   "vortex_mixer",
+   "ent_endoscope"
+  ],
+  "op": [
+   0.031,
+   -0.072,
+   1.0813
+  ],
+  "op2": [
+   0.1473,
+   -0.1701,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.06701,
+   -0.61,
+   2.01981
+  ],
+  "quat": [
+   0.78148,
+   0.34602,
+   0.2102,
+   0.47473
+  ],
+  "fovy": 46.971,
+  "azimuth": -0.479,
+  "elevation": 0.7371,
+  "distance": 1.5767
+ },
+ "path": "ep_000351",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "515e8a1fcdbc1e87b5089762330d9d7d5537fb4e4c3270214d374f76225a013f",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00271,
+ "success": true
+}

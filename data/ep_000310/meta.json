@@ -1,0 +1,76 @@
+{
+ "seed": 310,
+ "asset_id": "pathology_slide_scanner",
+ "name_en": "pathology_slide_scanner",
+ "name_zh": "病理图像扫描仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.18766,
+  "main_pos": [
+   0.1488,
+   0.0343,
+   0.8
+  ],
+  "yaw": 1.1525,
+  "base": [
+   -0.0512,
+   -0.0257,
+   0.8
+  ],
+  "bg_ids": [
+   "dissection_table",
+   "syringe_pump"
+  ],
+  "op": [
+   0.1488,
+   0.0343,
+   0.86
+  ],
+  "op2": [
+   0.2391,
+   -0.0165,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57128,
+   -0.40866,
+   1.75053
+  ],
+  "quat": [
+   0.87842,
+   0.30032,
+   0.12026,
+   0.35174
+  ],
+  "fovy": 50.259,
+  "azimuth": -0.8091,
+  "elevation": 0.9119,
+  "distance": 0.9998
+ },
+ "path": "ep_000310",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f90a390347c7168e249abd1696e6ae18755e1d834b93af7c4d548c28de4ca91f",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00096,
+ "success": true
+}

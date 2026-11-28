@@ -1,0 +1,76 @@
+{
+ "seed": 95,
+ "asset_id": "bsc_performance_tester",
+ "name_en": "bsc_performance_tester",
+ "name_zh": "生物安全柜检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.1375,
+   -0.0548,
+   0.8
+  ],
+  "yaw": -0.7498,
+  "base": [
+   -0.0625,
+   -0.1148,
+   0.8
+  ],
+  "bg_ids": [
+   "bioreactor",
+   "tissue_culture_processor"
+  ],
+  "op": [
+   0.1375,
+   -0.0548,
+   0.86
+  ],
+  "op2": [
+   0.2403,
+   -0.0594,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.24885,
+   0.74277,
+   1.65058
+  ],
+  "quat": [
+   -0.20094,
+   -0.09816,
+   0.42781,
+   0.87576
+  ],
+  "fovy": 56.8,
+  "azimuth": 2.0219,
+  "elevation": 0.662,
+  "distance": 1.1235
+ },
+ "path": "ep_000095",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "e22fdb756f238119d828bee67d9eb10190e87c7e27f29babbd1ed7efe66a2d1f",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00783,
+ "success": true
+}

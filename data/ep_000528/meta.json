@@ -1,0 +1,77 @@
+{
+ "seed": 528,
+ "asset_id": "co2_incubator",
+ "name_en": "co2_incubator",
+ "name_zh": "二氧化碳培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.32157,
+  "main_pos": [
+   -0.0312,
+   0.0189,
+   0.8
+  ],
+  "yaw": -2.0565,
+  "base": [
+   -0.305,
+   0.0261,
+   0.8
+  ],
+  "bg_ids": [
+   "cell_passaging_workstation",
+   "vacuum_drying_oven"
+  ],
+  "op": [
+   -0.0312,
+   0.0189,
+   1.1142
+  ],
+  "op2": [
+   0.1057,
+   0.0152,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.29517,
+   0.86347,
+   1.93743
+  ],
+  "quat": [
+   0.17068,
+   0.0669,
+   0.35876,
+   0.91525
+  ],
+  "fovy": 46.47,
+  "azimuth": 1.2021,
+  "elevation": 0.8236,
+  "distance": 1.3323
+ },
+ "path": "ep_000528",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fd9b41b9b2adce65abf3bdc633f80f92266bd72f805d33050390929c34f031bc",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00184,
+ "success": true
+}

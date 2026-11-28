@@ -1,0 +1,78 @@
+{
+ "seed": 767,
+ "asset_id": "ihc_autostainer",
+ "name_en": "ihc_autostainer",
+ "name_zh": "免疫组化自动染色机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.21623,
+  "main_pos": [
+   0.0468,
+   0.0436,
+   0.8
+  ],
+  "yaw": 2.501,
+  "base": [
+   -0.2782,
+   0.0856,
+   0.8
+  ],
+  "bg_ids": [
+   "hematology_flow_cytometer",
+   "ultrafiltration_unit"
+  ],
+  "op": [
+   0.0468,
+   0.0436,
+   1.1142
+  ],
+  "op2": [
+   0.1809,
+   -0.0272,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.40642,
+   -0.90965,
+   1.97336
+  ],
+  "quat": [
+   0.90838,
+   0.37769,
+   0.06889,
+   0.16568
+  ],
+  "fovy": 61.657,
+  "azimuth": -1.21,
+  "elevation": 0.7827,
+  "distance": 1.437
+ },
+ "path": "ep_000767",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2ce46335debd3a73181f2f5446e3b76925d29f6d77b665a9b15d85f1658210ee",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00205,
+ "success": true
+}

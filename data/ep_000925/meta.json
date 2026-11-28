@@ -1,0 +1,79 @@
+{
+ "seed": 925,
+ "asset_id": "biosafety_cabinet",
+ "name_en": "biosafety_cabinet",
+ "name_zh": "生物安全柜",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.25866,
+  "main_pos": [
+   0.0428,
+   0.0989,
+   0.8
+  ],
+  "yaw": -1.5284,
+  "base": [
+   -0.2547,
+   0.1376,
+   0.8
+  ],
+  "bg_ids": [
+   "lead_apron",
+   "flow_cell_loader"
+  ],
+  "op": [
+   0.0428,
+   0.0989,
+   1.0244
+  ],
+  "op2": [
+   0.1919,
+   0.0944,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.02723,
+   0.33069,
+   1.64105
+  ],
+  "quat": [
+   0.54804,
+   0.29166,
+   0.3683,
+   0.69206
+  ],
+  "fovy": 59.629,
+  "azimuth": 0.2312,
+  "elevation": 0.5927,
+  "distance": 1.2192
+ },
+ "path": "ep_000925",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "914e2122ef4821933aab1cfaaa659a4294feb22e678870f56489036a7ffcec75",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00255,
+ "success": true
+}

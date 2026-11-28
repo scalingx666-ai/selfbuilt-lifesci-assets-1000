@@ -1,0 +1,78 @@
+{
+ "seed": 346,
+ "asset_id": "xray_shield_door",
+ "name_en": "xray_shield_door",
+ "name_zh": "X 射线屏蔽门",
+ "archetype": "door_panel",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17006,
+  "main_pos": [
+   0.0605,
+   -0.0842,
+   0.8
+  ],
+  "yaw": -2.4166,
+  "base": [
+   -0.2434,
+   -0.137,
+   0.8
+  ],
+  "bg_ids": [
+   "radiotherapy_ct",
+   "continuous_density_gradient_centrifuge"
+  ],
+  "op": [
+   0.0605,
+   -0.0842,
+   1.1142
+  ],
+  "op2": [
+   0.155,
+   -0.106,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.02433,
+   0.39665,
+   1.55381
+  ],
+  "quat": [
+   -0.46394,
+   -0.28662,
+   0.44055,
+   0.71311
+  ],
+  "fovy": 46.765,
+  "azimuth": 2.7244,
+  "elevation": 0.464,
+  "distance": 1.3269
+ },
+ "path": "ep_000346",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "7d59c501200f1a90f4eaed92c4450f36532585ddfe56ad073b24998983180028",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.0026,
+ "success": true
+}

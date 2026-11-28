@@ -1,0 +1,78 @@
+{
+ "seed": 841,
+ "asset_id": "fragment_size_analyzer",
+ "name_en": "fragment_size_analyzer",
+ "name_zh": "片段大小分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.15967,
+  "main_pos": [
+   -0.049,
+   0.0127,
+   0.8
+  ],
+  "yaw": 0.8568,
+  "base": [
+   -0.2965,
+   0.0581,
+   0.8
+  ],
+  "bg_ids": [
+   "aliquoting_system",
+   "gas_regulator"
+  ],
+  "op": [
+   -0.049,
+   0.0127,
+   1.1142
+  ],
+  "op2": [
+   0.0724,
+   0.0113,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.96564,
+   0.03858,
+   1.54982
+  ],
+  "quat": [
+   0.605,
+   0.34816,
+   0.35716,
+   0.62064
+  ],
+  "fovy": 57.544,
+  "azimuth": 0.0255,
+  "elevation": 0.5264,
+  "distance": 1.1739
+ },
+ "path": "ep_000841",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "222fbfaa728e3387ab2632e0531bddf5e9306e2fbf8bb37eadc19a864b1c1aef",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00223,
+ "success": true
+}

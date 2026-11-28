@@ -1,0 +1,77 @@
+{
+ "seed": 829,
+ "asset_id": "barcode_scanning_station",
+ "name_en": "barcode_scanning_station",
+ "name_zh": "扫码工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.44808,
+  "main_pos": [
+   -0.0653,
+   0.0051,
+   0.8
+  ],
+  "yaw": -2.1031,
+  "base": [
+   -0.3982,
+   0.0496,
+   0.8
+  ],
+  "bg_ids": [
+   "nerve_conduction_tester",
+   "micro_balance"
+  ],
+  "op": [
+   -0.0653,
+   0.0051,
+   1.0155
+  ],
+  "op2": [
+   0.0738,
+   0.0484,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81951,
+   0.19264,
+   1.88586
+  ],
+  "quat": [
+   0.57875,
+   0.21071,
+   -0.26951,
+   -0.74028
+  ],
+  "fovy": 52.613,
+  "azimuth": 2.8979,
+  "elevation": 0.8725,
+  "distance": 1.2088
+ },
+ "path": "ep_000829",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "d99d15668e7cdf02e2aea9ad20d2e987c7df9eb42b9becfec85885beae19e60f",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00189,
+ "success": true
+}

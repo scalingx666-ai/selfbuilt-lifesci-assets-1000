@@ -1,0 +1,76 @@
+{
+ "seed": 943,
+ "asset_id": "laser_distance_meter",
+ "name_en": "laser_distance_meter",
+ "name_zh": "激光测距仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 2.98647,
+  "main_pos": [
+   -0.0172,
+   0.0284,
+   0.8
+  ],
+  "yaw": -2.0749,
+  "base": [
+   -0.0172,
+   0.0284,
+   0.8
+  ],
+  "bg_ids": [
+   "traction_table",
+   "analyzer_pure_water_unit"
+  ],
+  "op": [
+   -0.0172,
+   0.0284,
+   0.92
+  ],
+  "op2": [
+   0.1162,
+   -0.0293,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.76347,
+   0.06926,
+   1.7735
+  ],
+  "quat": [
+   0.64059,
+   0.24959,
+   -0.26364,
+   -0.67664
+  ],
+  "fovy": 50.039,
+  "azimuth": 3.0869,
+  "elevation": 0.8277,
+  "distance": 1.1047
+ },
+ "path": "ep_000943",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3401c5f01b329c43f19dc071d7808914490b9192dec74bcf9b8b55e89b46d42a",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

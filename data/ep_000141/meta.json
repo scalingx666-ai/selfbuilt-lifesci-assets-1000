@@ -1,0 +1,78 @@
+{
+ "seed": 141,
+ "asset_id": "stainless_steel_pump",
+ "name_en": "stainless_steel_pump",
+ "name_zh": "不锈钢泵",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.61465,
+  "main_pos": [
+   0.1593,
+   -0.0996,
+   0.8
+  ],
+  "yaw": -2.0033,
+  "base": [
+   -0.1191,
+   -0.0749,
+   0.8
+  ],
+  "bg_ids": [
+   "reagent_cabinet",
+   "dust_monitor"
+  ],
+  "op": [
+   0.1593,
+   -0.0996,
+   0.9624
+  ],
+  "op2": [
+   0.2725,
+   -0.0796,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.232,
+   -0.64539,
+   1.87979
+  ],
+  "quat": [
+   0.90508,
+   0.29525,
+   -0.09491,
+   -0.29095
+  ],
+  "fovy": 49.846,
+  "azimuth": -2.1929,
+  "elevation": 0.9401,
+  "distance": 1.1389
+ },
+ "path": "ep_000141",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "967a85f23c7144e1f38e533adbba080acd94ac66031b94e0a3abb3410fbca981",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00262,
+ "success": true
+}

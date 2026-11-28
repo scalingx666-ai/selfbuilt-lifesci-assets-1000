@@ -1,0 +1,76 @@
+{
+ "seed": 102,
+ "asset_id": "sweetener_preservative_detector",
+ "name_en": "sweetener_preservative_detector",
+ "name_zh": "甜蜜剂防腐剂检测设备",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.45756,
+  "main_pos": [
+   0.0523,
+   0.0648,
+   0.8
+  ],
+  "yaw": -1.2739,
+  "base": [
+   0.0523,
+   0.0648,
+   0.8
+  ],
+  "bg_ids": [
+   "gel_documentation_system",
+   "sieve"
+  ],
+  "op": [
+   0.0523,
+   0.0648,
+   0.9126
+  ],
+  "op2": [
+   0.1771,
+   0.0575,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.6038,
+   0.08801,
+   1.78645
+  ],
+  "quat": [
+   0.65572,
+   0.22876,
+   -0.23701,
+   -0.67936
+  ],
+  "fovy": 53.801,
+  "azimuth": 3.1062,
+  "elevation": 0.8995,
+  "distance": 1.0555
+ },
+ "path": "ep_000102",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0ab976151e6acf68e5c4bd4eee836682ec7e8d0c1ff161c2648b27295011b8bf",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

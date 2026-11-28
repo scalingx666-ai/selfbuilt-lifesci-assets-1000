@@ -1,0 +1,78 @@
+{
+ "seed": 276,
+ "asset_id": "liquid_nitrogen_dewar",
+ "name_en": "liquid_nitrogen_dewar",
+ "name_zh": "液氮罐",
+ "archetype": "liquid_nitrogen_dewar",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.47526,
+  "main_pos": [
+   -0.0843,
+   -0.0393,
+   0.8
+  ],
+  "yaw": 2.227,
+  "base": [
+   -0.3688,
+   -0.0937,
+   0.8
+  ],
+  "bg_ids": [
+   "echo_sounder",
+   "greenhouse_gas_analyzer"
+  ],
+  "op": [
+   -0.0843,
+   -0.0393,
+   1.1142
+  ],
+  "op2": [
+   -0.0029,
+   -0.0756,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13001,
+   0.60649,
+   1.83107
+  ],
+  "quat": [
+   0.15087,
+   0.05194,
+   0.32135,
+   0.93342
+  ],
+  "fovy": 54.044,
+  "azimuth": 1.2503,
+  "elevation": 0.9077,
+  "distance": 1.1053
+ },
+ "path": "ep_000276",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "921b235074aecd6e5963a37c50233c4c2b186524e19a1a8c0656d88020cd5f81",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00257,
+ "success": true
+}

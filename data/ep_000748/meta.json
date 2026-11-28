@@ -1,0 +1,76 @@
+{
+ "seed": 748,
+ "asset_id": "aging_test_chamber",
+ "name_en": "aging_test_chamber",
+ "name_zh": "老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.46937,
+  "main_pos": [
+   0.0563,
+   0.0195,
+   0.8
+  ],
+  "yaw": 0.0516,
+  "base": [
+   0.0563,
+   0.0195,
+   0.8
+  ],
+  "bg_ids": [
+   "sampling_bottles_case",
+   "granulator"
+  ],
+  "op": [
+   0.0563,
+   0.0195,
+   0.92
+  ],
+  "op2": [
+   0.1646,
+   0.0144,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73999,
+   -0.79458,
+   1.7012
+  ],
+  "quat": [
+   0.814,
+   0.44143,
+   -0.17998,
+   -0.33189
+  ],
+  "fovy": 59.59,
+  "azimuth": -2.3451,
+  "elevation": 0.577,
+  "distance": 1.3588
+ },
+ "path": "ep_000748",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8c2cba6459fc14ab9404f0cb2d57db4e53835f2ea893560ec265d53d9c203ca5",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

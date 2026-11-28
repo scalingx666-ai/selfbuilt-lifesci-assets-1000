@@ -1,0 +1,79 @@
+{
+ "seed": 584,
+ "asset_id": "xenon_aging_chamber",
+ "name_en": "xenon_aging_chamber",
+ "name_zh": "氙灯老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.51695,
+  "main_pos": [
+   0.0436,
+   0.0354,
+   0.8
+  ],
+  "yaw": -0.8138,
+  "base": [
+   -0.2644,
+   -0.0225,
+   0.8
+  ],
+  "bg_ids": [
+   "laser_distance_meter",
+   "electronic_balance"
+  ],
+  "op": [
+   0.0436,
+   0.0354,
+   1.1142
+  ],
+  "op2": [
+   0.1559,
+   0.0843,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.07846,
+   1.25898,
+   1.56622
+  ],
+  "quat": [
+   -0.04219,
+   -0.02624,
+   0.52747,
+   0.84812
+  ],
+  "fovy": 53.805,
+  "azimuth": 1.6702,
+  "elevation": 0.458,
+  "distance": 1.371
+ },
+ "path": "ep_000584",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "fdc1717af6795d72f9deeed6925fe8068eccd8e759bea84eb268d0fe49776174",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00211,
+ "success": true
+}

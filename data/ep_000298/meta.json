@@ -1,0 +1,77 @@
+{
+ "seed": 298,
+ "asset_id": "air_microbe_sampler",
+ "name_en": "air_microbe_sampler",
+ "name_zh": "浮游菌采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0623,
+   -0.0089,
+   0.8
+  ],
+  "yaw": 2.7088,
+  "base": [
+   -0.1835,
+   0.0134,
+   0.8
+  ],
+  "bg_ids": [
+   "ihc_autostainer",
+   "drop_test_machine"
+  ],
+  "op": [
+   0.0623,
+   -0.0089,
+   1.1142
+  ],
+  "op2": [
+   0.176,
+   0.013,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.29625,
+   0.47373,
+   1.60093
+  ],
+  "quat": [
+   -0.48361,
+   -0.31425,
+   0.44512,
+   0.68501
+  ],
+  "fovy": 61.111,
+  "azimuth": 2.8003,
+  "elevation": 0.4183,
+  "distance": 1.5777
+ },
+ "path": "ep_000298",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a587af2bfdac5fd7dd83ffffc1b8453324f2c221f894095e49c7085232502f08",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00271,
+ "success": true
+}

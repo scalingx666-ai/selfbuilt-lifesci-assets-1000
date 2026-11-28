@@ -1,0 +1,76 @@
+{
+ "seed": 973,
+ "asset_id": "continuous_density_gradient_centrifuge",
+ "name_en": "continuous_density_gradient_centrifuge",
+ "name_zh": "连续密度梯度离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.72164,
+  "main_pos": [
+   -0.079,
+   0.0107,
+   0.8
+  ],
+  "yaw": 1.3127,
+  "base": [
+   -0.079,
+   0.0107,
+   0.8
+  ],
+  "bg_ids": [
+   "indoor_formaldehyde_detector",
+   "cell_counting_viability_analyzer"
+  ],
+  "op": [
+   -0.079,
+   0.0107,
+   0.92
+  ],
+  "op2": [
+   0.0009,
+   0.0359,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.07004,
+   0.70901,
+   1.62785
+  ],
+  "quat": [
+   0.00591,
+   0.00253,
+   0.39298,
+   0.91952
+  ],
+  "fovy": 46.305,
+  "azimuth": 1.5579,
+  "elevation": 0.763,
+  "distance": 0.9663
+ },
+ "path": "ep_000973",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "12f428c9b8bcb0fa5eb18aafac4a52d621219846daff1d8e431f76af17ff6560",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

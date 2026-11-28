@@ -1,0 +1,78 @@
+{
+ "seed": 136,
+ "asset_id": "kjeldahl_nitrogen_analyzer",
+ "name_en": "kjeldahl_nitrogen_analyzer",
+ "name_zh": "凯氏定氮仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.40563,
+  "main_pos": [
+   -0.0817,
+   -0.0767,
+   0.8
+  ],
+  "yaw": -0.8062,
+  "base": [
+   -0.4163,
+   -0.0424,
+   0.8
+  ],
+  "bg_ids": [
+   "confocal_raman_microscope",
+   "fluorescence_microplate_reader"
+  ],
+  "op": [
+   -0.0817,
+   -0.0767,
+   0.9547
+  ],
+  "op2": [
+   0.0551,
+   -0.0755,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.04747,
+   -0.86299,
+   1.66606
+  ],
+  "quat": [
+   0.9089,
+   0.40901,
+   0.03338,
+   0.07418
+  ],
+  "fovy": 61.169,
+  "azimuth": -1.4079,
+  "elevation": 0.7251,
+  "distance": 1.0646
+ },
+ "path": "ep_000136",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "cad9390bea193982d2f7c803b01de370c08097041c77de964d293cdadf8d8714",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00205,
+ "success": true
+}

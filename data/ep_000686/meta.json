@@ -1,0 +1,78 @@
+{
+ "seed": 686,
+ "asset_id": "dietary_fiber_analyzer",
+ "name_en": "dietary_fiber_analyzer",
+ "name_zh": "膳食纤维测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.58464,
+  "main_pos": [
+   0.0355,
+   0.0002,
+   0.8
+  ],
+  "yaw": -2.9438,
+  "base": [
+   -0.2234,
+   -0.0202,
+   0.8
+  ],
+  "bg_ids": [
+   "liquid_nitrogen_monitoring_system",
+   "nucleic_acid_quantifier"
+  ],
+  "op": [
+   0.0355,
+   0.0002,
+   0.9842
+  ],
+  "op2": [
+   0.1287,
+   -0.095,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.89687,
+   -0.2378,
+   2.16273
+  ],
+  "quat": [
+   0.7452,
+   0.26141,
+   -0.20307,
+   -0.57888
+  ],
+  "fovy": 49.542,
+  "azimuth": -2.8917,
+  "elevation": 0.896,
+  "distance": 1.5403
+ },
+ "path": "ep_000686",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "8573386cde9bfb5994f9226df585dd75848c5531a85b2bf4f87f89d0658ef7ae",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00322,
+ "success": true
+}

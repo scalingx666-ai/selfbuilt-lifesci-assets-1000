@@ -1,0 +1,79 @@
+{
+ "seed": 219,
+ "asset_id": "spray_dryer",
+ "name_en": "spray_dryer",
+ "name_zh": "喷雾干燥机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.20014,
+  "main_pos": [
+   -0.0237,
+   0.0625,
+   0.8
+  ],
+  "yaw": 3.0629,
+  "base": [
+   -0.2678,
+   0.1019,
+   0.8
+  ],
+  "bg_ids": [
+   "echo_sounder",
+   "personal_dosimeter"
+  ],
+  "op": [
+   -0.0237,
+   0.0625,
+   1.1142
+  ],
+  "op2": [
+   0.0642,
+   0.1257,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.14625,
+   -0.29933,
+   1.33891
+  ],
+  "quat": [
+   0.65316,
+   0.4762,
+   -0.34684,
+   -0.47573
+  ],
+  "fovy": 60.509,
+  "azimuth": -2.8298,
+  "elevation": 0.3109,
+  "distance": 1.2388
+ },
+ "path": "ep_000219",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "87102ce2b5ed37fd6bd5df67c8e7a8fef9161c4c96849c8db1c34cfa8cf2ba57",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00307,
+ "success": true
+}

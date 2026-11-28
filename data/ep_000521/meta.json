@@ -1,0 +1,78 @@
+{
+ "seed": 521,
+ "asset_id": "radiation_shield",
+ "name_en": "radiation_shield",
+ "name_zh": "防辐射屏",
+ "archetype": "shield_panel",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.29509,
+  "main_pos": [
+   -0.0319,
+   -0.0036,
+   0.8
+  ],
+  "yaw": -2.7642,
+  "base": [
+   -0.2762,
+   0.0482,
+   0.8
+  ],
+  "bg_ids": [
+   "electrophoresis_tank",
+   "platelet_aggregometer"
+  ],
+  "op": [
+   -0.0319,
+   -0.0036,
+   1.1028
+  ],
+  "op2": [
+   0.1047,
+   0.0317,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.38898,
+   0.80352,
+   1.33122
+  ],
+  "quat": [
+   -0.17221,
+   -0.11439,
+   0.54135,
+   0.81499
+  ],
+  "fovy": 47.235,
+  "azimuth": 1.9873,
+  "elevation": 0.3982,
+  "distance": 0.9575
+ },
+ "path": "ep_000521",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b6a13649d571feaa8bc6e2ab837845dccf10d374f996c98094ac4776c268bf4e",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00279,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 337,
+ "asset_id": "arthroscopy_system",
+ "name_en": "arthroscopy_system",
+ "name_zh": "关节镜系统",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.20718,
+  "main_pos": [
+   -0.0243,
+   0.0554,
+   0.8
+  ],
+  "yaw": 2.622,
+  "base": [
+   -0.0243,
+   0.0554,
+   0.8
+  ],
+  "bg_ids": [
+   "stainless_steel_pump",
+   "water_storage_tank"
+  ],
+  "op": [
+   -0.0243,
+   0.0554,
+   0.92
+  ],
+  "op2": [
+   0.0954,
+   0.0841,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.40189,
+   -0.44808,
+   1.68082
+  ],
+  "quat": [
+   0.87523,
+   0.34003,
+   0.12458,
+   0.32068
+  ],
+  "fovy": 50.626,
+  "azimuth": -0.8684,
+  "elevation": 0.8297,
+  "distance": 0.9771
+ },
+ "path": "ep_000337",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "184ca2206c4b8f5f099b535954678f00eb902f5537bddcba6bbe2fe082208d0c",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

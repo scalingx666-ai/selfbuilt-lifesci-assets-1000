@@ -1,0 +1,77 @@
+{
+ "seed": 288,
+ "asset_id": "allergen_specific_ige_analyzer",
+ "name_en": "allergen_specific_ige_analyzer",
+ "name_zh": "过敏原特异性 IgE 检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.64991,
+  "main_pos": [
+   -0.0053,
+   0.0834,
+   0.8
+  ],
+  "yaw": 2.363,
+  "base": [
+   -0.2831,
+   0.109,
+   0.8
+  ],
+  "bg_ids": [
+   "mic_mic_measurement_instrument",
+   "concrete_permeability_apparatus"
+  ],
+  "op": [
+   -0.0053,
+   0.0834,
+   0.9659
+  ],
+  "op2": [
+   0.0794,
+   0.005,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.78118,
+   -0.28585,
+   2.09794
+  ],
+  "quat": [
+   0.80167,
+   0.26868,
+   -0.16969,
+   -0.50631
+  ],
+  "fovy": 52.656,
+  "azimuth": -2.6974,
+  "elevation": 0.924,
+  "distance": 1.4259
+ },
+ "path": "ep_000288",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "3ffd888968412553576341aa3c7b1a1dfa06079135674a9641aa92bd5dad3239",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00271,
+ "success": true
+}

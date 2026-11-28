@@ -1,0 +1,76 @@
+{
+ "seed": 843,
+ "asset_id": "fan_filter_unit",
+ "name_en": "fan_filter_unit",
+ "name_zh": "FFU 风机滤网单元",
+ "archetype": "fume_hood",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.22381,
+  "main_pos": [
+   -0.0581,
+   -0.0972,
+   0.8
+  ],
+  "yaw": -2.3849,
+  "base": [
+   -0.0581,
+   -0.0972,
+   0.8
+  ],
+  "bg_ids": [
+   "digital_pcr_system",
+   "uv_irradiance_meter_2"
+  ],
+  "op": [
+   -0.0581,
+   -0.0972,
+   0.92
+  ],
+  "op2": [
+   0.0437,
+   -0.0815,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73081,
+   -0.57885,
+   1.72117
+  ],
+  "quat": [
+   0.81445,
+   0.35741,
+   -0.18368,
+   -0.41856
+  ],
+  "fovy": 61.381,
+  "azimuth": -2.5202,
+  "elevation": 0.7437,
+  "distance": 1.1243
+ },
+ "path": "ep_000843",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "0678709ffe8b115a4926774f3f59b54fe2a94039a842d1e56f8bf91f9dda889e",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

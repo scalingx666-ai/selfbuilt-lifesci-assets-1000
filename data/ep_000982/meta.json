@@ -1,0 +1,78 @@
+{
+ "seed": 982,
+ "asset_id": "thermal_pain_test_instrument",
+ "name_en": "thermal_pain_test_instrument",
+ "name_zh": "热痛觉测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.46918,
+  "main_pos": [
+   -0.0046,
+   0.0922,
+   0.8
+  ],
+  "yaw": -0.8447,
+  "base": [
+   -0.3351,
+   0.1223,
+   0.8
+  ],
+  "bg_ids": [
+   "softgel_capsule_machine",
+   "protein_chromatography_workstation"
+  ],
+  "op": [
+   -0.0046,
+   0.0922,
+   0.9485
+  ],
+  "op2": [
+   0.0884,
+   0.0364,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.0834,
+   0.48513,
+   1.68017
+  ],
+  "quat": [
+   0.50183,
+   0.27761,
+   -0.39654,
+   -0.71684
+  ],
+  "fovy": 50.733,
+  "azimuth": 2.7923,
+  "elevation": 0.5602,
+  "distance": 1.3553
+ },
+ "path": "ep_000982",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "44bb0b58b05123ef3b64d6d71a0593f98f90c5118038dd15ed72d2244c16d9de",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00234,
+ "success": true
+}

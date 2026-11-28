@@ -1,0 +1,77 @@
+{
+ "seed": 608,
+ "asset_id": "protein_extract_aliquoter",
+ "name_en": "protein_extract_aliquoter",
+ "name_zh": "蛋白提取液分装设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.57733,
+  "main_pos": [
+   0.1077,
+   -0.0525,
+   0.8
+  ],
+  "yaw": -0.5002,
+  "base": [
+   -0.1374,
+   -0.0901,
+   0.8
+  ],
+  "bg_ids": [
+   "constant_humidity_chamber",
+   "focused_ultrasound_therapy_system"
+  ],
+  "op": [
+   0.1077,
+   -0.0525,
+   0.9766
+  ],
+  "op2": [
+   0.2565,
+   0.0152,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.19112,
+   1.21277,
+   1.74664
+  ],
+  "quat": [
+   -0.1008,
+   -0.05682,
+   0.48779,
+   0.86526
+  ],
+  "fovy": 46.347,
+  "azimuth": 1.8027,
+  "elevation": 0.5441,
+  "distance": 1.5196
+ },
+ "path": "ep_000608",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "264b28767ad0405f19539ddb12ab47a60497146a1afc2f6d4181c8123e93b9e4",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00247,
+ "success": true
+}

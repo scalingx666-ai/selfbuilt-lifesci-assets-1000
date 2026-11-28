@@ -1,0 +1,77 @@
+{
+ "seed": 78,
+ "asset_id": "defibrillator",
+ "name_en": "defibrillator",
+ "name_zh": "除颤仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1478,
+  "main_pos": [
+   0.1379,
+   0.0036,
+   0.8
+  ],
+  "yaw": 2.1182,
+  "base": [
+   -0.14,
+   0.0247,
+   0.8
+  ],
+  "bg_ids": [
+   "profilometer",
+   "acidity_meter"
+  ],
+  "op": [
+   0.1379,
+   0.0036,
+   1.1142
+  ],
+  "op2": [
+   0.2377,
+   0.0175,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84405,
+   -0.85058,
+   1.81493
+  ],
+  "quat": [
+   0.80088,
+   0.43214,
+   -0.19685,
+   -0.36482
+  ],
+  "fovy": 52.367,
+  "azimuth": -2.4257,
+  "elevation": 0.5812,
+  "distance": 1.5572
+ },
+ "path": "ep_000078",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "b0a73fb485825a5fed64414b6fc0006ea19c6c6dc15c06c1a0a84844e320243a",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00273,
+ "success": true
+}

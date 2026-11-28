@@ -1,0 +1,76 @@
+{
+ "seed": 62,
+ "asset_id": "body_composition_analyzer",
+ "name_en": "body_composition_analyzer",
+ "name_zh": "人体成分分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.54973,
+  "main_pos": [
+   0.0944,
+   0.0561,
+   0.8
+  ],
+  "yaw": -1.3329,
+  "base": [
+   0.0944,
+   0.0561,
+   0.8
+  ],
+  "bg_ids": [
+   "mic_mic_measurement_instrument",
+   "sample_dilution_workstation"
+  ],
+  "op": [
+   0.0944,
+   0.0561,
+   0.92
+  ],
+  "op2": [
+   0.2199,
+   0.1414,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.96001,
+   -0.29153,
+   1.76377
+  ],
+  "quat": [
+   0.75312,
+   0.3452,
+   0.23335,
+   0.50911
+  ],
+  "fovy": 58.636,
+  "azimuth": -0.3819,
+  "elevation": 0.7112,
+  "distance": 1.2313
+ },
+ "path": "ep_000062",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "a7c320a529c99f2bdf03e8292e09b11020b5ef16e94b2b2cb8ca86cd9556db6f",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

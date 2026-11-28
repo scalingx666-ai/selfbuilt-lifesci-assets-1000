@@ -1,0 +1,78 @@
+{
+ "seed": 772,
+ "asset_id": "tcid50_micromanipulator",
+ "name_en": "tcid50_micromanipulator",
+ "name_zh": "TCID50 显微操作装置",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.61572,
+  "main_pos": [
+   0.0873,
+   -0.0481,
+   0.8
+  ],
+  "yaw": -1.0813,
+  "base": [
+   -0.2216,
+   -0.0599,
+   0.8
+  ],
+  "bg_ids": [
+   "withstand_voltage_tester",
+   "mic_mic_measurement_instrument"
+  ],
+  "op": [
+   0.0873,
+   -0.0481,
+   1.1142
+  ],
+  "op2": [
+   0.2098,
+   -0.0918,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.29649,
+   -0.95947,
+   1.78989
+  ],
+  "quat": [
+   0.90628,
+   0.4074,
+   0.04615,
+   0.10266
+  ],
+  "fovy": 61.243,
+  "azimuth": -1.3452,
+  "elevation": 0.7259,
+  "distance": 1.2502
+ },
+ "path": "ep_000772",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "61b4e285170bd9ccfd73f4aaad931fad474bf3ce87e235c37283fc536bf741d6",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00236,
+ "success": true
+}

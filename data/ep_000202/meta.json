@@ -1,0 +1,76 @@
+{
+ "seed": 202,
+ "asset_id": "ms_vacuum_pump",
+ "name_en": "ms_vacuum_pump",
+ "name_zh": "质谱真空泵",
+ "archetype": "pump",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.62119,
+  "main_pos": [
+   0.0154,
+   0.0632,
+   0.8
+  ],
+  "yaw": 1.178,
+  "base": [
+   0.0154,
+   0.0632,
+   0.8
+  ],
+  "bg_ids": [
+   "fat_analyzer_soxhlet",
+   "auto_immunohistochemistry_stainer"
+  ],
+  "op": [
+   0.0154,
+   0.0632,
+   0.92
+  ],
+  "op2": [
+   0.1094,
+   0.0512,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.15419,
+   -0.03825,
+   1.44219
+  ],
+  "quat": [
+   0.61477,
+   0.40793,
+   0.37322,
+   0.56246
+  ],
+  "fovy": 60.557,
+  "azimuth": -0.0888,
+  "elevation": 0.3991,
+  "distance": 1.2409
+ },
+ "path": "ep_000202",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "7c05a6b68847fc454472bee2b207eec07325b33fef0fe040a65a1459885425e2",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

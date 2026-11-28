@@ -1,0 +1,76 @@
+{
+ "seed": 813,
+ "asset_id": "vibration_monitor",
+ "name_en": "vibration_monitor",
+ "name_zh": "振动监测仪",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.51111,
+  "main_pos": [
+   0.0329,
+   -0.082,
+   0.8
+  ],
+  "yaw": -1.1185,
+  "base": [
+   0.0329,
+   -0.082,
+   0.8
+  ],
+  "bg_ids": [
+   "universal_testing_machine",
+   "infrared_thermometer"
+  ],
+  "op": [
+   0.0329,
+   -0.082,
+   0.92
+  ],
+  "op2": [
+   0.1734,
+   -0.1619,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.96787,
+   0.93644,
+   1.62821
+  ],
+  "quat": [
+   0.30737,
+   0.19283,
+   0.49521,
+   0.78937
+  ],
+  "fovy": 47.71,
+  "azimuth": 0.8281,
+  "elevation": 0.4502,
+  "distance": 1.5355
+ },
+ "path": "ep_000813",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "60be302de294b55d2ab40a702fc1b69338a47463e50cb14c040958b73266982b",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 936,
+ "asset_id": "glassware_verification_system",
+ "name_en": "glassware_verification_system",
+ "name_zh": "玻璃容量器具检定装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.30046,
+  "main_pos": [
+   0.0823,
+   0.0863,
+   0.8
+  ],
+  "yaw": 0.6733,
+  "base": [
+   -0.1177,
+   0.0263,
+   0.8
+  ],
+  "bg_ids": [
+   "western_blot_transfer_system",
+   "digital_radiography_system"
+  ],
+  "op": [
+   0.0823,
+   0.0863,
+   0.86
+  ],
+  "op2": [
+   0.169,
+   0.0917,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.9599,
+   -0.64542,
+   1.65732
+  ],
+  "quat": [
+   0.76336,
+   0.4523,
+   -0.2351,
+   -0.39678
+  ],
+  "fovy": 54.036,
+  "azimuth": -2.5295,
+  "elevation": 0.501,
+  "distance": 1.4518
+ },
+ "path": "ep_000936",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "c32f89751e531351d347c68b1f65177899fd30b54eaab8f712e57b5eb7c2d2d3",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00163,
+ "success": true
+}

@@ -1,0 +1,76 @@
+{
+ "seed": 662,
+ "asset_id": "sieve",
+ "name_en": "sieve",
+ "name_zh": "筛分机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.52331,
+  "main_pos": [
+   -0.0772,
+   -0.0216,
+   0.8
+  ],
+  "yaw": -0.5359,
+  "base": [
+   -0.0772,
+   -0.0216,
+   0.8
+  ],
+  "bg_ids": [
+   "raman_spectrometer",
+   "molecular_prep_workstation"
+  ],
+  "op": [
+   -0.0772,
+   -0.0216,
+   0.92
+  ],
+  "op2": [
+   0.0485,
+   -0.0293,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.45123,
+   -0.28841,
+   1.61984
+  ],
+  "quat": [
+   0.6516,
+   0.4132,
+   -0.34068,
+   -0.53724
+  ],
+  "fovy": 59.511,
+  "azimuth": -2.9498,
+  "elevation": 0.4405,
+  "distance": 1.5474
+ },
+ "path": "ep_000662",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "08672bc4eae186b0f09b790af354129292ce1d3915d5bf1339a019560818d729",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

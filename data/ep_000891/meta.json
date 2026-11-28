@@ -1,0 +1,78 @@
+{
+ "seed": 891,
+ "asset_id": "blood_type_analyzer",
+ "name_en": "blood_type_analyzer",
+ "name_zh": "血型检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.59854,
+  "main_pos": [
+   -0.0467,
+   -0.0857,
+   0.8
+  ],
+  "yaw": 3.1008,
+  "base": [
+   -0.346,
+   -0.1004,
+   0.8
+  ],
+  "bg_ids": [
+   "molecular_diagnostics_prep_area",
+   "water_sampler"
+  ],
+  "op": [
+   -0.0467,
+   -0.0857,
+   1.0196
+  ],
+  "op2": [
+   0.096,
+   -0.0873,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.37181,
+   1.02996,
+   1.65068
+  ],
+  "quat": [
+   -0.12282,
+   -0.06988,
+   0.48954,
+   0.86045
+  ],
+  "fovy": 44.499,
+  "azimuth": 1.8544,
+  "elevation": 0.5363,
+  "distance": 1.3518
+ },
+ "path": "ep_000891",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f5ce9474708e1afe20778d737bb391ac1bdd56a0ae2c1ae30e4acf395107d0d9",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00229,
+ "success": true
+}

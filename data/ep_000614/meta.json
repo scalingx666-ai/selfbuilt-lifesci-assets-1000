@@ -1,0 +1,79 @@
+{
+ "seed": 614,
+ "asset_id": "tissue_processor",
+ "name_en": "tissue_processor",
+ "name_zh": "组织处理器",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.17926,
+  "main_pos": [
+   -0.0736,
+   0.008,
+   0.8
+  ],
+  "yaw": 2.3702,
+  "base": [
+   -0.375,
+   0.0627,
+   0.8
+  ],
+  "bg_ids": [
+   "sequencing_reagent_kit",
+   "traction_table"
+  ],
+  "op": [
+   -0.0736,
+   0.008,
+   1.094
+  ],
+  "op2": [
+   0.0166,
+   -0.0425,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.84392,
+   1.02667,
+   1.48384
+  ],
+  "quat": [
+   0.29525,
+   0.20325,
+   0.52937,
+   0.76895
+  ],
+  "fovy": 42.187,
+  "azimuth": 0.8376,
+  "elevation": 0.365,
+  "distance": 1.4677
+ },
+ "path": "ep_000614",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "f7df5e1cfc4115cf11eba40fed6a63b4bdea0c64d43331a2f60e0f9fdf364e82",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00592,
+ "success": true
+}

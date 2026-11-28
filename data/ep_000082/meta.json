@@ -1,0 +1,76 @@
+{
+ "seed": 82,
+ "asset_id": "treatment_planning_system",
+ "name_en": "treatment_planning_system",
+ "name_zh": "剂量计划系统",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.63935,
+  "main_pos": [
+   0.1222,
+   -0.0565,
+   0.8
+  ],
+  "yaw": 3.0168,
+  "base": [
+   0.1222,
+   -0.0565,
+   0.8
+  ],
+  "bg_ids": [
+   "media_dispenser",
+   "impactor_sampler"
+  ],
+  "op": [
+   0.1222,
+   -0.0565,
+   0.92
+  ],
+  "op2": [
+   0.2249,
+   0.0314,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85091,
+   -0.07496,
+   1.70131
+  ],
+  "quat": [
+   0.66267,
+   0.27121,
+   0.26442,
+   0.64606
+  ],
+  "fovy": 54.078,
+  "azimuth": -0.0254,
+  "elevation": 0.7938,
+  "distance": 1.0396
+ },
+ "path": "ep_000082",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "7f19402f2cf1535e812f52ecafd794fcaf9fdb14f18c6b444ee19fc4b7bf4762",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

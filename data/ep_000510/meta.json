@@ -1,0 +1,76 @@
+{
+ "seed": 510,
+ "asset_id": "decoction_machine",
+ "name_en": "decoction_machine",
+ "name_zh": "煎药机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.5758,
+  "main_pos": [
+   0.0166,
+   -0.0587,
+   0.8
+  ],
+  "yaw": -0.5327,
+  "base": [
+   -0.1834,
+   -0.1187,
+   0.8
+  ],
+  "bg_ids": [
+   "hemocytometer",
+   "cytotoxicity_analyzer"
+  ],
+  "op": [
+   0.0166,
+   -0.0587,
+   0.86
+  ],
+  "op2": [
+   0.0871,
+   -0.1565,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.26914,
+   1.34579,
+   1.58316
+  ],
+  "quat": [
+   -0.08378,
+   -0.05493,
+   0.54554,
+   0.83207
+  ],
+  "fovy": 50.636,
+  "azimuth": 1.7715,
+  "elevation": 0.4101,
+  "distance": 1.5629
+ },
+ "path": "ep_000510",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "96e897842ebdba21665db3e3a62c870afd909a8dfc2e761686118c318b6c0589",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00029,
+ "success": true
+}

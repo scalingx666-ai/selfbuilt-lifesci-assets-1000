@@ -1,0 +1,78 @@
+{
+ "seed": 501,
+ "asset_id": "small_animal_live_imaging_system",
+ "name_en": "small_animal_live_imaging_system",
+ "name_zh": "小动物活体成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.14902,
+  "main_pos": [
+   0.0663,
+   -0.0162,
+   0.8
+  ],
+  "yaw": 0.3728,
+  "base": [
+   -0.181,
+   -0.0557,
+   0.8
+  ],
+  "bg_ids": [
+   "centrifuge",
+   "pathology_image_analysis_software"
+  ],
+  "op": [
+   0.0663,
+   -0.0162,
+   1.1142
+  ],
+  "op2": [
+   0.2052,
+   0.0825,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.47949,
+   0.50553,
+   1.68437
+  ],
+  "quat": [
+   -0.36156,
+   -0.15417,
+   0.36067,
+   0.84583
+  ],
+  "fovy": 58.142,
+  "azimuth": 2.3787,
+  "elevation": 0.7647,
+  "distance": 1.0463
+ },
+ "path": "ep_000501",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "502a00d8999065be4a435df3c57c8c188fedc8014274307b4dd89c7360c168c1",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00259,
+ "success": true
+}

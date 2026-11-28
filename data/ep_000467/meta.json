@@ -1,0 +1,76 @@
+{
+ "seed": 467,
+ "asset_id": "pharma_purified_water_system",
+ "name_en": "pharma_purified_water_system",
+ "name_zh": "纯化水注射用水系统",
+ "archetype": "water_system",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.25577,
+  "main_pos": [
+   0.0609,
+   0.0617,
+   0.8
+  ],
+  "yaw": -0.6089,
+  "base": [
+   0.0609,
+   0.0617,
+   0.8
+  ],
+  "bg_ids": [
+   "chlamydia_naat_system",
+   "point_of_care_ultrasound"
+  ],
+  "op": [
+   0.0609,
+   0.0617,
+   0.92
+  ],
+  "op2": [
+   0.1899,
+   0.0815,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.32981,
+   -0.42141,
+   1.82052
+  ],
+  "quat": [
+   0.89703,
+   0.29001,
+   -0.10259,
+   -0.31734
+  ],
+  "fovy": 42.259,
+  "azimuth": -2.2508,
+  "elevation": 0.9454,
+  "distance": 1.0614
+ },
+ "path": "ep_000467",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "af4335c27837f0f52d22a23a47d5b6760992a65cdf272a23fb998dfc941ddfc9",
+ "action_dim": 9,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 8e-05,
+ "success": true
+}

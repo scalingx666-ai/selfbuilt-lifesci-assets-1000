@@ -1,0 +1,79 @@
+{
+ "seed": 204,
+ "asset_id": "particulate_matter_sampler",
+ "name_en": "particulate_matter_sampler",
+ "name_zh": "颗粒物采样器",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.20117,
+  "main_pos": [
+   0.1111,
+   0.0237,
+   0.8
+  ],
+  "yaw": -1.7298,
+  "base": [
+   -0.1348,
+   0.0511,
+   0.8
+  ],
+  "bg_ids": [
+   "point_of_care_ultrasound",
+   "torque_wrench"
+  ],
+  "op": [
+   0.1111,
+   0.0237,
+   1.1142
+  ],
+  "op2": [
+   0.1819,
+   -0.0359,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.26495,
+   -0.72668,
+   1.60407
+  ],
+  "quat": [
+   0.87279,
+   0.43041,
+   -0.10182,
+   -0.20646
+  ],
+  "fovy": 51.751,
+  "azimuth": -2.0354,
+  "elevation": 0.6545,
+  "distance": 1.058
+ },
+ "path": "ep_000204",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "76bfd78399e9aec6a546eda85930d3ffd56bcde7698258369364db8071e006fb",
+ "action_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00322,
+ "success": true
+}

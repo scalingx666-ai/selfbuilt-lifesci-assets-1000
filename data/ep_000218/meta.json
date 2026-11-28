@@ -1,0 +1,77 @@
+{
+ "seed": 218,
+ "asset_id": "laser_distance_meter",
+ "name_en": "laser_distance_meter",
+ "name_zh": "激光测距仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 3.03689,
+  "main_pos": [
+   0.0555,
+   0.0598,
+   0.8
+  ],
+  "yaw": 0.8625,
+  "base": [
+   -0.2053,
+   0.1052,
+   0.8
+  ],
+  "bg_ids": [
+   "operating_table",
+   "slit_lamp"
+  ],
+  "op": [
+   0.0555,
+   0.0598,
+   1.101
+  ],
+  "op2": [
+   0.1383,
+   0.0117,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.15636,
+   0.93181,
+   1.3727
+  ],
+  "quat": [
+   0.04857,
+   0.03084,
+   0.53508,
+   0.84284
+  ],
+  "fovy": 51.335,
+  "azimuth": 1.4557,
+  "elevation": 0.4395,
+  "distance": 0.97
+ },
+ "path": "ep_000218",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "182c43986bc23ef5ac8dbd6902ddd1d0b210f6442601eb5170f3acb2e947c8db",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00313,
+ "success": true
+}

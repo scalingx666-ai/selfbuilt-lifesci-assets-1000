@@ -1,0 +1,78 @@
+{
+ "seed": 576,
+ "asset_id": "ultrasonic_flaw_detector",
+ "name_en": "ultrasonic_flaw_detector",
+ "name_zh": "超声波探伤仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.63406,
+  "main_pos": [
+   0.1236,
+   0.0874,
+   0.8
+  ],
+  "yaw": -2.7479,
+  "base": [
+   -0.1463,
+   0.0941,
+   0.8
+  ],
+  "bg_ids": [
+   "mycoplasma_naat_system",
+   "genome_sequencer"
+  ],
+  "op": [
+   0.1236,
+   0.0874,
+   1.0335
+  ],
+  "op2": [
+   0.2253,
+   0.1636,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.42817,
+   0.60153,
+   1.74457
+  ],
+  "quat": [
+   -0.37006,
+   -0.14902,
+   0.34254,
+   0.8506
+  ],
+  "fovy": 45.963,
+  "azimuth": 2.3915,
+  "elevation": 0.8051,
+  "distance": 1.0883
+ },
+ "path": "ep_000576",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "2561abad11306a7de400c597ec3e51764cf219c9e697dffdc6b43d34503f5e30",
+ "action_dim": 9,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00296,
+ "success": true
+}

@@ -1,0 +1,77 @@
+{
+ "seed": 919,
+ "asset_id": "protein_digestion_system",
+ "name_en": "protein_digestion_system",
+ "name_zh": "蛋白质酶解仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.57094,
+  "main_pos": [
+   0.1071,
+   0.0094,
+   0.8
+  ],
+  "yaw": -1.6497,
+  "base": [
+   -0.1758,
+   -0.0371,
+   0.8
+  ],
+  "bg_ids": [
+   "grossing_station",
+   "micro_ct_scanner"
+  ],
+  "op": [
+   0.1071,
+   0.0094,
+   0.9799
+  ],
+  "op2": [
+   0.2144,
+   -0.0084,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.36866,
+   -1.17144,
+   1.52407
+  ],
+  "quat": [
+   0.83841,
+   0.53408,
+   0.05844,
+   0.09174
+  ],
+  "fovy": 44.088,
+  "azimuth": -1.3528,
+  "elevation": 0.4364,
+  "distance": 1.3345
+ },
+ "path": "ep_000919",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 116,
+ "physics_frames": 116,
+ "state_sha256": "9441953bec5fdeae212fa732b326db3322e1f30890a9b4c7789a30e3487a22ae",
+ "action_dim": 9,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "max_ik_err": 0.00269,
+ "success": true
+}
