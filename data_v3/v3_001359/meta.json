@@ -1,0 +1,116 @@
+{
+ "seed": 1359,
+ "asset_id": "audiology_test_system",
+ "name_en": "audiology_test_system",
+ "name_zh": "听力学检查设备",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001359",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f564f2feaf6a787b44059aede373dc2824131fb0135d2fa51afb2cf2796a579d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2023,
+   0.1184,
+   0.8
+  ],
+  "main_yaw": 0.4001,
+  "main_scale": 0.09206,
+  "bg": [
+   {
+    "id": "muffle_furnace",
+    "x": -0.2722,
+    "y": -0.0911,
+    "z": 0.8,
+    "yaw": 1.9061,
+    "scale": 0.20662
+   },
+   {
+    "id": "sanger_sequencer",
+    "x": -0.3426,
+    "y": 0.0959,
+    "z": 0.8,
+    "yaw": -2.8371,
+    "scale": 0.08197
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60304,
+   -0.20261,
+   1.58479
+  ],
+  "quat": [
+   0.774,
+   0.27708,
+   0.19189,
+   0.53603
+  ],
+  "fovy": 54.618,
+  "azimuth": -0.3594,
+  "elevation": 0.6593,
+  "distance": 0.7166
+ },
+ "obj_src": [
+  0.1479,
+  -0.0631,
+  0.835
+ ],
+ "obj_dst": [
+  0.0455,
+  -0.0366,
+  0.835
+ ],
+ "obj_travel": 0.10129,
+ "obj_final": [
+  0.04993,
+  -0.03736,
+  0.83494
+ ],
+ "obj_start": [
+  0.1479,
+  -0.06309,
+  0.83493
+ ],
+ "obj_lift": 0.0997,
+ "max_obj_step": 0.02151,
+ "max_track": 0.02971,
+ "finite": true,
+ "state_min": -2.26587,
+ "state_max": 1.60612,
+ "eef_max_step": 0.02414,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00449,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0037,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

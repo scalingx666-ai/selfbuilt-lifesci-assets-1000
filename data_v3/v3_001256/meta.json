@@ -1,0 +1,113 @@
+{
+ "seed": 1256,
+ "asset_id": "automated_nucleic_acid_extractor",
+ "name_en": "automated_nucleic_acid_extractor",
+ "name_zh": "全自动核酸提取仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001256",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4b9ed5e6508c9a2927c4b8c808407edd39f4cf9eb2775f11133696786d72df00",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3267,
+   -0.1617,
+   0.8
+  ],
+  "main_yaw": -2.3736,
+  "main_scale": 0.32577,
+  "bg": [
+   {
+    "id": "formaldehyde_detector",
+    "x": -0.2652,
+    "y": 0.2118,
+    "z": 0.8,
+    "yaw": -2.9467,
+    "scale": 0.62222
+   },
+   {
+    "id": "vebe_consolidometer",
+    "x": -0.3539,
+    "y": 0.0818,
+    "z": 0.8,
+    "yaw": -3.0248,
+    "scale": 0.23039
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.17892,
+   -0.61359,
+   1.5815
+  ],
+  "quat": [
+   0.92775,
+   0.34203,
+   -0.05165,
+   -0.14009
+  ],
+  "fovy": 55.393,
+  "azimuth": -1.8705,
+  "elevation": 0.6352,
+  "distance": 0.7179
+ },
+ "obj_src": [
+  0.0889,
+  -0.0184,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0104,
+  -0.0659,
+  0.835
+ ],
+ "obj_travel": 0.11085,
+ "obj_final": [
+  -0.01155,
+  -0.06529,
+  0.83493
+ ],
+ "obj_start": [
+  0.0889,
+  -0.01839,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.07332,
+ "finite": true,
+ "state_min": -2.55865,
+ "state_max": 1.75119,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0013,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

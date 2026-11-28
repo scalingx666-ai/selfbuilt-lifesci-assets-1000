@@ -1,0 +1,114 @@
+{
+ "seed": 1347,
+ "asset_id": "solid_waste_sampling_tools",
+ "name_en": "solid_waste_sampling_tools",
+ "name_zh": "固体废物采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001347",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3d3c1cc9ee78d532a84b5ddcd9e58afc3acd39cc10393cf4b8347633dedde603",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3274,
+   -0.0285,
+   0.8
+  ],
+  "main_yaw": -2.7547,
+  "main_scale": 0.59055,
+  "bg": [
+   {
+    "id": "slide_sealer",
+    "x": -0.1584,
+    "y": 0.1531,
+    "z": 0.8,
+    "yaw": 0.8346,
+    "scale": 0.2106
+   },
+   {
+    "id": "muffle_furnace_2",
+    "x": -0.3534,
+    "y": -0.2337,
+    "z": 0.8,
+    "yaw": -2.0459,
+    "scale": 0.26582
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.39595,
+   -0.35337,
+   1.60586
+  ],
+  "quat": [
+   0.87453,
+   0.28531,
+   0.12163,
+   0.37283
+  ],
+  "fovy": 53.576,
+  "azimuth": -0.7648,
+  "elevation": 0.7322,
+  "distance": 0.738
+ },
+ "obj_src": [
+  0.072,
+  0.1232,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0449,
+  0.0396,
+  0.835
+ ],
+ "obj_travel": 0.14306,
+ "obj_final": [
+  -0.04158,
+  0.03625,
+  0.83514
+ ],
+ "obj_start": [
+  0.07201,
+  0.12321,
+  0.83493
+ ],
+ "obj_lift": 0.12639,
+ "max_obj_step": 0.02984,
+ "max_track": 0.03337,
+ "finite": true,
+ "state_min": -3.09962,
+ "state_max": 0.02865,
+ "eef_max_step": 0.0309,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00471,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

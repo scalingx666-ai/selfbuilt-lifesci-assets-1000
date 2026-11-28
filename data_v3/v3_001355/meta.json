@@ -1,0 +1,115 @@
+{
+ "seed": 1355,
+ "asset_id": "vortex_mixer",
+ "name_en": "vortex_mixer",
+ "name_zh": "涡旋混合器",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001355",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5fe9832ba7a1b601772f926cb9b67a2f2f0dae03d8117d01790409a46dcc1fc9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1785,
+   -0.1478,
+   0.7907
+  ],
+  "main_yaw": -2.2503,
+  "main_scale": 0.92732,
+  "bg": [
+   {
+    "id": "airlock_buffer_room",
+    "x": -0.1752,
+    "y": 0.2052,
+    "z": 0.8,
+    "yaw": 1.9369,
+    "scale": 0.03
+   },
+   {
+    "id": "nuclear_density_gauge",
+    "x": -0.2821,
+    "y": 0.0095,
+    "z": 0.791,
+    "yaw": -1.5645,
+    "scale": 0.8963
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.07416,
+   -0.64573,
+   1.46097
+  ],
+  "quat": [
+   0.91849,
+   0.39481,
+   0.00881,
+   0.0205
+  ],
+  "fovy": 50.851,
+  "azimuth": -1.5262,
+  "elevation": 0.5021,
+  "distance": 0.6837
+ },
+ "obj_src": [
+  0.0898,
+  -0.0713,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0216,
+  -0.0043,
+  0.835
+ ],
+ "obj_travel": 0.12958,
+ "obj_final": [
+  -0.02097,
+  -0.00405,
+  0.83496
+ ],
+ "obj_start": [
+  0.0898,
+  -0.07129,
+  0.83493
+ ],
+ "obj_lift": 0.12374,
+ "max_obj_step": 0.02903,
+ "max_track": 0.03231,
+ "finite": true,
+ "state_min": -3.09972,
+ "state_max": 2.38044,
+ "eef_max_step": 0.0306,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00067,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0043,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

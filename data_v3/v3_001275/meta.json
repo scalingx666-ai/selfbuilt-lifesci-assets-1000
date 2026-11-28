@@ -1,0 +1,115 @@
+{
+ "seed": 1275,
+ "asset_id": "metrology_calibration_system",
+ "name_en": "metrology_calibration_system",
+ "name_zh": "计量校准装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001275",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c6b746d31807bda37ffb909982bcf97adb2159edcac37c3ebe1eaf9684af6194",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3135,
+   0.1946,
+   0.8
+  ],
+  "main_yaw": 0.61,
+  "main_scale": 0.26088,
+  "bg": [
+   {
+    "id": "oxygen_index_tester",
+    "x": -0.1434,
+    "y": -0.219,
+    "z": 0.8,
+    "yaw": -2.7233,
+    "scale": 0.19229
+   },
+   {
+    "id": "joint_range_motion_measure",
+    "x": -0.2743,
+    "y": 0.0021,
+    "z": 0.8,
+    "yaw": -2.0437,
+    "scale": 0.17215
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.00641,
+   0.31239,
+   1.97111
+  ],
+  "quat": [
+   0.56034,
+   0.22062,
+   0.29248,
+   0.74283
+  ],
+  "fovy": 40.58,
+  "azimuth": 0.2783,
+  "elevation": 0.5797,
+  "distance": 1.1987
+ },
+ "obj_src": [
+  0.1449,
+  -0.0195,
+  0.835
+ ],
+ "obj_dst": [
+  0.0371,
+  -0.0559,
+  0.835
+ ],
+ "obj_travel": 0.11107,
+ "obj_final": [
+  0.03977,
+  -0.05535,
+  0.83493
+ ],
+ "obj_start": [
+  0.1449,
+  -0.01951,
+  0.83493
+ ],
+ "obj_lift": 0.09982,
+ "max_obj_step": 0.0208,
+ "max_track": 0.03219,
+ "finite": true,
+ "state_min": -3.09997,
+ "state_max": 2.38559,
+ "eef_max_step": 0.02375,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00272,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00239,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

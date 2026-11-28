@@ -1,0 +1,116 @@
+{
+ "seed": 1229,
+ "asset_id": "sampling_pump",
+ "name_en": "sampling_pump",
+ "name_zh": "采样泵",
+ "archetype": "pump",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001229",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cb0ee978ea93e0c3bf314a8e10bd5a9d4f2f800fdbab22a21aad0cc939129ee2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3267,
+   0.1043,
+   0.8
+  ],
+  "main_yaw": -1.8803,
+  "main_scale": 0.52197,
+  "bg": [
+   {
+    "id": "pcr_thermal_cycler",
+    "x": -0.176,
+    "y": -0.1017,
+    "z": 0.8,
+    "yaw": -2.7394,
+    "scale": 0.19092
+   },
+   {
+    "id": "sample_concentrator_centrifuge",
+    "x": -0.3609,
+    "y": -0.2158,
+    "z": 0.8,
+    "yaw": 2.2708,
+    "scale": 0.30602
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78737,
+   0.49498,
+   1.67897
+  ],
+  "quat": [
+   0.45067,
+   0.20557,
+   0.36052,
+   0.79036
+  ],
+  "fovy": 43.604,
+  "azimuth": 0.5343,
+  "elevation": 0.4474,
+  "distance": 1.0138
+ },
+ "obj_src": [
+  0.0674,
+  -0.0049,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0376,
+  -0.0118,
+  0.835
+ ],
+ "obj_travel": 0.10422,
+ "obj_final": [
+  -0.0365,
+  -0.01298,
+  0.83493
+ ],
+ "obj_start": [
+  0.06741,
+  -0.0049,
+  0.83493
+ ],
+ "obj_lift": 0.14469,
+ "max_obj_step": 0.03343,
+ "max_track": 0.04038,
+ "finite": true,
+ "state_min": -2.28708,
+ "state_max": 3.09962,
+ "eef_max_step": 0.03658,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00161,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0025,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

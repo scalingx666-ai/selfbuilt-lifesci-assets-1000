@@ -1,0 +1,115 @@
+{
+ "seed": 1270,
+ "asset_id": "constant_humidity_chamber",
+ "name_en": "constant_humidity_chamber",
+ "name_zh": "恒温恒湿试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001270",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bce091eb993fcd388fd54328afb2eb2035e0cca95dca6d53ad3929f6809a2895",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2522,
+   0.1991,
+   0.8
+  ],
+  "main_yaw": 2.0889,
+  "main_scale": 0.33241,
+  "bg": [
+   {
+    "id": "ana_immunofluorescence_workstation",
+    "x": -0.3411,
+    "y": -0.0605,
+    "z": 0.8,
+    "yaw": 0.2353,
+    "scale": 0.22216
+   },
+   {
+    "id": "nmr_spectrometer",
+    "x": -0.3799,
+    "y": -0.2349,
+    "z": 0.8,
+    "yaw": -0.2745,
+    "scale": 0.05798
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45198,
+   -0.53685,
+   1.56612
+  ],
+  "quat": [
+   0.87039,
+   0.36132,
+   0.12823,
+   0.30891
+  ],
+  "fovy": 53.424,
+  "azimuth": -0.8887,
+  "elevation": 0.5334,
+  "distance": 0.7828
+ },
+ "obj_src": [
+  0.0982,
+  -0.1166,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0378,
+  -0.1016,
+  0.835
+ ],
+ "obj_travel": 0.13383,
+ "obj_final": [
+  -0.03467,
+  -0.10043,
+  0.83494
+ ],
+ "obj_start": [
+  0.09818,
+  -0.1166,
+  0.83494
+ ],
+ "obj_lift": 0.11957,
+ "max_obj_step": 0.02654,
+ "max_track": 0.03507,
+ "finite": true,
+ "state_min": -2.8139,
+ "state_max": 3.10068,
+ "eef_max_step": 0.03098,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00334,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00364,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

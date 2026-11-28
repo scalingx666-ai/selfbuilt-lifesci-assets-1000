@@ -1,0 +1,113 @@
+{
+ "seed": 1356,
+ "asset_id": "membrane_filtration_unit",
+ "name_en": "membrane_filtration_unit",
+ "name_zh": "滤膜抽滤装置",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001356",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d12a273c4b40b1c8b79539c5f6bbbf504b66d48ed9bef51bd17d8f81e6c04361",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3093,
+   -0.1213,
+   0.8
+  ],
+  "main_yaw": -0.5038,
+  "main_scale": 0.26068,
+  "bg": [
+   {
+    "id": "cone_calorimeter",
+    "x": -0.1931,
+    "y": 0.1175,
+    "z": 0.8,
+    "yaw": -1.621,
+    "scale": 0.06377
+   },
+   {
+    "id": "torque_wrench",
+    "x": -0.1388,
+    "y": -0.2328,
+    "z": 0.7923,
+    "yaw": 2.4373,
+    "scale": 0.76696
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.58528,
+   -0.08406,
+   1.67244
+  ],
+  "quat": [
+   0.69005,
+   0.22932,
+   -0.21649,
+   -0.65145
+  ],
+  "fovy": 51.783,
+  "azimuth": -3.0841,
+  "elevation": 0.7181,
+  "distance": 0.7693
+ },
+ "obj_src": [
+  0.0875,
+  -0.0439,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0207,
+  -0.0378,
+  0.835
+ ],
+ "obj_travel": 0.10866,
+ "obj_final": [
+  -0.02098,
+  -0.03776,
+  0.83493
+ ],
+ "obj_start": [
+  0.08751,
+  -0.0439,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02558,
+ "finite": true,
+ "state_min": -2.48348,
+ "state_max": 0.90675,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00028,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

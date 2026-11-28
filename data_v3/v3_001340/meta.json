@@ -1,0 +1,115 @@
+{
+ "seed": 1340,
+ "asset_id": "automatic_colony_counting_system",
+ "name_en": "automatic_colony_counting_system",
+ "name_zh": "自动菌落计数系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001340",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "508654a3d3c12898afa22485b47dd94261bb2a0cb9c73509188ef8e303679124",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3225,
+   -0.1604,
+   0.8
+  ],
+  "main_yaw": 2.1603,
+  "main_scale": 0.12225,
+  "bg": [
+   {
+    "id": "millimeter_wave_therapy_unit",
+    "x": -0.1908,
+    "y": 0.0662,
+    "z": 0.8,
+    "yaw": 0.4902,
+    "scale": 0.18269
+   },
+   {
+    "id": "fragment_size_analyzer",
+    "x": -0.1381,
+    "y": -0.1532,
+    "z": 0.8,
+    "yaw": -1.9425,
+    "scale": 0.06293
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6075,
+   -0.31959,
+   1.53756
+  ],
+  "quat": [
+   0.76829,
+   0.32664,
+   0.21539,
+   0.5066
+  ],
+  "fovy": 55.443,
+  "azimuth": -0.4049,
+  "elevation": 0.512,
+  "distance": 0.765
+ },
+ "obj_src": [
+  0.0467,
+  -0.0737,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0462,
+  -0.0407,
+  0.835
+ ],
+ "obj_travel": 0.10203,
+ "obj_final": [
+  -0.0506,
+  -0.04296,
+  0.83509
+ ],
+ "obj_start": [
+  0.04669,
+  -0.07369,
+  0.83493
+ ],
+ "obj_lift": 0.14359,
+ "max_obj_step": 0.03437,
+ "max_track": 0.03859,
+ "finite": true,
+ "state_min": -2.09972,
+ "state_max": 3.10062,
+ "eef_max_step": 0.0368,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00495,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00368,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

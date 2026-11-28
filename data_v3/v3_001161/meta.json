@@ -1,0 +1,113 @@
+{
+ "seed": 1161,
+ "asset_id": "ftir_spectrometer",
+ "name_en": "ftir_spectrometer",
+ "name_zh": "红外光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_scara",
+ "path": "v3_001161",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "90836c47edba489d92a8d39fcbcb850a55220740d918b13ef660b2a21ec9186a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2069,
+   -0.0757,
+   0.8
+  ],
+  "main_yaw": 1.1684,
+  "main_scale": 0.10929,
+  "bg": [
+   {
+    "id": "affinity_chromatography_system",
+    "x": -0.2305,
+    "y": 0.0667,
+    "z": 0.8,
+    "yaw": -1.407,
+    "scale": 0.07375
+   },
+   {
+    "id": "exercise_fatigue_meter",
+    "x": -0.3973,
+    "y": 0.1214,
+    "z": 0.8,
+    "yaw": 1.2487,
+    "scale": 0.21522
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.06651,
+   -0.51144,
+   1.37929
+  ],
+  "quat": [
+   0.91404,
+   0.39488,
+   -0.03677,
+   -0.08512
+  ],
+  "fovy": 52.677,
+  "azimuth": -1.7565,
+  "elevation": 0.4975,
+  "distance": 0.5477
+ },
+ "obj_src": [
+  0.1062,
+  -0.0757,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0249,
+  -0.0024,
+  0.835
+ ],
+ "obj_travel": 0.14967,
+ "obj_final": [
+  -0.02459,
+  -0.0029,
+  0.83493
+ ],
+ "obj_start": [
+  0.10619,
+  -0.0757,
+  0.83493
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.02082,
+ "max_track": 0.05099,
+ "finite": true,
+ "state_min": -2.31716,
+ "state_max": 0.0451,
+ "eef_max_step": 0.0208,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00059,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

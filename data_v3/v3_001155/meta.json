@@ -1,0 +1,115 @@
+{
+ "seed": 1155,
+ "asset_id": "dry_chemistry_analyzer",
+ "name_en": "dry_chemistry_analyzer",
+ "name_zh": "干化学生化分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001155",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "03b7eda1bfdb117b0adfb79804a24677d4805227298b13095f80bf90b7893dc5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2944,
+   0.1868,
+   0.8
+  ],
+  "main_yaw": 1.8997,
+  "main_scale": 0.11666,
+  "bg": [
+   {
+    "id": "osmolarity_measuring_instrument",
+    "x": -0.2838,
+    "y": -0.2256,
+    "z": 0.8,
+    "yaw": -3.0138,
+    "scale": 0.2345
+   },
+   {
+    "id": "vacuum_pump",
+    "x": -0.3286,
+    "y": -0.041,
+    "z": 0.8,
+    "yaw": -1.0137,
+    "scale": 0.20965
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61692,
+   0.51609,
+   1.41864
+  ],
+  "quat": [
+   -0.42087,
+   -0.21922,
+   0.40663,
+   0.78068
+  ],
+  "fovy": 47.569,
+  "azimuth": 2.5597,
+  "elevation": 0.3195,
+  "distance": 0.7885
+ },
+ "obj_src": [
+  0.0685,
+  0.1075,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0403,
+  0.1107,
+  0.835
+ ],
+ "obj_travel": 0.11162,
+ "obj_final": [
+  -0.0429,
+  0.11495,
+  0.83509
+ ],
+ "obj_start": [
+  0.06847,
+  0.10751,
+  0.83494
+ ],
+ "obj_lift": 0.12192,
+ "max_obj_step": 0.02929,
+ "max_track": 0.03161,
+ "finite": true,
+ "state_min": -3.10056,
+ "state_max": 2.81807,
+ "eef_max_step": 0.03093,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00498,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00506,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

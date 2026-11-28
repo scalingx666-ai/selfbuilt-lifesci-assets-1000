@@ -1,0 +1,113 @@
+{
+ "seed": 1276,
+ "asset_id": "flow_cell_loader",
+ "name_en": "flow_cell_loader",
+ "name_zh": "流动池上样设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001276",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7df30b31347d016f206efc80588aaae29f791c7b05c1a8f45174b6dfa28d1954",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2989,
+   -0.0568,
+   0.8
+  ],
+  "main_yaw": -2.1888,
+  "main_scale": 0.35113,
+  "bg": [
+   {
+    "id": "anesthesia_machine",
+    "x": -0.3724,
+    "y": 0.2083,
+    "z": 0.8,
+    "yaw": -1.5398,
+    "scale": 0.08595
+   },
+   {
+    "id": "mycoplasma_naat_system",
+    "x": -0.1577,
+    "y": 0.1229,
+    "z": 0.8,
+    "yaw": 2.6859,
+    "scale": 0.19492
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.54919,
+   -0.32905,
+   1.3956
+  ],
+  "quat": [
+   0.7785,
+   0.37054,
+   0.21772,
+   0.45743
+  ],
+  "fovy": 54.919,
+  "azimuth": -0.5083,
+  "elevation": 0.4072,
+  "distance": 0.6736
+ },
+ "obj_src": [
+  0.1207,
+  -0.0541,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0013,
+  -0.0011,
+  0.835
+ ],
+ "obj_travel": 0.13254,
+ "obj_final": [
+  -0.00309,
+  -0.00674,
+  0.83493
+ ],
+ "obj_start": [
+  0.12069,
+  -0.05411,
+  0.83493
+ ],
+ "obj_lift": 0.06379,
+ "max_obj_step": 0.02461,
+ "max_track": 0.11986,
+ "finite": true,
+ "state_min": -2.59332,
+ "state_max": 2.32741,
+ "eef_max_step": 0.02375,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 3e-05,
+ "dst_error": 0.00591,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

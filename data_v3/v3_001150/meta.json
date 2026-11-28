@@ -1,0 +1,115 @@
+{
+ "seed": 1150,
+ "asset_id": "mycoplasma_naat_system",
+ "name_en": "mycoplasma_naat_system",
+ "name_zh": "支原体核酸检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001150",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7ca50f5dd2b5e89bd8ac20fe1ab7482ec1680b144a182176c79ea75f8a2424f1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3488,
+   0.1517,
+   0.8
+  ],
+  "main_yaw": -1.0666,
+  "main_scale": 0.3247,
+  "bg": [
+   {
+    "id": "iv_catheter",
+    "x": -0.2733,
+    "y": -0.1169,
+    "z": 0.7919,
+    "yaw": -1.7009,
+    "scale": 0.80688
+   },
+   {
+    "id": "hand_wash_sink",
+    "x": -0.2386,
+    "y": -0.2342,
+    "z": 0.8,
+    "yaw": 1.4844,
+    "scale": 0.10448
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25586,
+   0.76291,
+   1.55807
+  ],
+  "quat": [
+   -0.17205,
+   -0.07423,
+   0.38914,
+   0.90192
+  ],
+  "fovy": 54.803,
+  "azimuth": 1.9478,
+  "elevation": 0.4987,
+  "distance": 0.8301
+ },
+ "obj_src": [
+  0.1113,
+  0.0553,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0125,
+  0.1168,
+  0.835
+ ],
+ "obj_travel": 0.14172,
+ "obj_final": [
+  -0.01376,
+  0.12197,
+  0.835
+ ],
+ "obj_start": [
+  0.1113,
+  0.05529,
+  0.83493
+ ],
+ "obj_lift": 0.09902,
+ "max_obj_step": 0.02238,
+ "max_track": 0.0269,
+ "finite": true,
+ "state_min": -3.10054,
+ "state_max": 2.85152,
+ "eef_max_step": 0.0254,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00532,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00481,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

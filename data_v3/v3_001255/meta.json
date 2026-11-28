@@ -1,0 +1,115 @@
+{
+ "seed": 1255,
+ "asset_id": "centrifuge",
+ "name_en": "centrifuge",
+ "name_zh": "离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001255",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7a54f7d7e7b47e2f0ae0ff5bca8137e06d919a1b0d2ca5610f10f6be613a8348",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.347,
+   -0.179,
+   0.8
+  ],
+  "main_yaw": -0.1554,
+  "main_scale": 0.54938,
+  "bg": [
+   {
+    "id": "sand_replacement_cylinder",
+    "x": -0.3223,
+    "y": 0.1232,
+    "z": 0.8,
+    "yaw": 0.5178,
+    "scale": 0.62222
+   },
+   {
+    "id": "anemometer",
+    "x": -0.2344,
+    "y": -0.0022,
+    "z": 0.791,
+    "yaw": -1.504,
+    "scale": 0.89685
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67434,
+   0.66887,
+   1.75775
+  ],
+  "quat": [
+   0.32159,
+   0.14985,
+   0.3949,
+   0.84746
+  ],
+  "fovy": 41.397,
+  "azimuth": 0.8454,
+  "elevation": 0.4274,
+  "distance": 1.1312
+ },
+ "obj_src": [
+  0.062,
+  -0.1279,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0495,
+  -0.1308,
+  0.835
+ ],
+ "obj_travel": 0.11671,
+ "obj_final": [
+  -0.05448,
+  -0.1353,
+  0.83501
+ ],
+ "obj_start": [
+  0.062,
+  -0.12791,
+  0.83493
+ ],
+ "obj_lift": 0.1034,
+ "max_obj_step": 0.02515,
+ "max_track": 0.02935,
+ "finite": true,
+ "state_min": -3.09944,
+ "state_max": 0.56695,
+ "eef_max_step": 0.02682,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00671,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00497,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

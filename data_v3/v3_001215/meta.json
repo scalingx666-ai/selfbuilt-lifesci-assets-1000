@@ -1,0 +1,115 @@
+{
+ "seed": 1215,
+ "asset_id": "cation_exchange_capacity_titration_unit",
+ "name_en": "cation_exchange_capacity_titration_unit",
+ "name_zh": "阳离子交换量测定装置",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001215",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "af292bb40263b68f9e7d649e08f7a62020e704faecd8acafd142bfab32ae1ee8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3491,
+   -0.2038,
+   0.8
+  ],
+  "main_yaw": -0.6923,
+  "main_scale": 0.28589,
+  "bg": [
+   {
+    "id": "protein_extract_aliquoter",
+    "x": -0.3238,
+    "y": 0.014,
+    "z": 0.8,
+    "yaw": -1.9141,
+    "scale": 0.19427
+   },
+   {
+    "id": "centrifuge",
+    "x": -0.2564,
+    "y": 0.1645,
+    "z": 0.8,
+    "yaw": 2.6663,
+    "scale": 0.38095
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79763,
+   -0.42733,
+   1.45139
+  ],
+  "quat": [
+   0.73395,
+   0.39178,
+   0.26127,
+   0.48946
+  ],
+  "fovy": 49.327,
+  "azimuth": -0.3945,
+  "elevation": 0.2951,
+  "distance": 0.9177
+ },
+ "obj_src": [
+  0.0454,
+  -0.0547,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0481,
+  -0.068,
+  0.835
+ ],
+ "obj_travel": 0.096,
+ "obj_final": [
+  -0.04934,
+  -0.07015,
+  0.83494
+ ],
+ "obj_start": [
+  0.04541,
+  -0.0547,
+  0.83493
+ ],
+ "obj_lift": 0.10224,
+ "max_obj_step": 0.02479,
+ "max_track": 0.02812,
+ "finite": true,
+ "state_min": -3.09979,
+ "state_max": 0.1322,
+ "eef_max_step": 0.02584,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00248,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00468,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 1207,
+ "asset_id": "thermostatic_shaker",
+ "name_en": "thermostatic_shaker",
+ "name_zh": "恒温振荡器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001207",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "64089b74b66bc8e9b2eb95379f77c59d21c76fcc285a2727200950bef324a12a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2144,
+   -0.1829,
+   0.8
+  ],
+  "main_yaw": -0.3314,
+  "main_scale": 0.32972,
+  "bg": [
+   {
+    "id": "fundus_camera",
+    "x": -0.3085,
+    "y": 0.1657,
+    "z": 0.8,
+    "yaw": -0.9186,
+    "scale": 0.06477
+   },
+   {
+    "id": "hydrogen_peroxide_disinfector",
+    "x": -0.3685,
+    "y": 0.0064,
+    "z": 0.8,
+    "yaw": 0.788,
+    "scale": 0.17022
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.80146,
+   0.23708,
+   1.60364
+  ],
+  "quat": [
+   0.53593,
+   0.25036,
+   -0.34126,
+   -0.73051
+  ],
+  "fovy": 40.382,
+  "azimuth": 2.8367,
+  "elevation": 0.425,
+  "distance": 0.9568
+ },
+ "obj_src": [
+  0.0748,
+  0.0174,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0404,
+  0.0968,
+  0.835
+ ],
+ "obj_travel": 0.14166,
+ "obj_final": [
+  -0.04075,
+  0.09931,
+  0.83494
+ ],
+ "obj_start": [
+  0.07482,
+  0.01739,
+  0.83493
+ ],
+ "obj_lift": 0.12331,
+ "max_obj_step": 0.02868,
+ "max_track": 0.03004,
+ "finite": true,
+ "state_min": -3.09958,
+ "state_max": 2.93659,
+ "eef_max_step": 0.03039,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00254,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

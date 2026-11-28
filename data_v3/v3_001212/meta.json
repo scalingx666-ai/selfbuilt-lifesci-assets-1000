@@ -1,0 +1,114 @@
+{
+ "seed": 1212,
+ "asset_id": "uv_disinfection_unit",
+ "name_en": "uv_disinfection_unit",
+ "name_zh": "紫外消毒器",
+ "archetype": "sterilizer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001212",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "eb7b4c60f136f65c23817548b397e6bd1c81fd0409dcb7d3e05e9b59fab9ca7d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3291,
+   -0.0871,
+   0.8
+  ],
+  "main_yaw": 1.6039,
+  "main_scale": 0.27082,
+  "bg": [
+   {
+    "id": "gel_extraction_system",
+    "x": -0.2618,
+    "y": 0.1194,
+    "z": 0.8,
+    "yaw": 2.192,
+    "scale": 0.1827
+   },
+   {
+    "id": "tablet_counting_machine",
+    "x": -0.1318,
+    "y": -0.2201,
+    "z": 0.8,
+    "yaw": -2.962,
+    "scale": 0.22488
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83301,
+   -0.32215,
+   1.55451
+  ],
+  "quat": [
+   0.72897,
+   0.34622,
+   0.25335,
+   0.53343
+  ],
+  "fovy": 45.644,
+  "azimuth": -0.3073,
+  "elevation": 0.4093,
+  "distance": 0.9183
+ },
+ "obj_src": [
+  0.1429,
+  -0.0741,
+  0.835
+ ],
+ "obj_dst": [
+  0.0064,
+  -0.1469,
+  0.835
+ ],
+ "obj_travel": 0.15619,
+ "obj_final": [
+  0.00408,
+  -0.14569,
+  0.83494
+ ],
+ "obj_start": [
+  0.1429,
+  -0.0741,
+  0.83493
+ ],
+ "obj_lift": 0.12368,
+ "max_obj_step": 0.027,
+ "max_track": 0.03141,
+ "finite": true,
+ "state_min": -3.09963,
+ "state_max": 2.03042,
+ "eef_max_step": 0.03028,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00262,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

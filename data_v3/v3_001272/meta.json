@@ -1,0 +1,114 @@
+{
+ "seed": 1272,
+ "asset_id": "differential_refractive_index_detector",
+ "name_en": "differential_refractive_index_detector",
+ "name_zh": "示差折光检测器",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001272",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7c8fb441f80d552e623a7b11167c582e0bc34b1bc16741f2e4522859bf6e882b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1924,
+   -0.1213,
+   0.8
+  ],
+  "main_yaw": 2.9981,
+  "main_scale": 0.11111,
+  "bg": [
+   {
+    "id": "oxygen_index_tester_2",
+    "x": -0.3345,
+    "y": 0.0286,
+    "z": 0.8,
+    "yaw": -2.0202,
+    "scale": 0.17172
+   },
+   {
+    "id": "centrifuge",
+    "x": -0.145,
+    "y": 0.1756,
+    "z": 0.8,
+    "yaw": 2.0764,
+    "scale": 0.38095
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.66357,
+   0.09637,
+   1.594
+  ],
+  "quat": [
+   0.58564,
+   0.2464,
+   -0.29947,
+   -0.71178
+  ],
+  "fovy": 42.835,
+  "azimuth": 2.9478,
+  "elevation": 0.5214,
+  "distance": 0.8242
+ },
+ "obj_src": [
+  0.0681,
+  0.0234,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0247,
+  -0.0459,
+  0.835
+ ],
+ "obj_travel": 0.11469,
+ "obj_final": [
+  -0.02494,
+  -0.04369,
+  0.83496
+ ],
+ "obj_start": [
+  0.06809,
+  0.02338,
+  0.83493
+ ],
+ "obj_lift": 0.09689,
+ "max_obj_step": 0.0218,
+ "max_track": 0.03194,
+ "finite": true,
+ "state_min": -2.35804,
+ "state_max": 3.09974,
+ "eef_max_step": 0.02457,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00223,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 1249,
+ "asset_id": "decontamination_room",
+ "name_en": "decontamination_room",
+ "name_zh": "洗消间",
+ "archetype": "room_shell",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001249",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c0937e1dc425c5714a13ce2d40e28748e6877487ea6ed7f0016c2682daaae024",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2637,
+   0.2025,
+   0.8
+  ],
+  "main_yaw": -1.2182,
+  "main_scale": 0.06586,
+  "bg": [
+   {
+    "id": "decoction_machine",
+    "x": -0.2464,
+    "y": -0.1478,
+    "z": 0.8,
+    "yaw": 0.4068,
+    "scale": 0.24545
+   },
+   {
+    "id": "benchtop_centrifuge",
+    "x": -0.3801,
+    "y": -0.011,
+    "z": 0.8,
+    "yaw": -2.3622,
+    "scale": 0.27839
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.71732,
+   0.58801,
+   1.70383
+  ],
+  "quat": [
+   -0.42829,
+   -0.19198,
+   0.36118,
+   0.80576
+  ],
+  "fovy": 41.878,
+  "azimuth": 2.5479,
+  "elevation": 0.4637,
+  "distance": 1.0249
+ },
+ "obj_src": [
+  0.1168,
+  0.0222,
+  0.835
+ ],
+ "obj_dst": [
+  0.0169,
+  0.0473,
+  0.835
+ ],
+ "obj_travel": 0.1018,
+ "obj_final": [
+  0.01719,
+  0.04314,
+  0.83493
+ ],
+ "obj_start": [
+  0.11681,
+  0.0222,
+  0.83493
+ ],
+ "obj_lift": 0.1208,
+ "max_obj_step": 0.02572,
+ "max_track": 0.03577,
+ "finite": true,
+ "state_min": -2.89382,
+ "state_max": 2.39992,
+ "eef_max_step": 0.02977,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00417,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00338,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

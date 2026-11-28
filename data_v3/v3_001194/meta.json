@@ -1,0 +1,116 @@
+{
+ "seed": 1194,
+ "asset_id": "drop_test_machine",
+ "name_en": "drop_test_machine",
+ "name_zh": "跌落试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001194",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cc15a0f518398dfa0e738a3b99f8e694bc30cc1d81efa7dcf15a5b59df554c29",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1779,
+   -0.1124,
+   0.8
+  ],
+  "main_yaw": -1.0315,
+  "main_scale": 0.14768,
+  "bg": [
+   {
+    "id": "fragment_size_analyzer",
+    "x": -0.3801,
+    "y": -0.1618,
+    "z": 0.8,
+    "yaw": 2.6461,
+    "scale": 0.06575
+   },
+   {
+    "id": "asphalt_penetration_apparatus",
+    "x": -0.354,
+    "y": 0.1013,
+    "z": 0.8,
+    "yaw": -1.7715,
+    "scale": 0.17008
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.65372,
+   -0.5092,
+   1.33435
+  ],
+  "quat": [
+   0.76602,
+   0.43322,
+   0.23378,
+   0.41337
+  ],
+  "fovy": 43.143,
+  "azimuth": -0.5811,
+  "elevation": 0.2368,
+  "distance": 0.7516
+ },
+ "obj_src": [
+  0.083,
+  -0.1276,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0331,
+  -0.1478,
+  0.835
+ ],
+ "obj_travel": 0.11498,
+ "obj_final": [
+  -0.03036,
+  -0.1468,
+  0.83493
+ ],
+ "obj_start": [
+  0.083,
+  -0.12756,
+  0.83493
+ ],
+ "obj_lift": 0.10228,
+ "max_obj_step": 0.02324,
+ "max_track": 0.02915,
+ "finite": true,
+ "state_min": -2.21796,
+ "state_max": 0.80639,
+ "eef_max_step": 0.02653,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00292,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00321,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

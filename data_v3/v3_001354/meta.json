@@ -1,0 +1,116 @@
+{
+ "seed": 1354,
+ "asset_id": "medical_ice_maker",
+ "name_en": "medical_ice_maker",
+ "name_zh": "医用制冰机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001354",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6a7f1700e203c8a5afe6ed9a7191b44014bf959835ae9d92a0375e65dc46d005",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3067,
+   -0.0367,
+   0.8
+  ],
+  "main_yaw": 1.7308,
+  "main_scale": 0.3714,
+  "bg": [
+   {
+    "id": "micromanipulator",
+    "x": -0.3038,
+    "y": 0.202,
+    "z": 0.8,
+    "yaw": 0.718,
+    "scale": 0.34962
+   },
+   {
+    "id": "microwave_therapy_unit",
+    "x": -0.1566,
+    "y": 0.2315,
+    "z": 0.8,
+    "yaw": -1.2912,
+    "scale": 0.20342
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63808,
+   0.44973,
+   1.90187
+  ],
+  "quat": [
+   0.41242,
+   0.13614,
+   0.28235,
+   0.85537
+  ],
+  "fovy": 42.037,
+  "azimuth": 0.6723,
+  "elevation": 0.7232,
+  "distance": 1.0202
+ },
+ "obj_src": [
+  0.129,
+  -0.0025,
+  0.835
+ ],
+ "obj_dst": [
+  0.0364,
+  -0.0859,
+  0.835
+ ],
+ "obj_travel": 0.12483,
+ "obj_final": [
+  0.03715,
+  -0.08703,
+  0.83494
+ ],
+ "obj_start": [
+  0.12901,
+  -0.0025,
+  0.83493
+ ],
+ "obj_lift": 0.11939,
+ "max_obj_step": 0.02578,
+ "max_track": 0.03626,
+ "finite": true,
+ "state_min": -2.66427,
+ "state_max": 2.49786,
+ "eef_max_step": 0.02979,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00136,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00225,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

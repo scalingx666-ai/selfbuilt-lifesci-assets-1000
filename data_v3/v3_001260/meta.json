@@ -1,0 +1,115 @@
+{
+ "seed": 1260,
+ "asset_id": "cold_chain_logger",
+ "name_en": "cold_chain_logger",
+ "name_zh": "冷链温度记录仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001260",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b9f4c748562e351bfea7cd210276159bfa824df0c1426c9c4964fea7ffa2958c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2826,
+   0.0309,
+   0.7885
+  ],
+  "main_yaw": 1.709,
+  "main_scale": 1.15147,
+  "bg": [
+   {
+    "id": "capsule_machine",
+    "x": -0.208,
+    "y": -0.1679,
+    "z": 0.8,
+    "yaw": 2.7998,
+    "scale": 0.05928
+   },
+   {
+    "id": "temp_humidity_chamber",
+    "x": -0.3579,
+    "y": -0.1971,
+    "z": 0.8,
+    "yaw": -0.7058,
+    "scale": 0.24497
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.69264,
+   -0.40575,
+   1.4257
+  ],
+  "quat": [
+   0.76813,
+   0.41419,
+   -0.23175,
+   -0.42979
+  ],
+  "fovy": 42.762,
+  "azimuth": -2.591,
+  "elevation": 0.285,
+  "distance": 0.8961
+ },
+ "obj_src": [
+  0.1298,
+  0.087,
+  0.835
+ ],
+ "obj_dst": [
+  0.0137,
+  0.0953,
+  0.835
+ ],
+ "obj_travel": 0.11411,
+ "obj_final": [
+  0.01604,
+  0.09595,
+  0.83496
+ ],
+ "obj_start": [
+  0.12979,
+  0.087,
+  0.83493
+ ],
+ "obj_lift": 0.0966,
+ "max_obj_step": 0.02125,
+ "max_track": 0.03203,
+ "finite": true,
+ "state_min": -2.36632,
+ "state_max": 3.09992,
+ "eef_max_step": 0.02484,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00243,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00255,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

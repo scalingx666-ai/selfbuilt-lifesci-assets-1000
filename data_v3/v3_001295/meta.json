@@ -1,0 +1,115 @@
+{
+ "seed": 1295,
+ "asset_id": "grout_penetration_apparatus",
+ "name_en": "grout_penetration_apparatus",
+ "name_zh": "灌浆材料贯入仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001295",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "73ca4745d08612f2b35a9a2e7ac641aac2ba3dd748fb1d7e8deb11086f40aa4b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3297,
+   -0.0988,
+   0.8
+  ],
+  "main_yaw": -0.1604,
+  "main_scale": 0.36589,
+  "bg": [
+   {
+    "id": "shortwave_therapy_unit",
+    "x": -0.2122,
+    "y": 0.1771,
+    "z": 0.8,
+    "yaw": 0.151,
+    "scale": 0.23357
+   },
+   {
+    "id": "pet_mr_scanner",
+    "x": -0.155,
+    "y": -0.2138,
+    "z": 0.8,
+    "yaw": -0.5686,
+    "scale": 0.10132
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17006,
+   -1.00999,
+   1.70325
+  ],
+  "quat": [
+   0.9036,
+   0.42139,
+   0.03258,
+   0.06986
+  ],
+  "fovy": 41.734,
+  "azimuth": -1.4165,
+  "elevation": 0.4266,
+  "distance": 1.0911
+ },
+ "obj_src": [
+  0.0975,
+  0.0494,
+  0.835
+ ],
+ "obj_dst": [
+  0.0017,
+  -0.0351,
+  0.835
+ ],
+ "obj_travel": 0.12567,
+ "obj_final": [
+  0.00564,
+  -0.03639,
+  0.83496
+ ],
+ "obj_start": [
+  0.09748,
+  0.0494,
+  0.83493
+ ],
+ "obj_lift": 0.0986,
+ "max_obj_step": 0.02152,
+ "max_track": 0.03363,
+ "finite": true,
+ "state_min": -3.0995,
+ "state_max": 0.56763,
+ "eef_max_step": 0.02426,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00415,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00279,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 1252,
+ "asset_id": "vibration_monitor",
+ "name_en": "vibration_monitor",
+ "name_zh": "振动监测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001252",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "88a1f5f8400dbfe4e747756bd7c3c36e82c6d2867c34aa067076d7623d6d680a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3265,
+   -0.118,
+   0.8
+  ],
+  "main_yaw": -0.9453,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "automated_microbiology_detection_system",
+    "x": -0.2994,
+    "y": -0.2366,
+    "z": 0.8,
+    "yaw": 2.01,
+    "scale": 0.07099
+   },
+   {
+    "id": "road_roughness_profilometer",
+    "x": -0.2824,
+    "y": 0.2036,
+    "z": 0.8,
+    "yaw": 1.6714,
+    "scale": 0.08106
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60625,
+   -0.26417,
+   1.79084
+  ],
+  "quat": [
+   0.7656,
+   0.2452,
+   -0.18141,
+   -0.56642
+  ],
+  "fovy": 47.92,
+  "azimuth": -2.8447,
+  "elevation": 0.7461,
+  "distance": 0.8708
+ },
+ "obj_src": [
+  0.0767,
+  -0.1205,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0294,
+  -0.0505,
+  0.835
+ ],
+ "obj_travel": 0.13272,
+ "obj_final": [
+  -0.03829,
+  -0.05421,
+  0.83523
+ ],
+ "obj_start": [
+  0.07669,
+  -0.1205,
+  0.83493
+ ],
+ "obj_lift": 0.11809,
+ "max_obj_step": 0.02684,
+ "max_track": 0.03354,
+ "finite": true,
+ "state_min": -3.09967,
+ "state_max": 0.42587,
+ "eef_max_step": 0.0305,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00963,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

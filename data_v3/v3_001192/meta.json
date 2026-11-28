@@ -1,0 +1,114 @@
+{
+ "seed": 1192,
+ "asset_id": "microplate_shaker",
+ "name_en": "microplate_shaker",
+ "name_zh": "微量板振荡器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001192",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bec10c003f3328df1a6b425278d976c23d9998c14d59dbfec06c1e6362465636",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3331,
+   0.068,
+   0.8
+  ],
+  "main_yaw": 2.0565,
+  "main_scale": 0.38314,
+  "bg": [
+   {
+    "id": "reagent_dispenser",
+    "x": -0.2725,
+    "y": -0.2068,
+    "z": 0.8,
+    "yaw": 2.2333,
+    "scale": 0.22569
+   },
+   {
+    "id": "zone_inhibition_measuring_system",
+    "x": -0.1346,
+    "y": 0.1475,
+    "z": 0.8,
+    "yaw": -1.1259,
+    "scale": 0.09797
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.99799,
+   -0.15978,
+   1.52127
+  ],
+  "quat": [
+   0.66915,
+   0.36371,
+   -0.30947,
+   -0.56936
+  ],
+  "fovy": 41.431,
+  "azimuth": -2.9808,
+  "elevation": 0.2769,
+  "distance": 1.0424
+ },
+ "obj_src": [
+  0.0457,
+  -0.005,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0457,
+  -0.0121,
+  0.835
+ ],
+ "obj_travel": 0.09568,
+ "obj_final": [
+  -0.04958,
+  -0.01385,
+  0.83506
+ ],
+ "obj_start": [
+  0.04568,
+  -0.005,
+  0.83493
+ ],
+ "obj_lift": 0.12106,
+ "max_obj_step": 0.02906,
+ "max_track": 0.02958,
+ "finite": true,
+ "state_min": 0.00831,
+ "state_max": 3.09991,
+ "eef_max_step": 0.0303,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00426,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00525,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

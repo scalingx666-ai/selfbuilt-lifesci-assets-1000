@@ -1,0 +1,113 @@
+{
+ "seed": 1361,
+ "asset_id": "chemiluminescence_imager",
+ "name_en": "chemiluminescence_imager",
+ "name_zh": "化学发光成像仪",
+ "archetype": "optical",
+ "robot_kind": "arm_scara",
+ "path": "v3_001361",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f90ce0e4b4ca1a3e39e5f34cc4a8406dd82daca3edd84cfcdeeca26b5e04ccf9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2568,
+   -0.1103,
+   0.8
+  ],
+  "main_yaw": -0.1829,
+  "main_scale": 0.1139,
+  "bg": [
+   {
+    "id": "glassware_verification_system",
+    "x": -0.2139,
+    "y": 0.1426,
+    "z": 0.8,
+    "yaw": -1.8174,
+    "scale": 0.12372
+   },
+   {
+    "id": "confocal_raman_microscope",
+    "x": -0.3307,
+    "y": -0.0037,
+    "z": 0.8,
+    "yaw": -3.0736,
+    "scale": 0.26376
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.02179,
+   0.56788,
+   1.38709
+  ],
+  "quat": [
+   0.00196,
+   0.00102,
+   0.45998,
+   0.88793
+  ],
+  "fovy": 54.452,
+  "azimuth": 1.5664,
+  "elevation": 0.3249,
+  "distance": 0.6886
+ },
+ "obj_src": [
+  0.1178,
+  -0.1084,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0004,
+  -0.1201,
+  0.835
+ ],
+ "obj_travel": 0.11923,
+ "obj_final": [
+  -0.00085,
+  -0.12019,
+  0.83493
+ ],
+ "obj_start": [
+  0.11779,
+  -0.10837,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02587,
+ "finite": true,
+ "state_min": -2.419,
+ "state_max": 1.00488,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00046,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

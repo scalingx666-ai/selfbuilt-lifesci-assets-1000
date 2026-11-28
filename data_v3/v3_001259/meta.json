@@ -1,0 +1,116 @@
+{
+ "seed": 1259,
+ "asset_id": "blister_packaging_machine",
+ "name_en": "blister_packaging_machine",
+ "name_zh": "口服固体剂型包装机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001259",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "00038e13f5e5e9e6363f7a7167451b47ad5e0dc3bcbd8f621a0ba4558640b88a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3019,
+   -0.006,
+   0.8
+  ],
+  "main_yaw": 1.8273,
+  "main_scale": 0.10623,
+  "bg": [
+   {
+    "id": "viral_nucleic_acid_extractor",
+    "x": -0.2951,
+    "y": 0.2359,
+    "z": 0.8,
+    "yaw": -1.2724,
+    "scale": 0.1674
+   },
+   {
+    "id": "biosafety_cabinet",
+    "x": -0.2116,
+    "y": -0.1878,
+    "z": 0.8,
+    "yaw": -0.3122,
+    "scale": 0.09792
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.78661,
+   -0.67282,
+   1.5486
+  ],
+  "quat": [
+   0.78372,
+   0.4302,
+   -0.21558,
+   -0.39273
+  ],
+  "fovy": 39.653,
+  "azimuth": -2.4999,
+  "elevation": 0.267,
+  "distance": 1.0648
+ },
+ "obj_src": [
+  0.1478,
+  -0.0982,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0015,
+  -0.0803,
+  0.835
+ ],
+ "obj_travel": 0.14626,
+ "obj_final": [
+  0.00239,
+  -0.08247,
+  0.83505
+ ],
+ "obj_start": [
+  0.1478,
+  -0.09819,
+  0.83493
+ ],
+ "obj_lift": 0.10218,
+ "max_obj_step": 0.02214,
+ "max_track": 0.0328,
+ "finite": true,
+ "state_min": -2.58452,
+ "state_max": 3.0261,
+ "eef_max_step": 0.02529,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00445,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00219,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

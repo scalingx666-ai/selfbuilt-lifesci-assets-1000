@@ -1,0 +1,114 @@
+{
+ "seed": 1172,
+ "asset_id": "grip_strength_meter",
+ "name_en": "grip_strength_meter",
+ "name_zh": "抓握力测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001172",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e509869b349d7e16002bc6b50f5af64779bab1913dd47445d512633f8ba29ab2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3038,
+   -0.2059,
+   0.8
+  ],
+  "main_yaw": -0.9127,
+  "main_scale": 0.34165,
+  "bg": [
+   {
+    "id": "membrane_filtration_unit",
+    "x": -0.1856,
+    "y": -0.0279,
+    "z": 0.8,
+    "yaw": -0.3678,
+    "scale": 0.15032
+   },
+   {
+    "id": "suspension_test_apparatus",
+    "x": -0.2465,
+    "y": 0.2223,
+    "z": 0.8,
+    "yaw": 1.7523,
+    "scale": 0.2222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66789,
+   -0.42844,
+   1.82593
+  ],
+  "quat": [
+   0.82963,
+   0.29796,
+   0.1596,
+   0.44438
+  ],
+  "fovy": 48.54,
+  "azimuth": -0.5873,
+  "elevation": 0.6566,
+  "distance": 0.9899
+ },
+ "obj_src": [
+  0.0826,
+  0.0864,
+  0.835
+ ],
+ "obj_dst": [
+  -0.018,
+  0.1363,
+  0.835
+ ],
+ "obj_travel": 0.11513,
+ "obj_final": [
+  -0.02168,
+  0.13519,
+  0.83496
+ ],
+ "obj_start": [
+  0.0826,
+  0.08641,
+  0.83493
+ ],
+ "obj_lift": 0.13835,
+ "max_obj_step": 0.03032,
+ "max_track": 0.04621,
+ "finite": true,
+ "state_min": -3.10017,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03556,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00384,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00533,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

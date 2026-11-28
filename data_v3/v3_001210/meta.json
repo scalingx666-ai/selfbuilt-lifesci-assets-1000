@@ -1,0 +1,115 @@
+{
+ "seed": 1210,
+ "asset_id": "laser_plummet",
+ "name_en": "laser_plummet",
+ "name_zh": "激光垂准仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001210",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a369a58c9b3b59900a0cb4cde64cc1bcce1a578f84c915c3645722548f4e3a74",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2625,
+   0.1763,
+   0.8
+  ],
+  "main_yaw": -1.0669,
+  "main_scale": 0.1841,
+  "bg": [
+   {
+    "id": "shaker_mixer",
+    "x": -0.1379,
+    "y": -0.2273,
+    "z": 0.8,
+    "yaw": 0.7749,
+    "scale": 0.23967
+   },
+   {
+    "id": "isothermal_amplifier",
+    "x": -0.2237,
+    "y": -0.0521,
+    "z": 0.8,
+    "yaw": -0.0339,
+    "scale": 0.16858
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.01556,
+   0.8216,
+   1.62444
+  ],
+  "quat": [
+   -0.01705,
+   -0.00771,
+   0.41201,
+   0.91099
+  ],
+  "fovy": 45.824,
+  "azimuth": 1.6082,
+  "elevation": 0.4554,
+  "distance": 0.9236
+ },
+ "obj_src": [
+  0.0642,
+  -0.0881,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0398,
+  -0.0764,
+  0.835
+ ],
+ "obj_travel": 0.10492,
+ "obj_final": [
+  -0.04009,
+  -0.07659,
+  0.83499
+ ],
+ "obj_start": [
+  0.06419,
+  -0.08809,
+  0.83493
+ ],
+ "obj_lift": 0.14369,
+ "max_obj_step": 0.03404,
+ "max_track": 0.03656,
+ "finite": true,
+ "state_min": -3.09927,
+ "state_max": 2.81756,
+ "eef_max_step": 0.03559,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00035,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00449,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

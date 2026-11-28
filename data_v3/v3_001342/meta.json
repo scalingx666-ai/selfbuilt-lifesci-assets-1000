@@ -1,0 +1,114 @@
+{
+ "seed": 1342,
+ "asset_id": "soil_moisture_meter",
+ "name_en": "soil_moisture_meter",
+ "name_zh": "土壤水分测定仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001342",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "79f7f2aed777a9eb9be802959f570cb36ce5c7170688415c43e31639e4c26553",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2602,
+   0.1866,
+   0.7891
+  ],
+  "main_yaw": 1.1955,
+  "main_scale": 1.0851,
+  "bg": [
+   {
+    "id": "evaporative_light_scattering_detector",
+    "x": -0.1885,
+    "y": -0.1931,
+    "z": 0.8,
+    "yaw": 1.7827,
+    "scale": 0.09161
+   },
+   {
+    "id": "inkjet_coder",
+    "x": -0.356,
+    "y": -0.0429,
+    "z": 0.8,
+    "yaw": 2.4308,
+    "scale": 0.22039
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60446,
+   0.27089,
+   1.6355
+  ],
+  "quat": [
+   0.5398,
+   0.20647,
+   -0.29155,
+   -0.76222
+  ],
+  "fovy": 48.426,
+  "azimuth": 2.8032,
+  "elevation": 0.6044,
+  "distance": 0.8094
+ },
+ "obj_src": [
+  0.0853,
+  -0.0024,
+  0.835
+ ],
+ "obj_dst": [
+  -0.03,
+  0.0005,
+  0.835
+ ],
+ "obj_travel": 0.11236,
+ "obj_final": [
+  -0.0269,
+  0.00327,
+  0.83504
+ ],
+ "obj_start": [
+  0.08531,
+  -0.00242,
+  0.83494
+ ],
+ "obj_lift": 0.11741,
+ "max_obj_step": 0.02586,
+ "max_track": 0.03739,
+ "finite": true,
+ "state_min": -2.40062,
+ "state_max": 3.10022,
+ "eef_max_step": 0.03051,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00415,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00263,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

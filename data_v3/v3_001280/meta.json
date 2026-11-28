@@ -1,0 +1,115 @@
+{
+ "seed": 1280,
+ "asset_id": "fan_filter_unit",
+ "name_en": "fan_filter_unit",
+ "name_zh": "FFU 风机滤网单元",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001280",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9349f3870cc58f3a0d9cbc9014c761add52af14212597789e95d67e702eeb566",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2073,
+   0.2023,
+   0.8
+  ],
+  "main_yaw": -1.145,
+  "main_scale": 0.14253,
+  "bg": [
+   {
+    "id": "fluidized_bed_dryer_2",
+    "x": -0.2943,
+    "y": -0.1914,
+    "z": 0.8,
+    "yaw": 2.4041,
+    "scale": 0.19282
+   },
+   {
+    "id": "molecular_diagnostics_prep_area",
+    "x": -0.2555,
+    "y": -0.0095,
+    "z": 0.8,
+    "yaw": 1.2626,
+    "scale": 0.0866
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.37872,
+   0.69593,
+   1.41906
+  ],
+  "quat": [
+   -0.24176,
+   -0.12908,
+   0.45295,
+   0.84837
+  ],
+  "fovy": 45.376,
+  "azimuth": 2.126,
+  "elevation": 0.2949,
+  "distance": 0.8194
+ },
+ "obj_src": [
+  0.0799,
+  -0.0343,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0343,
+  -0.0524,
+  0.835
+ ],
+ "obj_travel": 0.11801,
+ "obj_final": [
+  -0.03675,
+  -0.05224,
+  0.83496
+ ],
+ "obj_start": [
+  0.07989,
+  -0.0343,
+  0.83493
+ ],
+ "obj_lift": 0.10085,
+ "max_obj_step": 0.02364,
+ "max_track": 0.02762,
+ "finite": true,
+ "state_min": -3.09936,
+ "state_max": 1.88267,
+ "eef_max_step": 0.02568,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00246,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00421,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

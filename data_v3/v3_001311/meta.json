@@ -1,0 +1,113 @@
+{
+ "seed": 1311,
+ "asset_id": "laryngoscope",
+ "name_en": "laryngoscope",
+ "name_zh": "喉镜",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_001311",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2457aed64f72d76e0dabc62dbc2a4082fee49980da30311fec4e97ac281f1517",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3073,
+   0.1569,
+   0.7899
+  ],
+  "main_yaw": 0.6767,
+  "main_scale": 1.01444,
+  "bg": [
+   {
+    "id": "sequencing_reagent_kit",
+    "x": -0.3121,
+    "y": -0.1096,
+    "z": 0.8,
+    "yaw": -0.8144,
+    "scale": 0.18838
+   },
+   {
+    "id": "inverted_microscope",
+    "x": -0.2236,
+    "y": -0.0064,
+    "z": 0.8,
+    "yaw": -0.8946,
+    "scale": 0.23183
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.6734,
+   -0.26259,
+   1.63067
+  ],
+  "quat": [
+   0.76838,
+   0.3221,
+   -0.2138,
+   -0.51003
+  ],
+  "fovy": 49.173,
+  "azimuth": -2.7428,
+  "elevation": 0.5247,
+  "distance": 0.8308
+ },
+ "obj_src": [
+  0.0718,
+  -0.0846,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0226,
+  -0.0058,
+  0.835
+ ],
+ "obj_travel": 0.12431,
+ "obj_final": [
+  -0.02363,
+  -0.00497,
+  0.83493
+ ],
+ "obj_start": [
+  0.07183,
+  -0.0846,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.02089,
+ "max_track": 0.08268,
+ "finite": true,
+ "state_min": -2.26874,
+ "state_max": 0.15303,
+ "eef_max_step": 0.02088,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00132,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

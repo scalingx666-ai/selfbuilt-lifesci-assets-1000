@@ -1,0 +1,115 @@
+{
+ "seed": 1230,
+ "asset_id": "fiber_photometer",
+ "name_en": "fiber_photometer",
+ "name_zh": "纤维光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001230",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ec32a9cf35d244cf15ad5798e6970937751f3e5cc1696db25dd08a7d1a45f45b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2473,
+   -0.2026,
+   0.8
+  ],
+  "main_yaw": 0.5087,
+  "main_scale": 0.10868,
+  "bg": [
+   {
+    "id": "clean_bench",
+    "x": -0.2869,
+    "y": 0.0154,
+    "z": 0.8,
+    "yaw": -2.4422,
+    "scale": 0.11233
+   },
+   {
+    "id": "poct_molecular_diagnostic_analyzer",
+    "x": -0.2574,
+    "y": 0.2075,
+    "z": 0.7915,
+    "yaw": 0.1993,
+    "scale": 0.85454
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.86492,
+   -0.11819,
+   1.89981
+  ],
+  "quat": [
+   0.67755,
+   0.26196,
+   -0.24783,
+   -0.641
+  ],
+  "fovy": 39.136,
+  "azimuth": -3.0862,
+  "elevation": 0.5953,
+  "distance": 1.1033
+ },
+ "obj_src": [
+  0.1136,
+  -0.039,
+  0.835
+ ],
+ "obj_dst": [
+  0.0225,
+  0.0201,
+  0.835
+ ],
+ "obj_travel": 0.10789,
+ "obj_final": [
+  0.02437,
+  0.02167,
+  0.83496
+ ],
+ "obj_start": [
+  0.11359,
+  -0.039,
+  0.83493
+ ],
+ "obj_lift": 0.12029,
+ "max_obj_step": 0.02698,
+ "max_track": 0.03243,
+ "finite": true,
+ "state_min": -2.07528,
+ "state_max": 3.10003,
+ "eef_max_step": 0.02957,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00244,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00393,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

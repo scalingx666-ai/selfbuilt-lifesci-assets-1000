@@ -1,0 +1,114 @@
+{
+ "seed": 1167,
+ "asset_id": "barcode_scanning_station",
+ "name_en": "barcode_scanning_station",
+ "name_zh": "扫码工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001167",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d3032bd91d0d7b38cd90dc5e29bf53110e0fd98e7e54a0d21b9d98fa3372cc61",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2876,
+   -0.1086,
+   0.8
+  ],
+  "main_yaw": -1.1512,
+  "main_scale": 0.30347,
+  "bg": [
+   {
+    "id": "oxygen_index_tester_2",
+    "x": -0.3437,
+    "y": 0.1601,
+    "z": 0.8,
+    "yaw": 2.7407,
+    "scale": 0.19245
+   },
+   {
+    "id": "small_animal_live_imaging_system",
+    "x": -0.2014,
+    "y": 0.2298,
+    "z": 0.8,
+    "yaw": -1.4663,
+    "scale": 0.06136
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.62283,
+   0.43639,
+   1.76364
+  ],
+  "quat": [
+   0.41677,
+   0.15321,
+   0.30915,
+   0.84098
+  ],
+  "fovy": 43.265,
+  "azimuth": 0.6506,
+  "elevation": 0.6376,
+  "distance": 0.9337
+ },
+ "obj_src": [
+  0.0917,
+  -0.0104,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0008,
+  0.0762,
+  0.835
+ ],
+ "obj_travel": 0.12464,
+ "obj_final": [
+  -0.00032,
+  0.07367,
+  0.83499
+ ],
+ "obj_start": [
+  0.09169,
+  -0.0104,
+  0.83493
+ ],
+ "obj_lift": 0.14058,
+ "max_obj_step": 0.03189,
+ "max_track": 0.03348,
+ "finite": true,
+ "state_min": 0.00818,
+ "state_max": 3.09961,
+ "eef_max_step": 0.03447,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00258,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

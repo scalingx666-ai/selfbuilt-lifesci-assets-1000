@@ -1,0 +1,114 @@
+{
+ "seed": 1357,
+ "asset_id": "micromanipulator",
+ "name_en": "micromanipulator",
+ "name_zh": "显微操作仪",
+ "archetype": "microscope",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001357",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bda5c019a7b2c42be2d0177f814eb2686919a01cf1f22b098b971b97492baa6e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3052,
+   -0.0654,
+   0.8
+  ],
+  "main_yaw": -2.3611,
+  "main_scale": 0.52444,
+  "bg": [
+   {
+    "id": "audio_electrotherapy_unit",
+    "x": -0.1723,
+    "y": 0.1356,
+    "z": 0.8,
+    "yaw": -0.4117,
+    "scale": 0.19773
+   },
+   {
+    "id": "stainless_steel_pump",
+    "x": -0.1796,
+    "y": -0.2071,
+    "z": 0.8015,
+    "yaw": 2.6706,
+    "scale": 0.19999
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46469,
+   -0.86423,
+   1.63222
+  ],
+  "quat": [
+   0.86691,
+   0.43454,
+   -0.10943,
+   -0.21832
+  ],
+  "fovy": 39.608,
+  "azimuth": -2.0642,
+  "elevation": 0.3573,
+  "distance": 1.0536
+ },
+ "obj_src": [
+  0.0588,
+  0.0951,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0423,
+  0.0162,
+  0.835
+ ],
+ "obj_travel": 0.12649,
+ "obj_final": [
+  -0.038,
+  0.01368,
+  0.83512
+ ],
+ "obj_start": [
+  0.05881,
+  0.09509,
+  0.83493
+ ],
+ "obj_lift": 0.11912,
+ "max_obj_step": 0.02788,
+ "max_track": 0.033,
+ "finite": true,
+ "state_min": -3.09979,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03082,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00499,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

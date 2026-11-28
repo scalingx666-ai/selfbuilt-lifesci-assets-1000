@@ -1,0 +1,114 @@
+{
+ "seed": 1322,
+ "asset_id": "ocular_biometer",
+ "name_en": "ocular_biometer",
+ "name_zh": "眼科超声生物测量仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001322",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f12e683ecb7ebdd1100f51df05f05f3b864d4723d278483d466c9b3b80a5a35f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3798,
+   -0.0583,
+   0.8
+  ],
+  "main_yaw": -1.8481,
+  "main_scale": 0.39205,
+  "bg": [
+   {
+    "id": "urine_culture_quantitative_analyzer",
+    "x": -0.1977,
+    "y": -0.2288,
+    "z": 0.8,
+    "yaw": 0.6678,
+    "scale": 0.17597
+   },
+   {
+    "id": "optical_microscope",
+    "x": -0.2871,
+    "y": 0.1641,
+    "z": 0.8,
+    "yaw": -0.2406,
+    "scale": 0.26604
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74396,
+   -0.27133,
+   1.74741
+  ],
+  "quat": [
+   0.75952,
+   0.29187,
+   -0.20853,
+   -0.54264
+  ],
+  "fovy": 45.71,
+  "azimuth": -2.8115,
+  "elevation": 0.6004,
+  "distance": 0.9645
+ },
+ "obj_src": [
+  0.1046,
+  -0.0171,
+  0.835
+ ],
+ "obj_dst": [
+  0.0106,
+  -0.0253,
+  0.835
+ ],
+ "obj_travel": 0.09495,
+ "obj_final": [
+  0.00984,
+  -0.02315,
+  0.83494
+ ],
+ "obj_start": [
+  0.10459,
+  -0.0171,
+  0.83494
+ ],
+ "obj_lift": 0.12174,
+ "max_obj_step": 0.02759,
+ "max_track": 0.02981,
+ "finite": true,
+ "state_min": -3.09961,
+ "state_max": 1.96604,
+ "eef_max_step": 0.02947,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00227,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

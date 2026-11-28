@@ -1,0 +1,115 @@
+{
+ "seed": 1285,
+ "asset_id": "millimeter_wave_therapy_unit",
+ "name_en": "millimeter_wave_therapy_unit",
+ "name_zh": "毫米波治疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001285",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0d970b4f34f320f26ac38a5b61e05239ccb25de240dd722ceac41a9039c013c9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3613,
+   -0.1872,
+   0.8
+  ],
+  "main_yaw": 0.0743,
+  "main_scale": 0.27248,
+  "bg": [
+   {
+    "id": "vacuum_lyophilizer",
+    "x": -0.2336,
+    "y": 0.0778,
+    "z": 0.8,
+    "yaw": -1.1428,
+    "scale": 0.14405
+   },
+   {
+    "id": "conductivity_meter",
+    "x": -0.1661,
+    "y": -0.2007,
+    "z": 0.793,
+    "yaw": -0.5487,
+    "scale": 0.70225
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64476,
+   -0.47085,
+   1.35479
+  ],
+  "quat": [
+   0.7598,
+   0.40952,
+   0.23959,
+   0.44451
+  ],
+  "fovy": 51.972,
+  "azimuth": -0.5121,
+  "elevation": 0.2854,
+  "distance": 0.7862
+ },
+ "obj_src": [
+  0.0576,
+  -0.0994,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0476,
+  -0.1348,
+  0.835
+ ],
+ "obj_travel": 0.1095,
+ "obj_final": [
+  -0.04566,
+  -0.13581,
+  0.83498
+ ],
+ "obj_start": [
+  0.05761,
+  -0.09939,
+  0.83493
+ ],
+ "obj_lift": 0.10211,
+ "max_obj_step": 0.02439,
+ "max_track": 0.03072,
+ "finite": true,
+ "state_min": -3.09932,
+ "state_max": 0.40981,
+ "eef_max_step": 0.02666,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00218,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00377,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

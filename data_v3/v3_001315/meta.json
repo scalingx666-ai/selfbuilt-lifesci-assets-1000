@@ -1,0 +1,115 @@
+{
+ "seed": 1315,
+ "asset_id": "vacuum_lyophilizer",
+ "name_en": "vacuum_lyophilizer",
+ "name_zh": "真空冷冻干燥机",
+ "archetype": "vacuum_dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001315",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8acdab5d0c1c24e3b5f7586bc8063d07e256406208889c5dd3c9e12c36b76991",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2026,
+   -0.0134,
+   0.8
+  ],
+  "main_yaw": 0.9696,
+  "main_scale": 0.21608,
+  "bg": [
+   {
+    "id": "vernier_caliper",
+    "x": -0.34,
+    "y": 0.1253,
+    "z": 0.7951,
+    "yaw": 2.6842,
+    "scale": 0.49442
+   },
+   {
+    "id": "fluorometer",
+    "x": -0.3991,
+    "y": -0.0752,
+    "z": 0.8,
+    "yaw": 2.1662,
+    "scale": 0.07577
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.23866,
+   0.55821,
+   1.40487
+  ],
+  "quat": [
+   0.15049,
+   0.0725,
+   0.4279,
+   0.88826
+  ],
+  "fovy": 51.85,
+  "azimuth": 1.2351,
+  "elevation": 0.3957,
+  "distance": 0.6933
+ },
+ "obj_src": [
+  0.0588,
+  -0.1285,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0444,
+  -0.0607,
+  0.835
+ ],
+ "obj_travel": 0.12241,
+ "obj_final": [
+  -0.04365,
+  -0.06151,
+  0.83495
+ ],
+ "obj_start": [
+  0.0588,
+  -0.1285,
+  0.83493
+ ],
+ "obj_lift": 0.10304,
+ "max_obj_step": 0.02504,
+ "max_track": 0.03059,
+ "finite": true,
+ "state_min": -3.09958,
+ "state_max": 0.57721,
+ "eef_max_step": 0.02603,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0011,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00447,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

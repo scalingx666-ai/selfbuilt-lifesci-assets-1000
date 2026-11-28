@@ -1,0 +1,115 @@
+{
+ "seed": 1195,
+ "asset_id": "phacoemulsification_machine",
+ "name_en": "phacoemulsification_machine",
+ "name_zh": "眼科手术超乳乳化机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001195",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7de6cacd435d42a71fc1c338d684da3f457ee98e918695caf604294c10f54c07",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2373,
+   0.0818,
+   0.8
+  ],
+  "main_yaw": -0.8201,
+  "main_scale": 0.09395,
+  "bg": [
+   {
+    "id": "freeze_dryer",
+    "x": -0.1636,
+    "y": 0.2316,
+    "z": 0.8,
+    "yaw": 2.0646,
+    "scale": 0.17703
+   },
+   {
+    "id": "live_cell_imaging_system",
+    "x": -0.2462,
+    "y": -0.1183,
+    "z": 0.8,
+    "yaw": 2.3079,
+    "scale": 0.27058
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.51838,
+   -0.40298,
+   1.65198
+  ],
+  "quat": [
+   0.85731,
+   0.31327,
+   0.14021,
+   0.3837
+  ],
+  "fovy": 48.893,
+  "azimuth": -0.7291,
+  "elevation": 0.6425,
+  "distance": 0.7975
+ },
+ "obj_src": [
+  0.1056,
+  0.0113,
+  0.835
+ ],
+ "obj_dst": [
+  0.0007,
+  -0.0136,
+  0.835
+ ],
+ "obj_travel": 0.10629,
+ "obj_final": [
+  0.00204,
+  -0.01269,
+  0.83494
+ ],
+ "obj_start": [
+  0.10559,
+  0.0113,
+  0.83493
+ ],
+ "obj_lift": 0.1009,
+ "max_obj_step": 0.02242,
+ "max_track": 0.02899,
+ "finite": true,
+ "state_min": -1.3905,
+ "state_max": 3.0999,
+ "eef_max_step": 0.02485,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00162,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0043,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

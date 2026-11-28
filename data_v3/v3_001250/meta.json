@@ -1,0 +1,115 @@
+{
+ "seed": 1250,
+ "asset_id": "pathology_slide_scanner",
+ "name_en": "pathology_slide_scanner",
+ "name_zh": "病理图像扫描仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001250",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cf16c474e69eb41b2c6eaa108eb263e9a39c9141fd6c3aca9a4754b9f9986968",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3748,
+   0.0731,
+   0.8
+  ],
+  "main_yaw": 2.9406,
+  "main_scale": 0.11591,
+  "bg": [
+   {
+    "id": "colorimeter",
+    "x": -0.3119,
+    "y": -0.0558,
+    "z": 0.8,
+    "yaw": 1.5473,
+    "scale": 0.08279
+   },
+   {
+    "id": "soil_moisture_meter",
+    "x": -0.2252,
+    "y": 0.2173,
+    "z": 0.7928,
+    "yaw": -0.72,
+    "scale": 0.7234
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.553,
+   0.93822,
+   2.11467
+  ],
+  "quat": [
+   0.25219,
+   0.09105,
+   0.32713,
+   0.90614
+  ],
+  "fovy": 38.872,
+  "azimuth": 1.0279,
+  "elevation": 0.6524,
+  "distance": 1.2743
+ },
+ "obj_src": [
+  0.1497,
+  0.1208,
+  0.835
+ ],
+ "obj_dst": [
+  0.0446,
+  0.0741,
+  0.835
+ ],
+ "obj_travel": 0.11178,
+ "obj_final": [
+  0.04824,
+  0.07389,
+  0.83493
+ ],
+ "obj_start": [
+  0.14971,
+  0.12079,
+  0.83493
+ ],
+ "obj_lift": 0.09793,
+ "max_obj_step": 0.02144,
+ "max_track": 0.03051,
+ "finite": true,
+ "state_min": -3.10025,
+ "state_max": 0.02863,
+ "eef_max_step": 0.02371,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00365,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00272,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

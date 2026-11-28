@@ -1,0 +1,115 @@
+{
+ "seed": 1200,
+ "asset_id": "nutrition_pump",
+ "name_en": "nutrition_pump",
+ "name_zh": "营养泵",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001200",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e21d6a970640a1cc8fb4bf94f9f9acdb279427bde27cd44fed34d047d8837121",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2364,
+   -0.1327,
+   0.8
+  ],
+  "main_yaw": -2.5779,
+  "main_scale": 0.34979,
+  "bg": [
+   {
+    "id": "sterility_testing_system",
+    "x": -0.2254,
+    "y": 0.1331,
+    "z": 0.8,
+    "yaw": -1.1946,
+    "scale": 0.0702
+   },
+   {
+    "id": "slide_warming_table",
+    "x": -0.378,
+    "y": 0.0548,
+    "z": 0.8,
+    "yaw": -0.658,
+    "scale": 0.20848
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.42229,
+   0.50745,
+   1.45923
+  ],
+  "quat": [
+   0.27101,
+   0.12589,
+   0.40203,
+   0.86549
+  ],
+  "fovy": 45.28,
+  "azimuth": 0.9639,
+  "elevation": 0.4303,
+  "distance": 0.7592
+ },
+ "obj_src": [
+  0.0859,
+  -0.0973,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0344,
+  -0.0185,
+  0.835
+ ],
+ "obj_travel": 0.14311,
+ "obj_final": [
+  -0.03414,
+  -0.01942,
+  0.83498
+ ],
+ "obj_start": [
+  0.08591,
+  -0.09731,
+  0.83493
+ ],
+ "obj_lift": 0.09807,
+ "max_obj_step": 0.02251,
+ "max_track": 0.0321,
+ "finite": true,
+ "state_min": -3.10024,
+ "state_max": 0.48414,
+ "eef_max_step": 0.02561,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00095,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00439,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

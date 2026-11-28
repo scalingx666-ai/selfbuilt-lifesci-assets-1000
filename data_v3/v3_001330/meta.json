@@ -1,0 +1,115 @@
+{
+ "seed": 1330,
+ "asset_id": "slide_warming_table",
+ "name_en": "slide_warming_table",
+ "name_zh": "摊片烤片机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001330",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b5af1fb0244ee5fbd0dc995896b6022a1c324a2ecdaea2da5df631ccc2824350",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3485,
+   -0.1464,
+   0.8
+  ],
+  "main_yaw": -1.2414,
+  "main_scale": 0.30524,
+  "bg": [
+   {
+    "id": "bending_testing_machine",
+    "x": -0.2072,
+    "y": 0.0552,
+    "z": 0.8,
+    "yaw": 3.1041,
+    "scale": 0.07842
+   },
+   {
+    "id": "mortar_segregation_measuring_device",
+    "x": -0.3445,
+    "y": 0.1488,
+    "z": 0.8,
+    "yaw": 0.2802,
+    "scale": 0.2755
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64694,
+   -0.04722,
+   1.57915
+  ],
+  "quat": [
+   0.65032,
+   0.24794,
+   -0.2558,
+   -0.67095
+  ],
+  "fovy": 53.606,
+  "azimuth": 3.1104,
+  "elevation": 0.6071,
+  "distance": 0.7772
+ },
+ "obj_src": [
+  0.0546,
+  -0.0833,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0419,
+  -0.0333,
+  0.835
+ ],
+ "obj_travel": 0.10869,
+ "obj_final": [
+  -0.04105,
+  -0.03166,
+  0.83493
+ ],
+ "obj_start": [
+  0.05459,
+  -0.08329,
+  0.83493
+ ],
+ "obj_lift": 0.10068,
+ "max_obj_step": 0.0237,
+ "max_track": 0.03137,
+ "finite": true,
+ "state_min": -2.2408,
+ "state_max": 3.09935,
+ "eef_max_step": 0.02569,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00185,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00443,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 1292,
+ "asset_id": "automatic_cell_counter",
+ "name_en": "automatic_cell_counter",
+ "name_zh": "细胞计数仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001292",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e2cb840463f06b3bab2da94aca14cdb6f25de5d6648f5221fcf382036a63b81e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3381,
+   0.0857,
+   0.8
+  ],
+  "main_yaw": -0.4869,
+  "main_scale": 0.39575,
+  "bg": [
+   {
+    "id": "sound_level_meter",
+    "x": -0.1413,
+    "y": -0.2381,
+    "z": 0.7934,
+    "yaw": 0.4762,
+    "scale": 0.65939
+   },
+   {
+    "id": "rebound_hammer",
+    "x": -0.3805,
+    "y": -0.1754,
+    "z": 0.7922,
+    "yaw": 1.5565,
+    "scale": 0.77638
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64598,
+   0.20256,
+   1.41703
+  ],
+  "quat": [
+   0.56554,
+   0.26762,
+   -0.33367,
+   -0.70513
+  ],
+  "fovy": 55.713,
+  "azimuth": 2.9228,
+  "elevation": 0.4128,
+  "distance": 0.7192
+ },
+ "obj_src": [
+  0.0661,
+  0.1047,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0394,
+  0.0258,
+  0.835
+ ],
+ "obj_travel": 0.13411,
+ "obj_final": [
+  -0.04401,
+  0.02813,
+  0.83493
+ ],
+ "obj_start": [
+  0.06609,
+  0.10471,
+  0.83493
+ ],
+ "obj_lift": 0.14298,
+ "max_obj_step": 0.03359,
+ "max_track": 0.04476,
+ "finite": true,
+ "state_min": -2.30761,
+ "state_max": 3.09986,
+ "eef_max_step": 0.0354,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00516,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

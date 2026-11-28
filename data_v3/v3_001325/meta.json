@@ -1,0 +1,115 @@
+{
+ "seed": 1325,
+ "asset_id": "solid_phase_extraction_system",
+ "name_en": "solid_phase_extraction_system",
+ "name_zh": "固相萃取工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001325",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fd3e52006f3b0d4d533294d0966d3125d6be3798baac2291af2ddf9978d013aa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3263,
+   -0.065,
+   0.8
+  ],
+  "main_yaw": -1.0412,
+  "main_scale": 0.33441,
+  "bg": [
+   {
+    "id": "food_colorimeter",
+    "x": -0.1866,
+    "y": -0.1979,
+    "z": 0.8,
+    "yaw": -2.9075,
+    "scale": 0.06869
+   },
+   {
+    "id": "affinity_chromatography_system",
+    "x": -0.1375,
+    "y": 0.1894,
+    "z": 0.8,
+    "yaw": 1.1366,
+    "scale": 0.07375
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01137,
+   -0.59703,
+   1.67721
+  ],
+  "quat": [
+   0.94702,
+   0.32101,
+   0.00344,
+   0.01014
+  ],
+  "fovy": 49.464,
+  "azimuth": -1.5494,
+  "elevation": 0.7027,
+  "distance": 0.8094
+ },
+ "obj_src": [
+  0.0657,
+  0.0545,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0468,
+  0.1022,
+  0.835
+ ],
+ "obj_travel": 0.12157,
+ "obj_final": [
+  -0.04516,
+  0.10438,
+  0.83499
+ ],
+ "obj_start": [
+  0.06571,
+  0.05451,
+  0.83493
+ ],
+ "obj_lift": 0.10106,
+ "max_obj_step": 0.02404,
+ "max_track": 0.02807,
+ "finite": true,
+ "state_min": -1.84796,
+ "state_max": 3.10087,
+ "eef_max_step": 0.02615,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00272,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00483,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 1220,
+ "asset_id": "waste_sampler",
+ "name_en": "waste_sampler",
+ "name_zh": "垃圾采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001220",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "629f339f5860fd5dee760d23701c5a8423d700e3aeb16f0a3da57963e34f9dd4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3516,
+   -0.1886,
+   0.8
+  ],
+  "main_yaw": 2.4167,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "thromboelastograph",
+    "x": -0.2897,
+    "y": -0.0414,
+    "z": 0.8,
+    "yaw": 0.2739,
+    "scale": 0.20248
+   },
+   {
+    "id": "specimen_weighing_station",
+    "x": -0.2428,
+    "y": 0.118,
+    "z": 0.8,
+    "yaw": 0.4866,
+    "scale": 0.09439
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.27463,
+   -0.87645,
+   1.99706
+  ],
+  "quat": [
+   0.92996,
+   0.3358,
+   0.05084,
+   0.14079
+  ],
+  "fovy": 42.904,
+  "azimuth": -1.2703,
+  "elevation": 0.6522,
+  "distance": 1.1516
+ },
+ "obj_src": [
+  0.1052,
+  0.0931,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0387,
+  0.1219,
+  0.835
+ ],
+ "obj_travel": 0.15318,
+ "obj_final": [
+  -0.04543,
+  0.12092,
+  0.83511
+ ],
+ "obj_start": [
+  0.1052,
+  0.09311,
+  0.83493
+ ],
+ "obj_lift": 0.11996,
+ "max_obj_step": 0.02655,
+ "max_track": 0.03693,
+ "finite": true,
+ "state_min": -3.09932,
+ "state_max": 0.33832,
+ "eef_max_step": 0.03166,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0068,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00443,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

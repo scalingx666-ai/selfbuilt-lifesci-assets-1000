@@ -1,0 +1,113 @@
+{
+ "seed": 1316,
+ "asset_id": "oxygen_index_tester",
+ "name_en": "oxygen_index_tester",
+ "name_zh": "氧指数测定仪",
+ "archetype": "dryer",
+ "robot_kind": "arm_scara",
+ "path": "v3_001316",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "02b06409cf249d2e2bd2bde4b8bd7fe74c66c4515658cf3a4cfac85eb41bc8c7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3772,
+   -0.0383,
+   0.8
+  ],
+  "main_yaw": 0.8112,
+  "main_scale": 0.28843,
+  "bg": [
+   {
+    "id": "process_nir_spectrometer",
+    "x": -0.1874,
+    "y": -0.0442,
+    "z": 0.8,
+    "yaw": -1.7565,
+    "scale": 0.07228
+   },
+   {
+    "id": "formaldehyde_detector",
+    "x": -0.1377,
+    "y": -0.1701,
+    "z": 0.8,
+    "yaw": -2.9956,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.68645,
+   0.73055,
+   1.86164
+  ],
+  "quat": [
+   -0.31326,
+   -0.13907,
+   0.38117,
+   0.85863
+  ],
+  "fovy": 38.392,
+  "azimuth": 2.2705,
+  "elevation": 0.4726,
+  "distance": 1.1617
+ },
+ "obj_src": [
+  0.1125,
+  -0.0723,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0318,
+  -0.1325,
+  0.835
+ ],
+ "obj_travel": 0.15783,
+ "obj_final": [
+  -0.03325,
+  -0.13283,
+  0.83493
+ ],
+ "obj_start": [
+  0.11251,
+  -0.07231,
+  0.83493
+ ],
+ "obj_lift": 0.06391,
+ "max_obj_step": 0.02076,
+ "max_track": 0.08724,
+ "finite": true,
+ "state_min": -2.57556,
+ "state_max": 1.31598,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00149,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

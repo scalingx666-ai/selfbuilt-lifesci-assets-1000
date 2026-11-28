@@ -1,0 +1,115 @@
+{
+ "seed": 1360,
+ "asset_id": "uv_weathering_chamber",
+ "name_en": "uv_weathering_chamber",
+ "name_zh": "紫外耐候试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001360",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b945b1d6fd07c936c38d73a88a69be0114ab77526102e27c562b992a189321e6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3494,
+   0.144,
+   0.8
+  ],
+  "main_yaw": 1.1265,
+  "main_scale": 0.24878,
+  "bg": [
+   {
+    "id": "drop_test_machine",
+    "x": -0.2767,
+    "y": -0.173,
+    "z": 0.8,
+    "yaw": -1.1522,
+    "scale": 0.09845
+   },
+   {
+    "id": "profilometer",
+    "x": -0.1987,
+    "y": -0.0599,
+    "z": 0.8,
+    "yaw": 3.1098,
+    "scale": 0.18583
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.54999,
+   -0.36855,
+   1.52255
+  ],
+  "quat": [
+   0.81368,
+   0.34706,
+   -0.18296,
+   -0.42896
+  ],
+  "fovy": 55.68,
+  "azimuth": -2.5411,
+  "elevation": 0.5091,
+  "distance": 0.7892
+ },
+ "obj_src": [
+  0.1094,
+  0.0052,
+  0.835
+ ],
+ "obj_dst": [
+  0.0142,
+  -0.0698,
+  0.835
+ ],
+ "obj_travel": 0.11975,
+ "obj_final": [
+  0.01498,
+  -0.06849,
+  0.83496
+ ],
+ "obj_start": [
+  0.10939,
+  0.00518,
+  0.83493
+ ],
+ "obj_lift": 0.10078,
+ "max_obj_step": 0.02236,
+ "max_track": 0.02867,
+ "finite": true,
+ "state_min": -3.09982,
+ "state_max": 2.21495,
+ "eef_max_step": 0.02474,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00153,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00364,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 1345,
+ "asset_id": "microscopy_image_analysis_system",
+ "name_en": "microscopy_image_analysis_system",
+ "name_zh": "显微图像分析系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001345",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "515822957056ecfdd26a1c5dfb018e654cec9b61942619d5a2f16f52cada3629",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.283,
+   0.0509,
+   0.8
+  ],
+  "main_yaw": 1.6912,
+  "main_scale": 0.37555,
+  "bg": [
+   {
+    "id": "hand_wash_sink",
+    "x": -0.1542,
+    "y": -0.1104,
+    "z": 0.8,
+    "yaw": 1.2382,
+    "scale": 0.10448
+   },
+   {
+    "id": "smoke_density_tester",
+    "x": -0.2596,
+    "y": -0.1972,
+    "z": 0.8,
+    "yaw": -1.2856,
+    "scale": 0.18287
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75849,
+   -0.09825,
+   1.83348
+  ],
+  "quat": [
+   0.71872,
+   0.25225,
+   0.21457,
+   0.61137
+  ],
+  "fovy": 39.733,
+  "azimuth": -0.1611,
+  "elevation": 0.6752,
+  "distance": 0.976
+ },
+ "obj_src": [
+  0.0511,
+  0.0194,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0422,
+  0.0627,
+  0.835
+ ],
+ "obj_travel": 0.10123,
+ "obj_final": [
+  -0.04052,
+  0.06245,
+  0.83501
+ ],
+ "obj_start": [
+  0.05109,
+  0.01938,
+  0.83494
+ ],
+ "obj_lift": 0.11808,
+ "max_obj_step": 0.02753,
+ "max_track": 0.03555,
+ "finite": true,
+ "state_min": -2.24181,
+ "state_max": 3.10047,
+ "eef_max_step": 0.03135,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00169,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0041,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

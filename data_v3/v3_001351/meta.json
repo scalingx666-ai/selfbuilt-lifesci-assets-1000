@@ -1,0 +1,113 @@
+{
+ "seed": 1351,
+ "asset_id": "radioimmunoassay_analyzer",
+ "name_en": "radioimmunoassay_analyzer",
+ "name_zh": "放射免疫分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001351",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "352eb866b950ace532d258bd280145302449fd6f807ec18908de9c53842bbb8a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.258,
+   0.0268,
+   0.8
+  ],
+  "main_yaw": 1.3551,
+  "main_scale": 0.08448,
+  "bg": [
+   {
+    "id": "inkjet_coder",
+    "x": -0.1581,
+    "y": -0.1888,
+    "z": 0.8,
+    "yaw": 0.5419,
+    "scale": 0.19186
+   },
+   {
+    "id": "soil_moisture_meter",
+    "x": -0.3176,
+    "y": -0.1008,
+    "z": 0.7928,
+    "yaw": 2.468,
+    "scale": 0.7234
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5807,
+   0.07027,
+   1.51841
+  ],
+  "quat": [
+   0.59434,
+   0.24215,
+   -0.28936,
+   -0.71021
+  ],
+  "fovy": 46.285,
+  "azimuth": 2.9644,
+  "elevation": 0.5499,
+  "distance": 0.6786
+ },
+ "obj_src": [
+  0.0473,
+  -0.1133,
+  0.835
+ ],
+ "obj_dst": [
+  -0.049,
+  -0.0403,
+  0.835
+ ],
+ "obj_travel": 0.12077,
+ "obj_final": [
+  -0.04872,
+  -0.04005,
+  0.83493
+ ],
+ "obj_start": [
+  0.04731,
+  -0.11329,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.03701,
+ "max_track": 0.20679,
+ "finite": true,
+ "state_min": -3.0566,
+ "state_max": 3.099,
+ "eef_max_step": 0.03443,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00038,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

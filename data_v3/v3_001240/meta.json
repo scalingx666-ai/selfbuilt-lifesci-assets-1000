@@ -1,0 +1,115 @@
+{
+ "seed": 1240,
+ "asset_id": "poct_molecular_diagnostic_analyzer",
+ "name_en": "poct_molecular_diagnostic_analyzer",
+ "name_zh": "POCT 分子诊断仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001240",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d8f8470df66219144da45b51196f288aa13e6f85244ec1de6daea39215b5e36b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2613,
+   -0.1246,
+   0.7888
+  ],
+  "main_yaw": 2.877,
+  "main_scale": 1.11655,
+  "bg": [
+   {
+    "id": "library_cleanup_system",
+    "x": -0.296,
+    "y": 0.2166,
+    "z": 0.8,
+    "yaw": -0.4201,
+    "scale": 0.19414
+   },
+   {
+    "id": "ultracentrifuge",
+    "x": -0.3881,
+    "y": 0.0687,
+    "z": 0.8,
+    "yaw": -1.9152,
+    "scale": 0.40897
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57114,
+   0.39161,
+   1.60512
+  ],
+  "quat": [
+   -0.44577,
+   -0.1791,
+   0.32697,
+   0.81382
+  ],
+  "fovy": 47.975,
+  "azimuth": 2.573,
+  "elevation": 0.5621,
+  "distance": 0.8358
+ },
+ "obj_src": [
+  0.097,
+  0.121,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0365,
+  0.0903,
+  0.835
+ ],
+ "obj_travel": 0.14007,
+ "obj_final": [
+  -0.03919,
+  0.08826,
+  0.83494
+ ],
+ "obj_start": [
+  0.09701,
+  0.12098,
+  0.83494
+ ],
+ "obj_lift": 0.12276,
+ "max_obj_step": 0.02977,
+ "max_track": 0.03193,
+ "finite": true,
+ "state_min": 0.00822,
+ "state_max": 3.0997,
+ "eef_max_step": 0.03101,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00337,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00505,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

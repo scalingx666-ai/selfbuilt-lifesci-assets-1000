@@ -1,0 +1,115 @@
+{
+ "seed": 1335,
+ "asset_id": "vitamin_d_analyzer",
+ "name_en": "vitamin_d_analyzer",
+ "name_zh": "维生素 D 检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001335",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e1803031aacea8551bc74f906db475015a48805815b077973e7ce90c55952c38",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.214,
+   -0.1366,
+   0.8
+  ],
+  "main_yaw": -2.3199,
+  "main_scale": 0.28586,
+  "bg": [
+   {
+    "id": "radioimmunoassay_analyzer",
+    "x": -0.2116,
+    "y": 0.191,
+    "z": 0.8,
+    "yaw": 0.9699,
+    "scale": 0.05632
+   },
+   {
+    "id": "stereo_microscope",
+    "x": -0.3255,
+    "y": 0.0506,
+    "z": 0.8,
+    "yaw": 2.3176,
+    "scale": 0.2875
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.10409,
+   -0.72839,
+   1.3332
+  ],
+  "quat": [
+   0.87386,
+   0.48424,
+   0.021,
+   0.0379
+  ],
+  "fovy": 46.023,
+  "azimuth": -1.4841,
+  "elevation": 0.2575,
+  "distance": 0.7734
+ },
+ "obj_src": [
+  0.0922,
+  0.0756,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0209,
+  0.084,
+  0.835
+ ],
+ "obj_travel": 0.11385,
+ "obj_final": [
+  -0.02107,
+  0.08725,
+  0.83499
+ ],
+ "obj_start": [
+  0.09218,
+  0.07561,
+  0.83494
+ ],
+ "obj_lift": 0.10081,
+ "max_obj_step": 0.0232,
+ "max_track": 0.02695,
+ "finite": true,
+ "state_min": -3.10083,
+ "state_max": 2.92631,
+ "eef_max_step": 0.02535,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00326,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00503,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

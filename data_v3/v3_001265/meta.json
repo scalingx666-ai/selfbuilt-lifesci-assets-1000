@@ -1,0 +1,115 @@
+{
+ "seed": 1265,
+ "asset_id": "gas_cylinder_rack",
+ "name_en": "gas_cylinder_rack",
+ "name_zh": "气体钢瓶架",
+ "archetype": "rack",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001265",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "baf9277397ace408347e3199f6fa037b699984e988e6043a2ac868437328cd2d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2913,
+   0.1121,
+   0.8
+  ],
+  "main_yaw": -0.5977,
+  "main_scale": 0.44352,
+  "bg": [
+   {
+    "id": "time_of_flight_mass_spectrometer",
+    "x": -0.3148,
+    "y": -0.103,
+    "z": 0.8,
+    "yaw": -2.2142,
+    "scale": 0.06987
+   },
+   {
+    "id": "indoor_formaldehyde_detector",
+    "x": -0.2617,
+    "y": -0.2092,
+    "z": 0.8,
+    "yaw": 2.9239,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.80951,
+   -0.35763,
+   1.70353
+  ],
+  "quat": [
+   0.77118,
+   0.34398,
+   -0.21822,
+   -0.48923
+  ],
+  "fovy": 41.561,
+  "azimuth": -2.7014,
+  "elevation": 0.4682,
+  "distance": 1.0185
+ },
+ "obj_src": [
+  0.0749,
+  -0.0173,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0325,
+  0.0537,
+  0.835
+ ],
+ "obj_travel": 0.12813,
+ "obj_final": [
+  -0.03275,
+  0.05217,
+  0.83495
+ ],
+ "obj_start": [
+  0.07491,
+  -0.01729,
+  0.83493
+ ],
+ "obj_lift": 0.09642,
+ "max_obj_step": 0.02121,
+ "max_track": 0.03242,
+ "finite": true,
+ "state_min": -3.10011,
+ "state_max": 0.08594,
+ "eef_max_step": 0.02565,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00155,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00449,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

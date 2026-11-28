@@ -1,0 +1,114 @@
+{
+ "seed": 1162,
+ "asset_id": "food_colorimeter",
+ "name_en": "food_colorimeter",
+ "name_zh": "食品色素检测仪",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001162",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fe6396f3d11c09ad2170544cd617ecbf9e779e1573d004dd0f307e9c66ab8958",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3173,
+   -0.1083,
+   0.8
+  ],
+  "main_yaw": -3.0593,
+  "main_scale": 0.10304,
+  "bg": [
+   {
+    "id": "bsc_performance_tester",
+    "x": -0.2952,
+    "y": 0.0773,
+    "z": 0.8,
+    "yaw": -2.2499,
+    "scale": 0.62222
+   },
+   {
+    "id": "decoction_machine",
+    "x": -0.3981,
+    "y": 0.205,
+    "z": 0.8,
+    "yaw": 1.3929,
+    "scale": 0.23112
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74226,
+   -0.00132,
+   1.83656
+  ],
+  "quat": [
+   0.66022,
+   0.2355,
+   -0.23961,
+   -0.67174
+  ],
+  "fovy": 44.846,
+  "azimuth": 3.1243,
+  "elevation": 0.6622,
+  "distance": 0.9759
+ },
+ "obj_src": [
+  0.1298,
+  0.0506,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0035,
+  0.0404,
+  0.835
+ ],
+ "obj_travel": 0.13949,
+ "obj_final": [
+  -0.00925,
+  0.03933,
+  0.83504
+ ],
+ "obj_start": [
+  0.12979,
+  0.0506,
+  0.83493
+ ],
+ "obj_lift": 0.0992,
+ "max_obj_step": 0.02227,
+ "max_track": 0.02501,
+ "finite": true,
+ "state_min": 0.0082,
+ "state_max": 3.09993,
+ "eef_max_step": 0.02482,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00585,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

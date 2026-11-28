@@ -1,0 +1,116 @@
+{
+ "seed": 1364,
+ "asset_id": "arthroscopy_system",
+ "name_en": "arthroscopy_system",
+ "name_zh": "关节镜系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001364",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "178ba6fa6b9b60789f7b50bc32dc644c8404415d3962e2547e680a4366d6e583",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3094,
+   -0.0318,
+   0.8
+  ],
+  "main_yaw": 0.6567,
+  "main_scale": 0.12796,
+  "bg": [
+   {
+    "id": "automated_nucleic_acid_extraction_workstation",
+    "x": -0.141,
+    "y": 0.1912,
+    "z": 0.8,
+    "yaw": 1.1883,
+    "scale": 0.08052
+   },
+   {
+    "id": "blood_gas_analyzer",
+    "x": -0.1583,
+    "y": -0.1661,
+    "z": 0.8,
+    "yaw": 2.2212,
+    "scale": 0.18495
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56434,
+   0.45989,
+   1.5066
+  ],
+  "quat": [
+   -0.41484,
+   -0.19375,
+   0.3762,
+   0.80551
+  ],
+  "fovy": 55.205,
+  "azimuth": 2.522,
+  "elevation": 0.4252,
+  "distance": 0.8021
+ },
+ "obj_src": [
+  0.1199,
+  0.0405,
+  0.835
+ ],
+ "obj_dst": [
+  0.0114,
+  0.0896,
+  0.835
+ ],
+ "obj_travel": 0.1188,
+ "obj_final": [
+  0.01206,
+  0.09036,
+  0.83493
+ ],
+ "obj_start": [
+  0.11989,
+  0.0405,
+  0.83493
+ ],
+ "obj_lift": 0.11989,
+ "max_obj_step": 0.02647,
+ "max_track": 0.03653,
+ "finite": true,
+ "state_min": -3.09972,
+ "state_max": 2.48552,
+ "eef_max_step": 0.03006,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.001,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00244,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 1245,
+ "asset_id": "electrolyte_analyzer",
+ "name_en": "electrolyte_analyzer",
+ "name_zh": "电解质分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001245",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f1224707537cb8a4bb86bcde9bf670f09788294b0f405c436ec596edacd14faa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2259,
+   0.1881,
+   0.8
+  ],
+  "main_yaw": 3.0357,
+  "main_scale": 0.36552,
+  "bg": [
+   {
+    "id": "automated_biobank_access_system",
+    "x": -0.1873,
+    "y": -0.1918,
+    "z": 0.8,
+    "yaw": -1.994,
+    "scale": 0.06814
+   },
+   {
+    "id": "blood_culture_incubator",
+    "x": -0.1785,
+    "y": -0.0139,
+    "z": 0.8,
+    "yaw": 1.5642,
+    "scale": 0.0663
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.29081,
+   -0.67176,
+   1.70302
+  ],
+  "quat": [
+   0.90387,
+   0.36092,
+   -0.08518,
+   -0.21333
+  ],
+  "fovy": 43.214,
+  "azimuth": -2.0344,
+  "elevation": 0.5675,
+  "distance": 0.9292
+ },
+ "obj_src": [
+  0.1439,
+  -0.0398,
+  0.835
+ ],
+ "obj_dst": [
+  0.0201,
+  -0.0276,
+  0.835
+ ],
+ "obj_travel": 0.12495,
+ "obj_final": [
+  0.01961,
+  -0.02684,
+  0.83496
+ ],
+ "obj_start": [
+  0.14389,
+  -0.03979,
+  0.83493
+ ],
+ "obj_lift": 0.10019,
+ "max_obj_step": 0.0218,
+ "max_track": 0.02838,
+ "finite": true,
+ "state_min": -3.00218,
+ "state_max": 3.0994,
+ "eef_max_step": 0.02463,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00091,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00448,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

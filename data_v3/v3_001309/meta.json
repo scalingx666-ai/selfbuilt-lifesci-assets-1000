@@ -1,0 +1,116 @@
+{
+ "seed": 1309,
+ "asset_id": "gas_chromatograph",
+ "name_en": "gas_chromatograph",
+ "name_zh": "气相色谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001309",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9048231a3994b04100cb05577b7bf4f943a688ddb359bdafe1785ee0c1e6efa1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3328,
+   -0.146,
+   0.8
+  ],
+  "main_yaw": 2.1796,
+  "main_scale": 0.13044,
+  "bg": [
+   {
+    "id": "drop_test_machine",
+    "x": -0.3397,
+    "y": 0.2376,
+    "z": 0.8,
+    "yaw": -1.8823,
+    "scale": 0.09845
+   },
+   {
+    "id": "gamma_camera",
+    "x": -0.2548,
+    "y": 0.0861,
+    "z": 0.8,
+    "yaw": 1.5883,
+    "scale": 0.06975
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69881,
+   -0.36703,
+   1.44433
+  ],
+  "quat": [
+   0.7537,
+   0.39141,
+   0.24332,
+   0.46854
+  ],
+  "fovy": 52.633,
+  "azimuth": -0.4584,
+  "elevation": 0.3225,
+  "distance": 0.8237
+ },
+ "obj_src": [
+  0.0618,
+  0.0435,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0361,
+  0.0063,
+  0.835
+ ],
+ "obj_travel": 0.10175,
+ "obj_final": [
+  -0.03248,
+  0.00523,
+  0.83494
+ ],
+ "obj_start": [
+  0.0618,
+  0.04349,
+  0.83493
+ ],
+ "obj_lift": 0.09997,
+ "max_obj_step": 0.0227,
+ "max_track": 0.02965,
+ "finite": true,
+ "state_min": -2.08508,
+ "state_max": 2.89112,
+ "eef_max_step": 0.02611,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00378,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00381,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

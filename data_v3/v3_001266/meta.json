@@ -1,0 +1,113 @@
+{
+ "seed": 1266,
+ "asset_id": "tcid50_micromanipulator",
+ "name_en": "tcid50_micromanipulator",
+ "name_zh": "TCID50 显微操作装置",
+ "archetype": "microscope",
+ "robot_kind": "arm_scara",
+ "path": "v3_001266",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3f1d93b6438633c5f068599c316c6a55cb873f6955638cd838574afc7cb8c02e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1832,
+   -0.1292,
+   0.8
+  ],
+  "main_yaw": -1.4042,
+  "main_scale": 0.38029,
+  "bg": [
+   {
+    "id": "cone_calorimeter",
+    "x": -0.1923,
+    "y": 0.0896,
+    "z": 0.8,
+    "yaw": -1.578,
+    "scale": 0.06377
+   },
+   {
+    "id": "microsurgical_instruments",
+    "x": -0.3717,
+    "y": -0.1473,
+    "z": 0.8,
+    "yaw": -0.2097,
+    "scale": 0.50826
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30367,
+   -0.6364,
+   1.66715
+  ],
+  "quat": [
+   0.90699,
+   0.36567,
+   0.07812,
+   0.19377
+  ],
+  "fovy": 39.09,
+  "azimuth": -1.1499,
+  "elevation": 0.5591,
+  "distance": 0.8415
+ },
+ "obj_src": [
+  0.0569,
+  0.0946,
+  0.835
+ ],
+ "obj_dst": [
+  -0.04,
+  0.0934,
+  0.835
+ ],
+ "obj_travel": 0.09727,
+ "obj_final": [
+  -0.04037,
+  0.09341,
+  0.83493
+ ],
+ "obj_start": [
+  0.0569,
+  0.09462,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.0207,
+ "max_track": 0.12107,
+ "finite": true,
+ "state_min": -2.94006,
+ "state_max": 1.32828,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00037,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

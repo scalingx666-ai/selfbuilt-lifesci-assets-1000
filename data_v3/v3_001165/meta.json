@@ -1,0 +1,115 @@
+{
+ "seed": 1165,
+ "asset_id": "hemocytometer",
+ "name_en": "hemocytometer",
+ "name_zh": "血球计数板",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001165",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e8849bbc70dbf1eef89845b52cf797b9665e670978ce70487f334c3c5bfda684",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1854,
+   -0.1412,
+   0.7905
+  ],
+  "main_yaw": 0.0178,
+  "main_scale": 0.95342,
+  "bg": [
+   {
+    "id": "blood_glucose_meter",
+    "x": -0.3589,
+    "y": -0.1471,
+    "z": 0.7912,
+    "yaw": 0.1597,
+    "scale": 0.88245
+   },
+   {
+    "id": "isothermal_amplifier",
+    "x": -0.1695,
+    "y": 0.1241,
+    "z": 0.8,
+    "yaw": -1.2187,
+    "scale": 0.202
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33706,
+   0.73149,
+   1.78623
+  ],
+  "quat": [
+   0.17308,
+   0.06514,
+   0.34618,
+   0.91976
+  ],
+  "fovy": 39.648,
+  "azimuth": 1.1988,
+  "elevation": 0.618,
+  "distance": 0.9615
+ },
+ "obj_src": [
+  0.1017,
+  0.1268,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0075,
+  0.0576,
+  0.835
+ ],
+ "obj_travel": 0.12674,
+ "obj_final": [
+  -0.00576,
+  0.0596,
+  0.83493
+ ],
+ "obj_start": [
+  0.10168,
+  0.12682,
+  0.83494
+ ],
+ "obj_lift": 0.10387,
+ "max_obj_step": 0.02436,
+ "max_track": 0.03024,
+ "finite": true,
+ "state_min": -2.16867,
+ "state_max": 3.09989,
+ "eef_max_step": 0.0251,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00265,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00274,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

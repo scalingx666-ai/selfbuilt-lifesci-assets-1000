@@ -1,0 +1,113 @@
+{
+ "seed": 1176,
+ "asset_id": "media_dispenser",
+ "name_en": "media_dispenser",
+ "name_zh": "培养基自动分配机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001176",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5372d3049f0d5258e85192f92246d9396c577ac99e4e92209ad106487292660c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3195,
+   -0.2033,
+   0.8
+  ],
+  "main_yaw": -2.5201,
+  "main_scale": 0.35826,
+  "bg": [
+   {
+    "id": "fluidized_bed_dryer_2",
+    "x": -0.398,
+    "y": 0.0236,
+    "z": 0.8,
+    "yaw": 0.9745,
+    "scale": 0.18658
+   },
+   {
+    "id": "negative_pressure_airlock",
+    "x": -0.2204,
+    "y": 0.1361,
+    "z": 0.8,
+    "yaw": 2.6745,
+    "scale": 0.03958
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.59267,
+   0.2855,
+   1.72721
+  ],
+  "quat": [
+   0.5022,
+   0.17314,
+   0.27614,
+   0.80098
+  ],
+  "fovy": 52.008,
+  "azimuth": 0.4507,
+  "elevation": 0.6894,
+  "distance": 0.8406
+ },
+ "obj_src": [
+  0.1391,
+  0.1263,
+  0.835
+ ],
+ "obj_dst": [
+  0.0008,
+  0.0888,
+  0.835
+ ],
+ "obj_travel": 0.14316,
+ "obj_final": [
+  0.00098,
+  0.08869,
+  0.83493
+ ],
+ "obj_start": [
+  0.13911,
+  0.12631,
+  0.83494
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.03506,
+ "finite": true,
+ "state_min": -0.1446,
+ "state_max": 2.26986,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00021,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

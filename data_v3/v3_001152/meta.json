@@ -1,0 +1,114 @@
+{
+ "seed": 1152,
+ "asset_id": "indoor_formaldehyde_detector",
+ "name_en": "indoor_formaldehyde_detector",
+ "name_zh": "甲醛检测仪_室内",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001152",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "672f8f306c5145933de88f81e3919c1e09e3194b06d1d2c3158e1536f181c879",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3335,
+   -0.1695,
+   0.8
+  ],
+  "main_yaw": -1.855,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "lever_compaction_device",
+    "x": -0.251,
+    "y": -0.0921,
+    "z": 0.8,
+    "yaw": -2.3131,
+    "scale": 0.13161
+   },
+   {
+    "id": "impactor_sampler",
+    "x": -0.2503,
+    "y": 0.0952,
+    "z": 0.8,
+    "yaw": -0.8473,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.15362,
+   0.75319,
+   1.92006
+  ],
+  "quat": [
+   0.07542,
+   0.02685,
+   0.33431,
+   0.93906
+  ],
+  "fovy": 45.657,
+  "azimuth": 1.4105,
+  "elevation": 0.6637,
+  "distance": 1.0611
+ },
+ "obj_src": [
+  0.1157,
+  -0.0695,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0013,
+  -0.0928,
+  0.835
+ ],
+ "obj_travel": 0.11879,
+ "obj_final": [
+  -0.00022,
+  -0.09548,
+  0.83521
+ ],
+ "obj_start": [
+  0.1157,
+  -0.06951,
+  0.83493
+ ],
+ "obj_lift": 0.11322,
+ "max_obj_step": 0.02426,
+ "max_track": 0.03484,
+ "finite": true,
+ "state_min": -3.10011,
+ "state_max": 0.55395,
+ "eef_max_step": 0.03067,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00289,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

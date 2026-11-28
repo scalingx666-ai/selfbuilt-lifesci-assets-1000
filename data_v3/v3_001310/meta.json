@@ -1,0 +1,115 @@
+{
+ "seed": 1310,
+ "asset_id": "sampling_sponge",
+ "name_en": "sampling_sponge",
+ "name_zh": "采样海绵",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001310",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5b4eff743477781569c12be90399ca4e3d2cc8d838ab2c414d92acfb6e9fd815",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3335,
+   0.1542,
+   0.8
+  ],
+  "main_yaw": 2.068,
+  "main_scale": 0.9172,
+  "bg": [
+   {
+    "id": "tablet_press",
+    "x": -0.1519,
+    "y": -0.2293,
+    "z": 0.8,
+    "yaw": -1.7538,
+    "scale": 0.08527
+   },
+   {
+    "id": "real_time_pcr_system",
+    "x": -0.227,
+    "y": -0.1063,
+    "z": 0.8,
+    "yaw": -2.958,
+    "scale": 0.15697
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.63568,
+   -0.41701,
+   1.42062
+  ],
+  "quat": [
+   0.78347,
+   0.40383,
+   -0.21641,
+   -0.41984
+  ],
+  "fovy": 53.772,
+  "azimuth": -2.5547,
+  "elevation": 0.3299,
+  "distance": 0.8325
+ },
+ "obj_src": [
+  0.119,
+  -0.0001,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0049,
+  -0.0823,
+  0.835
+ ],
+ "obj_travel": 0.14848,
+ "obj_final": [
+  -0.00482,
+  -0.08203,
+  0.83497
+ ],
+ "obj_start": [
+  0.11899,
+  -8e-05,
+  0.83493
+ ],
+ "obj_lift": 0.10147,
+ "max_obj_step": 0.02253,
+ "max_track": 0.0283,
+ "finite": true,
+ "state_min": -3.09945,
+ "state_max": 2.12764,
+ "eef_max_step": 0.02544,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00028,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00462,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

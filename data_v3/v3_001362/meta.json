@@ -1,0 +1,114 @@
+{
+ "seed": 1362,
+ "asset_id": "supercritical_fluid_chromatograph",
+ "name_en": "supercritical_fluid_chromatograph",
+ "name_zh": "超临界流体色谱仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001362",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "76b6004be8d0b499c58187e02f41460631dc59215f520475a9bc8b0ea736030d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2752,
+   -0.0836,
+   0.8
+  ],
+  "main_yaw": -2.6773,
+  "main_scale": 0.0858,
+  "bg": [
+   {
+    "id": "cryostat",
+    "x": -0.1593,
+    "y": 0.1723,
+    "z": 0.8,
+    "yaw": 3.1248,
+    "scale": 0.06065
+   },
+   {
+    "id": "diaphragm_vacuum_pump",
+    "x": -0.3822,
+    "y": -0.1956,
+    "z": 0.8,
+    "yaw": -2.4773,
+    "scale": 0.31413
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50261,
+   0.23702,
+   1.68973
+  ],
+  "quat": [
+   -0.46738,
+   -0.15595,
+   0.27544,
+   0.82545
+  ],
+  "fovy": 46.511,
+  "azimuth": 2.6012,
+  "elevation": 0.7149,
+  "distance": 0.7903
+ },
+ "obj_src": [
+  0.0605,
+  -0.1264,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0486,
+  -0.083,
+  0.835
+ ],
+ "obj_travel": 0.11863,
+ "obj_final": [
+  -0.04902,
+  -0.08079,
+  0.83493
+ ],
+ "obj_start": [
+  0.06049,
+  -0.1264,
+  0.83493
+ ],
+ "obj_lift": 0.10244,
+ "max_obj_step": 0.02437,
+ "max_track": 0.02893,
+ "finite": true,
+ "state_min": -2.16147,
+ "state_max": 3.09955,
+ "eef_max_step": 0.02582,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00225,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

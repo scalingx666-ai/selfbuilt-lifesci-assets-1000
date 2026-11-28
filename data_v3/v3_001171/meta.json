@@ -1,0 +1,113 @@
+{
+ "seed": 1171,
+ "asset_id": "blood_type_analyzer",
+ "name_en": "blood_type_analyzer",
+ "name_zh": "血型检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001171",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8622cbb6fd5d4f5720a751d32fb10a5790a06d11cad4451aa2175c32df6121aa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.263,
+   0.2046,
+   0.8
+  ],
+  "main_yaw": 2.2841,
+  "main_scale": 0.36155,
+  "bg": [
+   {
+    "id": "urinalysis_analyzer",
+    "x": -0.2341,
+    "y": -0.0991,
+    "z": 0.8,
+    "yaw": -1.6566,
+    "scale": 0.18213
+   },
+   {
+    "id": "settle_plate",
+    "x": -0.3403,
+    "y": -0.2177,
+    "z": 0.8,
+    "yaw": 1.7072,
+    "scale": 0.64044
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67227,
+   0.38277,
+   1.41898
+  ],
+  "quat": [
+   0.48134,
+   0.25368,
+   0.39119,
+   0.74225
+  ],
+  "fovy": 44.454,
+  "azimuth": 0.4202,
+  "elevation": 0.3078,
+  "distance": 0.7811
+ },
+ "obj_src": [
+  0.055,
+  0.0172,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0364,
+  0.0947,
+  0.835
+ ],
+ "obj_travel": 0.12033,
+ "obj_final": [
+  -0.03718,
+  0.09451,
+  0.83494
+ ],
+ "obj_start": [
+  0.05502,
+  0.01718,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02436,
+ "finite": true,
+ "state_min": -0.02168,
+ "state_max": 2.0818,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0008,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

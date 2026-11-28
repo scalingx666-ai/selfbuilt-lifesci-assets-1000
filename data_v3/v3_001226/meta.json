@@ -1,0 +1,113 @@
+{
+ "seed": 1226,
+ "asset_id": "window_airtightness_tester",
+ "name_en": "window_airtightness_tester",
+ "name_zh": "门窗气密性检测装置",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "path": "v3_001226",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cfa6c06e7d7fa6f65069c893830b638f2fe13a5a4bbfb122cc43987d18dbcdfa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3572,
+   -0.2071,
+   0.8
+  ],
+  "main_yaw": 0.876,
+  "main_scale": 0.14442,
+  "bg": [
+   {
+    "id": "decoction_machine",
+    "x": -0.2264,
+    "y": 0.1208,
+    "z": 0.8,
+    "yaw": -0.2274,
+    "scale": 0.21876
+   },
+   {
+    "id": "uv_disinfection_unit",
+    "x": -0.3536,
+    "y": -0.0021,
+    "z": 0.8,
+    "yaw": -0.8826,
+    "scale": 0.17265
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.98738,
+   0.16538,
+   1.93442
+  ],
+  "quat": [
+   0.57816,
+   0.24376,
+   0.3025,
+   0.7175
+  ],
+  "fovy": 40.812,
+  "azimuth": 0.2143,
+  "elevation": 0.5195,
+  "distance": 1.191
+ },
+ "obj_src": [
+  0.0893,
+  -0.0209,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0386,
+  0.0102,
+  0.835
+ ],
+ "obj_travel": 0.13159,
+ "obj_final": [
+  -0.03861,
+  0.01003,
+  0.83494
+ ],
+ "obj_start": [
+  0.0893,
+  -0.0209,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.0207,
+ "max_track": 0.09127,
+ "finite": true,
+ "state_min": -2.86114,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00017,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

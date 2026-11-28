@@ -1,0 +1,115 @@
+{
+ "seed": 1320,
+ "asset_id": "cage_change_machine",
+ "name_en": "cage_change_machine",
+ "name_zh": "换笼机",
+ "archetype": "cart",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001320",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "729384413afc8413cc0fe6ce1fa5daee40f617f9528ab4f60c369dd990439afe",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2122,
+   0.1209,
+   0.8
+  ],
+  "main_yaw": 0.9742,
+  "main_scale": 0.21761,
+  "bg": [
+   {
+    "id": "compressed_air_tank",
+    "x": -0.35,
+    "y": -0.045,
+    "z": 0.8,
+    "yaw": 2.5869,
+    "scale": 0.14155
+   },
+   {
+    "id": "electronic_balance",
+    "x": -0.2108,
+    "y": -0.11,
+    "z": 0.8,
+    "yaw": -0.8321,
+    "scale": 0.56945
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61279,
+   -0.2193,
+   1.32655
+  ],
+  "quat": [
+   0.7069,
+   0.39591,
+   -0.28641,
+   -0.51138
+  ],
+  "fovy": 54.729,
+  "azimuth": -2.8233,
+  "elevation": 0.2467,
+  "distance": 0.7335
+ },
+ "obj_src": [
+  0.1309,
+  -0.04,
+  0.835
+ ],
+ "obj_dst": [
+  0.0326,
+  -0.1054,
+  0.835
+ ],
+ "obj_travel": 0.12346,
+ "obj_final": [
+  0.02745,
+  -0.10736,
+  0.8351
+ ],
+ "obj_start": [
+  0.13091,
+  -0.04,
+  0.83493
+ ],
+ "obj_lift": 0.09875,
+ "max_obj_step": 0.02224,
+ "max_track": 0.02682,
+ "finite": true,
+ "state_min": -3.09973,
+ "state_max": 2.07335,
+ "eef_max_step": 0.02495,
+ "contact_frames": 62,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00551,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.58491,
+ "grasp_success": true,
+ "min_clearance": 0.00424,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

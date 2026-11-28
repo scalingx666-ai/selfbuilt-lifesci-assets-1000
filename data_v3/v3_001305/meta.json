@@ -1,0 +1,115 @@
+{
+ "seed": 1305,
+ "asset_id": "tension_tester",
+ "name_en": "tension_tester",
+ "name_zh": "拉力测试机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001305",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5e4632107723c06234b86b7d7dbfb992381cbacfafc7f5ea72b0f72b369fce64",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3227,
+   -0.0351,
+   0.8
+  ],
+  "main_yaw": 2.3094,
+  "main_scale": 0.15018,
+  "bg": [
+   {
+    "id": "noise_meter",
+    "x": -0.197,
+    "y": -0.1777,
+    "z": 0.7933,
+    "yaw": -1.7277,
+    "scale": 0.66603
+   },
+   {
+    "id": "specimen_weighing_station",
+    "x": -0.3415,
+    "y": 0.185,
+    "z": 0.8,
+    "yaw": -1.3955,
+    "scale": 0.10037
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25459,
+   -0.54396,
+   1.75657
+  ],
+  "quat": [
+   0.92332,
+   0.31261,
+   -0.07153,
+   -0.21126
+  ],
+  "fovy": 54.583,
+  "azimuth": -2.0207,
+  "elevation": 0.7036,
+  "distance": 0.8642
+ },
+ "obj_src": [
+  0.1453,
+  0.1232,
+  0.835
+ ],
+ "obj_dst": [
+  0.0052,
+  0.0849,
+  0.835
+ ],
+ "obj_travel": 0.14264,
+ "obj_final": [
+  0.00781,
+  0.08521,
+  0.83493
+ ],
+ "obj_start": [
+  0.1453,
+  0.12319,
+  0.83493
+ ],
+ "obj_lift": 0.09731,
+ "max_obj_step": 0.02101,
+ "max_track": 0.0326,
+ "finite": true,
+ "state_min": -3.10083,
+ "state_max": 2.77202,
+ "eef_max_step": 0.02482,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00263,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00254,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

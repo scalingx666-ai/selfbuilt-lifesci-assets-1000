@@ -1,0 +1,115 @@
+{
+ "seed": 1160,
+ "asset_id": "molecular_interaction_reader",
+ "name_en": "molecular_interaction_reader",
+ "name_zh": "分子互作酶标仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001160",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ab74ed461b65c7afa89e4afd11934533f69c09f5d3f151dad14e4fc5b1a4a59a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3436,
+   -0.0131,
+   0.8
+  ],
+  "main_yaw": 1.4938,
+  "main_scale": 0.36032,
+  "bg": [
+   {
+    "id": "aliquoting_system",
+    "x": -0.2722,
+    "y": 0.2081,
+    "z": 0.8,
+    "yaw": -0.3154,
+    "scale": 0.18119
+   },
+   {
+    "id": "endurance_testing_machine",
+    "x": -0.3053,
+    "y": -0.2249,
+    "z": 0.8,
+    "yaw": -1.7165,
+    "scale": 0.08657
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79372,
+   -0.09858,
+   1.86263
+  ],
+  "quat": [
+   0.71641,
+   0.25343,
+   0.21678,
+   0.61281
+  ],
+  "fovy": 41.751,
+  "azimuth": -0.1556,
+  "elevation": 0.6689,
+  "distance": 1.0218
+ },
+ "obj_src": [
+  0.0805,
+  0.0582,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0299,
+  0.059,
+  0.835
+ ],
+ "obj_travel": 0.11034,
+ "obj_final": [
+  -0.02983,
+  0.0561,
+  0.83497
+ ],
+ "obj_start": [
+  0.08049,
+  0.05822,
+  0.83493
+ ],
+ "obj_lift": 0.10145,
+ "max_obj_step": 0.02377,
+ "max_track": 0.02729,
+ "finite": true,
+ "state_min": 0.00787,
+ "state_max": 3.10098,
+ "eef_max_step": 0.0256,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0029,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00491,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

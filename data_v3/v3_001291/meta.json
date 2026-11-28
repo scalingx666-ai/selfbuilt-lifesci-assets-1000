@@ -1,0 +1,113 @@
+{
+ "seed": 1291,
+ "asset_id": "analytical_balance",
+ "name_en": "analytical_balance",
+ "name_zh": "万分之一电子天平",
+ "archetype": "balance",
+ "robot_kind": "arm_scara",
+ "path": "v3_001291",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5b16ce025222cbdd38cd31d90ed58fc1b2c67b84eec3f8bc9f543991e36fbb60",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2837,
+   0.2036,
+   0.8
+  ],
+  "main_yaw": 0.9118,
+  "main_scale": 0.87851,
+  "bg": [
+   {
+    "id": "audiology_test_system",
+    "x": -0.1755,
+    "y": -0.1323,
+    "z": 0.8,
+    "yaw": -0.5551,
+    "scale": 0.06137
+   },
+   {
+    "id": "high_speed_refrigerated_centrifuge",
+    "x": -0.3767,
+    "y": -0.1433,
+    "z": 0.8,
+    "yaw": -0.5376,
+    "scale": 0.28922
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.34401,
+   0.73253,
+   1.48846
+  ],
+  "quat": [
+   -0.19015,
+   -0.09573,
+   0.43938,
+   0.87271
+  ],
+  "fovy": 45.152,
+  "azimuth": 1.9999,
+  "elevation": 0.353,
+  "distance": 0.8533
+ },
+ "obj_src": [
+  0.0621,
+  -0.0526,
+  0.835
+ ],
+ "obj_dst": [
+  -0.037,
+  -0.1334,
+  0.835
+ ],
+ "obj_travel": 0.12846,
+ "obj_final": [
+  -0.03772,
+  -0.13346,
+  0.83493
+ ],
+ "obj_start": [
+  0.06209,
+  -0.05258,
+  0.83494
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02072,
+ "max_track": 0.02888,
+ "finite": true,
+ "state_min": -2.06957,
+ "state_max": 0.10148,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00072,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

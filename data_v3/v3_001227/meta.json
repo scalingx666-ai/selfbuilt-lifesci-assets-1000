@@ -1,0 +1,114 @@
+{
+ "seed": 1227,
+ "asset_id": "pure_water_machine",
+ "name_en": "pure_water_machine",
+ "name_zh": "纯水机",
+ "archetype": "water_system",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001227",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b086026d2b846c23f4dec20de85e25832edfc80266fa8c811c54840987006f07",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3173,
+   -0.0018,
+   0.8
+  ],
+  "main_yaw": 0.2173,
+  "main_scale": 0.15243,
+  "bg": [
+   {
+    "id": "western_blot_imager",
+    "x": -0.1563,
+    "y": -0.0631,
+    "z": 0.8,
+    "yaw": -0.5736,
+    "scale": 0.08538
+   },
+   {
+    "id": "culture_dish",
+    "x": -0.2332,
+    "y": 0.2337,
+    "z": 0.8,
+    "yaw": 0.3192,
+    "scale": 0.53725
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17207,
+   0.82383,
+   1.88626
+  ],
+  "quat": [
+   0.0846,
+   0.02958,
+   0.32873,
+   0.94016
+  ],
+  "fovy": 45.742,
+  "azimuth": 1.3913,
+  "elevation": 0.6782,
+  "distance": 1.0142
+ },
+ "obj_src": [
+  0.1413,
+  0.1018,
+  0.835
+ ],
+ "obj_dst": [
+  0.0003,
+  0.1291,
+  0.835
+ ],
+ "obj_travel": 0.14532,
+ "obj_final": [
+  -0.00171,
+  0.1277,
+  0.83498
+ ],
+ "obj_start": [
+  0.14129,
+  0.1018,
+  0.83493
+ ],
+ "obj_lift": 0.14217,
+ "max_obj_step": 0.03218,
+ "max_track": 0.03337,
+ "finite": true,
+ "state_min": 0.00819,
+ "state_max": 3.09961,
+ "eef_max_step": 0.03503,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00245,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

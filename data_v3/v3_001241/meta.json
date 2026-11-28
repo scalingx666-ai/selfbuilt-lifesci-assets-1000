@@ -1,0 +1,113 @@
+{
+ "seed": 1241,
+ "asset_id": "labeler",
+ "name_en": "labeler",
+ "name_zh": "贴标机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001241",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7df11143f6f7bfd97993d0f584a568cec10fc0dcc8ae47069e3b0c504a619587",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3735,
+   -0.061,
+   0.8
+  ],
+  "main_yaw": 1.3841,
+  "main_scale": 0.3277,
+  "bg": [
+   {
+    "id": "urinalysis_analyzer",
+    "x": -0.1632,
+    "y": 0.1401,
+    "z": 0.8,
+    "yaw": -0.8031,
+    "scale": 0.19444
+   },
+   {
+    "id": "ground_resistance_tester",
+    "x": -0.3349,
+    "y": 0.1567,
+    "z": 0.8,
+    "yaw": 1.0036,
+    "scale": 0.1852
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.84558,
+   0.16539,
+   1.73308
+  ],
+  "quat": [
+   0.55457,
+   0.24397,
+   0.32036,
+   0.72822
+  ],
+  "fovy": 42.601,
+  "azimuth": 0.2691,
+  "elevation": 0.481,
+  "distance": 1.0335
+ },
+ "obj_src": [
+  0.0565,
+  -0.1118,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0487,
+  -0.14,
+  0.835
+ ],
+ "obj_travel": 0.1094,
+ "obj_final": [
+  -0.04909,
+  -0.1404,
+  0.83494
+ ],
+ "obj_start": [
+  0.0565,
+  -0.1118,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02948,
+ "finite": true,
+ "state_min": -2.14945,
+ "state_max": 0.43053,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00056,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
