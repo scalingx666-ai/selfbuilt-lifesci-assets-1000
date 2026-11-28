@@ -1,0 +1,96 @@
+{
+ "seed": 604,
+ "asset_id": "hysteroscopy_system",
+ "name_en": "hysteroscopy_system",
+ "name_zh": "宫腔镜系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.114,
+  "main_pos": [
+   -0.2392,
+   -0.0589,
+   0.8
+  ],
+  "yaw": -1.5832,
+  "base": [
+   0.3,
+   0.0393,
+   0.8
+  ],
+  "bg_ids": [
+   "static_detector",
+   "focused_ultrasound_therapy_system"
+  ],
+  "op": [
+   0.1221,
+   -0.0388,
+   0.818
+  ],
+  "op2": [
+   -0.0557,
+   -0.0401,
+   0.818
+  ],
+  "obj_src": [
+   0.1221,
+   -0.0388,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0557,
+   -0.0401,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.99796,
+   -0.68155,
+   1.29919
+  ],
+  "quat": [
+   0.73624,
+   0.52453,
+   -0.2481,
+   -0.34823
+  ],
+  "fovy": 60.468,
+  "azimuth": -2.4544,
+  "elevation": 0.3327,
+  "distance": 1.0385
+ },
+ "path": "hy_000604",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ea70c7873f5da43911475ad9318a7cabe71c5994e0c615d5e1eb070d7a5bb4b5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.8832,
+ "obj_lift": 0.0027,
+ "max_obj_step": 0.1705,
+ "max_track": 0.1872,
+ "eef_max_step": 0.0404,
+ "grasp_success": false,
+ "finite": true
+}

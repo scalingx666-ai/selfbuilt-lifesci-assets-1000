@@ -1,0 +1,95 @@
+{
+ "seed": 548,
+ "asset_id": "bending_testing_machine",
+ "name_en": "bending_testing_machine",
+ "name_zh": "弯曲试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.13444,
+  "main_pos": [
+   -0.1689,
+   0.0218,
+   0.8
+  ],
+  "yaw": 0.1373,
+  "base": [
+   0.3,
+   0.0028,
+   0.8
+  ],
+  "bg_ids": [
+   "protein_extract_aliquoter",
+   "microsurgical_instruments"
+  ],
+  "op": [
+   0.0911,
+   -0.067,
+   0.818
+  ],
+  "op2": [
+   -0.0463,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0911,
+   -0.067,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0463,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.52768,
+   -0.76271,
+   1.60891
+  ],
+  "quat": [
+   0.81656,
+   0.45508,
+   0.17289,
+   0.31022
+  ],
+  "fovy": 46.526,
+  "azimuth": -0.8447,
+  "elevation": 0.5539,
+  "distance": 1.2336
+ },
+ "path": "hy_000548",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "8c6414359e31406c0f84cd4885ba6d7624fb7ad6f52247dd8f6f78af51a3f6ef",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1272,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0196,
+ "max_track": 0.4406,
+ "eef_max_step": 0.4519,
+ "grasp_success": false,
+ "finite": true
+}

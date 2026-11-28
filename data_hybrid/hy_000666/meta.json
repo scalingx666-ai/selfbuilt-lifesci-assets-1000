@@ -1,0 +1,95 @@
+{
+ "seed": 666,
+ "asset_id": "ultrasound_diagnostic_system",
+ "name_en": "ultrasound_diagnostic_system",
+ "name_zh": "超声诊断仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.1603,
+  "main_pos": [
+   -0.1739,
+   0.0051,
+   0.8
+  ],
+  "yaw": 0.7159,
+  "base": [
+   0.3,
+   -0.0033,
+   0.8
+  ],
+  "bg_ids": [
+   "road_roughness_profilometer",
+   "mortar_mixer"
+  ],
+  "op": [
+   0.0839,
+   -0.0431,
+   0.818
+  ],
+  "op2": [
+   -0.0551,
+   -0.0507,
+   0.818
+  ],
+  "obj_src": [
+   0.0839,
+   -0.0431,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0551,
+   -0.0507,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.58452,
+   0.08467,
+   1.98311
+  ],
+  "quat": [
+   0.63515,
+   0.21068,
+   0.23395,
+   0.70531
+  ],
+  "fovy": 60.843,
+  "azimuth": 0.1046,
+  "elevation": 0.9302,
+  "distance": 1.2761
+ },
+ "path": "hy_000666",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "35a864fb51ff1b1d4b954c386ae7231484c84d99ae67baf6e7de83a6923b0fbb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0823,
+ "obj_lift": 0.0006,
+ "max_obj_step": 0.0659,
+ "max_track": 0.1784,
+ "eef_max_step": 0.0489,
+ "grasp_success": false,
+ "finite": true
+}

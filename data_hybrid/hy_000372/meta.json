@@ -1,0 +1,93 @@
+{
+ "seed": 372,
+ "asset_id": "level",
+ "name_en": "level",
+ "name_zh": "水准仪",
+ "archetype": "bench_rig",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.21822,
+  "main_pos": [
+   -0.1625,
+   -0.0369,
+   0.8
+  ],
+  "yaw": -2.8342,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "cleanroom_validation_system",
+   "portable_spirometer"
+  ],
+  "op": [
+   0.1271,
+   0.0462,
+   0.818
+  ],
+  "op2": [
+   -0.0161,
+   -0.0194,
+   0.818
+  ],
+  "obj_src": [
+   0.1271,
+   0.0462,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0161,
+   -0.0194,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.09267,
+   -1.12993,
+   1.63936
+  ],
+  "quat": [
+   0.79298,
+   0.50198,
+   -0.18467,
+   -0.29173
+  ],
+  "fovy": 48.187,
+  "azimuth": -2.2758,
+  "elevation": 0.4421,
+  "distance": 1.5879
+ },
+ "path": "hy_000372",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "357a387fd44c1a971d61dbcfd03c778be7e7421b1b57e1df99a57bfa9ea18109",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0352,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0162,
+ "max_track": 0.0416,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

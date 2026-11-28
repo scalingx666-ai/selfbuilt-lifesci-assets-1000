@@ -1,0 +1,96 @@
+{
+ "seed": 930,
+ "asset_id": "slide_scanning_digital_pathology_system",
+ "name_en": "slide_scanning_digital_pathology_system",
+ "name_zh": "玻片扫描与数字病理系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.10283,
+  "main_pos": [
+   -0.1352,
+   -0.0387,
+   0.8
+  ],
+  "yaw": 2.667,
+  "base": [
+   0.3,
+   -0.0349,
+   0.8
+  ],
+  "bg_ids": [
+   "analyzer_pure_water_unit",
+   "image_processing_workstation"
+  ],
+  "op": [
+   0.0973,
+   0.0142,
+   0.818
+  ],
+  "op2": [
+   -0.0643,
+   0.0339,
+   0.818
+  ],
+  "obj_src": [
+   0.0973,
+   0.0142,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0643,
+   0.0339,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.42603,
+   0.01075,
+   1.73681
+  ],
+  "quat": [
+   0.64237,
+   0.20841,
+   0.2276,
+   0.70151
+  ],
+  "fovy": 56.081,
+  "azimuth": 0.088,
+  "elevation": 0.9433,
+  "distance": 0.9596
+ },
+ "path": "hy_000930",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5796daf9929f023a96f4cc90142ab46097e4254d7651d61c8a09edeb8378a4f3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0153,
+ "obj_lift": 0.0028,
+ "max_obj_step": 0.0207,
+ "max_track": 0.2544,
+ "eef_max_step": 0.0351,
+ "grasp_success": false,
+ "finite": true
+}

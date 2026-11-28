@@ -1,0 +1,96 @@
+{
+ "seed": 1000,
+ "asset_id": "traffic_sign_inspection_system",
+ "name_en": "traffic_sign_inspection_system",
+ "name_zh": "交通标志标牌检测设备",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.23708,
+  "main_pos": [
+   -0.1675,
+   -0.0035,
+   0.8
+  ],
+  "yaw": -1.8645,
+  "base": [
+   0.3,
+   0.0041,
+   0.8
+  ],
+  "bg_ids": [
+   "clean_bench",
+   "rinsing_machine"
+  ],
+  "op": [
+   0.097,
+   -0.0618,
+   0.818
+  ],
+  "op2": [
+   -0.0399,
+   -0.0212,
+   0.818
+  ],
+  "obj_src": [
+   0.097,
+   -0.0618,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0399,
+   -0.0212,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64473,
+   0.80944,
+   1.97647
+  ],
+  "quat": [
+   0.34874,
+   0.15712,
+   0.37954,
+   0.84241
+  ],
+  "fovy": 61.495,
+  "azimuth": 0.7858,
+  "elevation": 0.7242,
+  "distance": 1.5342
+ },
+ "path": "hy_001000",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c091a77ec676a9786c99b7681824e2a9b7acda7489158fc78e132002ebe88949",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1749,
+ "obj_lift": 0.0077,
+ "max_obj_step": 0.0184,
+ "max_track": 0.31,
+ "eef_max_step": 0.045,
+ "grasp_success": true,
+ "finite": true
+}

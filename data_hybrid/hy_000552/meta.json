@@ -1,0 +1,93 @@
+{
+ "seed": 552,
+ "asset_id": "viral_nucleic_acid_extractor",
+ "name_en": "viral_nucleic_acid_extractor",
+ "name_zh": "病毒核酸提取仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.30522,
+  "main_pos": [
+   -0.2099,
+   0.0013,
+   0.8
+  ],
+  "yaw": 1.2527,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "automated_pcr_prep_workstation",
+   "syringe_pump"
+  ],
+  "op": [
+   0.1059,
+   -0.0826,
+   0.818
+  ],
+  "op2": [
+   -0.0517,
+   -0.0885,
+   0.818
+  ],
+  "obj_src": [
+   0.1059,
+   -0.0826,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0517,
+   -0.0885,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46381,
+   -1.20369,
+   1.40573
+  ],
+  "quat": [
+   0.81423,
+   0.57121,
+   -0.05953,
+   -0.08486
+  ],
+  "fovy": 54.256,
+  "azimuth": -1.7785,
+  "elevation": 0.3473,
+  "distance": 1.3096
+ },
+ "path": "hy_000552",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "eda67c395349b133dbfe341c7ba188afa804874a28a057d06f9e1aaba4b17359",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0353,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0135,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

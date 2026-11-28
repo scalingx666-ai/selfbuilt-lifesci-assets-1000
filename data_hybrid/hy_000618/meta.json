@@ -1,0 +1,94 @@
+{
+ "seed": 618,
+ "asset_id": "water_storage_tank",
+ "name_en": "water_storage_tank",
+ "name_zh": "水储罐",
+ "archetype": "gas_cylinder",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.19363,
+  "main_pos": [
+   -0.1656,
+   -0.0294,
+   0.8
+  ],
+  "yaw": 0.4379,
+  "base": [
+   0.3,
+   -0.015,
+   0.8
+  ],
+  "bg_ids": [
+   "automatic_cell_counter",
+   "differential_pressure_gauge"
+  ],
+  "op": [
+   0.1175,
+   -0.0039,
+   0.818
+  ],
+  "op2": [
+   -0.0082,
+   -0.0589,
+   0.818
+  ],
+  "obj_src": [
+   0.1175,
+   -0.0039,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0082,
+   -0.0589,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.36679,
+   -0.01074,
+   1.75323
+  ],
+  "quat": [
+   0.61785,
+   0.33243,
+   -0.33762,
+   -0.62751
+  ],
+  "fovy": 60.766,
+  "azimuth": 3.1261,
+  "elevation": 0.5836,
+  "distance": 1.4396
+ },
+ "path": "hy_000618",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "01fd5ed5c5242b5e9914e666cc71befcab8c43192f02a34768b434b71428d883",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1251,
+ "obj_lift": 0.0073,
+ "max_obj_step": 0.0339,
+ "max_track": 0.9544,
+ "eef_max_step": 0.6284,
+ "grasp_success": true,
+ "finite": true
+}

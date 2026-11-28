@@ -1,0 +1,93 @@
+{
+ "seed": 743,
+ "asset_id": "virus_amplification_system",
+ "name_en": "virus_amplification_system",
+ "name_zh": "病毒扩增培养装置",
+ "archetype": "bioreactor",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.1592,
+  "main_pos": [
+   -0.2366,
+   -0.0422,
+   0.8
+  ],
+  "yaw": -2.0923,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "incubation_chamber",
+   "lyophilizing_concentrator"
+  ],
+  "op": [
+   0.1192,
+   0.0573,
+   0.818
+  ],
+  "op2": [
+   -0.0039,
+   0.0842,
+   0.818
+  ],
+  "obj_src": [
+   0.1192,
+   0.0573,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0039,
+   0.0842,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84689,
+   -0.5306,
+   1.96233
+  ],
+  "quat": [
+   0.85237,
+   0.29306,
+   -0.14082,
+   -0.40958
+  ],
+  "fovy": 53.244,
+  "azimuth": -2.4667,
+  "elevation": 0.9085,
+  "distance": 1.2711
+ },
+ "path": "hy_000743",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "52bd68c303d12a6a6f7704b979e11e4460ef6add0ac1ed9e5a1227ebd420443d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0143,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

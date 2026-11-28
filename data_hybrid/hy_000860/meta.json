@@ -1,0 +1,96 @@
+{
+ "seed": 860,
+ "asset_id": "aerosol_monitor",
+ "name_en": "aerosol_monitor",
+ "name_zh": "气溶胶监测仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.12795,
+  "main_pos": [
+   -0.1294,
+   0.0474,
+   0.8
+  ],
+  "yaw": -0.8219,
+  "base": [
+   0.3,
+   -0.039,
+   0.8
+  ],
+  "bg_ids": [
+   "animal_room_environment_monitor",
+   "individually_ventilated_cage"
+  ],
+  "op": [
+   0.1027,
+   -0.0585,
+   0.818
+  ],
+  "op2": [
+   -0.0227,
+   -0.0249,
+   0.818
+  ],
+  "obj_src": [
+   0.1027,
+   -0.0585,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0227,
+   -0.0249,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.09725,
+   0.6437,
+   1.9374
+  ],
+  "quat": [
+   -0.44313,
+   -0.20341,
+   0.36422,
+   0.79348
+  ],
+  "fovy": 54.691,
+  "azimuth": 2.5894,
+  "elevation": 0.7101,
+  "distance": 1.4992
+ },
+ "path": "hy_000860",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e53b51e183de3f883a817847910a93d6ecca9df7d5694b11aee450747672a090",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1917,
+ "obj_lift": 0.0026,
+ "max_obj_step": 0.0137,
+ "max_track": 0.1642,
+ "eef_max_step": 0.046,
+ "grasp_success": false,
+ "finite": true
+}

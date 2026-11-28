@@ -1,0 +1,95 @@
+{
+ "seed": 802,
+ "asset_id": "ultracentrifuge",
+ "name_en": "ultracentrifuge",
+ "name_zh": "超速离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.70114,
+  "main_pos": [
+   -0.1908,
+   -0.0484,
+   0.8
+  ],
+  "yaw": -2.4005,
+  "base": [
+   0.3,
+   -0.0015,
+   0.8
+  ],
+  "bg_ids": [
+   "peel_strength_tester",
+   "grossing_station"
+  ],
+  "op": [
+   0.117,
+   -0.0351,
+   0.818
+  ],
+  "op2": [
+   -0.0184,
+   -0.1139,
+   0.818
+  ],
+  "obj_src": [
+   0.117,
+   -0.0351,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0184,
+   -0.1139,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.04697,
+   1.00283,
+   1.88916
+  ],
+  "quat": [
+   0.06189,
+   0.02807,
+   0.41208,
+   0.90861
+  ],
+  "fovy": 47.425,
+  "azimuth": 1.4348,
+  "elevation": 0.7192,
+  "distance": 1.4104
+ },
+ "path": "hy_000802",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d5e140a9abbbb4f18ff9cdff28bad2f3b13ce2ab2ac4cefa1ff842876b573df9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0337,
+ "obj_lift": 0.0025,
+ "max_obj_step": 0.0502,
+ "max_track": 0.1499,
+ "eef_max_step": 0.0471,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,95 @@
+{
+ "seed": 734,
+ "asset_id": "ventilator",
+ "name_en": "ventilator",
+ "name_zh": "呼吸机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.10353,
+  "main_pos": [
+   -0.128,
+   0.0082,
+   0.8
+  ],
+  "yaw": 0.7485,
+  "base": [
+   0.3,
+   0.017,
+   0.8
+  ],
+  "bg_ids": [
+   "tablet_counting_machine",
+   "pathology_image_analysis_workstation"
+  ],
+  "op": [
+   0.0663,
+   -0.0992,
+   0.818
+  ],
+  "op2": [
+   -0.0594,
+   -0.0989,
+   0.818
+  ],
+  "obj_src": [
+   0.0663,
+   -0.0992,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0594,
+   -0.0989,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.1277,
+   -0.92138,
+   1.69862
+  ],
+  "quat": [
+   0.88864,
+   0.43866,
+   0.05922,
+   0.11998
+  ],
+  "fovy": 56.594,
+  "azimuth": -1.3024,
+  "elevation": 0.6537,
+  "distance": 1.2146
+ },
+ "path": "hy_000734",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c03f1aad01dadab120f43202b3868407f79b0fcc8ebb8830c0421e47e1a552a2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0838,
+ "obj_lift": 0.0019,
+ "max_obj_step": 0.1693,
+ "max_track": 0.1205,
+ "eef_max_step": 0.0483,
+ "grasp_success": false,
+ "finite": true
+}

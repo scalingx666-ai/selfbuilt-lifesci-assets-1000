@@ -1,0 +1,93 @@
+{
+ "seed": 547,
+ "asset_id": "torque_balance",
+ "name_en": "torque_balance",
+ "name_zh": "扭力天平",
+ "archetype": "balance",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.76987,
+  "main_pos": [
+   -0.1666,
+   0.0596,
+   0.8
+  ],
+  "yaw": -0.148,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "balance_function_analyzer",
+   "temperature_rise_test_chamber"
+  ],
+  "op": [
+   0.1221,
+   -0.0696,
+   0.818
+  ],
+  "op2": [
+   -0.037,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1221,
+   -0.0696,
+   0.826
+  ],
+  "obj_dst": [
+   -0.037,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.70769,
+   0.19183,
+   1.65428
+  ],
+  "quat": [
+   0.58644,
+   0.28515,
+   0.33153,
+   0.68181
+  ],
+  "fovy": 43.238,
+  "azimuth": 0.1501,
+  "elevation": 0.6656,
+  "distance": 1.1242
+ },
+ "path": "hy_000547",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "776cb632149539e8ca4a481fc8f44c175213a84a2b0b3563c2b6e396d449906e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0348,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0177,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

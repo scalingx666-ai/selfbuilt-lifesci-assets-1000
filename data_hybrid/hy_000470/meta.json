@@ -1,0 +1,93 @@
+{
+ "seed": 470,
+ "asset_id": "cryostat",
+ "name_en": "cryostat",
+ "name_zh": "冷冻切片机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.10397,
+  "main_pos": [
+   -0.2261,
+   -0.038,
+   0.8
+  ],
+  "yaw": -1.3282,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "microbial_id_ms_system",
+   "vitamin_analyzer"
+  ],
+  "op": [
+   0.0673,
+   0.0396,
+   0.818
+  ],
+  "op2": [
+   -0.0704,
+   0.0576,
+   0.818
+  ],
+  "obj_src": [
+   0.0673,
+   0.0396,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0704,
+   0.0576,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67041,
+   1.25893,
+   1.49677
+  ],
+  "quat": [
+   -0.13569,
+   -0.09259,
+   0.556,
+   0.81479
+  ],
+  "fovy": 52.483,
+  "azimuth": 1.9008,
+  "elevation": 0.3732,
+  "distance": 1.4722
+ },
+ "path": "hy_000470",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "85820460d1c854a78068d9fa2cbe27c59634890b95cfad92d695dd2040bca6d7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0279,
+ "obj_lift": 0.001,
+ "max_obj_step": 0.021,
+ "max_track": 0.2365,
+ "eef_max_step": 0.0954,
+ "grasp_success": false,
+ "finite": true
+}

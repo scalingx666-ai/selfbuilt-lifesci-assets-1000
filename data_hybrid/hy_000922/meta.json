@@ -1,0 +1,94 @@
+{
+ "seed": 922,
+ "asset_id": "automated_nucleic_acid_extraction_workstation",
+ "name_en": "automated_nucleic_acid_extraction_workstation",
+ "name_zh": "自动核酸提取工作站",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.13803,
+  "main_pos": [
+   -0.2328,
+   -0.0078,
+   0.8
+  ],
+  "yaw": 0.1881,
+  "base": [
+   0.3,
+   -0.0333,
+   0.8
+  ],
+  "bg_ids": [
+   "incubation_chamber",
+   "cleanroom_validation_system"
+  ],
+  "op": [
+   0.1189,
+   -0.0979,
+   0.818
+  ],
+  "op2": [
+   -0.0145,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1189,
+   -0.0979,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0145,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.65546,
+   -0.6222,
+   1.79691
+  ],
+  "quat": [
+   0.89242,
+   0.33992,
+   -0.10562,
+   -0.27729
+  ],
+  "fovy": 59.303,
+  "azimuth": -2.1733,
+  "elevation": 0.8429,
+  "distance": 1.121
+ },
+ "path": "hy_000922",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "08230da808d03a194f23068c97253c181c457331beb19f4129b61d73fde744b7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9126,
+ "obj_lift": 0.0027,
+ "max_obj_step": 0.169,
+ "max_track": 0.0766,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

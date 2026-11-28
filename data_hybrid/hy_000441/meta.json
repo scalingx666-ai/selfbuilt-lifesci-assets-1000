@@ -1,0 +1,95 @@
+{
+ "seed": 441,
+ "asset_id": "spiral_plating_inoculator",
+ "name_en": "spiral_plating_inoculator",
+ "name_zh": "螺旋接种接种器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.31899,
+  "main_pos": [
+   -0.1742,
+   0.0071,
+   0.8
+  ],
+  "yaw": 2.6214,
+  "base": [
+   0.3,
+   -0.0137,
+   0.8
+  ],
+  "bg_ids": [
+   "deflection_measuring_device",
+   "decoction_machine"
+  ],
+  "op": [
+   0.0931,
+   -0.0724,
+   0.818
+  ],
+  "op2": [
+   -0.0679,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0931,
+   -0.0724,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0679,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.06376,
+   0.65394,
+   1.5556
+  ],
+  "quat": [
+   0.4323,
+   0.28562,
+   0.47149,
+   0.71361
+  ],
+  "fovy": 42.602,
+  "azimuth": 0.4815,
+  "elevation": 0.4031,
+  "distance": 1.5185
+ },
+ "path": "hy_000441",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ce7c8005b45c06a02dda11cda0af91a3324bbe93e3a4320c63be7b6681865f85",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.4014,
+ "obj_lift": 0.0206,
+ "max_obj_step": 0.1998,
+ "max_track": 0.1994,
+ "eef_max_step": 0.0472,
+ "grasp_success": true,
+ "finite": true
+}

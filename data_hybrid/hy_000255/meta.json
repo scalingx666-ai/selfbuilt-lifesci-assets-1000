@@ -1,0 +1,93 @@
+{
+ "seed": 255,
+ "asset_id": "laminar_flow_hood",
+ "name_en": "laminar_flow_hood",
+ "name_zh": "生物安全柜内层流罩",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.16369,
+  "main_pos": [
+   -0.1827,
+   0.0334,
+   0.8
+  ],
+  "yaw": 0.5113,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "diagnostic_display",
+   "colony_counter"
+  ],
+  "op": [
+   0.1018,
+   0.0321,
+   0.818
+  ],
+  "op2": [
+   -0.0264,
+   0.103,
+   0.818
+  ],
+  "obj_src": [
+   0.1018,
+   0.0321,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0264,
+   0.103,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.31064,
+   0.80288,
+   1.48661
+  ],
+  "quat": [
+   0.24347,
+   0.14071,
+   0.4802,
+   0.83086
+  ],
+  "fovy": 48.656,
+  "azimuth": 1.0007,
+  "elevation": 0.5227,
+  "distance": 1.0549
+ },
+ "path": "hy_000255",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2f5380bf4f3b7a3dfe531d32fb2593204de6c81d0918f70328d72cc63e3862ee",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 4.0487,
+ "eef_max_step": 0.1173,
+ "grasp_success": false,
+ "finite": true
+}

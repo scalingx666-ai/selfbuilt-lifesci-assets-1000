@@ -1,0 +1,95 @@
+{
+ "seed": 897,
+ "asset_id": "spatial_transcriptomics_slicer",
+ "name_en": "spatial_transcriptomics_slicer",
+ "name_zh": "空间转录组切片处理设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.46492,
+  "main_pos": [
+   -0.2057,
+   0.0113,
+   0.8
+  ],
+  "yaw": -2.2465,
+  "base": [
+   0.3,
+   0.0269,
+   0.8
+  ],
+  "bg_ids": [
+   "reagent_cabinet",
+   "medical_gas_terminal"
+  ],
+  "op": [
+   0.1205,
+   0.0136,
+   0.818
+  ],
+  "op2": [
+   -0.0521,
+   0.0177,
+   0.818
+  ],
+  "obj_src": [
+   0.1205,
+   0.0136,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0521,
+   0.0177,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.28978,
+   -0.84042,
+   1.49712
+  ],
+  "quat": [
+   0.74247,
+   0.50756,
+   -0.24671,
+   -0.3609
+  ],
+  "fovy": 49.596,
+  "azimuth": -2.4757,
+  "elevation": 0.3715,
+  "distance": 1.4796
+ },
+ "path": "hy_000897",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "37b2ce76f275e1969db171544be533f997543504530007550ba33e406fb80ae2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9571,
+ "obj_lift": 0.0202,
+ "max_obj_step": 0.1803,
+ "max_track": 0.1495,
+ "eef_max_step": 0.0524,
+ "grasp_success": true,
+ "finite": true
+}

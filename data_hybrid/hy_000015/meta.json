@@ -1,0 +1,93 @@
+{
+ "seed": 15,
+ "asset_id": "universal_testing_machine",
+ "name_en": "universal_testing_machine",
+ "name_zh": "万能试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.18265,
+  "main_pos": [
+   -0.1421,
+   -0.0187,
+   0.8
+  ],
+  "yaw": -2.8599,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "step_down_test_apparatus",
+   "asphalt_mixing_plant"
+  ],
+  "op": [
+   0.1,
+   -0.0708,
+   0.818
+  ],
+  "op2": [
+   -0.0631,
+   -0.0955,
+   0.818
+  ],
+  "obj_src": [
+   0.1,
+   -0.0708,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0631,
+   -0.0955,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75661,
+   -0.76445,
+   1.52504
+  ],
+  "quat": [
+   0.76685,
+   0.48087,
+   0.22583,
+   0.36014
+  ],
+  "fovy": 60.894,
+  "azimuth": -0.6927,
+  "elevation": 0.4506,
+  "distance": 1.2974
+ },
+ "path": "hy_000015",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9f9351a8c21f76e89839ee0f617fdda6a024bfc3fd85d291964492c52718c511",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0005,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 1.2412,
+ "eef_max_step": 0.1278,
+ "grasp_success": false,
+ "finite": true
+}

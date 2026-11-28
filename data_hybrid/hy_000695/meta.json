@@ -1,0 +1,93 @@
+{
+ "seed": 695,
+ "asset_id": "digital_radiography_system",
+ "name_en": "digital_radiography_system",
+ "name_zh": "DR 系统",
+ "archetype": "imager",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.1924,
+  "main_pos": [
+   -0.2019,
+   0.0538,
+   0.8
+  ],
+  "yaw": 2.0687,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "visible_light_transmittance_meter",
+   "flue_gas_analyzer"
+  ],
+  "op": [
+   0.102,
+   0.0448,
+   0.818
+  ],
+  "op2": [
+   -0.0366,
+   0.0505,
+   0.818
+  ],
+  "obj_src": [
+   0.102,
+   0.0448,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0366,
+   0.0505,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7499,
+   -0.67397,
+   1.74742
+  ],
+  "quat": [
+   0.78902,
+   0.42562,
+   0.21034,
+   0.38994
+  ],
+  "fovy": 54.009,
+  "azimuth": -0.6528,
+  "elevation": 0.5814,
+  "distance": 1.4337
+ },
+ "path": "hy_000695",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a4bfc26f59650146c2b278ee3135b4b9eebf102ee2a1ed9bab7fdc7bd1d82d85",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2439,
+ "eef_max_step": 0.0982,
+ "grasp_success": false,
+ "finite": true
+}

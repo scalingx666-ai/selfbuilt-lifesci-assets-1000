@@ -1,0 +1,94 @@
+{
+ "seed": 929,
+ "asset_id": "particulate_matter_sampler",
+ "name_en": "particulate_matter_sampler",
+ "name_zh": "颗粒物采样器",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.142,
+  "main_pos": [
+   -0.1731,
+   0.0321,
+   0.8
+  ],
+  "yaw": -2.2279,
+  "base": [
+   0.3,
+   -0.0306,
+   0.8
+  ],
+  "bg_ids": [
+   "ultrafiltration_centrifugal_filter",
+   "medical_waste_microwave_disinfector"
+  ],
+  "op": [
+   0.1023,
+   0.0749,
+   0.818
+  ],
+  "op2": [
+   -0.023,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1023,
+   0.0749,
+   0.826
+  ],
+  "obj_dst": [
+   -0.023,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10354,
+   -0.81357,
+   1.80406
+  ],
+  "quat": [
+   0.92259,
+   0.38359,
+   0.01575,
+   0.03788
+  ],
+  "fovy": 47.617,
+  "azimuth": -1.4887,
+  "elevation": 0.7827,
+  "distance": 1.1969
+ },
+ "path": "hy_000929",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "230834813dcc3a5ab429fe4027287a42e7f4d2a822f72b53a024fe632c2f694b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9315,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.1805,
+ "max_track": 2.8246,
+ "eef_max_step": 0.7055,
+ "grasp_success": false,
+ "finite": true
+}

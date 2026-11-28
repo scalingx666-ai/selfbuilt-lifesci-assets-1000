@@ -1,0 +1,95 @@
+{
+ "seed": 158,
+ "asset_id": "anemometer",
+ "name_en": "anemometer",
+ "name_zh": "风速计",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 2.26899,
+  "main_pos": [
+   -0.1465,
+   0.0114,
+   0.8
+  ],
+  "yaw": 0.5945,
+  "base": [
+   0.3,
+   -0.0285,
+   0.8
+  ],
+  "bg_ids": [
+   "diagnostic_display",
+   "aliquoting_system"
+  ],
+  "op": [
+   0.112,
+   0.0971,
+   0.818
+  ],
+  "op2": [
+   -0.0288,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.112,
+   0.0971,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0288,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.13461,
+   1.01567,
+   2.02647
+  ],
+  "quat": [
+   0.00552,
+   0.00219,
+   0.36878,
+   0.9295
+  ],
+  "fovy": 43.853,
+  "azimuth": 1.5589,
+  "elevation": 0.8154,
+  "distance": 1.4649
+ },
+ "path": "hy_000158",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a2354209fa0d8d75c44b349ce2162ea0cca0aa0b4749d89c9533251f385fea97",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.4366,
+ "obj_lift": 0.0111,
+ "max_obj_step": 0.0752,
+ "max_track": 0.2333,
+ "eef_max_step": 0.0533,
+ "grasp_success": true,
+ "finite": true
+}

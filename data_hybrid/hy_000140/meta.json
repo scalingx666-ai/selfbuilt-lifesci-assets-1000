@@ -1,0 +1,93 @@
+{
+ "seed": 140,
+ "asset_id": "analyzer_pure_water_unit",
+ "name_en": "analyzer_pure_water_unit",
+ "name_zh": "生化分析仪纯水机",
+ "archetype": "water_system",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.15895,
+  "main_pos": [
+   -0.1654,
+   0.0249,
+   0.8
+  ],
+  "yaw": -1.7393,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "affinity_chromatography_system",
+   "flow_cell_sorter"
+  ],
+  "op": [
+   0.1024,
+   0.0117,
+   0.818
+  ],
+  "op2": [
+   -0.0457,
+   -0.0332,
+   0.818
+  ],
+  "obj_src": [
+   0.1024,
+   0.0117,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0457,
+   -0.0332,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.98199,
+   -0.51026,
+   1.36688
+  ],
+  "quat": [
+   0.73206,
+   0.488,
+   -0.26365,
+   -0.39551
+  ],
+  "fovy": 42.105,
+  "azimuth": -2.5615,
+  "elevation": 0.3949,
+  "distance": 1.0577
+ },
+ "path": "hy_000140",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "859855cf97294488f7d1e247c7ab1226092fb536273a5bed16da860a3c439eda",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0005,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1581,
+ "eef_max_step": 0.0647,
+ "grasp_success": false,
+ "finite": true
+}

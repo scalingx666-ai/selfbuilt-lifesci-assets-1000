@@ -1,0 +1,93 @@
+{
+ "seed": 480,
+ "asset_id": "concrete_mould",
+ "name_en": "concrete_mould",
+ "name_zh": "混凝土试模",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.81105,
+  "main_pos": [
+   -0.1656,
+   -0.0105,
+   0.8
+  ],
+  "yaw": 2.9924,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "window_airtightness_tester",
+   "noise_meter"
+  ],
+  "op": [
+   0.1113,
+   -0.0304,
+   0.818
+  ],
+  "op2": [
+   -0.0374,
+   0.0434,
+   0.818
+  ],
+  "obj_src": [
+   0.1113,
+   -0.0304,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0374,
+   0.0434,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.07372,
+   -1.00617,
+   1.92071
+  ],
+  "quat": [
+   0.91904,
+   0.39147,
+   0.01802,
+   0.04232
+  ],
+  "fovy": 61.283,
+  "azimuth": -1.4788,
+  "elevation": 0.7654,
+  "distance": 1.3866
+ },
+ "path": "hy_000480",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c1fefa4e8194bee732bbc547804c18eeba1e5d6bbf33984c1a102ea429f99f81",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.172,
+ "eef_max_step": 0.0725,
+ "grasp_success": false,
+ "finite": true
+}

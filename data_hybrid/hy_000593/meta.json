@@ -1,0 +1,94 @@
+{
+ "seed": 593,
+ "asset_id": "erythrocyte_sedimentation_analyzer",
+ "name_en": "erythrocyte_sedimentation_analyzer",
+ "name_zh": "血沉分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.38702,
+  "main_pos": [
+   -0.1358,
+   0.056,
+   0.8
+  ],
+  "yaw": -1.5886,
+  "base": [
+   0.3,
+   -0.0219,
+   0.8
+  ],
+  "bg_ids": [
+   "fluorescence_microscope",
+   "asphalt_mixing_plant"
+  ],
+  "op": [
+   0.0945,
+   -0.0951,
+   0.818
+  ],
+  "op2": [
+   -0.0414,
+   -0.0536,
+   0.818
+  ],
+  "obj_src": [
+   0.0945,
+   -0.0951,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0414,
+   -0.0536,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.0526,
+   -0.48301,
+   1.64622
+  ],
+  "quat": [
+   0.7622,
+   0.4153,
+   -0.23758,
+   -0.43604
+  ],
+  "fovy": 61.409,
+  "azimuth": -2.6101,
+  "elevation": 0.573,
+  "distance": 1.2657
+ },
+ "path": "hy_000593",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4547b0dc243193567d83c7f674c98839af545f23a941ac2b62a8057ffbd099ba",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0287,
+ "obj_lift": 0.0133,
+ "max_obj_step": 0.1727,
+ "max_track": 0.493,
+ "eef_max_step": 0.2443,
+ "grasp_success": true,
+ "finite": true
+}

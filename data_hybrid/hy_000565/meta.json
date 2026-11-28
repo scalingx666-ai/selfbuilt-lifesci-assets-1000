@@ -1,0 +1,93 @@
+{
+ "seed": 565,
+ "asset_id": "differential_pressure_gauge",
+ "name_en": "differential_pressure_gauge",
+ "name_zh": "压差计",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.18502,
+  "main_pos": [
+   -0.1733,
+   0.0572,
+   0.8
+  ],
+  "yaw": 1.6795,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "implant_device_tester",
+   "proctor_compaction_apparatus"
+  ],
+  "op": [
+   0.0779,
+   0.0043,
+   0.818
+  ],
+  "op2": [
+   -0.0739,
+   -0.0476,
+   0.818
+  ],
+  "obj_src": [
+   0.0779,
+   0.0043,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0739,
+   -0.0476,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75684,
+   -0.27162,
+   1.57537
+  ],
+  "quat": [
+   0.71395,
+   0.39613,
+   0.28012,
+   0.50487
+  ],
+  "fovy": 57.635,
+  "azimuth": -0.3398,
+  "elevation": 0.5577,
+  "distance": 1.1628
+ },
+ "path": "hy_000565",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "3be8d4f293a9f068ac580c05b963502312d855b1634653c1ab8978f45089aba6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.9925,
+ "eef_max_step": 0.0992,
+ "grasp_success": false,
+ "finite": true
+}

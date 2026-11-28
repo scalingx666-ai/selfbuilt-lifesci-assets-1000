@@ -1,0 +1,93 @@
+{
+ "seed": 971,
+ "asset_id": "dry_chemistry_analyzer",
+ "name_en": "dry_chemistry_analyzer",
+ "name_zh": "干化学生化分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.13333,
+  "main_pos": [
+   -0.1628,
+   0.0081,
+   0.8
+  ],
+  "yaw": 0.5022,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "cardiac_pacemaker",
+   "portable_spirometer"
+  ],
+  "op": [
+   0.0876,
+   0.0339,
+   0.818
+  ],
+  "op2": [
+   -0.0377,
+   0.0159,
+   0.818
+  ],
+  "obj_src": [
+   0.0876,
+   0.0339,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0377,
+   0.0159,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.94422,
+   0.39851,
+   1.51832
+  ],
+  "quat": [
+   0.48838,
+   0.30852,
+   0.43595,
+   0.6901
+  ],
+  "fovy": 54.217,
+  "azimuth": 0.3391,
+  "elevation": 0.444,
+  "distance": 1.2999
+ },
+ "path": "hy_000971",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d6aa327ce62604443b31f2c54250383c581b4aebc4207a2b4a2660da434b74d1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0,
+ "max_track": 0.6336,
+ "eef_max_step": 0.13,
+ "grasp_success": false,
+ "finite": true
+}

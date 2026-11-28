@@ -1,0 +1,95 @@
+{
+ "seed": 171,
+ "asset_id": "muffle_furnace_2",
+ "name_en": "muffle_furnace_2",
+ "name_zh": "马弗炉",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.39151,
+  "main_pos": [
+   -0.1489,
+   0.0051,
+   0.8
+  ],
+  "yaw": -1.4343,
+  "base": [
+   0.3,
+   0.0315,
+   0.8
+  ],
+  "bg_ids": [
+   "rebar_scanner",
+   "tension_tester"
+  ],
+  "op": [
+   0.1175,
+   0.0098,
+   0.818
+  ],
+  "op2": [
+   -0.0261,
+   0.0009,
+   0.818
+  ],
+  "obj_src": [
+   0.1175,
+   0.0098,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0261,
+   0.0009,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.06017,
+   0.12226,
+   2.18357
+  ],
+  "quat": [
+   0.62653,
+   0.20904,
+   -0.23764,
+   -0.71225
+  ],
+  "fovy": 60.779,
+  "azimuth": 3.0137,
+  "elevation": 0.9267,
+  "distance": 1.5301
+ },
+ "path": "hy_000171",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "0d8f208208afb509c9fc029c52b371eb674961cb379ee94b5dec74b98502d9ca",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1421,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0458,
+ "max_track": 0.3078,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

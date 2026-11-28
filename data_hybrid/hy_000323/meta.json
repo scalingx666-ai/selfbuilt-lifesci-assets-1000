@@ -1,0 +1,94 @@
+{
+ "seed": 323,
+ "asset_id": "vaporizer_anesthesia_machine",
+ "name_en": "vaporizer_anesthesia_machine",
+ "name_zh": "吸入式麻醉机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.10218,
+  "main_pos": [
+   -0.1398,
+   0.0569,
+   0.8
+  ],
+  "yaw": 1.5267,
+  "base": [
+   0.3,
+   -0.0315,
+   0.8
+  ],
+  "bg_ids": [
+   "small_animal_ventilator",
+   "rebound_hammer"
+  ],
+  "op": [
+   0.0685,
+   0.0418,
+   0.818
+  ],
+  "op2": [
+   -0.0879,
+   0.1146,
+   0.818
+  ],
+  "obj_src": [
+   0.0685,
+   0.0418,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0879,
+   0.1146,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.05634,
+   0.43734,
+   1.66941
+  ],
+  "quat": [
+   -0.49376,
+   -0.25398,
+   0.38042,
+   0.73958
+  ],
+  "fovy": 61.43,
+  "azimuth": 2.7481,
+  "elevation": 0.6206,
+  "distance": 1.2199
+ },
+ "path": "hy_000323",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "275ff5f8a24e310c9a5c3b0d0596c3c526ebc32140a086061a5dce3317ee43e6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0,
+ "max_track": 0.9032,
+ "eef_max_step": 0.5588,
+ "grasp_success": false,
+ "finite": true
+}

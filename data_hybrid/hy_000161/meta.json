@@ -1,0 +1,95 @@
+{
+ "seed": 161,
+ "asset_id": "hplc_system",
+ "name_en": "hplc_system",
+ "name_zh": "高效液相色谱仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.13116,
+  "main_pos": [
+   -0.1532,
+   -0.0315,
+   0.8
+  ],
+  "yaw": -1.5008,
+  "base": [
+   0.3,
+   -0.0032,
+   0.8
+  ],
+  "bg_ids": [
+   "waste_sampler",
+   "carbohydrate_analyzer"
+  ],
+  "op": [
+   0.1011,
+   -0.0654,
+   0.818
+  ],
+  "op2": [
+   -0.0664,
+   -0.1065,
+   0.818
+  ],
+  "obj_src": [
+   0.1011,
+   -0.0654,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0664,
+   -0.1065,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.92568,
+   -0.27917,
+   1.89412
+  ],
+  "quat": [
+   0.75679,
+   0.28274,
+   -0.20626,
+   -0.55207
+  ],
+  "fovy": 50.659,
+  "azimuth": -2.8313,
+  "elevation": 0.8557,
+  "distance": 1.2372
+ },
+ "path": "hy_000161",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "422d827cef86eb1585efc4e8b99aea0b04866d4094bdc234042cdc46e17d1627",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0779,
+ "obj_lift": 0.0043,
+ "max_obj_step": 0.187,
+ "max_track": 0.6048,
+ "eef_max_step": 0.6497,
+ "grasp_success": false,
+ "finite": true
+}

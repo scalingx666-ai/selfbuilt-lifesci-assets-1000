@@ -1,0 +1,95 @@
+{
+ "seed": 231,
+ "asset_id": "slide_warming_table",
+ "name_en": "slide_warming_table",
+ "name_zh": "摊片烤片机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.33632,
+  "main_pos": [
+   -0.1355,
+   -0.0415,
+   0.8
+  ],
+  "yaw": -0.5745,
+  "base": [
+   0.3,
+   0.0339,
+   0.8
+  ],
+  "bg_ids": [
+   "bending_testing_machine",
+   "slide_sealer"
+  ],
+  "op": [
+   0.0986,
+   -0.015,
+   0.818
+  ],
+  "op2": [
+   -0.0592,
+   -0.0733,
+   0.818
+  ],
+  "obj_src": [
+   0.0986,
+   -0.015,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0592,
+   -0.0733,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.95398,
+   0.96209,
+   1.75951
+  ],
+  "quat": [
+   -0.29294,
+   -0.16342,
+   0.45894,
+   0.82271
+  ],
+  "fovy": 58.255,
+  "azimuth": 2.2549,
+  "elevation": 0.5531,
+  "distance": 1.5219
+ },
+ "path": "hy_000231",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9ff685fb9d7dacf7f4ca77a37203a3ceaa34cafea29149619297130de7c10036",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0701,
+ "obj_lift": 0.0001,
+ "max_obj_step": 0.1798,
+ "max_track": 0.4829,
+ "eef_max_step": 0.1348,
+ "grasp_success": false,
+ "finite": true
+}

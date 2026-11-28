@@ -1,0 +1,95 @@
+{
+ "seed": 737,
+ "asset_id": "pathology_workstation",
+ "name_en": "pathology_workstation",
+ "name_zh": "病理工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.43607,
+  "main_pos": [
+   -0.2218,
+   -0.0087,
+   0.8
+  ],
+  "yaw": 2.3776,
+  "base": [
+   0.3,
+   0.022,
+   0.8
+  ],
+  "bg_ids": [
+   "vebe_consolidometer",
+   "infrared_therapy_unit"
+  ],
+  "op": [
+   0.0854,
+   0.0706,
+   0.818
+  ],
+  "op2": [
+   -0.0449,
+   0.0282,
+   0.818
+  ],
+  "obj_src": [
+   0.0854,
+   0.0706,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0449,
+   0.0282,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.04023,
+   0.63155,
+   1.50314
+  ],
+  "quat": [
+   0.43122,
+   0.29638,
+   0.48269,
+   0.7023
+  ],
+  "fovy": 51.303,
+  "azimuth": 0.4695,
+  "elevation": 0.3665,
+  "distance": 1.5158
+ },
+ "path": "hy_000737",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "3cfd743ff8002fcb2e39b31634f9584593bb6d592feeaed2ab3e62e5918b9548",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.2068,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.176,
+ "max_track": 0.114,
+ "eef_max_step": 0.0532,
+ "grasp_success": false,
+ "finite": true
+}

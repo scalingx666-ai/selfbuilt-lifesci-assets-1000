@@ -1,0 +1,95 @@
+{
+ "seed": 503,
+ "asset_id": "concrete_curing_chamber",
+ "name_en": "concrete_curing_chamber",
+ "name_zh": "砂浆混凝土试块养护箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.42964,
+  "main_pos": [
+   -0.2103,
+   0.0246,
+   0.8
+  ],
+  "yaw": 0.091,
+  "base": [
+   0.3,
+   0.0394,
+   0.8
+  ],
+  "bg_ids": [
+   "torque_balance",
+   "roughness_tester"
+  ],
+  "op": [
+   0.1231,
+   -0.0697,
+   0.818
+  ],
+  "op2": [
+   -0.0464,
+   -0.0913,
+   0.818
+  ],
+  "obj_src": [
+   0.1231,
+   -0.0697,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0464,
+   -0.0913,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.96762,
+   0.69722,
+   1.78837
+  ],
+  "quat": [
+   -0.37036,
+   -0.17555,
+   0.39069,
+   0.82424
+  ],
+  "fovy": 49.435,
+  "azimuth": 2.4154,
+  "elevation": 0.6855,
+  "distance": 1.3085
+ },
+ "path": "hy_000503",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b486b6571a379efd1ec5fb741175bc275d8ea16c40df98cd205ed2ee27019cdf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.3069,
+ "obj_lift": 0.0041,
+ "max_obj_step": 0.0508,
+ "max_track": 0.1217,
+ "eef_max_step": 0.0525,
+ "grasp_success": false,
+ "finite": true
+}

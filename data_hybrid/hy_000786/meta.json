@@ -1,0 +1,93 @@
+{
+ "seed": 786,
+ "asset_id": "microaerophilic_incubator",
+ "name_en": "microaerophilic_incubator",
+ "name_zh": "微需氧培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.23324,
+  "main_pos": [
+   -0.2298,
+   0.049,
+   0.8
+  ],
+  "yaw": 3.0472,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "nutrition_pump",
+   "erythrocyte_sedimentation_analyzer"
+  ],
+  "op": [
+   0.1024,
+   0.0124,
+   0.818
+  ],
+  "op2": [
+   -0.0645,
+   -0.0208,
+   0.818
+  ],
+  "obj_src": [
+   0.1024,
+   0.0124,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0645,
+   -0.0208,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.93106,
+   0.35877,
+   1.68299
+  ],
+  "quat": [
+   0.50118,
+   0.21625,
+   -0.33195,
+   -0.76933
+  ],
+  "fovy": 46.076,
+  "azimuth": 2.7256,
+  "elevation": 0.7561,
+  "distance": 1.0538
+ },
+ "path": "hy_000786",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "0defc153c6fbc9cd400ec466ee011eb7844317dd86cb472edd74e866e72f69d4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.3122,
+ "obj_lift": 0.009,
+ "max_obj_step": 0.0329,
+ "max_track": 0.5765,
+ "eef_max_step": 0.1865,
+ "grasp_success": true,
+ "finite": true
+}

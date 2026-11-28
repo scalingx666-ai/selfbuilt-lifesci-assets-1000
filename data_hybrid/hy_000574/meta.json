@@ -1,0 +1,96 @@
+{
+ "seed": 574,
+ "asset_id": "asphalt_mixing_plant",
+ "name_en": "asphalt_mixing_plant",
+ "name_zh": "沥青混合料拌合站",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.11074,
+  "main_pos": [
+   -0.1391,
+   -0.0407,
+   0.8
+  ],
+  "yaw": -0.1432,
+  "base": [
+   0.3,
+   0.017,
+   0.8
+  ],
+  "bg_ids": [
+   "dry_chemistry_analyzer",
+   "dental_cadcam_furnace"
+  ],
+  "op": [
+   0.0916,
+   0.083,
+   0.818
+  ],
+  "op2": [
+   -0.0867,
+   0.0071,
+   0.818
+  ],
+  "obj_src": [
+   0.0916,
+   0.083,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0867,
+   0.0071,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.75756,
+   0.01318,
+   1.73194
+  ],
+  "quat": [
+   0.63734,
+   0.22447,
+   -0.24489,
+   -0.6953
+  ],
+  "fovy": 60.018,
+  "azimuth": 3.0547,
+  "elevation": 0.8935,
+  "distance": 0.9906
+ },
+ "path": "hy_000574",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d74a7488110fb6e21379a086134dc3778fdc1d3550544248fb40cd40bbbeba85",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0697,
+ "obj_lift": 0.002,
+ "max_obj_step": 0.0399,
+ "max_track": 0.336,
+ "eef_max_step": 0.3654,
+ "grasp_success": false,
+ "finite": true
+}

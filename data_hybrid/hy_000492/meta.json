@@ -1,0 +1,93 @@
+{
+ "seed": 492,
+ "asset_id": "hemodialysis_machine",
+ "name_en": "hemodialysis_machine",
+ "name_zh": "血液净化机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.14538,
+  "main_pos": [
+   -0.149,
+   0.0071,
+   0.8
+  ],
+  "yaw": -0.646,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "membrane_filtration_system",
+   "ion_chromatograph"
+  ],
+  "op": [
+   0.1207,
+   0.0679,
+   0.818
+  ],
+  "op2": [
+   -0.0436,
+   0.1112,
+   0.818
+  ],
+  "obj_src": [
+   0.1207,
+   0.0679,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0436,
+   0.1112,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.36816,
+   0.23085,
+   1.63585
+  ],
+  "quat": [
+   0.55041,
+   0.32681,
+   -0.39224,
+   -0.66061
+  ],
+  "fovy": 57.55,
+  "azimuth": 2.9601,
+  "elevation": 0.4992,
+  "distance": 1.4118
+ },
+ "path": "hy_000492",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "076aeebae8d4adedbcc3ec71061f5e86186afd8408dde1c44d6deb77daeff243",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0151,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0519,
+ "grasp_success": false,
+ "finite": true
+}

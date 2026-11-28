@@ -1,0 +1,94 @@
+{
+ "seed": 448,
+ "asset_id": "cell_counting_viability_analyzer",
+ "name_en": "cell_counting_viability_analyzer",
+ "name_zh": "细胞计数与活率检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.26911,
+  "main_pos": [
+   -0.2267,
+   -0.0076,
+   0.8
+  ],
+  "yaw": -0.4971,
+  "base": [
+   0.3,
+   0.0002,
+   0.8
+  ],
+  "bg_ids": [
+   "sterilization_validation_thermo",
+   "syringe_pump"
+  ],
+  "op": [
+   0.0739,
+   0.0562,
+   0.818
+  ],
+  "op2": [
+   -0.0563,
+   0.0731,
+   0.818
+  ],
+  "obj_src": [
+   0.0739,
+   0.0562,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0563,
+   0.0731,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.28493,
+   0.49731,
+   1.80959
+  ],
+  "quat": [
+   0.36218,
+   0.13266,
+   0.31733,
+   0.86633
+  ],
+  "fovy": 55.368,
+  "azimuth": 0.7788,
+  "elevation": 0.8686,
+  "distance": 1.1129
+ },
+ "path": "hy_000448",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d764f7e291f7d61a8197ee0d08daf2a15ebaa30a99086ab472af30db4619355f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0083,
+ "obj_lift": 0.002,
+ "max_obj_step": 0.0054,
+ "max_track": 1.0425,
+ "eef_max_step": 0.7358,
+ "grasp_success": false,
+ "finite": true
+}

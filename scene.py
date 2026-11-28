@@ -33,30 +33,45 @@ def make_scene(asset_id, robot_kind, seed, palette=None, n_bg=2):
     if palette is None:
         palette = int(seed) % len(robotlib.PALETTES)
     bx, by, bz = LIB.dims(asset_id)
-    scale = float(rng.uniform(0.26, 0.36)) / max(bx, by, 1e-6)
-    scale = min(scale, 0.34 / max(bz, 1e-6))
+    scale = float(rng.uniform(0.18, 0.26)) / max(bx, by, 1e-6)
+    scale = min(scale, 0.24 / max(bz, 1e-6))
     scale = max(scale, 0.05)
 
-    mx = float(rng.uniform(-0.10, 0.16)); my = float(rng.uniform(-0.10, 0.10))
+    mx = float(rng.uniform(-0.24, -0.12)); my = float(rng.uniform(-0.06, 0.06))
     main_pos = (mx, my, TABLE_Z)
     yaw = float(rng.uniform(-np.pi, np.pi))
     main_xml = LIB.body_xml(asset_id, "main", main_pos, yaw, scale)
-    op_z_max = {"arm_6dof": 1.45, "arm_5dof": 1.42, "arm_7dof": 1.48,
-                "arm_scara": 0.86, "gantry_xy": 0.92}[robot_kind]
-    ideal_z = TABLE_Z + bz * scale * 0.88 + 0.015
-    op_z = min(ideal_z, op_z_max)
-    op = (round(mx, 4), round(my, 4), round(op_z, 4))
-    op2 = (round(float(np.clip(mx + rng.uniform(0.07, 0.15), -0.30, 0.32)), 4),
-           round(float(np.clip(my + rng.uniform(-0.10, 0.10), -0.22, 0.22)), 4),
-           round(TABLE_Z + 0.03, 4))
+    # A real graspable object (sample tube) sits on the bench beside the instrument.
+    # It is a mocap body so it can genuinely follow the gripper during pick-and-place.
+    # Operation zone is the clear right half of the bench; no instrument sits here.
+    obj_src = (round(float(rng.uniform(0.06, 0.13)), 4),
+               round(float(rng.uniform(-0.10, 0.10)), 4),
+               round(TABLE_Z + 0.026, 4))
+    obj_dst = (round(float(obj_src[0] - rng.uniform(0.12, 0.18)), 4),
+               round(float(np.clip(obj_src[1] + rng.uniform(-0.08, 0.08), -0.12, 0.12)), 4),
+               round(TABLE_Z + 0.030, 4))
+    # grasp point = tube centre, where the parallel jaws actually pinch
+    op = (obj_src[0], obj_src[1], round(TABLE_Z + 0.018, 4))
+    op2 = (obj_dst[0], obj_dst[1], round(TABLE_Z + 0.018, 4))
+    obj_color = "0.85 0.30 0.25 1"
+    # DYNAMIC rigid body: has mass, collides, can be pinched by friction.
+    obj_xml = ('<body name="gripped_object" pos="' +
+               " ".join(str(v) for v in obj_src) + '">' +
+               '<freejoint name="obj_free"/>' +
+               '<geom name="gripped_obj_g" type="cylinder" size="0.011 0.018"' +
+               ' rgba="' + obj_color + '" mass="0.02" friction="1.6 0.05 0.005" condim="3"/>' +
+               '<geom name="gripped_cap_g" type="cylinder" size="0.009 0.003"' +
+               ' pos="0 0 0.018" rgba="0.92 0.92 0.90 1" mass="0.002"/>' +
+               '</body>')
 
     if robot_kind == "gantry_xy":
-        base = (mx, my, TABLE_Z)
+        base = (0.30, 0.0, TABLE_Z + 0.10)
     elif robot_kind == "arm_scara":
-        base = (float(mx - 0.20), float(my - 0.06), TABLE_Z)
+        # SCARA eef sits ~5 mm above its base at j3=0 and only travels downward;
+        # mount it on a riser so the whole work zone (0.83..0.93 m) is reachable.
+        base = (0.10, 0.0, TABLE_Z + 0.125)
     else:
-        base = (float(mx - rng.uniform(0.24, 0.34)),
-                float(my - rng.uniform(-0.06, 0.06)), TABLE_Z)
+        base = (0.30, float(rng.uniform(-0.04, 0.04)), TABLE_Z)
     robot_xml, arm_joints, grip_joints = robotlib.robot_mjcf(robot_kind, base, palette)
     act = robotlib.robot_actuators(robot_kind)
 
@@ -64,10 +79,10 @@ def make_scene(asset_id, robot_kind, seed, palette=None, n_bg=2):
     bg_xml_parts = []
     for k, bid in enumerate(bg_ids):
         bbx, bby, bbz = LIB.dims(bid)
-        s2 = min(0.20 / max(bbx, bby, 1e-6), 0.22 / max(bbz, 1e-6))
-        s2 = max(s2, 0.04)
-        px = float(rng.choice([-0.32, 0.32]) + rng.uniform(-0.04, 0.04))
-        py = float(rng.uniform(-0.20, 0.20))
+        s2 = min(0.14 / max(bbx, bby, 1e-6), 0.16 / max(bbz, 1e-6))
+        s2 = max(s2, 0.035)
+        px = float(-0.29 - 0.10 * (k % 2) + rng.uniform(-0.02, 0.02))
+        py = float(-0.16 + 0.16 * (k % 3) + rng.uniform(-0.02, 0.02))
         bg_xml_parts.append(LIB.body_xml(bid, "bg" + str(k), (px, py, TABLE_Z),
                                          float(rng.uniform(-np.pi, np.pi)), s2))
 
@@ -89,7 +104,7 @@ def make_scene(asset_id, robot_kind, seed, palette=None, n_bg=2):
     lines = [
         '<mujoco model="v2scene">',
         '  <compiler angle="radian" autolimits="true"/>',
-        '  <option timestep="0.002" integrator="implicitfast" impratio="8"/>',
+        '  <option timestep="0.002" integrator="implicitfast" impratio="3" iterations="20"/>',
         '  <visual><global azimuth="0" elevation="-25" offwidth="' + str(W) + '" offheight="' + str(H) + '"/>',
         '    <headlight ambient="0.55 0.55 0.55" diffuse="0.45 0.45 0.45" specular="0.10 0.10 0.10"/>',
         '  </visual>',
@@ -98,9 +113,10 @@ def make_scene(asset_id, robot_kind, seed, palette=None, n_bg=2):
         '    <light name="top" pos="0 0 2.6" dir="0 0 -1" diffuse="0.9 0.9 0.9" specular="0.2 0.2 0.2"/>',
         '    <light name="side" pos="-1.2 0.8 1.8" dir="0.6 -0.4 -0.8" diffuse="0.6 0.6 0.65"/>',
         '    <geom name="floor" type="plane" size="3 3 0.1" pos="0 0 0" rgba="0.30 0.32 0.35 1"/>',
-        '    <geom name="table" type="box" size="0.42 0.30 0.012" pos="0 0 0.788" rgba="0.72 0.74 0.76 1"/>',
+        '    <geom name="table" type="box" size="0.42 0.30 0.012" pos="0 0 0.788" rgba="0.72 0.74 0.76 1" friction="1.5 0.1 0.01" solimp="0.99 0.999 0.0005" solref="0.004 1"/>',
         robot_xml,
         main_xml,
+        obj_xml,
         NL.join(bg_xml_parts),
         '    <camera name="world_cam" pos="' + cam_pos + '" quat="' + cam_quat + '" fovy="' + str(round(fovy, 2)) + '"/>',
         '    <camera name="wrist_cam" pos="' + cpos + '" quat="' + cquat + '" fovy="55"/>',
@@ -116,7 +132,9 @@ def make_scene(asset_id, robot_kind, seed, palette=None, n_bg=2):
                 archetype=LIB.archetype(asset_id), name_en=LIB.name_en(asset_id),
                 name_zh=LIB.name_zh(asset_id), scale=round(scale, 5),
                 main_pos=[round(v, 4) for v in main_pos], yaw=round(yaw, 4),
-                op=list(op), op2=list(op2), base=[round(v, 4) for v in base],
+                op=list(op), op2=list(op2), obj_src=list(obj_src), obj_dst=list(obj_dst),
+                obj_rest_z=round(TABLE_Z + 0.018, 5),
+                base=[round(v, 4) for v in base],
                 arm_joints=arm_joints, grip_joints=grip_joints,
                 bg_ids=bg_ids,
                 camera=dict(pos=[round(float(v), 5) for v in eye],

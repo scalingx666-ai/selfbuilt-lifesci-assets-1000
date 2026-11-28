@@ -1,0 +1,94 @@
+{
+ "seed": 48,
+ "asset_id": "capsule_machine",
+ "name_en": "capsule_machine",
+ "name_zh": "胶囊生产机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.10163,
+  "main_pos": [
+   -0.1685,
+   0.0017,
+   0.8
+  ],
+  "yaw": 1.222,
+  "base": [
+   0.3,
+   0.0217,
+   0.8
+  ],
+  "bg_ids": [
+   "audiology_test_system",
+   "anaerobic_chamber_incubator"
+  ],
+  "op": [
+   0.1057,
+   0.0726,
+   0.818
+  ],
+  "op2": [
+   -0.0497,
+   0.0771,
+   0.818
+  ],
+  "obj_src": [
+   0.1057,
+   0.0726,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0497,
+   0.0771,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03437,
+   0.79149,
+   1.76831
+  ],
+  "quat": [
+   0.11573,
+   0.04824,
+   0.38169,
+   0.91575
+  ],
+  "fovy": 42.416,
+  "azimuth": 1.3194,
+  "elevation": 0.781,
+  "distance": 1.1482
+ },
+ "path": "hy_000048",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1e44cd37066f2cfb4b75088ac1dd27348998eabd49bc25e6bb80f1cae4ec369e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1454,
+ "obj_lift": 0.0029,
+ "max_obj_step": 0.0142,
+ "max_track": 0.2183,
+ "eef_max_step": 0.3989,
+ "grasp_success": false,
+ "finite": true
+}

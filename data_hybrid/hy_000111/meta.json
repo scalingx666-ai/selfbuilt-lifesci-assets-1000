@@ -1,0 +1,95 @@
+{
+ "seed": 111,
+ "asset_id": "formaldehyde_detector",
+ "name_en": "formaldehyde_detector",
+ "name_zh": "甲醛检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.2197,
+   0.0007,
+   0.8
+  ],
+  "yaw": 0.9935,
+  "base": [
+   0.3,
+   -0.0202,
+   0.8
+  ],
+  "bg_ids": [
+   "bca_protein_quantifier",
+   "sample_concentrator_centrifuge"
+  ],
+  "op": [
+   0.1137,
+   -0.0782,
+   0.818
+  ],
+  "op2": [
+   -0.0542,
+   -0.0032,
+   0.818
+  ],
+  "obj_src": [
+   0.1137,
+   -0.0782,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0542,
+   -0.0032,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33064,
+   0.44999,
+   1.66463
+  ],
+  "quat": [
+   0.39575,
+   0.16488,
+   0.34744,
+   0.83396
+  ],
+  "fovy": 59.1,
+  "azimuth": 0.6846,
+  "elevation": 0.7813,
+  "distance": 1.0006
+ },
+ "path": "hy_000111",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4f5b6de2703b972aa5a5a568d2da4af7c86eb9a238c18dff670750a37fbf156f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.1494,
+ "obj_lift": 0.0463,
+ "max_obj_step": 0.1876,
+ "max_track": 0.5138,
+ "eef_max_step": 0.1082,
+ "grasp_success": true,
+ "finite": true
+}

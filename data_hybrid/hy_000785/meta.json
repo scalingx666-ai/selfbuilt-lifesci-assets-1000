@@ -1,0 +1,96 @@
+{
+ "seed": 785,
+ "asset_id": "airlock_buffer_room",
+ "name_en": "airlock_buffer_room",
+ "name_zh": "缓冲间",
+ "archetype": "room_shell",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.05,
+  "main_pos": [
+   -0.1355,
+   -0.0015,
+   0.8
+  ],
+  "yaw": -0.7204,
+  "base": [
+   0.3,
+   -0.0183,
+   0.8
+  ],
+  "bg_ids": [
+   "portable_spirometer",
+   "suspension_test_apparatus"
+  ],
+  "op": [
+   0.0826,
+   0.0023,
+   0.818
+  ],
+  "op2": [
+   -0.0622,
+   0.0778,
+   0.818
+  ],
+  "obj_src": [
+   0.0826,
+   0.0023,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0622,
+   0.0778,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.36826,
+   -1.0612,
+   1.33593
+  ],
+  "quat": [
+   0.788,
+   0.575,
+   0.12972,
+   0.17778
+  ],
+  "fovy": 48.468,
+  "azimuth": -1.127,
+  "elevation": 0.3101,
+  "distance": 1.2321
+ },
+ "path": "hy_000785",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a4ad2d8141799bb763525105d8613fe9bfd237a237dd5969394e022c0102ab76",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1477,
+ "obj_lift": 0.0029,
+ "max_obj_step": 0.018,
+ "max_track": 0.4054,
+ "eef_max_step": 0.068,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 795,
+ "asset_id": "air_sampler",
+ "name_en": "air_sampler",
+ "name_zh": "空气采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.2193,
+   -0.0141,
+   0.8
+  ],
+  "yaw": -1.4433,
+  "base": [
+   0.3,
+   -0.0126,
+   0.8
+  ],
+  "bg_ids": [
+   "magnetic_stirrer",
+   "magnetic_separation_plate"
+  ],
+  "op": [
+   0.1115,
+   0.0762,
+   0.818
+  ],
+  "op2": [
+   -0.0299,
+   0.0971,
+   0.818
+  ],
+  "obj_src": [
+   0.1115,
+   0.0762,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0299,
+   0.0971,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.97147,
+   -0.93095,
+   1.78914
+  ],
+  "quat": [
+   0.83503,
+   0.43506,
+   -0.15563,
+   -0.2987
+  ],
+  "fovy": 53.485,
+  "azimuth": -2.2579,
+  "elevation": 0.6102,
+  "distance": 1.447
+ },
+ "path": "hy_000795",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e94aa29a00cd1e8f9794699565f1ac0b474c1d272161aeda0b8c1ada32842235",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.3255,
+ "obj_lift": 0.0071,
+ "max_obj_step": 0.0181,
+ "max_track": 0.0797,
+ "eef_max_step": 0.0465,
+ "grasp_success": true,
+ "finite": true
+}

@@ -1,0 +1,95 @@
+{
+ "seed": 113,
+ "asset_id": "diagnostic_display",
+ "name_en": "diagnostic_display",
+ "name_zh": "诊断显示器",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.31407,
+  "main_pos": [
+   -0.2219,
+   -0.0426,
+   0.8
+  ],
+  "yaw": 0.6943,
+  "base": [
+   0.3,
+   -0.0364,
+   0.8
+  ],
+  "bg_ids": [
+   "beams_ deflectometer",
+   "radiographic_flaw_detector"
+  ],
+  "op": [
+   0.0922,
+   0.0998,
+   0.818
+  ],
+  "op2": [
+   -0.0576,
+   0.0471,
+   0.818
+  ],
+  "obj_src": [
+   0.0922,
+   0.0998,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0576,
+   0.0471,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64323,
+   1.28921,
+   1.61027
+  ],
+  "quat": [
+   -0.12867,
+   -0.08203,
+   0.53128,
+   0.83334
+  ],
+  "fovy": 59.125,
+  "azimuth": 1.8772,
+  "elevation": 0.4357,
+  "distance": 1.5408
+ },
+ "path": "hy_000113",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5655b924ca1c33f0112257a72d5be7200cb67ea89e9c328f8c59c7434f0871e0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.03,
+ "obj_lift": 0.002,
+ "max_obj_step": 0.0567,
+ "max_track": 0.123,
+ "eef_max_step": 0.0494,
+ "grasp_success": false,
+ "finite": true
+}

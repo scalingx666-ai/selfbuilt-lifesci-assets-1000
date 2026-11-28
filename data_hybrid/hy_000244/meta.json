@@ -1,0 +1,96 @@
+{
+ "seed": 244,
+ "asset_id": "vebe_consolidometer",
+ "name_en": "vebe_consolidometer",
+ "name_zh": "维勃稠度仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.31844,
+  "main_pos": [
+   -0.1864,
+   -0.0193,
+   0.8
+  ],
+  "yaw": 0.9723,
+  "base": [
+   0.3,
+   0.0143,
+   0.8
+  ],
+  "bg_ids": [
+   "colorimeter",
+   "millimeter_wave_therapy_unit"
+  ],
+  "op": [
+   0.0773,
+   -0.0941,
+   0.818
+  ],
+  "op2": [
+   -0.0684,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0773,
+   -0.0941,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0684,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01545,
+   1.0609,
+   1.53245
+  ],
+  "quat": [
+   0.07887,
+   0.04785,
+   0.51644,
+   0.85134
+  ],
+  "fovy": 45.833,
+  "azimuth": 1.386,
+  "elevation": 0.4802,
+  "distance": 1.2391
+ },
+ "path": "hy_000244",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "3ad2abaab554f007e431db020a1f37d639b367c0d6d81d6a5cea8096809aecb0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1546,
+ "obj_lift": 0.0024,
+ "max_obj_step": 0.0209,
+ "max_track": 0.2027,
+ "eef_max_step": 0.0433,
+ "grasp_success": false,
+ "finite": true
+}

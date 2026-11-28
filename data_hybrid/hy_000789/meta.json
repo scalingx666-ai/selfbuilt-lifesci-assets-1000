@@ -1,0 +1,94 @@
+{
+ "seed": 789,
+ "asset_id": "negative_pressure_airlock",
+ "name_en": "negative_pressure_airlock",
+ "name_zh": "负压隔离间",
+ "archetype": "room_shell",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.05725,
+  "main_pos": [
+   -0.2143,
+   0.0158,
+   0.8
+  ],
+  "yaw": -2.0905,
+  "base": [
+   0.3,
+   0.0219,
+   0.8
+  ],
+  "bg_ids": [
+   "pathology_image_analysis_software",
+   "thermostatic_shaker"
+  ],
+  "op": [
+   0.0602,
+   0.0221,
+   0.818
+  ],
+  "op2": [
+   -0.0647,
+   0.0129,
+   0.818
+  ],
+  "obj_src": [
+   0.0602,
+   0.0221,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0647,
+   0.0129,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67169,
+   0.1507,
+   2.00582
+  ],
+  "quat": [
+   0.61126,
+   0.22608,
+   0.2631,
+   0.71136
+  ],
+  "fovy": 45.913,
+  "azimuth": 0.1511,
+  "elevation": 0.8623,
+  "distance": 1.3773
+ },
+ "path": "hy_000789",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e978e65fa6307f8c22af85be7c7e8435ebcebad9fac4371cd8d6e061d8c76ce6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2026,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.023,
+ "max_track": 1.2676,
+ "eef_max_step": 0.746,
+ "grasp_success": false,
+ "finite": true
+}

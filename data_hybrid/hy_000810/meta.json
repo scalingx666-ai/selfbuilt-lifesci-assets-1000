@@ -1,0 +1,96 @@
+{
+ "seed": 810,
+ "asset_id": "greenhouse_gas_analyzer",
+ "name_en": "greenhouse_gas_analyzer",
+ "name_zh": "温室气体分析仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.16602,
+  "main_pos": [
+   -0.2027,
+   0.0079,
+   0.8
+  ],
+  "yaw": -2.7744,
+  "base": [
+   0.3,
+   -0.0237,
+   0.8
+  ],
+  "bg_ids": [
+   "ms_vacuum_pump",
+   "total_colony_counter"
+  ],
+  "op": [
+   0.1026,
+   -0.0365,
+   0.818
+  ],
+  "op2": [
+   -0.0296,
+   -0.1049,
+   0.818
+  ],
+  "obj_src": [
+   0.1026,
+   -0.0365,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0296,
+   -0.1049,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.52865,
+   0.51088,
+   1.63403
+  ],
+  "quat": [
+   0.41694,
+   0.20692,
+   0.39345,
+   0.79281
+  ],
+  "fovy": 55.119,
+  "azimuth": 0.6025,
+  "elevation": 0.6495,
+  "distance": 1.1145
+ },
+ "path": "hy_000810",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f6a1c4a60b027d3e5874e1e535506d3b16addf11a2f31989804e85595ff40457",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2892,
+ "obj_lift": 0.0029,
+ "max_obj_step": 0.0192,
+ "max_track": 0.222,
+ "eef_max_step": 0.04,
+ "grasp_success": false,
+ "finite": true
+}

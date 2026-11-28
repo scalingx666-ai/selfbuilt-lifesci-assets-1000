@@ -1,0 +1,93 @@
+{
+ "seed": 400,
+ "asset_id": "gradient_diffusion_disk",
+ "name_en": "gradient_diffusion_disk",
+ "name_zh": "梯度扩散法药敏试纸",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.72485,
+  "main_pos": [
+   -0.1666,
+   0.0573,
+   0.8
+  ],
+  "yaw": -0.7437,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "indirect_calorimetry_system",
+   "slit_lamp"
+  ],
+  "op": [
+   0.0834,
+   -0.0687,
+   0.818
+  ],
+  "op2": [
+   -0.0623,
+   -0.091,
+   0.818
+  ],
+  "obj_src": [
+   0.0834,
+   -0.0687,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0623,
+   -0.091,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.05879,
+   0.14683,
+   1.31901
+  ],
+  "quat": [
+   0.55558,
+   0.37602,
+   -0.41565,
+   -0.61414
+  ],
+  "fovy": 60.89,
+  "azimuth": 3.0416,
+  "elevation": 0.3808,
+  "distance": 0.9659
+ },
+ "path": "hy_000400",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ec2aecf8e13237e206208182cfd306af7595ce5964ad7422c492085cdcb00447",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0008,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.188,
+ "eef_max_step": 0.0777,
+ "grasp_success": false,
+ "finite": true
+}

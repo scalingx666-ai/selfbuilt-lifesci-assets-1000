@@ -1,0 +1,93 @@
+{
+ "seed": 913,
+ "asset_id": "electrosurgical_unit",
+ "name_en": "electrosurgical_unit",
+ "name_zh": "高频电刀",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.28958,
+  "main_pos": [
+   -0.2225,
+   -0.0542,
+   0.8
+  ],
+  "yaw": 2.1962,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "antigen_retrieval_oven",
+   "traffic_sign_inspection_system"
+  ],
+  "op": [
+   0.0818,
+   0.0821,
+   0.818
+  ],
+  "op2": [
+   -0.0784,
+   0.0904,
+   0.818
+  ],
+  "obj_src": [
+   0.0818,
+   0.0821,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0784,
+   0.0904,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.31405,
+   -0.80926,
+   1.84394
+  ],
+  "quat": [
+   0.93584,
+   0.34722,
+   -0.02098,
+   -0.05654
+  ],
+  "fovy": 54.94,
+  "azimuth": -1.6915,
+  "elevation": 0.8602,
+  "distance": 1.1661
+ },
+ "path": "hy_000913",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "fe6256d8f64bf0260a980d45da490839046378de13d90a89d79db16e63080743",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0144,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

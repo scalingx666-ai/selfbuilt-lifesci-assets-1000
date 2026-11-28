@@ -1,0 +1,95 @@
+{
+ "seed": 411,
+ "asset_id": "digital_subtraction_angiography",
+ "name_en": "digital_subtraction_angiography",
+ "name_zh": "数字减影血管造影机",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.14804,
+  "main_pos": [
+   -0.1319,
+   0.0597,
+   0.8
+  ],
+  "yaw": 1.578,
+  "base": [
+   0.3,
+   0.0174,
+   0.8
+  ],
+  "bg_ids": [
+   "mobile_xray_system",
+   "pcr_product_sequencer"
+  ],
+  "op": [
+   0.1225,
+   -0.017,
+   0.818
+  ],
+  "op2": [
+   -0.0443,
+   0.0625,
+   0.818
+  ],
+  "obj_src": [
+   0.1225,
+   -0.017,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0443,
+   0.0625,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.08813,
+   -0.17346,
+   1.77325
+  ],
+  "quat": [
+   0.71148,
+   0.33505,
+   -0.26316,
+   -0.55883
+  ],
+  "fovy": 54.006,
+  "azimuth": -2.9024,
+  "elevation": 0.6906,
+  "distance": 1.2767
+ },
+ "path": "hy_000411",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d903377e64ca23efa1e0ce2e9c7157002945612cad3b252ad55b960e5d604fd0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0791,
+ "obj_lift": 0.0088,
+ "max_obj_step": 0.1878,
+ "max_track": 0.2801,
+ "eef_max_step": 0.2966,
+ "grasp_success": true,
+ "finite": true
+}

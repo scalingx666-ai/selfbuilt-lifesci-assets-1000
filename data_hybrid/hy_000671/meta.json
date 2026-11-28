@@ -1,0 +1,95 @@
+{
+ "seed": 671,
+ "asset_id": "open_field_behavior_system",
+ "name_en": "open_field_behavior_system",
+ "name_zh": "旷场行为分析系统",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.28005,
+  "main_pos": [
+   -0.1229,
+   0.0534,
+   0.8
+  ],
+  "yaw": 2.686,
+  "base": [
+   0.3,
+   0.0227,
+   0.8
+  ],
+  "bg_ids": [
+   "heat_sealer",
+   "volumetric_flask"
+  ],
+  "op": [
+   0.1219,
+   0.09,
+   0.818
+  ],
+  "op2": [
+   -0.0015,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1219,
+   0.09,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0015,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.69045,
+   0.70298,
+   2.13464
+  ],
+  "quat": [
+   -0.33392,
+   -0.10943,
+   0.29157,
+   0.88967
+  ],
+  "fovy": 56.059,
+  "azimuth": 2.2889,
+  "elevation": 0.9374,
+  "distance": 1.4573
+ },
+ "path": "hy_000671",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d9c0a7e954e4e60a583a67457784847a46b7da44af205e8e007e74e99ce42890",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1044,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0437,
+ "max_track": 0.242,
+ "eef_max_step": 0.0589,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 891,
+ "asset_id": "blood_type_analyzer",
+ "name_en": "blood_type_analyzer",
+ "name_zh": "血型检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.4303,
+  "main_pos": [
+   -0.2154,
+   -0.0514,
+   0.8
+  ],
+  "yaw": 3.1008,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "molecular_diagnostics_prep_area",
+   "water_sampler"
+  ],
+  "op": [
+   0.1236,
+   -0.0016,
+   0.818
+  ],
+  "op2": [
+   -0.032,
+   0.0181,
+   0.818
+  ],
+  "obj_src": [
+   0.1236,
+   -0.0016,
+   0.826
+  ],
+  "obj_dst": [
+   -0.032,
+   0.0181,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.88085,
+   -0.51679,
+   1.82477
+  ],
+  "quat": [
+   0.8246,
+   0.32647,
+   -0.17007,
+   -0.42956
+  ],
+  "fovy": 54.363,
+  "azimuth": -2.5313,
+  "elevation": 0.8168,
+  "distance": 1.1863
+ },
+ "path": "hy_000891",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e606ae203ea4d55fb7721d97b0656635a0a3b60ad522ef56e18d2acf6906caab",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.6802,
+ "eef_max_step": 0.2045,
+ "grasp_success": false,
+ "finite": true
+}

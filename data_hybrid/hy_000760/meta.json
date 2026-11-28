@@ -1,0 +1,96 @@
+{
+ "seed": 760,
+ "asset_id": "uv_vis_spectrophotometer",
+ "name_en": "uv_vis_spectrophotometer",
+ "name_zh": "紫外-可见分光光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.11538,
+  "main_pos": [
+   -0.1892,
+   -0.0177,
+   0.8
+  ],
+  "yaw": -0.7674,
+  "base": [
+   0.3,
+   0.0314,
+   0.8
+  ],
+  "bg_ids": [
+   "cold_storage_monitoring_system",
+   "reagent_cabinet"
+  ],
+  "op": [
+   0.082,
+   0.0181,
+   0.818
+  ],
+  "op2": [
+   -0.0594,
+   -0.0374,
+   0.818
+  ],
+  "obj_src": [
+   0.082,
+   0.0181,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0594,
+   -0.0374,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.98154,
+   -0.10173,
+   1.72791
+  ],
+  "quat": [
+   0.68421,
+   0.29082,
+   -0.26162,
+   -0.61549
+  ],
+  "fovy": 57.399,
+  "azimuth": -3.0359,
+  "elevation": 0.767,
+  "distance": 1.1066
+ },
+ "path": "hy_000760",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b1730a90bbd4dba65f355fc5a6f8ab2e12ffb5ced9c53511d0cc742c87fe5a81",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0944,
+ "obj_lift": 0.0029,
+ "max_obj_step": 0.0219,
+ "max_track": 0.2581,
+ "eef_max_step": 0.4101,
+ "grasp_success": false,
+ "finite": true
+}

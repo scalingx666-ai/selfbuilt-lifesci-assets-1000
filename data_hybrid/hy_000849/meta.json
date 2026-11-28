@@ -1,0 +1,95 @@
+{
+ "seed": 849,
+ "asset_id": "inverted_biological_microscope",
+ "name_en": "inverted_biological_microscope",
+ "name_zh": "倒置生物显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.54225,
+  "main_pos": [
+   -0.1934,
+   -0.0287,
+   0.8
+  ],
+  "yaw": -2.7265,
+  "base": [
+   0.3,
+   0.015,
+   0.8
+  ],
+  "bg_ids": [
+   "nutrition_pump",
+   "rebound_hammer"
+  ],
+  "op": [
+   0.1213,
+   -0.0941,
+   0.818
+  ],
+  "op2": [
+   -0.043,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1213,
+   -0.0941,
+   0.826
+  ],
+  "obj_dst": [
+   -0.043,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13456,
+   0.51722,
+   1.72229
+  ],
+  "quat": [
+   0.25121,
+   0.09113,
+   0.32861,
+   0.90587
+  ],
+  "fovy": 61.489,
+  "azimuth": 1.0298,
+  "elevation": 0.8748,
+  "distance": 0.9933
+ },
+ "path": "hy_000849",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "89594def24a3b8402911fddaf924439fb822b6f6f456309470dac91a99ba38e1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0262,
+ "obj_lift": 0.0522,
+ "max_obj_step": 0.1802,
+ "max_track": 0.1226,
+ "eef_max_step": 0.053,
+ "grasp_success": true,
+ "finite": true
+}

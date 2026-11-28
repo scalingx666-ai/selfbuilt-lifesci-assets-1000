@@ -1,0 +1,94 @@
+{
+ "seed": 463,
+ "asset_id": "automated_biobank_access_system",
+ "name_en": "automated_biobank_access_system",
+ "name_zh": "冷冻样本库自动化存取系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.11681,
+  "main_pos": [
+   -0.2052,
+   -0.0272,
+   0.8
+  ],
+  "yaw": 2.8556,
+  "base": [
+   0.3,
+   0.0039,
+   0.8
+  ],
+  "bg_ids": [
+   "medical_ice_maker",
+   "barcode_scanning_station"
+  ],
+  "op": [
+   0.1178,
+   -0.0461,
+   0.818
+  ],
+  "op2": [
+   -0.0064,
+   0.0165,
+   0.818
+  ],
+  "obj_src": [
+   0.1178,
+   -0.0461,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0064,
+   0.0165,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.26724,
+   0.74899,
+   1.91717
+  ],
+  "quat": [
+   0.25075,
+   0.10006,
+   0.35687,
+   0.89429
+  ],
+  "fovy": 48.356,
+  "azimuth": 1.0241,
+  "elevation": 0.8114,
+  "distance": 1.3198
+ },
+ "path": "hy_000463",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "0a541aae4b807b87b0c37c79afe04baf0efce0d5528eff9bda0b8ce85dd08aa0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0374,
+ "obj_lift": 0.0017,
+ "max_obj_step": 0.0148,
+ "max_track": 0.0776,
+ "eef_max_step": 0.0539,
+ "grasp_success": false,
+ "finite": true
+}

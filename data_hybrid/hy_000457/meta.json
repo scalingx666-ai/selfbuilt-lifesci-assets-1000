@@ -1,0 +1,93 @@
+{
+ "seed": 457,
+ "asset_id": "orbital_shaker",
+ "name_en": "orbital_shaker",
+ "name_zh": "振荡器",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.33284,
+  "main_pos": [
+   -0.1392,
+   -0.051,
+   0.8
+  ],
+  "yaw": 0.7438,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "constant_humidity_chamber",
+   "grip_strength_meter"
+  ],
+  "op": [
+   0.0757,
+   0.0551,
+   0.818
+  ],
+  "op2": [
+   -0.0869,
+   0.052,
+   0.818
+  ],
+  "obj_src": [
+   0.0757,
+   0.0551,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0869,
+   0.052,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.12118,
+   -0.25588,
+   1.78646
+  ],
+  "quat": [
+   0.70178,
+   0.3311,
+   -0.26915,
+   -0.57047
+  ],
+  "fovy": 56.321,
+  "azimuth": -2.9359,
+  "elevation": 0.6891,
+  "distance": 1.2998
+ },
+ "path": "hy_000457",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "39d52f323140a88d17afe28c6f3765908c9f6fbafc4fae8cb7f971f923dba8b3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0153,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

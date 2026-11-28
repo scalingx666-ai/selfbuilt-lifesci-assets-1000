@@ -1,0 +1,94 @@
+{
+ "seed": 128,
+ "asset_id": "concrete_permeability_apparatus",
+ "name_en": "concrete_permeability_apparatus",
+ "name_zh": "混凝土抗渗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.40349,
+  "main_pos": [
+   -0.1833,
+   -0.008,
+   0.8
+  ],
+  "yaw": -0.6036,
+  "base": [
+   0.3,
+   0.0009,
+   0.8
+  ],
+  "bg_ids": [
+   "cryo_electron_microscope",
+   "portable_food_safety_test_kit"
+  ],
+  "op": [
+   0.0656,
+   0.0173,
+   0.818
+  ],
+  "op2": [
+   -0.1096,
+   0.0722,
+   0.818
+  ],
+  "obj_src": [
+   0.0656,
+   0.0173,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1096,
+   0.0722,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.99352,
+   -0.25293,
+   1.42506
+  ],
+  "quat": [
+   0.69108,
+   0.40881,
+   -0.30348,
+   -0.51302
+  ],
+  "fovy": 61.859,
+  "azimuth": -2.848,
+  "elevation": 0.5024,
+  "distance": 0.9657
+ },
+ "path": "hy_000128",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "613c633f6d50f4f171fb53a28a3f4d90093c756885400329ce8b8f5b0951c77e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1599,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0226,
+ "max_track": 5.4304,
+ "eef_max_step": 0.7171,
+ "grasp_success": false,
+ "finite": true
+}

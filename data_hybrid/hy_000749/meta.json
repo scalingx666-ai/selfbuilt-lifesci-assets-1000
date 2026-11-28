@@ -1,0 +1,94 @@
+{
+ "seed": 749,
+ "asset_id": "spinal_cord_injury_instrument",
+ "name_en": "spinal_cord_injury_instrument",
+ "name_zh": "脊髓损伤打击器",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.23177,
+  "main_pos": [
+   -0.22,
+   0.0218,
+   0.8
+  ],
+  "yaw": -2.2332,
+  "base": [
+   0.3,
+   -0.0392,
+   0.8
+  ],
+  "bg_ids": [
+   "radiographic_flaw_detector",
+   "mosquito_lure_lamp"
+  ],
+  "op": [
+   0.0817,
+   0.0656,
+   0.818
+  ],
+  "op2": [
+   -0.092,
+   0.0138,
+   0.818
+  ],
+  "obj_src": [
+   0.0817,
+   0.0656,
+   0.826
+  ],
+  "obj_dst": [
+   -0.092,
+   0.0138,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.34313,
+   -0.36694,
+   1.49088
+  ],
+  "quat": [
+   0.68343,
+   0.44324,
+   -0.31562,
+   -0.48666
+  ],
+  "fovy": 58.786,
+  "azimuth": -2.8084,
+  "elevation": 0.4201,
+  "distance": 1.3017
+ },
+ "path": "hy_000749",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "0cba1e15cc590491f87f15a721625b2caa62ca2b59ea4c335d07c0276232bea3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0111,
+ "obj_lift": 0.0154,
+ "max_obj_step": 0.1755,
+ "max_track": 0.5845,
+ "eef_max_step": 0.6134,
+ "grasp_success": true,
+ "finite": true
+}

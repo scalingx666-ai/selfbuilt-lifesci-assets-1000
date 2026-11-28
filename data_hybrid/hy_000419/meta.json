@@ -1,0 +1,96 @@
+{
+ "seed": 419,
+ "asset_id": "hyperthermia_unit",
+ "name_en": "hyperthermia_unit",
+ "name_zh": "热疗机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.37227,
+  "main_pos": [
+   -0.1462,
+   -0.004,
+   0.8
+  ],
+  "yaw": -2.153,
+  "base": [
+   0.3,
+   -0.0202,
+   0.8
+  ],
+  "bg_ids": [
+   "ground_resistance_tester",
+   "infrared_therapy_unit"
+  ],
+  "op": [
+   0.095,
+   -0.0225,
+   0.818
+  ],
+  "op2": [
+   -0.0715,
+   -0.0468,
+   0.818
+  ],
+  "obj_src": [
+   0.095,
+   -0.0225,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0715,
+   -0.0468,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.50947,
+   -0.6632,
+   1.96397
+  ],
+  "quat": [
+   0.86065,
+   0.33732,
+   0.13919,
+   0.35515
+  ],
+  "fovy": 49.986,
+  "azimuth": -0.7881,
+  "elevation": 0.8237,
+  "distance": 1.3684
+ },
+ "path": "hy_000419",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ab14d22290348dbd38fbc4c970c85da53afe9a67ee2a8178faaa89fb9d2bf8b3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0703,
+ "obj_lift": 0.0024,
+ "max_obj_step": 0.0151,
+ "max_track": 0.2841,
+ "eef_max_step": 0.0526,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,95 @@
+{
+ "seed": 241,
+ "asset_id": "mortar_mixer",
+ "name_en": "mortar_mixer",
+ "name_zh": "砂浆搅拌机",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.56417,
+  "main_pos": [
+   -0.1974,
+   0.0286,
+   0.8
+  ],
+  "yaw": -0.4673,
+  "base": [
+   0.3,
+   -0.0057,
+   0.8
+  ],
+  "bg_ids": [
+   "clean_bench",
+   "library_cleanup_system"
+  ],
+  "op": [
+   0.0756,
+   0.0038,
+   0.818
+  ],
+  "op2": [
+   -0.0487,
+   -0.0004,
+   0.818
+  ],
+  "obj_src": [
+   0.0756,
+   0.0038,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0487,
+   -0.0004,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.18521,
+   1.03068,
+   1.62034
+  ],
+  "quat": [
+   0.15832,
+   0.08845,
+   0.47964,
+   0.85852
+  ],
+  "fovy": 61.078,
+  "azimuth": 1.2061,
+  "elevation": 0.5518,
+  "distance": 1.2596
+ },
+ "path": "hy_000241",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a7147733081776ca7bed721b2889613eb3d3ac2d0d2e93c5ce024268b5cb8058",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1396,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0428,
+ "max_track": 0.1578,
+ "eef_max_step": 0.3365,
+ "grasp_success": false,
+ "finite": true
+}

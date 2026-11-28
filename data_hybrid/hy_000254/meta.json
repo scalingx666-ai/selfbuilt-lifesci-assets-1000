@@ -1,0 +1,96 @@
+{
+ "seed": 254,
+ "asset_id": "blister_packaging_machine",
+ "name_en": "blister_packaging_machine",
+ "name_zh": "口服固体剂型包装机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.12141,
+  "main_pos": [
+   -0.1772,
+   0.0299,
+   0.8
+  ],
+  "yaw": -2.0155,
+  "base": [
+   0.3,
+   0.0147,
+   0.8
+  ],
+  "bg_ids": [
+   "benchtop_centrifuge",
+   "media_dispenser"
+  ],
+  "op": [
+   0.1005,
+   -0.0048,
+   0.818
+  ],
+  "op2": [
+   -0.073,
+   0.0359,
+   0.818
+  ],
+  "obj_src": [
+   0.1005,
+   -0.0048,
+   0.826
+  ],
+  "obj_dst": [
+   -0.073,
+   0.0359,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.70308,
+   0.76845,
+   2.1655
+  ],
+  "quat": [
+   -0.28878,
+   -0.09648,
+   0.30182,
+   0.90344
+  ],
+  "fovy": 60.677,
+  "azimuth": 2.1896,
+  "elevation": 0.926,
+  "distance": 1.5084
+ },
+ "path": "hy_000254",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "197c94b0db0803c9b6fe515e8768dab127d0122bb75723de196e44243dbf5760",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0232,
+ "obj_lift": 0.0024,
+ "max_obj_step": 0.1845,
+ "max_track": 0.1924,
+ "eef_max_step": 0.3488,
+ "grasp_success": false,
+ "finite": true
+}

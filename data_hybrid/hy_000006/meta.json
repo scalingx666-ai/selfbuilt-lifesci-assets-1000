@@ -1,0 +1,95 @@
+{
+ "seed": 6,
+ "asset_id": "immunofluorescence_analyzer",
+ "name_en": "immunofluorescence_analyzer",
+ "name_zh": "免疫荧光分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.12602,
+  "main_pos": [
+   -0.1988,
+   -0.0157,
+   0.8
+  ],
+  "yaw": -0.7886,
+  "base": [
+   0.3,
+   0.0144,
+   0.8
+  ],
+  "bg_ids": [
+   "swimming_test_apparatus",
+   "fragment_size_analyzer"
+  ],
+  "op": [
+   0.1291,
+   0.0266,
+   0.818
+  ],
+  "op2": [
+   -0.0314,
+   -0.0006,
+   0.818
+  ],
+  "obj_src": [
+   0.1291,
+   0.0266,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0314,
+   -0.0006,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.41292,
+   -0.7972,
+   1.88688
+  ],
+  "quat": [
+   0.92783,
+   0.34838,
+   -0.04686,
+   -0.1248
+  ],
+  "fovy": 54.549,
+  "azimuth": -1.8382,
+  "elevation": 0.8524,
+  "distance": 1.2311
+ },
+ "path": "hy_000006",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d0f5565263967d6eac0d79cb8eab0bc8311c5ddbee3455372886faa336643c35",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0247,
+ "obj_lift": 0.0019,
+ "max_obj_step": 0.1732,
+ "max_track": 0.1522,
+ "eef_max_step": 0.0492,
+ "grasp_success": false,
+ "finite": true
+}

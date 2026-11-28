@@ -1,0 +1,93 @@
+{
+ "seed": 452,
+ "asset_id": "cellular_immunity_analyzer",
+ "name_en": "cellular_immunity_analyzer",
+ "name_zh": "细胞免疫功能检测仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.12947,
+  "main_pos": [
+   -0.236,
+   0.0349,
+   0.8
+  ],
+  "yaw": 0.2928,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "automated_microbiology_detection_system",
+   "hotplate_magnetic_stirrer"
+  ],
+  "op": [
+   0.1194,
+   -0.057,
+   0.818
+  ],
+  "op2": [
+   -0.0145,
+   -0.0838,
+   0.818
+  ],
+  "obj_src": [
+   0.1194,
+   -0.057,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0145,
+   -0.0838,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.978,
+   0.9078,
+   1.85534
+  ],
+  "quat": [
+   -0.31012,
+   -0.15123,
+   0.41139,
+   0.84363
+  ],
+  "fovy": 55.744,
+  "azimuth": 2.2753,
+  "elevation": 0.6634,
+  "distance": 1.454
+ },
+ "path": "hy_000452",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9a4cf06dd9c5379e31026eff4ff8fe734cfecb464b19dd5d9929e7b1a93301e3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0347,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0108,
+ "max_track": 0.0418,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

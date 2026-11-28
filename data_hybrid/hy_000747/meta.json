@@ -1,0 +1,95 @@
+{
+ "seed": 747,
+ "asset_id": "simulation_localizer",
+ "name_en": "simulation_localizer",
+ "name_zh": "模拟定位机",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.13378,
+  "main_pos": [
+   -0.1712,
+   0.0392,
+   0.8
+  ],
+  "yaw": -2.0625,
+  "base": [
+   0.3,
+   0.0025,
+   0.8
+  ],
+  "bg_ids": [
+   "microbial_limit_test_system",
+   "volumetric_flask"
+  ],
+  "op": [
+   0.124,
+   0.0071,
+   0.818
+  ],
+  "op2": [
+   -0.0009,
+   -0.0476,
+   0.818
+  ],
+  "obj_src": [
+   0.124,
+   0.0071,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0009,
+   -0.0476,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.77972,
+   0.09466,
+   2.05329
+  ],
+  "quat": [
+   0.64261,
+   0.24067,
+   0.25512,
+   0.68121
+  ],
+  "fovy": 55.315,
+  "azimuth": 0.0583,
+  "elevation": 0.8541,
+  "distance": 1.45
+ },
+ "path": "hy_000747",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1430ae88d11a2a1394542fde8c481f98a5258e27a0d9f9d5ad944a6e1f1c1cf2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0799,
+ "obj_lift": 0.022,
+ "max_obj_step": 0.1816,
+ "max_track": 0.1457,
+ "eef_max_step": 0.0496,
+ "grasp_success": true,
+ "finite": true
+}

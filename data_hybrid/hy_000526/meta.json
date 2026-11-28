@@ -1,0 +1,95 @@
+{
+ "seed": 526,
+ "asset_id": "interferon_gamma_release_assay_analyzer",
+ "name_en": "interferon_gamma_release_assay_analyzer",
+ "name_zh": "γ-干扰素释放试验检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.34783,
+  "main_pos": [
+   -0.2344,
+   -0.0476,
+   0.8
+  ],
+  "yaw": 2.5057,
+  "base": [
+   0.3,
+   0.0146,
+   0.8
+  ],
+  "bg_ids": [
+   "confocal_laser_scanning_microscope",
+   "pacs_imaging_workstation"
+  ],
+  "op": [
+   0.0949,
+   -0.0249,
+   0.818
+  ],
+  "op2": [
+   -0.0289,
+   0.0114,
+   0.818
+  ],
+  "obj_src": [
+   0.0949,
+   -0.0249,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0289,
+   0.0114,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.23981,
+   0.40452,
+   1.32429
+  ],
+  "quat": [
+   -0.44016,
+   -0.31811,
+   0.49185,
+   0.68055
+  ],
+  "fovy": 60.409,
+  "azimuth": 2.719,
+  "elevation": 0.3192,
+  "distance": 1.161
+ },
+ "path": "hy_000526",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "266b9c1e1144b8c2cab038fd99cf9cefc27f582791f3a4ad7830f12bea534be6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0433,
+ "obj_lift": -0.0001,
+ "max_obj_step": 0.1705,
+ "max_track": 0.1214,
+ "eef_max_step": 0.0569,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,94 @@
+{
+ "seed": 874,
+ "asset_id": "qc_beads",
+ "name_en": "qc_beads",
+ "name_zh": "质控微球",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.63213,
+  "main_pos": [
+   -0.1915,
+   -0.0355,
+   0.8
+  ],
+  "yaw": -2.8276,
+  "base": [
+   0.3,
+   0.0298,
+   0.8
+  ],
+  "bg_ids": [
+   "tablet_counting_machine",
+   "vibration_monitor"
+  ],
+  "op": [
+   0.0864,
+   0.0032,
+   0.818
+  ],
+  "op2": [
+   -0.0909,
+   0.0226,
+   0.818
+  ],
+  "obj_src": [
+   0.0864,
+   0.0032,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0909,
+   0.0226,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60685,
+   -0.11963,
+   1.71413
+  ],
+  "quat": [
+   0.68215,
+   0.29511,
+   0.26564,
+   0.61402
+  ],
+  "fovy": 48.074,
+  "azimuth": -0.105,
+  "elevation": 0.7542,
+  "distance": 1.1014
+ },
+ "path": "hy_000874",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f6a136d060034620781d9c3f3d85d9cc3ac29b415d8fd634504488c22d8acf07",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0361,
+ "obj_lift": 0.0044,
+ "max_obj_step": 0.1853,
+ "max_track": 0.4763,
+ "eef_max_step": 0.1772,
+ "grasp_success": false,
+ "finite": true
+}

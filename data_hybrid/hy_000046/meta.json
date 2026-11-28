@@ -1,0 +1,95 @@
+{
+ "seed": 46,
+ "asset_id": "solid_waste_sampling_tools",
+ "name_en": "solid_waste_sampling_tools",
+ "name_zh": "固体废物采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.85143,
+  "main_pos": [
+   -0.2307,
+   -0.0273,
+   0.8
+  ],
+  "yaw": 0.7656,
+  "base": [
+   0.3,
+   0.0009,
+   0.8
+  ],
+  "bg_ids": [
+   "high_speed_refrigerated_centrifuge",
+   "hysteroscopy_system"
+  ],
+  "op": [
+   0.1254,
+   -0.083,
+   0.818
+  ],
+  "op2": [
+   -0.0324,
+   -0.0389,
+   0.818
+  ],
+  "obj_src": [
+   0.1254,
+   -0.083,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0324,
+   -0.0389,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.01152,
+   -0.6334,
+   1.57086
+  ],
+  "quat": [
+   0.78443,
+   0.43735,
+   -0.21416,
+   -0.38411
+  ],
+  "fovy": 47.034,
+  "azimuth": -2.4815,
+  "elevation": 0.5536,
+  "distance": 1.162
+ },
+ "path": "hy_000046",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "74b793663ca13aa645fe93105157b4b6ba03e7f57edca391c0c78d89c4fae743",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0263,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.1765,
+ "max_track": 0.3498,
+ "eef_max_step": 0.3882,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,95 @@
+{
+ "seed": 341,
+ "asset_id": "surgical_microscope",
+ "name_en": "surgical_microscope",
+ "name_zh": "手术显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.56899,
+  "main_pos": [
+   -0.1806,
+   -0.0032,
+   0.8
+  ],
+  "yaw": 2.6343,
+  "base": [
+   0.3,
+   -0.0257,
+   0.8
+  ],
+  "bg_ids": [
+   "reagent_cabinet",
+   "portable_spirometer"
+  ],
+  "op": [
+   0.065,
+   -0.0408,
+   0.818
+  ],
+  "op2": [
+   -0.0979,
+   0.0269,
+   0.818
+  ],
+  "obj_src": [
+   0.065,
+   -0.0408,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0979,
+   0.0269,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.91293,
+   0.7036,
+   1.70711
+  ],
+  "quat": [
+   -0.34869,
+   -0.17659,
+   0.41586,
+   0.82115
+  ],
+  "fovy": 56.978,
+  "azimuth": 2.3739,
+  "elevation": 0.6332,
+  "distance": 1.2625
+ },
+ "path": "hy_000341",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2336568941d61996894ba88db9b9ceb7c3dc022298990d95006ea2cd4f5cbc05",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1146,
+ "obj_lift": 0.0021,
+ "max_obj_step": 0.0318,
+ "max_track": 0.3258,
+ "eef_max_step": 0.4484,
+ "grasp_success": false,
+ "finite": true
+}

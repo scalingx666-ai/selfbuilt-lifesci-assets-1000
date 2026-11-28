@@ -1,0 +1,93 @@
+{
+ "seed": 205,
+ "asset_id": "slide_scanning_digital_pathology_system",
+ "name_en": "slide_scanning_digital_pathology_system",
+ "name_zh": "玻片扫描与数字病理系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.10283,
+  "main_pos": [
+   -0.2126,
+   0.0388,
+   0.8
+  ],
+  "yaw": -1.9453,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "pathology_slide_scanner",
+   "ms_ion_source"
+  ],
+  "op": [
+   0.0893,
+   -0.073,
+   0.818
+  ],
+  "op2": [
+   -0.0585,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0893,
+   -0.073,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0585,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.92576,
+   -0.41426,
+   1.56938
+  ],
+  "quat": [
+   0.70351,
+   0.43582,
+   0.29563,
+   0.47721
+  ],
+  "fovy": 59.14,
+  "azimuth": -0.3787,
+  "elevation": 0.4615,
+  "distance": 1.3684
+ },
+ "path": "hy_000205",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e7a1e2f7eaee970c240b5a4badee69ec32bd7823b3ca414a34ccb2bbe6a4f3ca",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0007,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2382,
+ "eef_max_step": 0.1474,
+ "grasp_success": false,
+ "finite": true
+}

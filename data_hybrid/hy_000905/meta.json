@@ -1,0 +1,96 @@
+{
+ "seed": 905,
+ "asset_id": "atomic_absorption_spectrophotometer",
+ "name_en": "atomic_absorption_spectrophotometer",
+ "name_zh": "原子吸收分光光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.1571,
+  "main_pos": [
+   -0.1502,
+   -0.03,
+   0.8
+  ],
+  "yaw": -3.013,
+  "base": [
+   0.3,
+   0.0081,
+   0.8
+  ],
+  "bg_ids": [
+   "multiplex_pcr_chip_reader",
+   "simulation_localizer"
+  ],
+  "op": [
+   0.0879,
+   -0.0747,
+   0.818
+  ],
+  "op2": [
+   -0.0417,
+   -0.0576,
+   0.818
+  ],
+  "obj_src": [
+   0.0879,
+   -0.0747,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0417,
+   -0.0576,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.52475,
+   -1.126,
+   1.40052
+  ],
+  "quat": [
+   0.78279,
+   0.55946,
+   0.15844,
+   0.22169
+  ],
+  "fovy": 54.602,
+  "azimuth": -1.0188,
+  "elevation": 0.3297,
+  "distance": 1.3605
+ },
+ "path": "hy_000905",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4bc512595ba34a7464be90ef0c40a717da69ed798f9091861f6ec1fe4b15015c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0934,
+ "obj_lift": 0.0178,
+ "max_obj_step": 0.0235,
+ "max_track": 0.4361,
+ "eef_max_step": 0.4442,
+ "grasp_success": true,
+ "finite": true
+}

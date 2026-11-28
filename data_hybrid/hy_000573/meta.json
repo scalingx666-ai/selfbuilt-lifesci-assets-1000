@@ -1,0 +1,94 @@
+{
+ "seed": 573,
+ "asset_id": "liquid_handler",
+ "name_en": "liquid_handler",
+ "name_zh": "液体处理器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.27451,
+  "main_pos": [
+   -0.125,
+   0.0379,
+   0.8
+  ],
+  "yaw": -2.8368,
+  "base": [
+   0.3,
+   -0.0059,
+   0.8
+  ],
+  "bg_ids": [
+   "radon_detector",
+   "food_sampling_tools"
+  ],
+  "op": [
+   0.0666,
+   -0.0747,
+   0.818
+  ],
+  "op2": [
+   -0.062,
+   -0.0104,
+   0.818
+  ],
+  "obj_src": [
+   0.0666,
+   -0.0747,
+   0.826
+  ],
+  "obj_dst": [
+   -0.062,
+   -0.0104,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.98337,
+   0.81501,
+   1.39364
+  ],
+  "quat": [
+   -0.33322,
+   -0.23103,
+   0.52083,
+   0.75121
+  ],
+  "fovy": 44.572,
+  "azimuth": 2.4058,
+  "elevation": 0.3583,
+  "distance": 1.2364
+ },
+ "path": "hy_000573",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2f4ac5008350d7a45ce64b79f01133d5ccb1b49daabfa0dac4b0673047452b03",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0,
+ "max_track": 0.2564,
+ "eef_max_step": 0.3383,
+ "grasp_success": false,
+ "finite": true
+}

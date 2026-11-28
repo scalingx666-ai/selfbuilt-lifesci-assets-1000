@@ -1,0 +1,96 @@
+{
+ "seed": 674,
+ "asset_id": "electronic_balance",
+ "name_en": "electronic_balance",
+ "name_zh": "电子天平",
+ "archetype": "balance",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.89196,
+  "main_pos": [
+   -0.1514,
+   0.0194,
+   0.8
+  ],
+  "yaw": -2.1039,
+  "base": [
+   0.3,
+   0.0154,
+   0.8
+  ],
+  "bg_ids": [
+   "tissue_grinder",
+   "quadrupole_mass_spectrometer"
+  ],
+  "op": [
+   0.084,
+   -0.0385,
+   0.818
+  ],
+  "op2": [
+   -0.073,
+   -0.0018,
+   0.818
+  ],
+  "obj_src": [
+   0.084,
+   -0.0385,
+   0.826
+  ],
+  "obj_dst": [
+   -0.073,
+   -0.0018,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.06689,
+   -0.67985,
+   1.62243
+  ],
+  "quat": [
+   0.91626,
+   0.39606,
+   0.02384,
+   0.05516
+  ],
+  "fovy": 43.323,
+  "azimuth": -1.4505,
+  "elevation": 0.7548,
+  "distance": 0.9669
+ },
+ "path": "hy_000674",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7af3cbd6bb817f5a69d48033cb5d752811b950a537980d68089f1eb3f2d74d15",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0113,
+ "obj_lift": 0.0016,
+ "max_obj_step": 0.1786,
+ "max_track": 1.6082,
+ "eef_max_step": 0.5639,
+ "grasp_success": false,
+ "finite": true
+}

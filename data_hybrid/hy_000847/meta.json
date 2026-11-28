@@ -1,0 +1,95 @@
+{
+ "seed": 847,
+ "asset_id": "stable_isotope_ratio_ms",
+ "name_en": "stable_isotope_ratio_ms",
+ "name_zh": "稳定同位素比质谱",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.11653,
+  "main_pos": [
+   -0.147,
+   -0.0513,
+   0.8
+  ],
+  "yaw": -0.6979,
+  "base": [
+   0.3,
+   -0.0301,
+   0.8
+  ],
+  "bg_ids": [
+   "hardness_tester",
+   "hyperthermia_unit"
+  ],
+  "op": [
+   0.0702,
+   -0.0587,
+   0.818
+  ],
+  "op2": [
+   -0.097,
+   0.0072,
+   0.818
+  ],
+  "obj_src": [
+   0.0702,
+   -0.0587,
+   0.826
+  ],
+  "obj_dst": [
+   -0.097,
+   0.0072,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.62768,
+   0.54643,
+   1.56427
+  ],
+  "quat": [
+   0.38523,
+   0.21486,
+   0.43716,
+   0.78379
+  ],
+  "fovy": 58.117,
+  "azimuth": 0.6572,
+  "elevation": 0.5533,
+  "distance": 1.15
+ },
+ "path": "hy_000847",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5fa9fea0bcebe959d7dd40e78bc1db64983f92fa1c8b61d4fbdcb9e6a0e08c2c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1023,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0317,
+ "max_track": 0.5468,
+ "eef_max_step": 0.7155,
+ "grasp_success": false,
+ "finite": true
+}

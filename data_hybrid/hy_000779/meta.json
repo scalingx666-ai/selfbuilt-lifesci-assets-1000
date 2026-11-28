@@ -1,0 +1,94 @@
+{
+ "seed": 779,
+ "asset_id": "rotary_culturer",
+ "name_en": "rotary_culturer",
+ "name_zh": "旋转培养仪",
+ "archetype": "incubator",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.25141,
+  "main_pos": [
+   -0.2399,
+   0.0049,
+   0.8
+  ],
+  "yaw": 2.4191,
+  "base": [
+   0.3,
+   -0.0187,
+   0.8
+  ],
+  "bg_ids": [
+   "medical_linear_accelerator",
+   "uv_weathering_chamber"
+  ],
+  "op": [
+   0.123,
+   -0.0051,
+   0.818
+  ],
+  "op2": [
+   -0.0549,
+   -0.0102,
+   0.818
+  ],
+  "obj_src": [
+   0.123,
+   -0.0051,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0549,
+   -0.0102,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.77079,
+   -0.79251,
+   1.61712
+  ],
+  "quat": [
+   0.84689,
+   0.44607,
+   -0.1349,
+   -0.25612
+  ],
+  "fovy": 43.125,
+  "azimuth": -2.1581,
+  "elevation": 0.6012,
+  "distance": 1.1617
+ },
+ "path": "hy_000779",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "00f86b0405345b03a49d081a296bdb6c65f4ee68b23e5c5a279602f02b545d90",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1782,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.019,
+ "max_track": 0.083,
+ "eef_max_step": 0.0511,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 726,
+ "asset_id": "microbial_maldi_tof_ms",
+ "name_en": "microbial_maldi_tof_ms",
+ "name_zh": "微生物 MALDI-TOF 质谱",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.12025,
+  "main_pos": [
+   -0.1829,
+   -0.0458,
+   0.8
+  ],
+  "yaw": 1.6037,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "western_blot_electrophoresis_system",
+   "gas_regulator"
+  ],
+  "op": [
+   0.1158,
+   -0.0124,
+   0.818
+  ],
+  "op2": [
+   -0.0373,
+   -0.0699,
+   0.818
+  ],
+  "obj_src": [
+   0.1158,
+   -0.0124,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0373,
+   -0.0699,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.42192,
+   0.95136,
+   1.52248
+  ],
+  "quat": [
+   -0.101,
+   -0.05979,
+   0.50593,
+   0.85455
+  ],
+  "fovy": 53.912,
+  "azimuth": 1.8061,
+  "elevation": 0.5017,
+  "distance": 1.1696
+ },
+ "path": "hy_000726",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f2f7926e57091f566266e710dbf4b06c4a7a9c523c045c461bb77b9a3f68dac5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2136,
+ "eef_max_step": 0.1497,
+ "grasp_success": false,
+ "finite": true
+}

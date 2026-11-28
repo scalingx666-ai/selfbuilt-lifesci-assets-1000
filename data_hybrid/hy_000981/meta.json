@@ -1,0 +1,93 @@
+{
+ "seed": 981,
+ "asset_id": "micro_ct_scanner",
+ "name_en": "micro_ct_scanner",
+ "name_zh": "Micro-CT",
+ "archetype": "imager",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.16407,
+  "main_pos": [
+   -0.1708,
+   0.0043,
+   0.8
+  ],
+  "yaw": -1.7404,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "gel_documentation_system",
+   "theodolite"
+  ],
+  "op": [
+   0.0659,
+   -0.0265,
+   0.818
+  ],
+  "op2": [
+   -0.1102,
+   -0.0533,
+   0.818
+  ],
+  "obj_src": [
+   0.0659,
+   -0.0265,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1102,
+   -0.0533,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.20367,
+   0.556,
+   1.70321
+  ],
+  "quat": [
+   0.27432,
+   0.10502,
+   0.34176,
+   0.8927
+  ],
+  "fovy": 58.891,
+  "azimuth": 0.9745,
+  "elevation": 0.8395,
+  "distance": 0.9985
+ },
+ "path": "hy_000981",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d7dde1e8d05f027d7965dfbb5021dbf298a2f7945b892d5c9b5f2db4955077ae",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1087,
+ "eef_max_step": 0.0338,
+ "grasp_success": false,
+ "finite": true
+}

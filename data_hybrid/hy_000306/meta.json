@@ -1,0 +1,95 @@
+{
+ "seed": 306,
+ "asset_id": "leukocyte_differential_counter",
+ "name_en": "leukocyte_differential_counter",
+ "name_zh": "白细胞分类计数仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.13454,
+  "main_pos": [
+   -0.2039,
+   -0.0421,
+   0.8
+  ],
+  "yaw": 2.2593,
+  "base": [
+   0.3,
+   -0.039,
+   0.8
+  ],
+  "bg_ids": [
+   "vitamin_analyzer",
+   "concrete_curing_chamber"
+  ],
+  "op": [
+   0.1279,
+   0.0698,
+   0.818
+  ],
+  "op2": [
+   -0.0509,
+   -0.0071,
+   0.818
+  ],
+  "obj_src": [
+   0.1279,
+   0.0698,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0509,
+   -0.0071,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.41756,
+   -0.82276,
+   1.36443
+  ],
+  "quat": [
+   0.78292,
+   0.52745,
+   0.18432,
+   0.27359
+  ],
+  "fovy": 45.861,
+  "azimuth": -0.8984,
+  "elevation": 0.3851,
+  "distance": 1.0766
+ },
+ "path": "hy_000306",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c4d250164d1e06b6029fb49819666fbfc1ce35ade7317aae4ec786a8b0c7231f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2272,
+ "obj_lift": 0.0166,
+ "max_obj_step": 0.0723,
+ "max_track": 0.124,
+ "eef_max_step": 0.0548,
+ "grasp_success": true,
+ "finite": true
+}

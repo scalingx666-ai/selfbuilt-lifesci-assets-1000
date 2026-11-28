@@ -1,0 +1,95 @@
+{
+ "seed": 81,
+ "asset_id": "vernier_caliper",
+ "name_en": "vernier_caliper",
+ "name_zh": "卡尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.03181,
+  "main_pos": [
+   -0.2146,
+   0.0494,
+   0.8
+  ],
+  "yaw": 0.6941,
+  "base": [
+   0.3,
+   -0.0177,
+   0.8
+  ],
+  "bg_ids": [
+   "rotary_vane_pump",
+   "metrology_calibration_system"
+  ],
+  "op": [
+   0.0911,
+   0.0006,
+   0.818
+  ],
+  "op2": [
+   -0.0568,
+   -0.0638,
+   0.818
+  ],
+  "obj_src": [
+   0.0911,
+   0.0006,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0568,
+   -0.0638,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.45263,
+   -0.8131,
+   1.56272
+  ],
+  "quat": [
+   0.87481,
+   0.4655,
+   -0.06305,
+   -0.11849
+  ],
+  "fovy": 50.029,
+  "azimuth": -1.8401,
+  "elevation": 0.5928,
+  "distance": 1.0789
+ },
+ "path": "hy_000081",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "176d6e09774a1081b2fb563972bf05b94f03ec117f669c9471fd20d8b05cffbc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.1507,
+ "obj_lift": 0.009,
+ "max_obj_step": 0.1882,
+ "max_track": 0.3568,
+ "eef_max_step": 0.3673,
+ "grasp_success": true,
+ "finite": true
+}

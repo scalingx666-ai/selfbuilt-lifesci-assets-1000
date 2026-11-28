@@ -1,0 +1,95 @@
+{
+ "seed": 782,
+ "asset_id": "wave_gauge",
+ "name_en": "wave_gauge",
+ "name_zh": "波高仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.2152,
+   0.0501,
+   0.8
+  ],
+  "yaw": 2.1647,
+  "base": [
+   0.3,
+   -0.0056,
+   0.8
+  ],
+  "bg_ids": [
+   "protein_ultrasonic_homogenizer",
+   "optical_microscope"
+  ],
+  "op": [
+   0.0768,
+   -0.0088,
+   0.818
+  ],
+  "op2": [
+   -0.0927,
+   -0.0475,
+   0.818
+  ],
+  "obj_src": [
+   0.0768,
+   -0.0088,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0927,
+   -0.0475,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.99496,
+   0.53227,
+   2.07947
+  ],
+  "quat": [
+   -0.45847,
+   -0.16378,
+   0.29385,
+   0.82258
+  ],
+  "fovy": 52.165,
+  "azimuth": 2.5877,
+  "elevation": 0.8846,
+  "distance": 1.447
+ },
+ "path": "hy_000782",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "31a1e95f851076a82ee76bf1ae94623625ade45f6aff22f57af8073ed004e633",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0725,
+ "obj_lift": 0.0074,
+ "max_obj_step": 0.1815,
+ "max_track": 0.1617,
+ "eef_max_step": 0.2789,
+ "grasp_success": true,
+ "finite": true
+}

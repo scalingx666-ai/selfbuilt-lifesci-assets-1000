@@ -1,0 +1,93 @@
+{
+ "seed": 948,
+ "asset_id": "microbial_limit_test_system",
+ "name_en": "microbial_limit_test_system",
+ "name_zh": "微生物限度检测设备",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.10118,
+  "main_pos": [
+   -0.1866,
+   -0.0498,
+   0.8
+  ],
+  "yaw": -0.3666,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "pesticide_residue_analyzer",
+   "flow_cytometer"
+  ],
+  "op": [
+   0.0701,
+   0.0092,
+   0.818
+  ],
+  "op2": [
+   -0.0839,
+   0.035,
+   0.818
+  ],
+  "obj_src": [
+   0.0701,
+   0.0092,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0839,
+   0.035,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34923,
+   0.40782,
+   1.75008
+  ],
+  "quat": [
+   0.39123,
+   0.14912,
+   0.32344,
+   0.84858
+  ],
+  "fovy": 51.086,
+  "azimuth": 0.7068,
+  "elevation": 0.8425,
+  "distance": 1.0587
+ },
+ "path": "hy_000948",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b6563ead57d045f51d051a3a695ff0c9fb4115c9d1e697d322a8f0fa53aeeaa0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0347,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0087,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

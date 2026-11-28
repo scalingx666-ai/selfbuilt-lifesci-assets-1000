@@ -1,0 +1,93 @@
+{
+ "seed": 590,
+ "asset_id": "audio_electrotherapy_unit",
+ "name_en": "audio_electrotherapy_unit",
+ "name_zh": "音频电疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.35018,
+  "main_pos": [
+   -0.2086,
+   0.0288,
+   0.8
+  ],
+  "yaw": 3.0038,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "antigen_retrieval_oven",
+   "area_dose_monitoring_system"
+  ],
+  "op": [
+   0.0877,
+   0.0606,
+   0.818
+  ],
+  "op2": [
+   -0.0454,
+   0.0984,
+   0.818
+  ],
+  "obj_src": [
+   0.0877,
+   0.0606,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0454,
+   0.0984,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.70344,
+   0.81443,
+   1.75504
+  ],
+  "quat": [
+   -0.25195,
+   -0.11596,
+   0.40169,
+   0.87277
+  ],
+  "fovy": 44.183,
+  "azimuth": 2.1329,
+  "elevation": 0.7081,
+  "distance": 1.2224
+ },
+ "path": "hy_000590",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "bc6af438b0979e232114f5557cbc0bca46a0125b80bbcb59d6e53b980d8991a3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2718,
+ "eef_max_step": 0.2283,
+ "grasp_success": false,
+ "finite": true
+}

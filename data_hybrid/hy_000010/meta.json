@@ -1,0 +1,93 @@
+{
+ "seed": 10,
+ "asset_id": "micrometer",
+ "name_en": "micrometer",
+ "name_zh": "千分尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.30719,
+  "main_pos": [
+   -0.2151,
+   0.0394,
+   0.8
+  ],
+  "yaw": -2.2036,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "fume_hood",
+   "stereotaxic_instrument"
+  ],
+  "op": [
+   0.0959,
+   -0.0728,
+   0.818
+  ],
+  "op2": [
+   -0.0654,
+   -0.0181,
+   0.818
+  ],
+  "obj_src": [
+   0.0959,
+   -0.0728,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0654,
+   -0.0181,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.66642,
+   -0.54242,
+   1.69523
+  ],
+  "quat": [
+   0.87392,
+   0.36239,
+   -0.12408,
+   -0.29923
+  ],
+  "fovy": 60.131,
+  "azimuth": -2.2306,
+  "elevation": 0.7846,
+  "distance": 1.0406
+ },
+ "path": "hy_000010",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "490d598b92ac485d5c49c0f4abc72bd62fa8a2c27d8235d8b3a947b1d35f43cf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.3432,
+ "eef_max_step": 0.1116,
+ "grasp_success": false,
+ "finite": true
+}

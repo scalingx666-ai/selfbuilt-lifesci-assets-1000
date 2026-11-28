@@ -1,0 +1,94 @@
+{
+ "seed": 698,
+ "asset_id": "automated_microbiology_identification_system",
+ "name_en": "automated_microbiology_identification_system",
+ "name_zh": "全自动微生物鉴定药敏分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1509,
+  "main_pos": [
+   -0.1321,
+   -0.0186,
+   0.8
+  ],
+  "yaw": 0.1708,
+  "base": [
+   0.3,
+   -0.0265,
+   0.8
+  ],
+  "bg_ids": [
+   "visible_light_transmittance_meter",
+   "bioinformatics_workstation"
+  ],
+  "op": [
+   0.105,
+   -0.083,
+   0.818
+  ],
+  "op2": [
+   -0.0483,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.105,
+   -0.083,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0483,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.39035,
+   -0.95534,
+   1.57739
+  ],
+  "quat": [
+   0.86852,
+   0.47717,
+   -0.06458,
+   -0.11754
+  ],
+  "fovy": 58.756,
+  "azimuth": -1.8398,
+  "elevation": 0.566,
+  "distance": 1.1512
+ },
+ "path": "hy_000698",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "228bb38fad25c06f46a87ed68bb01c23a4c35c6d15fbf3a3367e4ecaf2dab8f8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1985,
+ "obj_lift": 0.0029,
+ "max_obj_step": 0.0115,
+ "max_track": 0.6922,
+ "eef_max_step": 0.0504,
+ "grasp_success": false,
+ "finite": true
+}

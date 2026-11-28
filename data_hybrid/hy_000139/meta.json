@@ -1,0 +1,96 @@
+{
+ "seed": 139,
+ "asset_id": "haze_meter",
+ "name_en": "haze_meter",
+ "name_zh": "透射比雾度计",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.13258,
+  "main_pos": [
+   -0.1706,
+   -0.043,
+   0.8
+  ],
+  "yaw": -2.676,
+  "base": [
+   0.3,
+   0.0296,
+   0.8
+  ],
+  "bg_ids": [
+   "defibrillator",
+   "adhesion_pull_off_tester"
+  ],
+  "op": [
+   0.1265,
+   -0.0826,
+   0.818
+  ],
+  "op2": [
+   -0.0397,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1265,
+   -0.0826,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0397,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.3402,
+   0.09524,
+   1.40539
+  ],
+  "quat": [
+   0.54655,
+   0.37763,
+   -0.42489,
+   -0.61494
+  ],
+  "fovy": 42.546,
+  "azimuth": 3.024,
+  "elevation": 0.3616,
+  "distance": 1.2591
+ },
+ "path": "hy_000139",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d0cf3cee151e46432c4cc7a4de9b9bc00ea23dbd08074a6211c09550b1da7e57",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1139,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0161,
+ "max_track": 0.2122,
+ "eef_max_step": 0.046,
+ "grasp_success": false,
+ "finite": true
+}

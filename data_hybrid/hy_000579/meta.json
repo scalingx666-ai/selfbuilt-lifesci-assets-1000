@@ -1,0 +1,96 @@
+{
+ "seed": 579,
+ "asset_id": "fundus_camera",
+ "name_en": "fundus_camera",
+ "name_zh": "眼底相机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.11103,
+  "main_pos": [
+   -0.1269,
+   -0.0442,
+   0.8
+  ],
+  "yaw": -0.6151,
+  "base": [
+   0.3,
+   0.0214,
+   0.8
+  ],
+  "bg_ids": [
+   "dental_cadcam_furnace",
+   "sample_concentrator_centrifuge"
+  ],
+  "op": [
+   0.0814,
+   0.006,
+   0.818
+  ],
+  "op2": [
+   -0.0791,
+   0.031,
+   0.818
+  ],
+  "obj_src": [
+   0.0814,
+   0.006,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0791,
+   0.031,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.07324,
+   0.75436,
+   1.49138
+  ],
+  "quat": [
+   0.02957,
+   0.01586,
+   0.47243,
+   0.88073
+  ],
+  "fovy": 50.606,
+  "azimuth": 1.5037,
+  "elevation": 0.5861,
+  "distance": 0.9607
+ },
+ "path": "hy_000579",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "905ced109755cac1726a16fa19772e773ef3b32ecd7364863e812d92689c313b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.032,
+ "obj_lift": 0.0002,
+ "max_obj_step": 0.0145,
+ "max_track": 0.2851,
+ "eef_max_step": 0.3116,
+ "grasp_success": false,
+ "finite": true
+}

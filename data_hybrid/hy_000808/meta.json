@@ -1,0 +1,93 @@
+{
+ "seed": 808,
+ "asset_id": "withstand_voltage_tester",
+ "name_en": "withstand_voltage_tester",
+ "name_zh": "耐压测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.3692,
+  "main_pos": [
+   -0.1974,
+   0.0206,
+   0.8
+  ],
+  "yaw": -1.0655,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "centrifuge",
+   "blood_type_analyzer"
+  ],
+  "op": [
+   0.0776,
+   -0.0477,
+   0.818
+  ],
+  "op2": [
+   -0.0551,
+   -0.065,
+   0.818
+  ],
+  "obj_src": [
+   0.0776,
+   -0.0477,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0551,
+   -0.065,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.90946,
+   0.48976,
+   1.95374
+  ],
+  "quat": [
+   -0.44473,
+   -0.16466,
+   0.30569,
+   0.82562
+  ],
+  "fovy": 51.341,
+  "azimuth": 2.559,
+  "elevation": 0.8616,
+  "distance": 1.3095
+ },
+ "path": "hy_000808",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "663ab679e29516039a8ade34ab87d0362f2d2663ecca21209f1ee69c430d3a77",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0347,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0107,
+ "max_track": 0.0417,
+ "eef_max_step": 0.0521,
+ "grasp_success": false,
+ "finite": true
+}

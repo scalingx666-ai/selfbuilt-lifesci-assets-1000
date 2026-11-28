@@ -1,0 +1,96 @@
+{
+ "seed": 940,
+ "asset_id": "phacoemulsification_machine",
+ "name_en": "phacoemulsification_machine",
+ "name_zh": "眼科手术超乳乳化机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.10738,
+  "main_pos": [
+   -0.1572,
+   0.028,
+   0.8
+  ],
+  "yaw": -0.2618,
+  "base": [
+   0.3,
+   -0.0124,
+   0.8
+  ],
+  "bg_ids": [
+   "solid_waste_sampling_tools",
+   "atp_bioluminescence_detector"
+  ],
+  "op": [
+   0.0717,
+   0.0874,
+   0.818
+  ],
+  "op2": [
+   -0.052,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0717,
+   0.0874,
+   0.826
+  ],
+  "obj_dst": [
+   -0.052,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56677,
+   -0.48552,
+   1.62208
+  ],
+  "quat": [
+   0.79411,
+   0.39835,
+   0.20582,
+   0.41029
+  ],
+  "fovy": 50.806,
+  "azimuth": -0.617,
+  "elevation": 0.6409,
+  "distance": 1.1073
+ },
+ "path": "hy_000940",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "96bd1f441a5678855a3a173554c8e58fd111f07807aab53a50a81e5d7c756e36",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0318,
+ "obj_lift": 0.0005,
+ "max_obj_step": 0.0059,
+ "max_track": 0.0673,
+ "eef_max_step": 0.0547,
+ "grasp_success": false,
+ "finite": true
+}

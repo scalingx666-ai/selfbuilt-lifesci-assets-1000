@@ -1,0 +1,94 @@
+{
+ "seed": 528,
+ "asset_id": "co2_incubator",
+ "name_en": "co2_incubator",
+ "name_zh": "二氧化碳培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.22699,
+  "main_pos": [
+   -0.2082,
+   0.0114,
+   0.8
+  ],
+  "yaw": -2.0565,
+  "base": [
+   0.3,
+   -0.0271,
+   0.8
+  ],
+  "bg_ids": [
+   "negative_pressure_airlock",
+   "automated_microbiology_detection_system"
+  ],
+  "op": [
+   0.1185,
+   -0.0037,
+   0.818
+  ],
+  "op2": [
+   -0.0218,
+   -0.0133,
+   0.818
+  ],
+  "obj_src": [
+   0.1185,
+   -0.0037,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0218,
+   -0.0133,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.1181,
+   0.85589,
+   1.93743
+  ],
+  "quat": [
+   0.17068,
+   0.0669,
+   0.35876,
+   0.91525
+  ],
+  "fovy": 46.47,
+  "azimuth": 1.2021,
+  "elevation": 0.8236,
+  "distance": 1.3323
+ },
+ "path": "hy_000528",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d9319fb164a6bbba44613c73d5432a20b6fd35bf906d07be0b09d9a397c9c31e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0809,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0121,
+ "max_track": 0.2187,
+ "eef_max_step": 0.3944,
+ "grasp_success": false,
+ "finite": true
+}

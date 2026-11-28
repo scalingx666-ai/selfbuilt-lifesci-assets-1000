@@ -1,0 +1,93 @@
+{
+ "seed": 856,
+ "asset_id": "stereotaxic_instrument",
+ "name_en": "stereotaxic_instrument",
+ "name_zh": "脑立体定位仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.29382,
+  "main_pos": [
+   -0.2263,
+   -0.0092,
+   0.8
+  ],
+  "yaw": 2.2356,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "concrete_permeability_apparatus",
+   "slide_printer"
+  ],
+  "op": [
+   0.1134,
+   0.0754,
+   0.818
+  ],
+  "op2": [
+   -0.0393,
+   0.09,
+   0.818
+  ],
+  "obj_src": [
+   0.1134,
+   0.0754,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0393,
+   0.09,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.37975,
+   0.99289,
+   1.61874
+  ],
+  "quat": [
+   0.23189,
+   0.13562,
+   0.48628,
+   0.83148
+  ],
+  "fovy": 42.884,
+  "azimuth": 1.0268,
+  "elevation": 0.5124,
+  "distance": 1.3436
+ },
+ "path": "hy_000856",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "565e96e5ec8db7605fbf12439c1e01294012763fe012b3729237d2885125bd53",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1895,
+ "eef_max_step": 0.0806,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,94 @@
+{
+ "seed": 303,
+ "asset_id": "pure_water_machine",
+ "name_en": "pure_water_machine",
+ "name_zh": "纯水机",
+ "archetype": "water_system",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1742,
+  "main_pos": [
+   -0.19,
+   0.0369,
+   0.8
+  ],
+  "yaw": -1.4205,
+  "base": [
+   0.3,
+   -0.0241,
+   0.8
+  ],
+  "bg_ids": [
+   "automated_microbiology_identification_system",
+   "protein_extract_aliquoter"
+  ],
+  "op": [
+   0.1171,
+   -0.0785,
+   0.818
+  ],
+  "op2": [
+   -0.0291,
+   -0.0243,
+   0.818
+  ],
+  "obj_src": [
+   0.1171,
+   -0.0785,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0291,
+   -0.0243,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.13081,
+   -0.62253,
+   1.821
+  ],
+  "quat": [
+   0.94581,
+   0.32161,
+   0.0144,
+   0.04235
+  ],
+  "fovy": 42.195,
+  "azimuth": -1.4813,
+  "elevation": 0.9152,
+  "distance": 1.0861
+ },
+ "path": "hy_000303",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "993ef6bcf664ad7f0f4503eeb55284794522532518cbc1799c9ec508c5762f3a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0118,
+ "obj_lift": 0.0019,
+ "max_obj_step": 0.0077,
+ "max_track": 0.3135,
+ "eef_max_step": 0.2694,
+ "grasp_success": false,
+ "finite": true
+}

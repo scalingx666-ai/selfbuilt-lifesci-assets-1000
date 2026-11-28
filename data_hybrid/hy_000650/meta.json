@@ -1,0 +1,93 @@
+{
+ "seed": 650,
+ "asset_id": "glove_box",
+ "name_en": "glove_box",
+ "name_zh": "厌氧手套箱",
+ "archetype": "glovebox",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.25759,
+  "main_pos": [
+   -0.1695,
+   0.0328,
+   0.8
+  ],
+  "yaw": 0.9669,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "continuous_density_gradient_centrifuge",
+   "inverted_biological_microscope"
+  ],
+  "op": [
+   0.0748,
+   0.0202,
+   0.818
+  ],
+  "op2": [
+   -0.0875,
+   0.0306,
+   0.818
+  ],
+  "obj_src": [
+   0.0748,
+   0.0202,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0875,
+   0.0306,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67406,
+   -0.33041,
+   1.35296
+  ],
+  "quat": [
+   0.69722,
+   0.46005,
+   0.30278,
+   0.45888
+  ],
+  "fovy": 47.476,
+  "azimuth": -0.4066,
+  "elevation": 0.4043,
+  "distance": 0.999
+ },
+ "path": "hy_000650",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2819bbd894f1adbe972c98193892b67d4f199bb27079dd2a17b16f457dfb081e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 4.6017,
+ "eef_max_step": 0.0298,
+ "grasp_success": false,
+ "finite": true
+}

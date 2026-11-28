@@ -1,0 +1,93 @@
+{
+ "seed": 145,
+ "asset_id": "lc_ms_ms_system",
+ "name_en": "lc_ms_ms_system",
+ "name_zh": "液相色谱-串联质谱联用仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.11615,
+  "main_pos": [
+   -0.2078,
+   0.0444,
+   0.8
+  ],
+  "yaw": -1.826,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "electrolyte_analyzer",
+   "asphalt_mixing_plant"
+  ],
+  "op": [
+   0.1216,
+   0.0363,
+   0.818
+  ],
+  "op2": [
+   -0.0147,
+   0.0796,
+   0.818
+  ],
+  "obj_src": [
+   0.1216,
+   0.0363,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0147,
+   0.0796,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63156,
+   0.98857,
+   1.53344
+  ],
+  "quat": [
+   0.29877,
+   0.19249,
+   0.50624,
+   0.78575
+  ],
+  "fovy": 44.946,
+  "azimuth": 0.8441,
+  "elevation": 0.4261,
+  "distance": 1.3873
+ },
+ "path": "hy_000145",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "06460ef3001ae58cb650674879730a64d00d86f04a316e5d3fb368a98286a400",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2038,
+ "eef_max_step": 0.0833,
+ "grasp_success": false,
+ "finite": true
+}

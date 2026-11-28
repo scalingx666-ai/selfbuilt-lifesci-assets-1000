@@ -1,0 +1,93 @@
+{
+ "seed": 342,
+ "asset_id": "compression_testing_machine",
+ "name_en": "compression_testing_machine",
+ "name_zh": "压缩试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.19465,
+  "main_pos": [
+   -0.1833,
+   -0.0435,
+   0.8
+  ],
+  "yaw": -2.4084,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "urinalysis_analyzer",
+   "interferon_gamma_release_assay_analyzer"
+  ],
+  "op": [
+   0.0939,
+   0.0657,
+   0.818
+  ],
+  "op2": [
+   -0.0642,
+   -0.0104,
+   0.818
+  ],
+  "obj_src": [
+   0.0939,
+   0.0657,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0642,
+   -0.0104,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.49265,
+   0.52352,
+   1.8301
+  ],
+  "quat": [
+   -0.23462,
+   -0.07756,
+   0.30415,
+   0.92002
+  ],
+  "fovy": 50.539,
+  "azimuth": 2.0702,
+  "elevation": 0.9322,
+  "distance": 1.0836
+ },
+ "path": "hy_000342",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5d2f87453d727b445ba34245298649706022c40aa37cb9c3d46e6d2dcd260521",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0151,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

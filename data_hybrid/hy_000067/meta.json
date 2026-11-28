@@ -1,0 +1,93 @@
+{
+ "seed": 67,
+ "asset_id": "heat_transfer_coefficient_meter",
+ "name_en": "heat_transfer_coefficient_meter",
+ "name_zh": "传热系数测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.34196,
+  "main_pos": [
+   -0.2248,
+   0.0017,
+   0.8
+  ],
+  "yaw": -1.274,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "liquid_handler",
+   "uv_disinfection_lamp"
+  ],
+  "op": [
+   0.1019,
+   -0.0137,
+   0.818
+  ],
+  "op2": [
+   -0.0366,
+   -0.0369,
+   0.818
+  ],
+  "obj_src": [
+   0.1019,
+   -0.0137,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0366,
+   -0.0369,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.27046,
+   -0.796,
+   1.52947
+  ],
+  "quat": [
+   0.83797,
+   0.4718,
+   0.13455,
+   0.23897
+  ],
+  "fovy": 48.723,
+  "azimuth": -1.0152,
+  "elevation": 0.5452,
+  "distance": 1.0981
+ },
+ "path": "hy_000067",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2b24c6eaedc892ff6d0fc3b3c6fde7db0334f20bc06c98b5c16327f67bd1f2a7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0351,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0114,
+ "max_track": 0.0416,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

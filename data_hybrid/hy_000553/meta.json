@@ -1,0 +1,94 @@
+{
+ "seed": 553,
+ "asset_id": "impactor_sampler",
+ "name_en": "impactor_sampler",
+ "name_zh": "撞击采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1644,
+   -0.0227,
+   0.8
+  ],
+  "yaw": 1.9091,
+  "base": [
+   0.3,
+   -0.0333,
+   0.8
+  ],
+  "bg_ids": [
+   "slit_lamp",
+   "multiplex_pcr_chip_reader"
+  ],
+  "op": [
+   0.0714,
+   -0.0079,
+   0.818
+  ],
+  "op2": [
+   -0.0885,
+   -0.0166,
+   0.818
+  ],
+  "obj_src": [
+   0.0714,
+   -0.0079,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0885,
+   -0.0166,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.30581,
+   0.15141,
+   1.62866
+  ],
+  "quat": [
+   0.56453,
+   0.32544,
+   -0.37885,
+   -0.65717
+  ],
+  "fovy": 50.256,
+  "azimuth": 2.9902,
+  "elevation": 0.5249,
+  "distance": 1.3343
+ },
+ "path": "hy_000553",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "12d6eebba62d0b5d11dc851857fc8381e44e46b72659634b35117256458cb980",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.068,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.015,
+ "max_track": 0.2062,
+ "eef_max_step": 0.3958,
+ "grasp_success": false,
+ "finite": true
+}

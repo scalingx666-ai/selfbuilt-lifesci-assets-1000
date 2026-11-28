@@ -1,0 +1,93 @@
+{
+ "seed": 946,
+ "asset_id": "tissue_dehydrator",
+ "name_en": "tissue_dehydrator",
+ "name_zh": "组织脱水机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.10594,
+  "main_pos": [
+   -0.1329,
+   -0.0533,
+   0.8
+  ],
+  "yaw": -2.8604,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "spiral_plating_inoculator",
+   "small_animal_live_imaging_system"
+  ],
+  "op": [
+   0.0907,
+   -0.0486,
+   0.818
+  ],
+  "op2": [
+   -0.0466,
+   -0.0587,
+   0.818
+  ],
+  "obj_src": [
+   0.0907,
+   -0.0486,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0466,
+   -0.0587,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.49377,
+   -1.01284,
+   2.00515
+  ],
+  "quat": [
+   0.87682,
+   0.38706,
+   0.11519,
+   0.26095
+  ],
+  "fovy": 49.332,
+  "azimuth": -0.9923,
+  "elevation": 0.7394,
+  "distance": 1.5511
+ },
+ "path": "hy_000946",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c8f47b3dc2e6e93b32a62a34e7387760081a746215b3f6442ea6ed1b768e8b3b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0113,
+ "obj_lift": 0.0011,
+ "max_obj_step": 0.0029,
+ "max_track": 5.5759,
+ "eef_max_step": 0.0364,
+ "grasp_success": false,
+ "finite": true
+}

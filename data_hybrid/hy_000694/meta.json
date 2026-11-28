@@ -1,0 +1,96 @@
+{
+ "seed": 694,
+ "asset_id": "ultrasonic_homogenizer",
+ "name_en": "ultrasonic_homogenizer",
+ "name_zh": "超声破碎仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.35687,
+  "main_pos": [
+   -0.1627,
+   -0.021,
+   0.8
+  ],
+  "yaw": -0.4806,
+  "base": [
+   0.3,
+   -0.0137,
+   0.8
+  ],
+  "bg_ids": [
+   "laboratory_information_management_system",
+   "arthroscopy_system"
+  ],
+  "op": [
+   0.1002,
+   0.0416,
+   0.818
+  ],
+  "op2": [
+   -0.021,
+   0.1194,
+   0.818
+  ],
+  "obj_src": [
+   0.1002,
+   0.0416,
+   0.826
+  ],
+  "obj_dst": [
+   -0.021,
+   0.1194,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85732,
+   0.55328,
+   1.79033
+  ],
+  "quat": [
+   0.44836,
+   0.23167,
+   0.3963,
+   0.76697
+  ],
+  "fovy": 50.05,
+  "azimuth": 0.5128,
+  "elevation": 0.6169,
+  "distance": 1.4352
+ },
+ "path": "hy_000694",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "564d987661452739097a3cff74f249b77f58d8119ffd05b25e74994e16087298",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0241,
+ "obj_lift": 0.0023,
+ "max_obj_step": 0.185,
+ "max_track": 0.1611,
+ "eef_max_step": 0.0423,
+ "grasp_success": false,
+ "finite": true
+}

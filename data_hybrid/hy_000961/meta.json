@@ -1,0 +1,93 @@
+{
+ "seed": 961,
+ "asset_id": "pcr_product_sequencer",
+ "name_en": "pcr_product_sequencer",
+ "name_zh": "PCR 产物测序仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.12787,
+  "main_pos": [
+   -0.2314,
+   -0.0361,
+   0.8
+  ],
+  "yaw": -2.2984,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "biosafety_cabinet",
+   "cold_chain_logger"
+  ],
+  "op": [
+   0.0815,
+   0.0741,
+   0.818
+  ],
+  "op2": [
+   -0.0426,
+   0.0834,
+   0.818
+  ],
+  "obj_src": [
+   0.0815,
+   0.0741,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0426,
+   0.0834,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.40335,
+   -0.80584,
+   1.92498
+  ],
+  "quat": [
+   0.9362,
+   0.33393,
+   -0.03684,
+   -0.10329
+  ],
+  "fovy": 59.987,
+  "azimuth": -1.7906,
+  "elevation": 0.8856,
+  "distance": 1.2463
+ },
+ "path": "hy_000961",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "45c8daaf9b6fa4a54c6052621f48a246017cf3b32700ee479517fb4b09705475",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0008,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1936,
+ "eef_max_step": 0.0772,
+ "grasp_success": false,
+ "finite": true
+}

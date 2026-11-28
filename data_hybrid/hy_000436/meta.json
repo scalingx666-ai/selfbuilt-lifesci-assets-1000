@@ -1,0 +1,95 @@
+{
+ "seed": 436,
+ "asset_id": "shock_wave_therapy_unit",
+ "name_en": "shock_wave_therapy_unit",
+ "name_zh": "冲击波治疗仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.10063,
+  "main_pos": [
+   -0.1887,
+   -0.0451,
+   0.8
+  ],
+  "yaw": 2.6331,
+  "base": [
+   0.3,
+   -0.0394,
+   0.8
+  ],
+  "bg_ids": [
+   "rinsing_machine",
+   "lc_ms_ms_system"
+  ],
+  "op": [
+   0.1264,
+   0.097,
+   0.818
+  ],
+  "op2": [
+   -0.014,
+   0.102,
+   0.818
+  ],
+  "obj_src": [
+   0.1264,
+   0.097,
+   0.826
+  ],
+  "obj_dst": [
+   -0.014,
+   0.102,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.10981,
+   0.49745,
+   1.46959
+  ],
+  "quat": [
+   0.4538,
+   0.31831,
+   0.47796,
+   0.6814
+  ],
+  "fovy": 57.348,
+  "azimuth": 0.3957,
+  "elevation": 0.3474,
+  "distance": 1.4967
+ },
+ "path": "hy_000436",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7ce03d8b4f05940fdb9d960b812ebb0821e7a809e6cd635a778f4f5e4170c8ed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2239,
+ "obj_lift": 0.0046,
+ "max_obj_step": 0.0589,
+ "max_track": 0.1152,
+ "eef_max_step": 0.0547,
+ "grasp_success": false,
+ "finite": true
+}

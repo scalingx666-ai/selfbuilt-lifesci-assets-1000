@@ -1,0 +1,93 @@
+{
+ "seed": 350,
+ "asset_id": "microwave_leakage_detector",
+ "name_en": "microwave_leakage_detector",
+ "name_zh": "微波泄漏检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1866,
+   0.0041,
+   0.8
+  ],
+  "yaw": 1.0462,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "electrosurgical_unit",
+   "constant_temperature_incubator"
+  ],
+  "op": [
+   0.1113,
+   0.0443,
+   0.818
+  ],
+  "op2": [
+   -0.0328,
+   -0.0349,
+   0.818
+  ],
+  "obj_src": [
+   0.1113,
+   0.0443,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0328,
+   -0.0349,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.42452,
+   -0.65874,
+   1.47017
+  ],
+  "quat": [
+   0.80464,
+   0.46921,
+   0.18329,
+   0.31432
+  ],
+  "fovy": 51.334,
+  "azimuth": -0.826,
+  "elevation": 0.515,
+  "distance": 1.0359
+ },
+ "path": "hy_000350",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "0666a8d64c23bb889c6b73b935857d9dc5e040d5ce8c3578133cd47c9c4f31b4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.8741,
+ "eef_max_step": 0.1544,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 753,
+ "asset_id": "thromboelastograph",
+ "name_en": "thromboelastograph",
+ "name_zh": "血栓弹力图仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.28715,
+  "main_pos": [
+   -0.2125,
+   -0.0426,
+   0.8
+  ],
+  "yaw": -1.7833,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "grip_strength_meter",
+   "moisture_analyzer"
+  ],
+  "op": [
+   0.1223,
+   0.0527,
+   0.818
+  ],
+  "op2": [
+   -0.036,
+   0.0122,
+   0.818
+  ],
+  "obj_src": [
+   0.1223,
+   0.0527,
+   0.826
+  ],
+  "obj_dst": [
+   -0.036,
+   0.0122,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.753,
+   -0.65633,
+   1.97443
+  ],
+  "quat": [
+   0.88221,
+   0.31132,
+   -0.11756,
+   -0.33312
+  ],
+  "fovy": 61.656,
+  "azimuth": -2.2929,
+  "elevation": 0.8923,
+  "distance": 1.303
+ },
+ "path": "hy_000753",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "cbe3dd59b5cb927dfe2ccd41bcff26d7bd4bf9b7d8cd61b6be66b05cdb55058f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.014,
+ "max_track": 0.0417,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

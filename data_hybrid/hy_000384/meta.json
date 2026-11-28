@@ -1,0 +1,96 @@
+{
+ "seed": 384,
+ "asset_id": "beams_ deflectometer",
+ "name_en": "beams_ deflectometer",
+ "name_zh": "贝克曼梁",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.27693,
+  "main_pos": [
+   -0.1245,
+   0.0167,
+   0.8
+  ],
+  "yaw": 2.1338,
+  "base": [
+   0.3,
+   -0.0256,
+   0.8
+  ],
+  "bg_ids": [
+   "anesthesia_mask",
+   "treatment_planning_system"
+  ],
+  "op": [
+   0.0995,
+   -0.0458,
+   0.818
+  ],
+  "op2": [
+   -0.0217,
+   -0.05,
+   0.818
+  ],
+  "obj_src": [
+   0.0995,
+   -0.0458,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0217,
+   -0.05,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.38642,
+   -0.64303,
+   1.83545
+  ],
+  "quat": [
+   0.87847,
+   0.35159,
+   0.12022,
+   0.30038
+  ],
+  "fovy": 57.936,
+  "azimuth": -0.9118,
+  "elevation": 0.8094,
+  "distance": 1.2094
+ },
+ "path": "hy_000384",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "de3ebd976d50507cfcf30486347796a2cd4464cddf51b657caf9bc782e2e8799",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0072,
+ "obj_lift": 0.0026,
+ "max_obj_step": 0.0203,
+ "max_track": 0.4228,
+ "eef_max_step": 0.0334,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 299,
+ "asset_id": "hemocytometer",
+ "name_en": "hemocytometer",
+ "name_zh": "血球计数板",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.08942,
+  "main_pos": [
+   -0.1941,
+   -0.0566,
+   0.8
+  ],
+  "yaw": 1.3805,
+  "base": [
+   0.3,
+   0.0399,
+   0.8
+  ],
+  "bg_ids": [
+   "sterile_sampler",
+   "explosion_proof_cabinet"
+  ],
+  "op": [
+   0.1044,
+   0.0012,
+   0.818
+  ],
+  "op2": [
+   -0.0192,
+   -0.0506,
+   0.818
+  ],
+  "obj_src": [
+   0.1044,
+   0.0012,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0192,
+   -0.0506,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.02185,
+   -1.02182,
+   1.8289
+  ],
+  "quat": [
+   0.82939,
+   0.43778,
+   -0.16201,
+   -0.30694
+  ],
+  "fovy": 56.256,
+  "azimuth": -2.2797,
+  "elevation": 0.5995,
+  "distance": 1.54
+ },
+ "path": "hy_000299",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f7f7df55c74f6e1f961b8b28024c8f52138a722eba1ae59ba68b5428fe29dd44",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0844,
+ "obj_lift": 0.0069,
+ "max_obj_step": 0.0184,
+ "max_track": 0.0776,
+ "eef_max_step": 0.0471,
+ "grasp_success": true,
+ "finite": true
+}

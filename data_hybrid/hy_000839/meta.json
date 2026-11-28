@@ -1,0 +1,94 @@
+{
+ "seed": 839,
+ "asset_id": "forced_air_drying_oven",
+ "name_en": "forced_air_drying_oven",
+ "name_zh": "鼓风干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.39164,
+  "main_pos": [
+   -0.2375,
+   -0.0036,
+   0.8
+  ],
+  "yaw": 1.3911,
+  "base": [
+   0.3,
+   -0.0282,
+   0.8
+  ],
+  "bg_ids": [
+   "softgel_capsule_machine",
+   "rapid_test_reader"
+  ],
+  "op": [
+   0.072,
+   0.0262,
+   0.818
+  ],
+  "op2": [
+   -0.1068,
+   0.0228,
+   0.818
+  ],
+  "obj_src": [
+   0.072,
+   0.0262,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1068,
+   0.0228,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.44913,
+   -0.19478,
+   1.98473
+  ],
+  "quat": [
+   0.68864,
+   0.32203,
+   -0.2752,
+   -0.58851
+  ],
+  "fovy": 52.269,
+  "azimuth": -2.9851,
+  "elevation": 0.696,
+  "distance": 1.5983
+ },
+ "path": "hy_000839",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1d4096a49c1b0d3d20aac45932d0742f3e435ceb624ff54b6d5b403eac54dfd4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.108,
+ "obj_lift": 0.0045,
+ "max_obj_step": 0.009,
+ "max_track": 0.2139,
+ "eef_max_step": 0.3896,
+ "grasp_success": false,
+ "finite": true
+}

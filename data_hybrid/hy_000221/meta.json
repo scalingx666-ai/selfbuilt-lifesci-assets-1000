@@ -1,0 +1,95 @@
+{
+ "seed": 221,
+ "asset_id": "tissue_dehydrator",
+ "name_en": "tissue_dehydrator",
+ "name_zh": "组织脱水机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.10594,
+  "main_pos": [
+   -0.2085,
+   0.0483,
+   0.8
+  ],
+  "yaw": 1.0724,
+  "base": [
+   0.3,
+   -0.0319,
+   0.8
+  ],
+  "bg_ids": [
+   "audio_electrotherapy_unit",
+   "laser_plummet"
+  ],
+  "op": [
+   0.0823,
+   0.0756,
+   0.818
+  ],
+  "op2": [
+   -0.0557,
+   0.0276,
+   0.818
+  ],
+  "obj_src": [
+   0.0823,
+   0.0756,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0557,
+   0.0276,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.3132,
+   -0.37244,
+   1.63753
+  ],
+  "quat": [
+   0.71242,
+   0.41282,
+   -0.28452,
+   -0.49101
+  ],
+  "fovy": 59.391,
+  "azimuth": -2.7777,
+  "elevation": 0.5204,
+  "distance": 1.3625
+ },
+ "path": "hy_000221",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "fe4f6c6ef7b86c432237da6ea7d5738d58b9bb2249f156b944968855ed0482c7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.152,
+ "obj_lift": 0.0117,
+ "max_obj_step": 0.0328,
+ "max_track": 0.7198,
+ "eef_max_step": 0.2827,
+ "grasp_success": true,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 345,
+ "asset_id": "mcf_turbidimeter",
+ "name_en": "mcf_turbidimeter",
+ "name_zh": "麦氏比浊计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.36015,
+  "main_pos": [
+   -0.1925,
+   0.0359,
+   0.8
+  ],
+  "yaw": -1.9943,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "chemiluminescence_imager",
+   "asphalt_ductility_apparatus"
+  ],
+  "op": [
+   0.1131,
+   0.0968,
+   0.818
+  ],
+  "op2": [
+   -0.0086,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1131,
+   0.0968,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0086,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83381,
+   -0.29642,
+   1.85805
+  ],
+  "quat": [
+   0.73228,
+   0.34321,
+   0.24962,
+   0.5326
+  ],
+  "fovy": 52.516,
+  "azimuth": -0.3131,
+  "elevation": 0.6942,
+  "distance": 1.4037
+ },
+ "path": "hy_000345",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1b73bb70b9bb10e3bbc3e2eee3ea8bd939794886900b773fb478d3052bda61c4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2404,
+ "eef_max_step": 0.1272,
+ "grasp_success": false,
+ "finite": true
+}

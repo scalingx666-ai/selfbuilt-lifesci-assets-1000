@@ -1,0 +1,95 @@
+{
+ "seed": 51,
+ "asset_id": "cryo_electron_microscope",
+ "name_en": "cryo_electron_microscope",
+ "name_zh": "冷冻电镜",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.12542,
+  "main_pos": [
+   -0.2031,
+   -0.0294,
+   0.8
+  ],
+  "yaw": -1.7428,
+  "base": [
+   0.3,
+   -0.0063,
+   0.8
+  ],
+  "bg_ids": [
+   "sample_concentrator_centrifuge",
+   "antigen_retrieval_oven"
+  ],
+  "op": [
+   0.115,
+   -0.0567,
+   0.818
+  ],
+  "op2": [
+   -0.0533,
+   -0.0195,
+   0.818
+  ],
+  "obj_src": [
+   0.115,
+   -0.0567,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0533,
+   -0.0195,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4831,
+   -0.46204,
+   2.01033
+  ],
+  "quat": [
+   0.82867,
+   0.28276,
+   0.156,
+   0.45718
+  ],
+  "fovy": 56.715,
+  "azimuth": -0.5625,
+  "elevation": 0.9131,
+  "distance": 1.3271
+ },
+ "path": "hy_000051",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "df0fd9e590cd41330ba57901c05f4c9a364a49195010e8767c252bc326a7ac1d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0791,
+ "obj_lift": 0.0025,
+ "max_obj_step": 0.0437,
+ "max_track": 0.1465,
+ "eef_max_step": 0.0467,
+ "grasp_success": false,
+ "finite": true
+}

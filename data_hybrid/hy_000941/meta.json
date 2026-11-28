@@ -1,0 +1,93 @@
+{
+ "seed": 941,
+ "asset_id": "soil_moisture_meter",
+ "name_en": "soil_moisture_meter",
+ "name_zh": "土壤水分测定仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.24031,
+  "main_pos": [
+   -0.1239,
+   0.029,
+   0.8
+  ],
+  "yaw": 0.1252,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "radioimmunoassay_analyzer",
+   "indirect_calorimetry_system"
+  ],
+  "op": [
+   0.0655,
+   0.0301,
+   0.818
+  ],
+  "op2": [
+   -0.0818,
+   0.078,
+   0.818
+  ],
+  "obj_src": [
+   0.0655,
+   0.0301,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0818,
+   0.078,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81852,
+   -0.71524,
+   2.14415
+  ],
+  "quat": [
+   0.87231,
+   0.32342,
+   -0.12748,
+   -0.34384
+  ],
+  "fovy": 61.557,
+  "azimuth": -2.3217,
+  "elevation": 0.8607,
+  "distance": 1.5616
+ },
+ "path": "hy_000941",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "17acfaa5139bd5cc7aaa28523312cabdf4efefd9938d13b63cbbb3f026ac58e2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0071,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 1.0504,
+ "eef_max_step": 0.0207,
+ "grasp_success": false,
+ "finite": true
+}

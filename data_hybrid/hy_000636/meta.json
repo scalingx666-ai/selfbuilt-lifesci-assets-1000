@@ -1,0 +1,95 @@
+{
+ "seed": 636,
+ "asset_id": "von_frey_aesthesiometer",
+ "name_en": "von_frey_aesthesiometer",
+ "name_zh": "von Frey 测痛仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.29479,
+  "main_pos": [
+   -0.2284,
+   -0.0485,
+   0.8
+  ],
+  "yaw": 0.6322,
+  "base": [
+   0.3,
+   0.0347,
+   0.8
+  ],
+  "bg_ids": [
+   "high_performance_compute_cluster",
+   "cardiac_pacemaker"
+  ],
+  "op": [
+   0.0997,
+   0.0319,
+   0.818
+  ],
+  "op2": [
+   -0.0319,
+   0.0794,
+   0.818
+  ],
+  "obj_src": [
+   0.0997,
+   0.0319,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0319,
+   0.0794,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.94459,
+   0.51127,
+   1.8116
+  ],
+  "quat": [
+   0.46939,
+   0.25362,
+   0.40206,
+   0.74411
+  ],
+  "fovy": 61.287,
+  "azimuth": 0.4453,
+  "elevation": 0.58,
+  "distance": 1.5539
+ },
+ "path": "hy_000636",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "49a5b3d4c22814fe724911485f5f4faee41caa5411f0eaa1d7ea987c042b37fb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9837,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.169,
+ "max_track": 0.1369,
+ "eef_max_step": 0.0549,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,94 @@
+{
+ "seed": 313,
+ "asset_id": "curtain_wall_tester",
+ "name_en": "curtain_wall_tester",
+ "name_zh": "玻璃幕墙检测设备",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.13921,
+  "main_pos": [
+   -0.1843,
+   0.0335,
+   0.8
+  ],
+  "yaw": -0.6124,
+  "base": [
+   0.3,
+   -0.0386,
+   0.8
+  ],
+  "bg_ids": [
+   "insulation_resistance_tester",
+   "bioinformatics_workstation"
+  ],
+  "op": [
+   0.1028,
+   -0.0352,
+   0.818
+  ],
+  "op2": [
+   -0.0235,
+   -0.0053,
+   0.818
+  ],
+  "obj_src": [
+   0.1028,
+   -0.0352,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0235,
+   -0.0053,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.62305,
+   0.21074,
+   1.86376
+  ],
+  "quat": [
+   0.58423,
+   0.22687,
+   0.28208,
+   0.72639
+  ],
+  "fovy": 61.372,
+  "azimuth": 0.2161,
+  "elevation": 0.83,
+  "distance": 1.2247
+ },
+ "path": "hy_000313",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c6f3b90b4323784001e94199cca2e938d07778c790b9bbff403c565e653126fd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0727,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0172,
+ "max_track": 0.0813,
+ "eef_max_step": 0.0516,
+ "grasp_success": false,
+ "finite": true
+}

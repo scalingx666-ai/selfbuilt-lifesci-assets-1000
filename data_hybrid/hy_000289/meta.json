@@ -1,0 +1,96 @@
+{
+ "seed": 289,
+ "asset_id": "metal_block_heater",
+ "name_en": "metal_block_heater",
+ "name_zh": "恒温金属浴",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.40802,
+  "main_pos": [
+   -0.2284,
+   -0.0245,
+   0.8
+  ],
+  "yaw": -1.8776,
+  "base": [
+   0.3,
+   -0.029,
+   0.8
+  ],
+  "bg_ids": [
+   "impact_test_table",
+   "gait_analyzer"
+  ],
+  "op": [
+   0.1226,
+   -0.0043,
+   0.818
+  ],
+  "op2": [
+   -0.0061,
+   -0.0743,
+   0.818
+  ],
+  "obj_src": [
+   0.1226,
+   -0.0043,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0061,
+   -0.0743,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.36017,
+   0.65241,
+   1.7449
+  ],
+  "quat": [
+   -0.42882,
+   -0.2438,
+   0.42992,
+   0.7562
+  ],
+  "fovy": 55.27,
+  "azimuth": 2.6025,
+  "elevation": 0.5369,
+  "distance": 1.5346
+ },
+ "path": "hy_000289",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "15235fae3caeb57baef73f8ad1e0d5e2970eaccc6481273642f86a7ceee21a94",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1357,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.0109,
+ "max_track": 0.068,
+ "eef_max_step": 0.0477,
+ "grasp_success": false,
+ "finite": true
+}

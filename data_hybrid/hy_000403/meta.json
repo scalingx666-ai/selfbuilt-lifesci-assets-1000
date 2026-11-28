@@ -1,0 +1,94 @@
+{
+ "seed": 403,
+ "asset_id": "medical_linear_accelerator",
+ "name_en": "medical_linear_accelerator",
+ "name_zh": "医用直线加速器",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.10527,
+  "main_pos": [
+   -0.1275,
+   -0.0267,
+   0.8
+  ],
+  "yaw": 2.4782,
+  "base": [
+   0.3,
+   -0.0394,
+   0.8
+  ],
+  "bg_ids": [
+   "blood_smear_preparer",
+   "aerosol_particle_monitor"
+  ],
+  "op": [
+   0.103,
+   -0.037,
+   0.818
+  ],
+  "op2": [
+   -0.0748,
+   0.0232,
+   0.818
+  ],
+  "obj_src": [
+   0.103,
+   -0.037,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0748,
+   0.0232,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.61331,
+   0.32143,
+   1.74633
+  ],
+  "quat": [
+   0.49314,
+   0.21009,
+   0.33087,
+   0.77666
+  ],
+  "fovy": 56.445,
+  "azimuth": 0.4393,
+  "elevation": 0.7653,
+  "distance": 1.1351
+ },
+ "path": "hy_000403",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a89ba80807e10849b0d9d02e9c1ac9f34c53bb27b7f04ad34413720e518f336b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0639,
+ "obj_lift": 0.0006,
+ "max_obj_step": 0.024,
+ "max_track": 0.3606,
+ "eef_max_step": 0.0503,
+ "grasp_success": false,
+ "finite": true
+}

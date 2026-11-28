@@ -1,0 +1,93 @@
+{
+ "seed": 425,
+ "asset_id": "gel_extraction_system",
+ "name_en": "gel_extraction_system",
+ "name_zh": "核酸凝胶回收仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.3106,
+  "main_pos": [
+   -0.2188,
+   -0.0482,
+   0.8
+  ],
+  "yaw": 1.4344,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "coating_thickness_gauge",
+   "ultrapure_water_system"
+  ],
+  "op": [
+   0.1198,
+   -0.0406,
+   0.818
+  ],
+  "op2": [
+   -0.0438,
+   -0.0103,
+   0.818
+  ],
+  "obj_src": [
+   0.1198,
+   -0.0406,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0438,
+   -0.0103,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.09792,
+   0.66745,
+   1.82695
+  ],
+  "quat": [
+   0.07853,
+   0.02853,
+   0.34029,
+   0.9366
+  ],
+  "fovy": 50.05,
+  "azimuth": 1.4035,
+  "elevation": 0.8738,
+  "distance": 1.1306
+ },
+ "path": "hy_000425",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "18833070a2661ae37bcb7ca250e66701e0d3403254f23218f3334bb509d2ba0d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1863,
+ "eef_max_step": 0.0808,
+ "grasp_success": false,
+ "finite": true
+}

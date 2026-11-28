@@ -1,0 +1,96 @@
+{
+ "seed": 144,
+ "asset_id": "tissue_embedding_station",
+ "name_en": "tissue_embedding_station",
+ "name_zh": "组织包埋机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.12501,
+  "main_pos": [
+   -0.2328,
+   -0.024,
+   0.8
+  ],
+  "yaw": -2.5628,
+  "base": [
+   0.3,
+   -0.0003,
+   0.8
+  ],
+  "bg_ids": [
+   "co2_inhalation_cabinet",
+   "culture_dish"
+  ],
+  "op": [
+   0.0807,
+   -0.0855,
+   0.818
+  ],
+  "op2": [
+   -0.0958,
+   -0.0336,
+   0.818
+  ],
+  "obj_src": [
+   0.0807,
+   -0.0855,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0958,
+   -0.0336,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.09177,
+   -0.77227,
+   1.97433
+  ],
+  "quat": [
+   0.83046,
+   0.3725,
+   -0.16952,
+   -0.37794
+  ],
+  "fovy": 56.516,
+  "azimuth": -2.425,
+  "elevation": 0.7275,
+  "distance": 1.5253
+ },
+ "path": "hy_000144",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e7a47f56486225e6b239cb98ad820383f218e76d4c682c610f9ad4455b91696a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.023,
+ "obj_lift": 0.0012,
+ "max_obj_step": 0.0053,
+ "max_track": 0.1782,
+ "eef_max_step": 0.054,
+ "grasp_success": false,
+ "finite": true
+}

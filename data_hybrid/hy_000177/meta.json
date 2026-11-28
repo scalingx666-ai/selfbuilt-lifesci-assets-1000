@@ -1,0 +1,93 @@
+{
+ "seed": 177,
+ "asset_id": "digestion_unit",
+ "name_en": "digestion_unit",
+ "name_zh": "消解仪",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.38719,
+  "main_pos": [
+   -0.2024,
+   0.0111,
+   0.8
+  ],
+  "yaw": 0.2441,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "live_cell_imaging_system",
+   "gas_chromatograph"
+  ],
+  "op": [
+   0.1175,
+   -0.0664,
+   0.818
+  ],
+  "op2": [
+   -0.0498,
+   -0.0012,
+   0.818
+  ],
+  "obj_src": [
+   0.1175,
+   -0.0664,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0498,
+   -0.0012,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.08731,
+   -1.06635,
+   1.7999
+  ],
+  "quat": [
+   0.88712,
+   0.44258,
+   0.05846,
+   0.11718
+  ],
+  "fovy": 43.717,
+  "azimuth": -1.3081,
+  "elevation": 0.6453,
+  "distance": 1.3965
+ },
+ "path": "hy_000177",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "3a430cacab9c75077ca55433291fc949abaf6a72f103b4eb149f24757889c2ed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0149,
+ "max_track": 0.0933,
+ "eef_max_step": 0.0505,
+ "grasp_success": false,
+ "finite": true
+}

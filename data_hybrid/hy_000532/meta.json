@@ -1,0 +1,93 @@
+{
+ "seed": 532,
+ "asset_id": "airflow_hood",
+ "name_en": "airflow_hood",
+ "name_zh": "风量罩",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.20082,
+  "main_pos": [
+   -0.2294,
+   -0.0574,
+   0.8
+  ],
+  "yaw": 2.4713,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "confocal_laser_scanning_microscope",
+   "audiology_test_system"
+  ],
+  "op": [
+   0.1135,
+   -0.0163,
+   0.818
+  ],
+  "op2": [
+   -0.0083,
+   -0.0202,
+   0.818
+  ],
+  "obj_src": [
+   0.1135,
+   -0.0163,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0083,
+   -0.0202,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.10302,
+   -0.93217,
+   1.90829
+  ],
+  "quat": [
+   0.90993,
+   0.37339,
+   0.06855,
+   0.16706
+  ],
+  "fovy": 42.373,
+  "azimuth": -1.2076,
+  "elevation": 0.792,
+  "distance": 1.3323
+ },
+ "path": "hy_000532",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9578fcaf4e32b396ac76d104d6bc29850d9e66c9959803d3f0eaeb060b8d7b81",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0164,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

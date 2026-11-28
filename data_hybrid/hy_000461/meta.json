@@ -1,0 +1,95 @@
+{
+ "seed": 461,
+ "asset_id": "plant_sampling_tools",
+ "name_en": "plant_sampling_tools",
+ "name_zh": "植物采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.22544,
+  "main_pos": [
+   -0.1848,
+   -0.0593,
+   0.8
+  ],
+  "yaw": -0.2384,
+  "base": [
+   0.3,
+   -0.0148,
+   0.8
+  ],
+  "bg_ids": [
+   "vitamin_analyzer",
+   "time_of_flight_mass_spectrometer"
+  ],
+  "op": [
+   0.1175,
+   -0.0056,
+   0.818
+  ],
+  "op2": [
+   -0.0542,
+   0.0481,
+   0.818
+  ],
+  "obj_src": [
+   0.1175,
+   -0.0056,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0542,
+   0.0481,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.05156,
+   -1.42804,
+   1.46833
+  ],
+  "quat": [
+   0.81667,
+   0.57076,
+   0.04892,
+   0.06999
+  ],
+  "fovy": 45.657,
+  "azimuth": -1.3998,
+  "elevation": 0.3508,
+  "distance": 1.4791
+ },
+ "path": "hy_000461",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "148c34cd0ff59bbef8a9c4140779f0726a1c555e036cca90b13b0f3334335396",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0447,
+ "obj_lift": -0.0001,
+ "max_obj_step": 0.1719,
+ "max_track": 0.6435,
+ "eef_max_step": 0.3108,
+ "grasp_success": false,
+ "finite": true
+}

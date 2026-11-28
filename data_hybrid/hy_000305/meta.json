@@ -1,0 +1,93 @@
+{
+ "seed": 305,
+ "asset_id": "torque_tester",
+ "name_en": "torque_tester",
+ "name_zh": "扭力测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.47826,
+  "main_pos": [
+   -0.157,
+   -0.0066,
+   0.8
+  ],
+  "yaw": 0.3089,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "drying_oven",
+   "frozen_sample_transport_box"
+  ],
+  "op": [
+   0.0653,
+   0.0234,
+   0.818
+  ],
+  "op2": [
+   -0.1107,
+   0.0261,
+   0.818
+  ],
+  "obj_src": [
+   0.0653,
+   0.0234,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1107,
+   0.0261,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.48658,
+   -0.44957,
+   1.65585
+  ],
+  "quat": [
+   0.80765,
+   0.36222,
+   0.1904,
+   0.42455
+  ],
+  "fovy": 55.671,
+  "azimuth": -0.6029,
+  "elevation": 0.7276,
+  "distance": 1.0463
+ },
+ "path": "hy_000305",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "68516937f2c8e598c22df8f30eb3c73aee828435add6da0ca706128b9389ea5d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0005,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2905,
+ "eef_max_step": 0.0327,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 664,
+ "asset_id": "tissue_culture_processor",
+ "name_en": "tissue_culture_processor",
+ "name_zh": "组织培养处理器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.48667,
+  "main_pos": [
+   -0.1535,
+   -0.0231,
+   0.8
+  ],
+  "yaw": -2.8411,
+  "base": [
+   0.3,
+   -0.0381,
+   0.8
+  ],
+  "bg_ids": [
+   "specimen_prep_workstation",
+   "vebe_consolidometer"
+  ],
+  "op": [
+   0.1102,
+   0.0668,
+   0.818
+  ],
+  "op2": [
+   -0.0592,
+   0.06,
+   0.818
+  ],
+  "obj_src": [
+   0.1102,
+   0.0668,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0592,
+   0.06,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4779,
+   -0.71268,
+   1.89791
+  ],
+  "quat": [
+   0.86141,
+   0.35601,
+   0.13836,
+   0.33479
+  ],
+  "fovy": 60.782,
+  "azimuth": -0.8294,
+  "elevation": 0.787,
+  "distance": 1.3243
+ },
+ "path": "hy_000664",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1148e2b152b196bc6d9931710c92783b674ca7a1d07247d0f808a38329386b22",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1309,
+ "obj_lift": 0.0048,
+ "max_obj_step": 0.0323,
+ "max_track": 0.5448,
+ "eef_max_step": 0.6218,
+ "grasp_success": false,
+ "finite": true
+}

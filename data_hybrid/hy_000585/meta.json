@@ -1,0 +1,93 @@
+{
+ "seed": 585,
+ "asset_id": "measuring_microscope",
+ "name_en": "measuring_microscope",
+ "name_zh": "测量显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.52038,
+  "main_pos": [
+   -0.1219,
+   0.0003,
+   0.8
+  ],
+  "yaw": 2.3789,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "brachytherapy_treatment_machine",
+   "eddy_current_flaw_detector"
+  ],
+  "op": [
+   0.0851,
+   0.0388,
+   0.818
+  ],
+  "op2": [
+   -0.0459,
+   -0.0377,
+   0.818
+  ],
+  "obj_src": [
+   0.0851,
+   0.0388,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0459,
+   -0.0377,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.02563,
+   1.29527,
+   1.82499
+  ],
+  "quat": [
+   0.04995,
+   0.0268,
+   0.47202,
+   0.87976
+  ],
+  "fovy": 54.018,
+  "azimuth": 1.4574,
+  "elevation": 0.5859,
+  "distance": 1.5643
+ },
+ "path": "hy_000585",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2068ef173f17f0fe05a1f0804ac0568399abd570c04b2f2716d8133a2fa0db7f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0001,
+ "max_track": 4.4975,
+ "eef_max_step": 0.3458,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 988,
+ "asset_id": "library_prep_workstation",
+ "name_en": "library_prep_workstation",
+ "name_zh": "文库构建工作站",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.3439,
+  "main_pos": [
+   -0.1531,
+   0.0411,
+   0.8
+  ],
+  "yaw": 0.4319,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "shortwave_therapy_unit",
+   "air_change_rate_meter"
+  ],
+  "op": [
+   0.122,
+   0.0185,
+   0.818
+  ],
+  "op2": [
+   -0.0282,
+   0.0299,
+   0.818
+  ],
+  "obj_src": [
+   0.122,
+   0.0185,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0282,
+   0.0299,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.21667,
+   0.99964,
+   1.42978
+  ],
+  "quat": [
+   0.15403,
+   0.09894,
+   0.53131,
+   0.82716
+  ],
+  "fovy": 56.893,
+  "azimuth": 1.2026,
+  "elevation": 0.4289,
+  "distance": 1.1297
+ },
+ "path": "hy_000988",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2949fd7d866a817f33d5bdfc504ef8c1eceaf75be9f17d4b3d18abdff936aff0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0353,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.011,
+ "max_track": 0.0415,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

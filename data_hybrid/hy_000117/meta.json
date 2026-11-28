@@ -1,0 +1,93 @@
+{
+ "seed": 117,
+ "asset_id": "pet_mr_scanner",
+ "name_en": "pet_mr_scanner",
+ "name_zh": "PET/MR",
+ "archetype": "imager",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.2133,
+  "main_pos": [
+   -0.2211,
+   0.0125,
+   0.8
+  ],
+  "yaw": -0.8767,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "western_blot_imager",
+   "confocal_raman_microscope"
+  ],
+  "op": [
+   0.0959,
+   -0.0395,
+   0.818
+  ],
+  "op2": [
+   -0.066,
+   -0.0568,
+   0.818
+  ],
+  "obj_src": [
+   0.0959,
+   -0.0395,
+   0.826
+  ],
+  "obj_dst": [
+   -0.066,
+   -0.0568,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33988,
+   0.95659,
+   1.57427
+  ],
+  "quat": [
+   0.22846,
+   0.13398,
+   0.48781,
+   0.8318
+  ],
+  "fovy": 43.993,
+  "azimuth": 1.0347,
+  "elevation": 0.51,
+  "distance": 1.2583
+ },
+ "path": "hy_000117",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "8ce3ef50682e8cecf3e614f7276111f100c09886629202933c3338a293294fcc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.035,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0106,
+ "max_track": 0.0417,
+ "eef_max_step": 0.0521,
+ "grasp_success": false,
+ "finite": true
+}

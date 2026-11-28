@@ -1,0 +1,93 @@
+{
+ "seed": 748,
+ "asset_id": "aging_test_chamber",
+ "name_en": "aging_test_chamber",
+ "name_zh": "老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.33824,
+  "main_pos": [
+   -0.1679,
+   0.0117,
+   0.8
+  ],
+  "yaw": 0.0516,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "dissection_table",
+   "analyzer_pure_water_unit"
+  ],
+  "op": [
+   0.0935,
+   -0.0051,
+   0.818
+  ],
+  "op2": [
+   -0.0798,
+   0.0317,
+   0.818
+  ],
+  "obj_src": [
+   0.0935,
+   -0.0051,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0798,
+   0.0317,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.86513,
+   -0.50539,
+   1.95043
+  ],
+  "quat": [
+   0.77296,
+   0.35545,
+   0.21957,
+   0.47746
+  ],
+  "fovy": 48.276,
+  "azimuth": -0.4641,
+  "elevation": 0.7088,
+  "distance": 1.5217
+ },
+ "path": "hy_000748",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ecff6b00b865d6352bfa939b99534ae96c72c80d62016477bdd9b686517b433c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0931,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0201,
+ "max_track": 0.0734,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

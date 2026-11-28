@@ -1,0 +1,93 @@
+{
+ "seed": 751,
+ "asset_id": "electrophoresis_tank",
+ "name_en": "electrophoresis_tank",
+ "name_zh": "电泳槽",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.28663,
+  "main_pos": [
+   -0.1924,
+   -0.03,
+   0.8
+  ],
+  "yaw": 1.4712,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "differential_pressure_gauge",
+   "crack_observator"
+  ],
+  "op": [
+   0.0724,
+   0.05,
+   0.818
+  ],
+  "op2": [
+   -0.0497,
+   0.0748,
+   0.818
+  ],
+  "obj_src": [
+   0.0724,
+   0.05,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0497,
+   0.0748,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01938,
+   0.68279,
+   1.80847
+  ],
+  "quat": [
+   0.1347,
+   0.05068,
+   0.34844,
+   0.92621
+  ],
+  "fovy": 55.171,
+  "azimuth": 1.282,
+  "elevation": 0.8511,
+  "distance": 1.1282
+ },
+ "path": "hy_000751",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "61e69bddbb1ef72e9e32eecfa575a46f33a8f358042475f77b15a416cb3889af",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2235,
+ "eef_max_step": 0.2293,
+ "grasp_success": false,
+ "finite": true
+}

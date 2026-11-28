@@ -1,0 +1,93 @@
+{
+ "seed": 682,
+ "asset_id": "radiotherapy_ct",
+ "name_en": "radiotherapy_ct",
+ "name_zh": "放射治疗专用 CT",
+ "archetype": "imager",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.22501,
+  "main_pos": [
+   -0.1613,
+   -0.056,
+   0.8
+  ],
+  "yaw": 2.675,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "asphalt_penetration_apparatus",
+   "digital_slide_scanner"
+  ],
+  "op": [
+   0.089,
+   -0.0601,
+   0.818
+  ],
+  "op2": [
+   -0.0791,
+   -0.0802,
+   0.818
+  ],
+  "obj_src": [
+   0.089,
+   -0.0601,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0791,
+   -0.0802,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83523,
+   -0.77839,
+   1.54632
+  ],
+  "quat": [
+   0.75323,
+   0.47552,
+   0.24261,
+   0.38429
+  ],
+  "fovy": 49.795,
+  "azimuth": -0.6273,
+  "elevation": 0.4446,
+  "distance": 1.3633
+ },
+ "path": "hy_000682",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c2d59492ba155027dbf0fe59aee611be0954295becf455a5b6771564defe48eb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0127,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

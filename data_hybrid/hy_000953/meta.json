@@ -1,0 +1,93 @@
+{
+ "seed": 953,
+ "asset_id": "oct_scanner",
+ "name_en": "oct_scanner",
+ "name_zh": "光学相干断层扫描仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.12121,
+  "main_pos": [
+   -0.1975,
+   0.0211,
+   0.8
+  ],
+  "yaw": 0.9745,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "culture_flask",
+   "ion_analyzer"
+  ],
+  "op": [
+   0.1291,
+   0.0562,
+   0.818
+  ],
+  "op2": [
+   -0.0201,
+   0.1142,
+   0.818
+  ],
+  "obj_src": [
+   0.1291,
+   0.0562,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0201,
+   0.1142,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.2762,
+   1.08402,
+   1.94802
+  ],
+  "quat": [
+   0.18883,
+   0.08739,
+   0.4108,
+   0.88767
+  ],
+  "fovy": 56.356,
+  "azimuth": 1.1516,
+  "elevation": 0.7039,
+  "distance": 1.5266
+ },
+ "path": "hy_000953",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "cdda5d8bb71f73ea89681967c246d25286c742252fcc6b028886e06312ca434b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0403,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0207,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

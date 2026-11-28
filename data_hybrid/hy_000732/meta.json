@@ -1,0 +1,95 @@
+{
+ "seed": 732,
+ "asset_id": "metabolic_analyzer",
+ "name_en": "metabolic_analyzer",
+ "name_zh": "代谢分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.09713,
+  "main_pos": [
+   -0.2258,
+   0.0455,
+   0.8
+  ],
+  "yaw": -2.3475,
+  "base": [
+   0.3,
+   0.0056,
+   0.8
+  ],
+  "bg_ids": [
+   "elemental_analyzer",
+   "protein_ultrasonic_homogenizer"
+  ],
+  "op": [
+   0.1018,
+   0.0216,
+   0.818
+  ],
+  "op2": [
+   -0.0779,
+   0.0339,
+   0.818
+  ],
+  "obj_src": [
+   0.1018,
+   0.0216,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0779,
+   0.0339,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.21005,
+   0.9137,
+   1.40946
+  ],
+  "quat": [
+   0.00774,
+   0.00471,
+   0.51976,
+   0.85427
+  ],
+  "fovy": 58.905,
+  "azimuth": 1.5527,
+  "elevation": 0.4776,
+  "distance": 0.9778
+ },
+ "path": "hy_000732",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7b652cd42f976066a90b4ad7b0805ea134beb5bb762bec94e03585f5d19f01cc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0849,
+ "obj_lift": 0.0066,
+ "max_obj_step": 0.1811,
+ "max_track": 0.1274,
+ "eef_max_step": 0.0532,
+ "grasp_success": true,
+ "finite": true
+}

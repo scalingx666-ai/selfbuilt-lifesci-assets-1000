@@ -1,0 +1,95 @@
+{
+ "seed": 871,
+ "asset_id": "smoke_sampler",
+ "name_en": "smoke_sampler",
+ "name_zh": "烟尘采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1428,
+   0.0456,
+   0.8
+  ],
+  "yaw": 3.1192,
+  "base": [
+   0.3,
+   -0.0355,
+   0.8
+  ],
+  "bg_ids": [
+   "radiation_shield",
+   "eeg_monitor"
+  ],
+  "op": [
+   0.0637,
+   0.0035,
+   0.818
+  ],
+  "op2": [
+   -0.1155,
+   -0.044,
+   0.818
+  ],
+  "obj_src": [
+   0.0637,
+   0.0035,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1155,
+   -0.044,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.2133,
+   -0.5838,
+   1.67398
+  ],
+  "quat": [
+   0.75131,
+   0.43467,
+   -0.24868,
+   -0.42983
+  ],
+  "fovy": 48.647,
+  "azimuth": -2.6101,
+  "elevation": 0.5218,
+  "distance": 1.4324
+ },
+ "path": "hy_000871",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "764464af57b0310dae122f6818692d2c05cc455ed139589f89a1a556050ebaba",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.1871,
+ "obj_lift": 0.0162,
+ "max_obj_step": 0.1731,
+ "max_track": 0.8049,
+ "eef_max_step": 0.3125,
+ "grasp_success": true,
+ "finite": true
+}

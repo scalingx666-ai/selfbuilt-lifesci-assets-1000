@@ -1,0 +1,93 @@
+{
+ "seed": 5,
+ "asset_id": "clean_bench",
+ "name_en": "clean_bench",
+ "name_zh": "超净工作台",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.25193,
+  "main_pos": [
+   -0.143,
+   0.0018,
+   0.8
+  ],
+  "yaw": -1.3458,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "magnetic_stirrer",
+   "biosafety_cabinet"
+  ],
+  "op": [
+   0.0638,
+   -0.0233,
+   0.818
+  ],
+  "op2": [
+   -0.0807,
+   -0.0961,
+   0.818
+  ],
+  "obj_src": [
+   0.0638,
+   -0.0233,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0807,
+   -0.0961,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.73903,
+   -0.70571,
+   1.76808
+  ],
+  "quat": [
+   0.8017,
+   0.41246,
+   0.19791,
+   0.38468
+  ],
+  "fovy": 43.216,
+  "azimuth": -0.676,
+  "elevation": 0.6205,
+  "distance": 1.3898
+ },
+ "path": "hy_000005",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1cae22bd5d5f3b60dcfa71121dec567832f9ee27ce9b72a30ab06cd559cda96c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.898,
+ "eef_max_step": 0.0297,
+ "grasp_success": false,
+ "finite": true
+}

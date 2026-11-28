@@ -1,0 +1,93 @@
+{
+ "seed": 365,
+ "asset_id": "food_additive_detector",
+ "name_en": "food_additive_detector",
+ "name_zh": "食品添加剂检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.48959,
+  "main_pos": [
+   -0.1481,
+   0.0155,
+   0.8
+  ],
+  "yaw": -1.8638,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "library_prep_workstation",
+   "pharma_purified_water_system"
+  ],
+  "op": [
+   0.1066,
+   -0.0869,
+   0.818
+  ],
+  "op2": [
+   -0.0562,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1066,
+   -0.0869,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0562,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.96,
+   0.01282,
+   1.74478
+  ],
+  "quat": [
+   0.62884,
+   0.32521,
+   0.32443,
+   0.62733
+  ],
+  "fovy": 52.991,
+  "azimuth": -0.0024,
+  "elevation": 0.6162,
+  "distance": 1.3578
+ },
+ "path": "hy_000365",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d31483dd5a9ddaf1587a9d0ede5af7884c9f64c3cc7c0e69ec7b98bfa2ccd9a2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 1.1656,
+ "eef_max_step": 0.1038,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 352,
+ "asset_id": "dehydrator",
+ "name_en": "dehydrator",
+ "name_zh": "脱水机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.11447,
+  "main_pos": [
+   -0.1717,
+   0.0334,
+   0.8
+  ],
+  "yaw": 0.9879,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "laser_distance_meter",
+   "drying_oven"
+  ],
+  "op": [
+   0.1255,
+   -0.0244,
+   0.818
+  ],
+  "op2": [
+   -0.0468,
+   -0.0002,
+   0.818
+  ],
+  "obj_src": [
+   0.1255,
+   -0.0244,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0468,
+   -0.0002,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.62936,
+   0.81479,
+   2.05282
+  ],
+  "quat": [
+   -0.24634,
+   -0.0888,
+   0.32729,
+   0.90792
+  ],
+  "fovy": 59.442,
+  "azimuth": 2.1007,
+  "elevation": 0.8788,
+  "distance": 1.4193
+ },
+ "path": "hy_000352",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "14fb8d5bb502b34889703652231fc04429260082113791bbf9d3174d16245156",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0105,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

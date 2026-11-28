@@ -1,0 +1,94 @@
+{
+ "seed": 233,
+ "asset_id": "microfluidic_chip_loader",
+ "name_en": "microfluidic_chip_loader",
+ "name_zh": "微流控芯片上样仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.36405,
+  "main_pos": [
+   -0.1705,
+   -0.0467,
+   0.8
+  ],
+  "yaw": -0.3699,
+  "base": [
+   0.3,
+   -0.0232,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_irradiance_meter",
+   "extraction_shaker"
+  ],
+  "op": [
+   0.0704,
+   0.0461,
+   0.818
+  ],
+  "op2": [
+   -0.0504,
+   0.0263,
+   0.818
+  ],
+  "obj_src": [
+   0.0704,
+   0.0461,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0504,
+   0.0263,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81085,
+   0.49599,
+   1.44831
+  ],
+  "quat": [
+   -0.36443,
+   -0.2096,
+   0.45236,
+   0.78653
+  ],
+  "fovy": 51.512,
+  "azimuth": 2.4386,
+  "elevation": 0.5269,
+  "distance": 0.971
+ },
+ "path": "hy_000233",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f9f2a83e384a29dbb704b2bdfbd4b1c82bc4d5719ebfeff3d5843ccf9a529943",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0087,
+ "obj_lift": 0.0017,
+ "max_obj_step": 0.0061,
+ "max_track": 0.2802,
+ "eef_max_step": 0.054,
+ "grasp_success": false,
+ "finite": true
+}

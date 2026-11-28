@@ -1,0 +1,96 @@
+{
+ "seed": 169,
+ "asset_id": "patient_monitor",
+ "name_en": "patient_monitor",
+ "name_zh": "多参数监护仪",
+ "archetype": "monitor",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.38093,
+  "main_pos": [
+   -0.1485,
+   -0.0048,
+   0.8
+  ],
+  "yaw": 1.3084,
+  "base": [
+   0.3,
+   0.0152,
+   0.8
+  ],
+  "bg_ids": [
+   "thermal_conductivity_meter",
+   "spin_column_dna_extractor"
+  ],
+  "op": [
+   0.074,
+   -0.0592,
+   0.818
+  ],
+  "op2": [
+   -0.093,
+   -0.0248,
+   0.818
+  ],
+  "obj_src": [
+   0.074,
+   -0.0592,
+   0.826
+  ],
+  "obj_dst": [
+   -0.093,
+   -0.0248,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.24445,
+   0.14709,
+   1.37949
+  ],
+  "quat": [
+   0.54052,
+   0.37312,
+   -0.42839,
+   -0.62057
+  ],
+  "fovy": 59.784,
+  "azimuth": 3.0039,
+  "elevation": 0.3624,
+  "distance": 1.1832
+ },
+ "path": "hy_000169",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "201fc92323a1f6c191f80c2ad9c2e8882289d98e116e0625d120a14c0a46929a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1013,
+ "obj_lift": 0.0027,
+ "max_obj_step": 0.0612,
+ "max_track": 0.3249,
+ "eef_max_step": 0.0404,
+ "grasp_success": false,
+ "finite": true
+}

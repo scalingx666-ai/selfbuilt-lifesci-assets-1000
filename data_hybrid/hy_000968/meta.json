@@ -1,0 +1,93 @@
+{
+ "seed": 968,
+ "asset_id": "thermocouple_logger",
+ "name_en": "thermocouple_logger",
+ "name_zh": "热电偶记录仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.52779,
+  "main_pos": [
+   -0.1394,
+   -0.0046,
+   0.8
+  ],
+  "yaw": -0.1783,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "microbe_sampling_transport_case",
+   "centrifuge_aliquoter"
+  ],
+  "op": [
+   0.0872,
+   -0.0087,
+   0.818
+  ],
+  "op2": [
+   -0.0649,
+   -0.0449,
+   0.818
+  ],
+  "obj_src": [
+   0.0872,
+   -0.0087,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0649,
+   -0.0449,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.19986,
+   -0.98898,
+   1.45598
+  ],
+  "quat": [
+   0.74585,
+   0.53279,
+   -0.23239,
+   -0.32532
+  ],
+  "fovy": 50.773,
+  "azimuth": -2.3934,
+  "elevation": 0.3302,
+  "distance": 1.5296
+ },
+ "path": "hy_000968",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "caec2df43d2d22a594024e35ab52c3897ad356fad68bdfc170e500059273c1b6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0124,
+ "max_track": 0.0679,
+ "eef_max_step": 0.0502,
+ "grasp_success": false,
+ "finite": true
+}

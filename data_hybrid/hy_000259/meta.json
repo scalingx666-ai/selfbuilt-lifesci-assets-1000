@@ -1,0 +1,96 @@
+{
+ "seed": 259,
+ "asset_id": "magnetic_bead_separation_system",
+ "name_en": "magnetic_bead_separation_system",
+ "name_zh": "磁珠分离系统",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.40379,
+  "main_pos": [
+   -0.1756,
+   0.0167,
+   0.8
+  ],
+  "yaw": 1.0217,
+  "base": [
+   0.3,
+   0.0029,
+   0.8
+  ],
+  "bg_ids": [
+   "co2_sensor",
+   "portable_mobile_dr"
+  ],
+  "op": [
+   0.0817,
+   0.0688,
+   0.818
+  ],
+  "op2": [
+   -0.0453,
+   0.0947,
+   0.818
+  ],
+  "obj_src": [
+   0.0817,
+   0.0688,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0453,
+   0.0947,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.15302,
+   1.20787,
+   1.65683
+  ],
+  "quat": [
+   0.00823,
+   0.00472,
+   0.49754,
+   0.86739
+  ],
+  "fovy": 46.709,
+  "azimuth": 1.5518,
+  "elevation": 0.5292,
+  "distance": 1.3802
+ },
+ "path": "hy_000259",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "62d95d67f528995aef896ae5657691585e02fc3cdfb9f4c286426f7931e39927",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.1368,
+ "obj_lift": 0.0007,
+ "max_obj_step": 0.1794,
+ "max_track": 0.2096,
+ "eef_max_step": 0.04,
+ "grasp_success": false,
+ "finite": true
+}

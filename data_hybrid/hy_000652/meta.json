@@ -1,0 +1,93 @@
+{
+ "seed": 652,
+ "asset_id": "urinalysis_analyzer",
+ "name_en": "urinalysis_analyzer",
+ "name_zh": "尿液分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.39465,
+  "main_pos": [
+   -0.2341,
+   -0.0069,
+   0.8
+  ],
+  "yaw": -0.8322,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "chlamydia_naat_system",
+   "fire_point_tester"
+  ],
+  "op": [
+   0.1151,
+   -0.0173,
+   0.818
+  ],
+  "op2": [
+   -0.0137,
+   0.0363,
+   0.818
+  ],
+  "obj_src": [
+   0.1151,
+   -0.0173,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0137,
+   0.0363,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.32297,
+   0.71711,
+   2.18511
+  ],
+  "quat": [
+   0.30569,
+   0.10143,
+   0.29813,
+   0.89854
+  ],
+  "fovy": 42.532,
+  "azimuth": 0.9149,
+  "elevation": 0.9301,
+  "distance": 1.5282
+ },
+ "path": "hy_000652",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "13dcd0ca80f9d34d23fd63ae8fb44ed040ad103fe81a977a9231823487131cb2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0348,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0133,
+ "max_track": 0.0418,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,94 @@
+{
+ "seed": 78,
+ "asset_id": "defibrillator",
+ "name_en": "defibrillator",
+ "name_zh": "除颤仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.10433,
+  "main_pos": [
+   -0.1302,
+   0.0022,
+   0.8
+  ],
+  "yaw": 2.1182,
+  "base": [
+   0.3,
+   0.0065,
+   0.8
+  ],
+  "bg_ids": [
+   "window_airtightness_tester",
+   "automated_biobank_access_system"
+  ],
+  "op": [
+   0.0861,
+   0.0139,
+   0.818
+  ],
+  "op2": [
+   -0.0567,
+   -0.0142,
+   0.818
+  ],
+  "obj_src": [
+   0.0861,
+   0.0139,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0567,
+   -0.0142,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.11217,
+   -0.85203,
+   1.81493
+  ],
+  "quat": [
+   0.80088,
+   0.43214,
+   -0.19685,
+   -0.36482
+  ],
+  "fovy": 52.367,
+  "azimuth": -2.4257,
+  "elevation": 0.5812,
+  "distance": 1.5572
+ },
+ "path": "hy_000078",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ec1875cd3364ba3d69990a4f6af27e1e485c03c2d8665fd9094e9574e6c96ed7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0436,
+ "obj_lift": 0.0042,
+ "max_obj_step": 0.0131,
+ "max_track": 0.2497,
+ "eef_max_step": 0.0522,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,94 @@
+{
+ "seed": 238,
+ "asset_id": "asphalt_softening_point_apparatus",
+ "name_en": "asphalt_softening_point_apparatus",
+ "name_zh": "沥青软化点仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.3093,
+  "main_pos": [
+   -0.1375,
+   0.0544,
+   0.8
+  ],
+  "yaw": 0.581,
+  "base": [
+   0.3,
+   0.016,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_disinfection_lamp",
+   "sieve"
+  ],
+  "op": [
+   0.1192,
+   0.032,
+   0.818
+  ],
+  "op2": [
+   -0.0398,
+   0.0074,
+   0.818
+  ],
+  "obj_src": [
+   0.1192,
+   0.032,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0398,
+   0.0074,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.04279,
+   0.82139,
+   1.77058
+  ],
+  "quat": [
+   0.05701,
+   0.02282,
+   0.37095,
+   0.92662
+  ],
+  "fovy": 42.444,
+  "azimuth": 1.4479,
+  "elevation": 0.8092,
+  "distance": 1.12
+ },
+ "path": "hy_000238",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b11e50040f8588865016d463456b59d376b8ba648e3ead06013e0b785d22f627",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1045,
+ "obj_lift": -0.0001,
+ "max_obj_step": 0.0084,
+ "max_track": 0.2196,
+ "eef_max_step": 0.395,
+ "grasp_success": false,
+ "finite": true
+}

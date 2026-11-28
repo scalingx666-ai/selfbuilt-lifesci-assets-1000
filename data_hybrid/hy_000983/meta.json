@@ -1,0 +1,93 @@
+{
+ "seed": 983,
+ "asset_id": "negative_pressure_enclosure",
+ "name_en": "negative_pressure_enclosure",
+ "name_zh": "负压隔离罩",
+ "archetype": "fume_hood",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.14639,
+  "main_pos": [
+   -0.1694,
+   -0.0141,
+   0.8
+  ],
+  "yaw": -0.8065,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "medical_gas_terminal",
+   "freezer_minus20"
+  ],
+  "op": [
+   0.0864,
+   0.0517,
+   0.818
+  ],
+  "op2": [
+   -0.0619,
+   0.0608,
+   0.818
+  ],
+  "obj_src": [
+   0.0864,
+   0.0517,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0619,
+   0.0608,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.03806,
+   0.45035,
+   1.88843
+  ],
+  "quat": [
+   0.50368,
+   0.25849,
+   0.37637,
+   0.73338
+  ],
+  "fovy": 58.994,
+  "azimuth": 0.3672,
+  "elevation": 0.6225,
+  "distance": 1.5923
+ },
+ "path": "hy_000983",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ff0294ebf494f65ed94d095743cd6475425e22893adf64ae184989093da05406",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0137,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

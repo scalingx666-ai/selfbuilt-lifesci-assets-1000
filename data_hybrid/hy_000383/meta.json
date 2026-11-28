@@ -1,0 +1,95 @@
+{
+ "seed": 383,
+ "asset_id": "drying_cabinet",
+ "name_en": "drying_cabinet",
+ "name_zh": "干燥柜",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.25848,
+  "main_pos": [
+   -0.1431,
+   0.0391,
+   0.8
+  ],
+  "yaw": 1.712,
+  "base": [
+   0.3,
+   0.0014,
+   0.8
+  ],
+  "bg_ids": [
+   "media_plate_pourer",
+   "continuous_density_gradient_centrifuge"
+  ],
+  "op": [
+   0.0841,
+   -0.0819,
+   0.818
+  ],
+  "op2": [
+   -0.0472,
+   -0.1061,
+   0.818
+  ],
+  "obj_src": [
+   0.0841,
+   -0.0819,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0472,
+   -0.1061,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.26742,
+   0.62823,
+   1.42649
+  ],
+  "quat": [
+   -0.42447,
+   -0.29623,
+   0.48966,
+   0.70165
+  ],
+  "fovy": 53.303,
+  "azimuth": 2.6589,
+  "elevation": 0.3522,
+  "distance": 1.3523
+ },
+ "path": "hy_000383",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2a5257b7a83365d8709cc9f5d2d7e34b14a4823e7e0192ebaf3a68fe674a06e8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2823,
+ "obj_lift": 0.006,
+ "max_obj_step": 0.0433,
+ "max_track": 0.1111,
+ "eef_max_step": 0.0508,
+ "grasp_success": true,
+ "finite": true
+}

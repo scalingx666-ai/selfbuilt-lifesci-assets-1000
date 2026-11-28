@@ -75,4 +75,122 @@ def joint_trajectory(q0, q1, steps):
     return np.array([q0 + (q1 - q0) * ease(i / max(steps - 1, 1)) for i in range(steps)])
 
 def gripper_value(open_amount):
-    return float(np.clip(open_amount, 0, 1)) * 0.055
+    # 0 = gentle pinch (-1 mm cmd, ~0.5 mm jaw penetration), 1 = fully open (35 mm)
+    return -0.001 + 0.036 * float(np.clip(open_amount, 0, 1))
+
+
+def ik_continuous(model, data, arm_joints, target, q_prev, tol=8e-3, seed=0, n_restarts=7):
+    """IK that picks the solution CLOSEST to q_prev, keeping joint motion continuous.
+
+    Plain IK has infinitely many solutions for the same end-effector pose; returning an
+    arbitrary one makes the robot teleport between keyframes. Here every candidate
+    solution is scored by distance to the previous configuration and the nearest one wins.
+    """
+    ids = joint_ids(model, arm_joints)
+    qadr = [qadr_of(model, j) for j in ids]
+    lo = np.array([model.jnt_range[j, 0] for j in ids], float)
+    hi = np.array([model.jnt_range[j, 1] for j in ids], float)
+    target = np.asarray(target, float)
+    sid = eef_id(model)
+    q_prev = np.asarray(q_prev, float)
+    rng = np.random.default_rng(seed)
+    n = len(ids)
+
+    trials = [q_prev.copy()]
+    trials += [lo + (hi - lo) * rng.uniform(0.2, 0.8, n) for _ in range(n_restarts)]
+    best_q, best_score, best_q_err = None, 1e18, 1e18
+    best_err = 1e18
+    for q0 in trials:
+        q, e, flag = _ik_once(model, data, qadr, lo, hi, target, sid,
+                              q0.copy(), 250, 0.04, tol)
+        if e < best_err:
+            best_err, best_fallback = e, q.copy()
+        if flag:
+            score = float(np.linalg.norm(q - q_prev))
+            if score < best_score:
+                best_score, best_q, best_q_err = score, q.copy(), e
+    if best_q is not None:
+        return best_q, best_q_err, True
+    return best_fallback, best_err, False
+
+# ---------------------------------------------------------------------------
+# 6-DOF pose IK: position + orientation, so the parallel jaws stay vertical.
+# ---------------------------------------------------------------------------
+def site_pose(model, data):
+    """Return (position, rotation matrix) of the eef site."""
+    p = np.array(data.site_xpos[eef_id(model)], float)
+    R = np.array(data.site_xmat[eef_id(model)], float).reshape(3, 3)
+    return p, R
+
+
+def _quat_err(q_a, q_b):
+    """Rotation difference q_a^-1 * q_b as a rotation vector (3,)."""
+    dq = np.empty(4)
+    mujoco.mju_negQuat(dq, q_a)
+    qd = np.empty(4)
+    mujoco.mju_mulQuat(qd, dq, q_b)
+    if qd[0] < 0:
+        qd *= -1
+    axis = np.array(qd[1:], float)
+    s = np.linalg.norm(axis)
+    if s < 1e-8:
+        return 2.0 * axis
+    angle = 2.0 * np.arctan2(s, qd[0])
+    return axis / s * angle
+
+
+def _pose_ik_once(model, data, qadr, lo, hi, target_p, target_q, q,
+                  n_iter, lam, pos_tol, rot_tol):
+    best_q, best_score = q.copy(), 1e9
+    sid = eef_id(model)
+    for it in range(n_iter):
+        for a, v in zip(qadr, q):
+            data.qpos[a] = float(v)
+        mujoco.mj_forward(model, data)
+        p, R = site_pose(model, data)
+        qcur = np.empty(4)
+        mujoco.mju_mat2Quat(qcur, R.ravel())
+        perr = target_p - p
+        rerr = _quat_err(qcur, target_q)
+        score = float(np.linalg.norm(perr) + 0.05 * np.linalg.norm(rerr))
+        if score < best_score:
+            best_score, best_q = score, q.copy()
+        if np.linalg.norm(perr) < pos_tol and np.linalg.norm(rerr) < rot_tol:
+            return q, score, True
+        jacp = np.zeros((3, model.nv))
+        jacr = np.zeros((3, model.nv))
+        mujoco.mj_jacSite(model, data, jacp, jacr, sid)
+        J = np.vstack([jacp[:, qadr], jacr[:, qadr]])  # 6 x nq
+        err = np.concatenate([perr, rerr])
+        A = J @ J.T + (lam ** 2) * np.eye(6)
+        try:
+            dq = J.T @ np.linalg.solve(A, err)
+        except np.linalg.LinAlgError:
+            return best_q, best_score, False
+        dq = np.clip(dq, -0.20, 0.20)
+        q = np.clip(q + dq, lo + 1e-3, hi - 1e-3)
+    return best_q, best_score, best_score < pos_tol
+
+
+def pose_ik(model, data, arm_joints, target_p, target_q, q_init=None,
+            n_iter=200, lam=0.05, pos_tol=6e-3, rot_tol=0.12,
+            seed=0, restarts=8):
+    """Damped-LS IK on 3D position + quaternion orientation of the eef site."""
+    ids = joint_ids(model, arm_joints)
+    qadr = [qadr_of(model, j) for j in ids]
+    lo = np.array([model.jnt_range[j, 0] for j in ids], float)
+    hi = np.array([model.jnt_range[j, 1] for j in ids], float)
+    rng = np.random.default_rng(seed)
+    n = len(ids)
+    best_q, best_score, ok = None, 1e18, False
+    for k in range(restarts):
+        q = (np.array(q_init, float).copy() if k == 0 and q_init is not None
+             else lo + (hi - lo) * rng.uniform(0.2, 0.8, n))
+        qk, score, flag = _pose_ik_once(model, data, qadr, lo, hi,
+                                        target_p, target_q, q,
+                                        n_iter, lam, pos_tol, rot_tol)
+        if score < best_score:
+            best_score, best_q = score, qk.copy()
+        if flag:
+            return qk, score, True
+    return best_q, best_score, False

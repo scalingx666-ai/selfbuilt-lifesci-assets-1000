@@ -1,0 +1,96 @@
+{
+ "seed": 34,
+ "asset_id": "sanger_sequencer",
+ "name_en": "sanger_sequencer",
+ "name_zh": "Sanger 测序仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.14052,
+  "main_pos": [
+   -0.1353,
+   -0.0309,
+   0.8
+  ],
+  "yaw": 0.9491,
+  "base": [
+   0.3,
+   0.0017,
+   0.8
+  ],
+  "bg_ids": [
+   "lever_indicator",
+   "concrete_permeability_apparatus"
+  ],
+  "op": [
+   0.0939,
+   0.0577,
+   0.818
+  ],
+  "op2": [
+   -0.0789,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0939,
+   0.0577,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0789,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.11768,
+   -0.91407,
+   1.77351
+  ],
+  "quat": [
+   0.79742,
+   0.44543,
+   -0.19851,
+   -0.35539
+  ],
+  "fovy": 43.83,
+  "azimuth": -2.4093,
+  "elevation": 0.552,
+  "distance": 1.5514
+ },
+ "path": "hy_000034",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "88a41bb9b7a6ea85acaaff8f0e22d80f266feb1062af8e960992b0745bb401cd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0693,
+ "obj_lift": 0.0025,
+ "max_obj_step": 0.0122,
+ "max_track": 0.1997,
+ "eef_max_step": 0.0747,
+ "grasp_success": false,
+ "finite": true
+}

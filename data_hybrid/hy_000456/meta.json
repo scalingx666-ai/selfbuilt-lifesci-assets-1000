@@ -1,0 +1,95 @@
+{
+ "seed": 456,
+ "asset_id": "stereotactic_radiotherapy_system",
+ "name_en": "stereotactic_radiotherapy_system",
+ "name_zh": "三维立体定向放疗系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.1138,
+  "main_pos": [
+   -0.1863,
+   -0.0451,
+   0.8
+  ],
+  "yaw": 1.6013,
+  "base": [
+   0.3,
+   -0.0079,
+   0.8
+  ],
+  "bg_ids": [
+   "standard_light_source_box",
+   "laboratory_information_management_system"
+  ],
+  "op": [
+   0.1281,
+   -0.0834,
+   0.818
+  ],
+  "op2": [
+   -0.0102,
+   -0.036,
+   0.818
+  ],
+  "obj_src": [
+   0.1281,
+   -0.0834,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0102,
+   -0.036,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.50911,
+   0.8109,
+   1.50448
+  ],
+  "quat": [
+   -0.15591,
+   -0.08864,
+   0.48624,
+   0.85522
+  ],
+  "fovy": 57.554,
+  "azimuth": 1.9314,
+  "elevation": 0.5368,
+  "distance": 1.0646
+ },
+ "path": "hy_000456",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c7a3105c4f095c426e83d7594c61ffa31cbdfbf48a70245e1ba007dd7a9afc28",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1029,
+ "obj_lift": 0.0106,
+ "max_obj_step": 0.0492,
+ "max_track": 0.1365,
+ "eef_max_step": 0.0573,
+ "grasp_success": true,
+ "finite": true
+}

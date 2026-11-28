@@ -1,0 +1,93 @@
+{
+ "seed": 602,
+ "asset_id": "lead_apron",
+ "name_en": "lead_apron",
+ "name_zh": "铅衣",
+ "archetype": "soft_gear",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.53222,
+  "main_pos": [
+   -0.1335,
+   0.0388,
+   0.8
+  ],
+  "yaw": 0.2676,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "optical_microscope",
+   "universal_material_testing_machine"
+  ],
+  "op": [
+   0.0606,
+   0.0337,
+   0.818
+  ],
+  "op2": [
+   -0.1158,
+   0.0367,
+   0.818
+  ],
+  "obj_src": [
+   0.0606,
+   0.0337,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1158,
+   0.0367,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45947,
+   0.83772,
+   1.54419
+  ],
+  "quat": [
+   0.27239,
+   0.15594,
+   0.47172,
+   0.824
+  ],
+  "fovy": 61.547,
+  "azimuth": 0.9323,
+  "elevation": 0.5309,
+  "distance": 1.1538
+ },
+ "path": "hy_000602",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b3750c7e40ebf2ff32f688b5eca2b620fc3c8d424dc22bc01c8d60cfcbdfede0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0126,
+ "max_track": 0.063,
+ "eef_max_step": 0.0501,
+ "grasp_success": false,
+ "finite": true
+}

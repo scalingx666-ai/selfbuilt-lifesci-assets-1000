@@ -1,0 +1,93 @@
+{
+ "seed": 357,
+ "asset_id": "slit_lamp",
+ "name_en": "slit_lamp",
+ "name_zh": "裂隙灯",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.14082,
+  "main_pos": [
+   -0.207,
+   -0.0441,
+   0.8
+  ],
+  "yaw": 3.1287,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "western_blot_electrophoresis_system",
+   "inverted_microscope"
+  ],
+  "op": [
+   0.0678,
+   -0.059,
+   0.818
+  ],
+  "op2": [
+   -0.0696,
+   -0.109,
+   0.818
+  ],
+  "obj_src": [
+   0.0678,
+   -0.059,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0696,
+   -0.109,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17591,
+   0.68359,
+   1.73075
+  ],
+  "quat": [
+   0.22005,
+   0.09535,
+   0.38598,
+   0.89079
+  ],
+  "fovy": 46.172,
+  "azimuth": 1.0864,
+  "elevation": 0.753,
+  "distance": 1.1271
+ },
+ "path": "hy_000357",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1b346d2be5bf0cbc1204014789a0ed5eb4f2c5f1be30e8313e5d751f25b0cca6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0349,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0134,
+ "max_track": 0.0417,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

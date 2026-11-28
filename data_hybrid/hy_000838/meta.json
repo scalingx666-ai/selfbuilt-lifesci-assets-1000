@@ -1,0 +1,93 @@
+{
+ "seed": 838,
+ "asset_id": "diagnostic_display",
+ "name_en": "diagnostic_display",
+ "name_zh": "诊断显示器",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.43528,
+  "main_pos": [
+   -0.2388,
+   0.0474,
+   0.8
+  ],
+  "yaw": -0.7536,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "cold_chain_transport_box",
+   "syringe_pump"
+  ],
+  "op": [
+   0.1151,
+   -0.0252,
+   0.818
+  ],
+  "op2": [
+   -0.0562,
+   -0.0411,
+   0.818
+  ],
+  "obj_src": [
+   0.1151,
+   -0.0252,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0562,
+   -0.0411,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72247,
+   -0.47815,
+   1.76113
+  ],
+  "quat": [
+   0.767,
+   0.38932,
+   0.23085,
+   0.4548
+  ],
+  "fovy": 43.953,
+  "azimuth": -0.5003,
+  "elevation": 0.6314,
+  "distance": 1.3572
+ },
+ "path": "hy_000838",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "216122725874105c45d56f0b432d71fce762d413ccc95527cfef312324e14a6e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0204,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

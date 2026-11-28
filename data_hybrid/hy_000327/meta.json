@@ -1,0 +1,93 @@
+{
+ "seed": 327,
+ "asset_id": "zone_inhibition_measuring_system",
+ "name_en": "zone_inhibition_measuring_system",
+ "name_zh": "抑菌圈测量系统",
+ "archetype": "optical",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.16795,
+  "main_pos": [
+   -0.213,
+   0.0102,
+   0.8
+  ],
+  "yaw": -2.2444,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "lead_apron_skirt",
+   "labeler"
+  ],
+  "op": [
+   0.1141,
+   -0.0811,
+   0.818
+  ],
+  "op2": [
+   -0.0568,
+   -0.0542,
+   0.818
+  ],
+  "obj_src": [
+   0.1141,
+   -0.0811,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0568,
+   -0.0542,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.38505,
+   0.54438,
+   1.95241
+  ],
+  "quat": [
+   0.3852,
+   0.13618,
+   0.30423,
+   0.86054
+  ],
+  "fovy": 51.459,
+  "azimuth": 0.729,
+  "elevation": 0.8912,
+  "distance": 1.2759
+ },
+ "path": "hy_000327",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7f217bd16b1a462ef5a8a7ed7135804c2b616284e4dfd376316a0e1433c022ff",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0351,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0162,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

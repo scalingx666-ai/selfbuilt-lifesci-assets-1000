@@ -1,0 +1,96 @@
+{
+ "seed": 654,
+ "asset_id": "thermogravimetric_analyzer",
+ "name_en": "thermogravimetric_analyzer",
+ "name_zh": "热重分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.12201,
+  "main_pos": [
+   -0.121,
+   0.0236,
+   0.8
+  ],
+  "yaw": 1.0296,
+  "base": [
+   0.3,
+   0.0314,
+   0.8
+  ],
+  "bg_ids": [
+   "remote_monitoring_alarm_system",
+   "oxygen_index_tester"
+  ],
+  "op": [
+   0.086,
+   0.0095,
+   0.818
+  ],
+  "op2": [
+   -0.0511,
+   0.0085,
+   0.818
+  ],
+  "obj_src": [
+   0.086,
+   0.0095,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0511,
+   0.0085,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.32561,
+   0.74685,
+   1.50797
+  ],
+  "quat": [
+   0.23978,
+   0.13071,
+   0.46045,
+   0.84464
+  ],
+  "fovy": 50.574,
+  "azimuth": 1.0176,
+  "elevation": 0.5726,
+  "distance": 1.0114
+ },
+ "path": "hy_000654",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "25beab81bd85e4f17e34b78dab4325ba76c0dbfc27a3b0b05be567fc2115f238",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2685,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.0322,
+ "max_track": 0.2205,
+ "eef_max_step": 0.0447,
+ "grasp_success": false,
+ "finite": true
+}

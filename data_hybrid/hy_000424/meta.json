@@ -1,0 +1,96 @@
+{
+ "seed": 424,
+ "asset_id": "total_colony_counter",
+ "name_en": "total_colony_counter",
+ "name_zh": "菌落总数计数器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.4199,
+  "main_pos": [
+   -0.2095,
+   -0.0271,
+   0.8
+  ],
+  "yaw": 1.837,
+  "base": [
+   0.3,
+   0.0215,
+   0.8
+  ],
+  "bg_ids": [
+   "insulation_resistance_tester",
+   "emergency_shower"
+  ],
+  "op": [
+   0.1043,
+   -0.0456,
+   0.818
+  ],
+  "op2": [
+   -0.0648,
+   -0.0651,
+   0.818
+  ],
+  "obj_src": [
+   0.1043,
+   -0.0456,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0648,
+   -0.0651,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.6902,
+   0.41959,
+   1.76825
+  ],
+  "quat": [
+   -0.37653,
+   -0.13361,
+   0.30656,
+   0.86394
+  ],
+  "fovy": 50.353,
+  "azimuth": 2.3928,
+  "elevation": 0.8888,
+  "distance": 1.0411
+ },
+ "path": "hy_000424",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b6740f61795f1731a41781597dbed713ebbf2035be81ddf810dc2d12a2621dcb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1069,
+ "obj_lift": 0.0005,
+ "max_obj_step": 0.0156,
+ "max_track": 0.417,
+ "eef_max_step": 0.0416,
+ "grasp_success": false,
+ "finite": true
+}

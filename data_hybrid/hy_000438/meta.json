@@ -1,0 +1,94 @@
+{
+ "seed": 438,
+ "asset_id": "illuminance_meter",
+ "name_en": "illuminance_meter",
+ "name_zh": "照度计",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.28407,
+  "main_pos": [
+   -0.1578,
+   0.0285,
+   0.8
+  ],
+  "yaw": 2.1995,
+  "base": [
+   0.3,
+   0.0138,
+   0.8
+  ],
+  "bg_ids": [
+   "granulator",
+   "ish_autostainer"
+  ],
+  "op": [
+   0.1292,
+   0.0765,
+   0.818
+  ],
+  "op2": [
+   -0.0227,
+   0.115,
+   0.818
+  ],
+  "obj_src": [
+   0.1292,
+   0.0765,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0227,
+   0.115,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.07597,
+   0.14082,
+   1.26455
+  ],
+  "quat": [
+   0.53697,
+   0.38853,
+   -0.43896,
+   -0.60665
+  ],
+  "fovy": 58.958,
+  "azimuth": 3.0199,
+  "elevation": 0.3181,
+  "distance": 0.9739
+ },
+ "path": "hy_000438",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "15330083d82e32de0f8ba721106a3613177b5031c76e4f4e6fe7c907cc268fc6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0001,
+ "max_track": 0.906,
+ "eef_max_step": 0.6441,
+ "grasp_success": false,
+ "finite": true
+}

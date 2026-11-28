@@ -1,0 +1,96 @@
+{
+ "seed": 800,
+ "asset_id": "sampling_bottles_case",
+ "name_en": "sampling_bottles_case",
+ "name_zh": "采样瓶与保存箱",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.74816,
+  "main_pos": [
+   -0.2385,
+   -0.0035,
+   0.8
+  ],
+  "yaw": 1.4356,
+  "base": [
+   0.3,
+   -0.0022,
+   0.8
+  ],
+  "bg_ids": [
+   "brachytherapy_treatment_machine",
+   "standard_light_source_box"
+  ],
+  "op": [
+   0.0652,
+   0.0843,
+   0.818
+  ],
+  "op2": [
+   -0.0867,
+   0.101,
+   0.818
+  ],
+  "obj_src": [
+   0.0652,
+   0.0843,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0867,
+   0.101,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.13281,
+   0.02333,
+   1.84097
+  ],
+  "quat": [
+   0.64236,
+   0.269,
+   -0.2772,
+   -0.66195
+  ],
+  "fovy": 42.636,
+  "azimuth": 3.1116,
+  "elevation": 0.7776,
+  "distance": 1.2557
+ },
+ "path": "hy_000800",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "374c85134a00fd0df640566ad7a5d88ce23fa5fe32a6c42dbd33034ddb9aa495",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1935,
+ "obj_lift": 0.1113,
+ "max_obj_step": 0.0544,
+ "max_track": 0.1023,
+ "eef_max_step": 0.0527,
+ "grasp_success": true,
+ "finite": true
+}

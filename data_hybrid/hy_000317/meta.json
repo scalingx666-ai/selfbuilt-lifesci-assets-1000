@@ -1,0 +1,93 @@
+{
+ "seed": 317,
+ "asset_id": "magnetic_separation_plate",
+ "name_en": "magnetic_separation_plate",
+ "name_zh": "磁力板",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.50275,
+  "main_pos": [
+   -0.2151,
+   0.0581,
+   0.8
+  ],
+  "yaw": 1.9408,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "tablet_press",
+   "temperature_humidity_data_logger"
+  ],
+  "op": [
+   0.0704,
+   -0.036,
+   0.818
+  ],
+  "op2": [
+   -0.0561,
+   -0.0671,
+   0.818
+  ],
+  "obj_src": [
+   0.0704,
+   -0.036,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0561,
+   -0.0671,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.70205,
+   0.30299,
+   1.40221
+  ],
+  "quat": [
+   0.51366,
+   0.32738,
+   0.42625,
+   0.66879
+  ],
+  "fovy": 50.794,
+  "azimuth": 0.2609,
+  "elevation": 0.4359,
+  "distance": 1.0472
+ },
+ "path": "hy_000317",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "78829fce82e225487d6ffbb5bd58628cbffeca94f9e5d18a03b3ef45601607fb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0117,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

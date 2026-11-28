@@ -1,0 +1,95 @@
+{
+ "seed": 997,
+ "asset_id": "implant_device_tester",
+ "name_en": "implant_device_tester",
+ "name_zh": "植入类器械检测设备",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.14509,
+  "main_pos": [
+   -0.1426,
+   0.0543,
+   0.8
+  ],
+  "yaw": -1.9738,
+  "base": [
+   0.3,
+   -0.0329,
+   0.8
+  ],
+  "bg_ids": [
+   "drop_test_machine",
+   "von_frey_aesthesiometer"
+  ],
+  "op": [
+   0.1061,
+   0.0818,
+   0.818
+  ],
+  "op2": [
+   -0.0323,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1061,
+   0.0818,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0323,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.14424,
+   0.89066,
+   1.38263
+  ],
+  "quat": [
+   0.13909,
+   0.08768,
+   0.52601,
+   0.83444
+  ],
+  "fovy": 51.112,
+  "azimuth": 1.2405,
+  "elevation": 0.4459,
+  "distance": 0.98
+ },
+ "path": "hy_000997",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "85e363526e99f23edb3385a1ea8ed416ad3f92e09a0e47627065897c1cdf124d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0658,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0489,
+ "max_track": 1.1214,
+ "eef_max_step": 0.6038,
+ "grasp_success": false,
+ "finite": true
+}

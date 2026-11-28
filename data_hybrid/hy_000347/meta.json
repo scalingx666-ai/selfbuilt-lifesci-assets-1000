@@ -1,0 +1,93 @@
+{
+ "seed": 347,
+ "asset_id": "high_speed_refrigerated_centrifuge",
+ "name_en": "high_speed_refrigerated_centrifuge",
+ "name_zh": "高速冷冻离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.49577,
+  "main_pos": [
+   -0.1673,
+   0.0287,
+   0.8
+  ],
+  "yaw": -1.9536,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "aerosol_particle_monitor",
+   "blood_culture_incubator"
+  ],
+  "op": [
+   0.1234,
+   0.0691,
+   0.818
+  ],
+  "op2": [
+   -0.0178,
+   0.0119,
+   0.818
+  ],
+  "obj_src": [
+   0.1234,
+   0.0691,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0178,
+   0.0119,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.30999,
+   1.29991,
+   1.88292
+  ],
+  "quat": [
+   -0.04974,
+   -0.02545,
+   0.45475,
+   0.88886
+  ],
+  "fovy": 59.003,
+  "azimuth": 1.6826,
+  "elevation": 0.625,
+  "distance": 1.5773
+ },
+ "path": "hy_000347",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d91619f3b02cc24a760b5894e879f19dabb52bba8f7678c18acf9d019b43983a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0134,
+ "max_track": 0.0417,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

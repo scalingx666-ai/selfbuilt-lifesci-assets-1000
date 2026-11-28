@@ -1,0 +1,94 @@
+{
+ "seed": 784,
+ "asset_id": "sequencer_analyzer",
+ "name_en": "sequencer_analyzer",
+ "name_zh": "序列分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.14207,
+  "main_pos": [
+   -0.1926,
+   0.0364,
+   0.8
+  ],
+  "yaw": -1.8904,
+  "base": [
+   0.3,
+   0.004,
+   0.8
+  ],
+  "bg_ids": [
+   "ultrasonic_flaw_detector",
+   "auto_pathology_slide_stainer"
+  ],
+  "op": [
+   0.0866,
+   -0.0406,
+   0.818
+  ],
+  "op2": [
+   -0.0664,
+   -0.0738,
+   0.818
+  ],
+  "obj_src": [
+   0.0866,
+   -0.0406,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0664,
+   -0.0738,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.33153,
+   1.22827,
+   1.62297
+  ],
+  "quat": [
+   -0.04995,
+   -0.02947,
+   0.50727,
+   0.85983
+  ],
+  "fovy": 45.847,
+  "azimuth": 1.6868,
+  "elevation": 0.5048,
+  "distance": 1.3709
+ },
+ "path": "hy_000784",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a7a9c552c3f3cec48353feb10ce196dd861aa193e92090016e38a3b2121bf0c2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9429,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.1768,
+ "max_track": 0.2078,
+ "eef_max_step": 0.3875,
+ "grasp_success": false,
+ "finite": true
+}

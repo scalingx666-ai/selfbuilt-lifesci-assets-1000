@@ -1,0 +1,96 @@
+{
+ "seed": 204,
+ "asset_id": "particulate_matter_sampler",
+ "name_en": "particulate_matter_sampler",
+ "name_zh": "颗粒物采样器",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.142,
+  "main_pos": [
+   -0.1426,
+   0.0142,
+   0.8
+  ],
+  "yaw": -1.7298,
+  "base": [
+   0.3,
+   0.0377,
+   0.8
+  ],
+  "bg_ids": [
+   "concrete_mixer",
+   "point_of_care_ultrasound"
+  ],
+  "op": [
+   0.0607,
+   -0.0597,
+   0.818
+  ],
+  "op2": [
+   -0.0628,
+   -0.0962,
+   0.818
+  ],
+  "obj_src": [
+   0.0607,
+   -0.0597,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0628,
+   -0.0962,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.51863,
+   -0.73616,
+   1.60407
+  ],
+  "quat": [
+   0.87279,
+   0.43041,
+   -0.10182,
+   -0.20646
+  ],
+  "fovy": 51.751,
+  "azimuth": -2.0354,
+  "elevation": 0.6545,
+  "distance": 1.058
+ },
+ "path": "hy_000204",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "32e12a462018d7cf7cb0a1ec555fdf961c9e2e568198f8ac0d89ff88ecc2799e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2711,
+ "obj_lift": 0.0232,
+ "max_obj_step": 0.0285,
+ "max_track": 0.2744,
+ "eef_max_step": 0.3158,
+ "grasp_success": true,
+ "finite": true
+}

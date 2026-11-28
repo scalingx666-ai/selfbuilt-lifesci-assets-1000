@@ -1,0 +1,96 @@
+{
+ "seed": 214,
+ "asset_id": "cytotoxicity_analyzer",
+ "name_en": "cytotoxicity_analyzer",
+ "name_zh": "细胞毒性分析仪器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.33795,
+  "main_pos": [
+   -0.1895,
+   -0.0542,
+   0.8
+  ],
+  "yaw": 2.5321,
+  "base": [
+   0.3,
+   -0.0037,
+   0.8
+  ],
+  "bg_ids": [
+   "microbial_limit_test_system",
+   "nuclear_density_gauge"
+  ],
+  "op": [
+   0.0928,
+   0.0653,
+   0.818
+  ],
+  "op2": [
+   -0.085,
+   -0.0115,
+   0.818
+  ],
+  "obj_src": [
+   0.0928,
+   0.0653,
+   0.826
+  ],
+  "obj_dst": [
+   -0.085,
+   -0.0115,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22069,
+   -0.87593,
+   1.91816
+  ],
+  "quat": [
+   0.90313,
+   0.36294,
+   0.08554,
+   0.21287
+  ],
+  "fovy": 53.184,
+  "azimuth": -1.1079,
+  "elevation": 0.8066,
+  "distance": 1.3272
+ },
+ "path": "hy_000214",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1d0acfc5e7621542448a23ba22638e7c0ba17675af1113ebab3207aa6b2a10ae",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9923,
+ "obj_lift": 0.1392,
+ "max_obj_step": 0.1696,
+ "max_track": 0.2276,
+ "eef_max_step": 0.0655,
+ "grasp_success": true,
+ "finite": true
+}

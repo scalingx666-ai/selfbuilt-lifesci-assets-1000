@@ -1,0 +1,96 @@
+{
+ "seed": 439,
+ "asset_id": "echo_sounder",
+ "name_en": "echo_sounder",
+ "name_zh": "测深仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.11591,
+  "main_pos": [
+   -0.1733,
+   0.0509,
+   0.8
+  ],
+  "yaw": 0.7194,
+  "base": [
+   0.3,
+   -0.035,
+   0.8
+  ],
+  "bg_ids": [
+   "pathogen_quant_reader",
+   "metabolic_analyzer"
+  ],
+  "op": [
+   0.0969,
+   0.071,
+   0.818
+  ],
+  "op2": [
+   -0.0401,
+   0.092,
+   0.818
+  ],
+  "obj_src": [
+   0.0969,
+   0.071,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0401,
+   0.092,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69761,
+   0.2917,
+   1.89873
+  ],
+  "quat": [
+   0.5617,
+   0.22642,
+   0.2975,
+   0.73805
+  ],
+  "fovy": 43.372,
+  "azimuth": 0.2697,
+  "elevation": 0.8045,
+  "distance": 1.303
+ },
+ "path": "hy_000439",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4c4cb0a2dd2c3861b0fb9880bdcd07c393108f220fb6c724f16b71174e80ecde",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0409,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.0109,
+ "max_track": 0.0656,
+ "eef_max_step": 0.0545,
+ "grasp_success": false,
+ "finite": true
+}

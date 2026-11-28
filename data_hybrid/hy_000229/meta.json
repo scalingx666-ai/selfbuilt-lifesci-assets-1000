@@ -1,0 +1,96 @@
+{
+ "seed": 229,
+ "asset_id": "uv_disinfection_unit",
+ "name_en": "uv_disinfection_unit",
+ "name_zh": "紫外消毒器",
+ "archetype": "sterilizer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.30538,
+  "main_pos": [
+   -0.13,
+   -0.0592,
+   0.8
+  ],
+  "yaw": -1.2402,
+  "base": [
+   0.3,
+   -0.0079,
+   0.8
+  ],
+  "bg_ids": [
+   "pacs_imaging_workstation",
+   "carbohydrate_analyzer"
+  ],
+  "op": [
+   0.1034,
+   -0.0217,
+   0.818
+  ],
+  "op2": [
+   -0.0583,
+   -0.046,
+   0.818
+  ],
+  "obj_src": [
+   0.1034,
+   -0.0217,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0583,
+   -0.046,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.8926,
+   -0.71912,
+   1.53321
+  ],
+  "quat": [
+   0.78611,
+   0.45739,
+   -0.20907,
+   -0.35933
+  ],
+  "fovy": 57.701,
+  "azimuth": -2.4283,
+  "elevation": 0.5169,
+  "distance": 1.16
+ },
+ "path": "hy_000229",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ff1ea4a4366b6f2be497d4dc14f68bf889a32be78c20bfe1156f6dbdc9722003",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1558,
+ "obj_lift": 0.0027,
+ "max_obj_step": 0.0189,
+ "max_track": 0.2638,
+ "eef_max_step": 0.0413,
+ "grasp_success": false,
+ "finite": true
+}

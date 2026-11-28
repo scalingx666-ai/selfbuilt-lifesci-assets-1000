@@ -1,0 +1,96 @@
+{
+ "seed": 344,
+ "asset_id": "cold_storage_monitoring_system",
+ "name_en": "cold_storage_monitoring_system",
+ "name_zh": "阴凉库温湿度监控",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.16287,
+  "main_pos": [
+   -0.1908,
+   0.057,
+   0.8
+  ],
+  "yaw": -0.8572,
+  "base": [
+   0.3,
+   0.0245,
+   0.8
+  ],
+  "bg_ids": [
+   "noise_meter",
+   "conductivity_meter"
+  ],
+  "op": [
+   0.125,
+   0.0964,
+   0.818
+  ],
+  "op2": [
+   -0.0209,
+   0.0501,
+   0.818
+  ],
+  "obj_src": [
+   0.125,
+   0.0964,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0209,
+   0.0501,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.49061,
+   -0.95228,
+   1.32707
+  ],
+  "quat": [
+   0.80675,
+   0.57311,
+   -0.08333,
+   -0.11731
+  ],
+  "fovy": 49.435,
+  "azimuth": -1.8596,
+  "elevation": 0.3355,
+  "distance": 1.115
+ },
+ "path": "hy_000344",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "874955aff6c3c96246660487d422298a24a54923ecd7ca208958537222229903",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0183,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0052,
+ "max_track": 0.1804,
+ "eef_max_step": 0.0444,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 594,
+ "asset_id": "ana_immunofluorescence_workstation",
+ "name_en": "ana_immunofluorescence_workstation",
+ "name_zh": "ANA 荧光免疫组化工作站",
+ "archetype": "microscope",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.38083,
+  "main_pos": [
+   -0.1859,
+   0.0051,
+   0.8
+  ],
+  "yaw": 1.8513,
+  "base": [
+   0.3,
+   -0.0275,
+   0.8
+  ],
+  "bg_ids": [
+   "shortwave_therapy_unit",
+   "traffic_sign_inspection_system"
+  ],
+  "op": [
+   0.061,
+   -0.0079,
+   0.818
+  ],
+  "op2": [
+   -0.083,
+   -0.081,
+   0.818
+  ],
+  "obj_src": [
+   0.061,
+   -0.0079,
+   0.826
+  ],
+  "obj_dst": [
+   -0.083,
+   -0.081,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.9306,
+   0.32833,
+   1.65119
+  ],
+  "quat": [
+   -0.49801,
+   -0.23004,
+   0.35062,
+   0.75904
+  ],
+  "fovy": 60.622,
+  "azimuth": 2.7321,
+  "elevation": 0.7053,
+  "distance": 1.0662
+ },
+ "path": "hy_000594",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ced759d62122d129eebce543516a876fc3d1d06a5edcd17058f14239ce07832f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0687,
+ "obj_lift": 0.0067,
+ "max_obj_step": 0.1875,
+ "max_track": 0.2612,
+ "eef_max_step": 0.418,
+ "grasp_success": true,
+ "finite": true
+}

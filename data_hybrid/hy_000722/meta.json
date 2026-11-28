@@ -1,0 +1,93 @@
+{
+ "seed": 722,
+ "asset_id": "slide_sealer",
+ "name_en": "slide_sealer",
+ "name_zh": "封片机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.39027,
+  "main_pos": [
+   -0.1324,
+   -0.0094,
+   0.8
+  ],
+  "yaw": 0.0686,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "microarray_hybridizer",
+   "brachytherapy_treatment_machine"
+  ],
+  "op": [
+   0.107,
+   -0.0137,
+   0.818
+  ],
+  "op2": [
+   -0.0233,
+   -0.0215,
+   0.818
+  ],
+  "obj_src": [
+   0.107,
+   -0.0137,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0233,
+   -0.0215,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.42477,
+   0.96173,
+   1.98402
+  ],
+  "quat": [
+   0.23566,
+   0.10382,
+   0.38958,
+   0.88426
+  ],
+  "fovy": 56.263,
+  "azimuth": 1.0499,
+  "elevation": 0.7408,
+  "distance": 1.5173
+ },
+ "path": "hy_000722",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c88badf80a41b5f97a9491509c92073f7aaa7587a1e04690d2331e42e4609aef",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0348,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0125,
+ "max_track": 0.0418,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

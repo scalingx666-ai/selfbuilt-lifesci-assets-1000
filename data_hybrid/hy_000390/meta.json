@@ -1,0 +1,93 @@
+{
+ "seed": 390,
+ "asset_id": "deflection_measuring_device",
+ "name_en": "deflection_measuring_device",
+ "name_zh": "挠度检测仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.2852,
+  "main_pos": [
+   -0.129,
+   0.0281,
+   0.8
+  ],
+  "yaw": -0.0032,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "cleanroom_validation_system",
+   "paraffin_embedding_station"
+  ],
+  "op": [
+   0.0734,
+   0.0341,
+   0.818
+  ],
+  "op2": [
+   -0.1028,
+   0.0053,
+   0.818
+  ],
+  "obj_src": [
+   0.0734,
+   0.0341,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1028,
+   0.0053,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57629,
+   0.49963,
+   1.65006
+  ],
+  "quat": [
+   0.42559,
+   0.20242,
+   0.37883,
+   0.79648
+  ],
+  "fovy": 43.389,
+  "azimuth": 0.5893,
+  "elevation": 0.6829,
+  "distance": 1.0936
+ },
+ "path": "hy_000390",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f3cc13525139ef1fa507fc93700c0c7dae6a4ea94c52536e0e5b725c6cb78ef5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 5.4466,
+ "eef_max_step": 0.0316,
+ "grasp_success": false,
+ "finite": true
+}

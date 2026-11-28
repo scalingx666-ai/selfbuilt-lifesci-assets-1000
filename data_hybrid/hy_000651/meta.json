@@ -1,0 +1,95 @@
+{
+ "seed": 651,
+ "asset_id": "intraoral_scanner",
+ "name_en": "intraoral_scanner",
+ "name_zh": "口腔扫描仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.91564,
+  "main_pos": [
+   -0.1358,
+   0.0115,
+   0.8
+  ],
+  "yaw": 0.161,
+  "base": [
+   0.3,
+   -0.0223,
+   0.8
+  ],
+  "bg_ids": [
+   "swab",
+   "aerosol_particle_monitor"
+  ],
+  "op": [
+   0.1203,
+   0.0789,
+   0.818
+  ],
+  "op2": [
+   -0.042,
+   0.0329,
+   0.818
+  ],
+  "obj_src": [
+   0.1203,
+   0.0789,
+   0.826
+  ],
+  "obj_dst": [
+   -0.042,
+   0.0329,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.18412,
+   0.93361,
+   2.19674
+  ],
+  "quat": [
+   -0.02486,
+   -0.00826,
+   0.31509,
+   0.9487
+  ],
+  "fovy": 56.475,
+  "azimuth": 1.6232,
+  "elevation": 0.9295,
+  "distance": 1.5434
+ },
+ "path": "hy_000651",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "138d279412881061478fd6d412ccc9a09dca030b8a41685bc9a036171f949729",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.3551,
+ "obj_lift": 0.0502,
+ "max_obj_step": 0.0741,
+ "max_track": 0.1225,
+ "eef_max_step": 0.0546,
+ "grasp_success": true,
+ "finite": true
+}

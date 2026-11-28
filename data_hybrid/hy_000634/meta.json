@@ -1,0 +1,96 @@
+{
+ "seed": 634,
+ "asset_id": "autoclave",
+ "name_en": "autoclave",
+ "name_zh": "高压蒸汽灭菌器",
+ "archetype": "sterilizer",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.29529,
+  "main_pos": [
+   -0.1712,
+   -0.0374,
+   0.8
+  ],
+  "yaw": 1.6003,
+  "base": [
+   0.3,
+   0.0308,
+   0.8
+  ],
+  "bg_ids": [
+   "viscometer",
+   "medical_ice_maker"
+  ],
+  "op": [
+   0.1107,
+   0.0207,
+   0.818
+  ],
+  "op2": [
+   -0.0588,
+   0.0509,
+   0.818
+  ],
+  "obj_src": [
+   0.1107,
+   0.0207,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0588,
+   0.0509,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22064,
+   0.67659,
+   1.55092
+  ],
+  "quat": [
+   0.22126,
+   0.11283,
+   0.44004,
+   0.86295
+  ],
+  "fovy": 42.593,
+  "azimuth": 1.0688,
+  "elevation": 0.6277,
+  "distance": 1.0062
+ },
+ "path": "hy_000634",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b5c45a11019d1ebd40225c5f6c8805d18e9e9d652921727fffdef69203727f04",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0653,
+ "obj_lift": 0.0612,
+ "max_obj_step": 0.0367,
+ "max_track": 0.2343,
+ "eef_max_step": 0.0468,
+ "grasp_success": true,
+ "finite": true
+}

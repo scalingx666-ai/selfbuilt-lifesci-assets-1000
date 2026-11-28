@@ -1,0 +1,95 @@
+{
+ "seed": 326,
+ "asset_id": "glycated_hemoglobin_analyzer",
+ "name_en": "glycated_hemoglobin_analyzer",
+ "name_zh": "糖化血红蛋白分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.15782,
+  "main_pos": [
+   -0.1767,
+   0.0444,
+   0.8
+  ],
+  "yaw": 2.7002,
+  "base": [
+   0.3,
+   -0.0122,
+   0.8
+  ],
+  "bg_ids": [
+   "transmission_electron_microscope",
+   "automated_microbiology_identification_system"
+  ],
+  "op": [
+   0.0907,
+   0.0352,
+   0.818
+  ],
+  "op2": [
+   -0.0566,
+   0.0458,
+   0.818
+  ],
+  "obj_src": [
+   0.0907,
+   0.0352,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0566,
+   0.0458,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.99734,
+   0.02948,
+   2.10416
+  ],
+  "quat": [
+   0.67925,
+   0.21844,
+   -0.2145,
+   -0.667
+  ],
+  "fovy": 55.125,
+  "azimuth": -3.1234,
+  "elevation": 0.9485,
+  "distance": 1.4081
+ },
+ "path": "hy_000326",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "15bc0fa3a5ab9e02dde20a83cf9c8d367dc0cc53424f32fdd50a9eb10971b56a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0715,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.1818,
+ "max_track": 0.3117,
+ "eef_max_step": 0.056,
+ "grasp_success": false,
+ "finite": true
+}

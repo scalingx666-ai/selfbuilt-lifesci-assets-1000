@@ -1,0 +1,96 @@
+{
+ "seed": 4,
+ "asset_id": "endotracheal_intubator",
+ "name_en": "endotracheal_intubator",
+ "name_zh": "气管插管机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.38798,
+  "main_pos": [
+   -0.1786,
+   0.0571,
+   0.8
+  ],
+  "yaw": -2.6337,
+  "base": [
+   0.3,
+   0.0297,
+   0.8
+  ],
+  "bg_ids": [
+   "sampling_bottles_case",
+   "mic_mic_measurement_instrument"
+  ],
+  "op": [
+   0.1025,
+   -0.0247,
+   0.818
+  ],
+  "op2": [
+   -0.0656,
+   -0.0768,
+   0.818
+  ],
+  "obj_src": [
+   0.1025,
+   -0.0247,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0656,
+   -0.0768,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.28948,
+   0.5882,
+   1.50321
+  ],
+  "quat": [
+   -0.44672,
+   -0.29118,
+   0.46194,
+   0.7087
+  ],
+  "fovy": 56.097,
+  "azimuth": 2.6957,
+  "elevation": 0.4155,
+  "distance": 1.3458
+ },
+ "path": "hy_000004",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a9efd32759450317fa75c669edb3feeb39e189c3772e772173dc044350009f11",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.038,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.0198,
+ "max_track": 0.2589,
+ "eef_max_step": 0.0347,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 768,
+ "asset_id": "micromanipulator",
+ "name_en": "micromanipulator",
+ "name_zh": "显微操作仪",
+ "archetype": "microscope",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.5994,
+  "main_pos": [
+   -0.1548,
+   0.0363,
+   0.8
+  ],
+  "yaw": 1.3523,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "electric_incubator",
+   "confocal_laser_scanning_microscope"
+  ],
+  "op": [
+   0.0614,
+   0.0451,
+   0.818
+  ],
+  "op2": [
+   -0.0699,
+   0.0579,
+   0.818
+  ],
+  "obj_src": [
+   0.0614,
+   0.0451,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0699,
+   0.0579,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76766,
+   -0.00868,
+   1.65322
+  ],
+  "quat": [
+   0.64772,
+   0.3237,
+   0.30832,
+   0.61694
+  ],
+  "fovy": 50.468,
+  "azimuth": -0.0487,
+  "elevation": 0.6439,
+  "distance": 1.1548
+ },
+ "path": "hy_000768",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4f0c7dc8c0e620c12f2707b538ef8101e12453d5024fc76e8fa5c1eb8f1717e5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0141,
+ "max_track": 0.0653,
+ "eef_max_step": 0.0502,
+ "grasp_success": false,
+ "finite": true
+}

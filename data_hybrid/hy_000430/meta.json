@@ -1,0 +1,93 @@
+{
+ "seed": 430,
+ "asset_id": "degasser",
+ "name_en": "degasser",
+ "name_zh": "脱气机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.4601,
+  "main_pos": [
+   -0.1543,
+   0.0571,
+   0.8
+  ],
+  "yaw": 1.823,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "ground_penetrating_radar",
+   "automated_microbiology_detection_system"
+  ],
+  "op": [
+   0.0654,
+   -0.0817,
+   0.818
+  ],
+  "op2": [
+   -0.0632,
+   -0.0312,
+   0.818
+  ],
+  "obj_src": [
+   0.0654,
+   -0.0817,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0632,
+   -0.0312,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.39736,
+   0.32014,
+   1.71853
+  ],
+  "quat": [
+   0.5033,
+   0.17754,
+   0.28132,
+   0.79752
+  ],
+  "fovy": 58.494,
+  "azimuth": 0.4449,
+  "elevation": 0.8926,
+  "distance": 0.9741
+ },
+ "path": "hy_000430",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "056c4f89c7b728f5e73fc17c610fe4cfac5dd4027dc8c71bea7996f53da2b23e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0009,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1892,
+ "eef_max_step": 0.0763,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 435,
+ "asset_id": "gel_permeation_chromatography_system",
+ "name_en": "gel_permeation_chromatography_system",
+ "name_zh": "凝胶渗透色谱系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.14258,
+  "main_pos": [
+   -0.1913,
+   -0.0358,
+   0.8
+  ],
+  "yaw": -0.0299,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "molecular_prep_workstation",
+   "optical_microscope"
+  ],
+  "op": [
+   0.0868,
+   0.078,
+   0.818
+  ],
+  "op2": [
+   -0.077,
+   0.0959,
+   0.818
+  ],
+  "obj_src": [
+   0.0868,
+   0.078,
+   0.826
+  ],
+  "obj_dst": [
+   -0.077,
+   0.0959,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.85976,
+   0.41818,
+   1.5349
+  ],
+  "quat": [
+   -0.41598,
+   -0.21456,
+   0.40509,
+   0.78538
+  ],
+  "fovy": 55.634,
+  "azimuth": 2.545,
+  "elevation": 0.6184,
+  "distance": 0.9917
+ },
+ "path": "hy_000435",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "bc53683b3b940e2cc871677a97863bc9594d801bbf32c0f084857d628fb61308",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.3111,
+ "eef_max_step": 0.0743,
+ "grasp_success": false,
+ "finite": true
+}

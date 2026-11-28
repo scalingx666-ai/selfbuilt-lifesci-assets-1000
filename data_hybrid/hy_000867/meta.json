@@ -1,0 +1,95 @@
+{
+ "seed": 867,
+ "asset_id": "antiglobulin_test_system",
+ "name_en": "antiglobulin_test_system",
+ "name_zh": "抗人球蛋白检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.36779,
+  "main_pos": [
+   -0.1824,
+   -0.0417,
+   0.8
+  ],
+  "yaw": 0.7206,
+  "base": [
+   0.3,
+   -0.0176,
+   0.8
+  ],
+  "bg_ids": [
+   "micro_balance",
+   "metal_block_heater"
+  ],
+  "op": [
+   0.0758,
+   -0.0752,
+   0.818
+  ],
+  "op2": [
+   -0.0909,
+   -0.0112,
+   0.818
+  ],
+  "obj_src": [
+   0.0758,
+   -0.0752,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0909,
+   -0.0112,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30369,
+   0.67834,
+   1.79852
+  ],
+  "quat": [
+   0.26931,
+   0.11435,
+   0.37374,
+   0.88018
+  ],
+  "fovy": 56.552,
+  "azimuth": 0.9769,
+  "elevation": 0.7677,
+  "distance": 1.2074
+ },
+ "path": "hy_000867",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "69476eab2d0387b396f51c15b9457c6dc4098bd316e201787d588c41f4464122",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2268,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0186,
+ "max_track": 0.2085,
+ "eef_max_step": 0.4088,
+ "grasp_success": false,
+ "finite": true
+}

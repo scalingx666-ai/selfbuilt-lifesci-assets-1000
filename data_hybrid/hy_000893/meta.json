@@ -1,0 +1,93 @@
+{
+ "seed": 893,
+ "asset_id": "instrument_drying_cabinet",
+ "name_en": "instrument_drying_cabinet",
+ "name_zh": "清洗器皿烘干机",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.38561,
+  "main_pos": [
+   -0.1766,
+   0.0447,
+   0.8
+  ],
+  "yaw": 2.7085,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "nitrogen_blowdown_evaporator",
+   "uv_weathering_chamber"
+  ],
+  "op": [
+   0.1069,
+   0.0733,
+   0.818
+  ],
+  "op2": [
+   -0.0566,
+   0.1171,
+   0.818
+  ],
+  "obj_src": [
+   0.1069,
+   0.0733,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0566,
+   0.1171,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.10029,
+   -0.15013,
+   1.60018
+  ],
+  "quat": [
+   0.64457,
+   0.39993,
+   0.34353,
+   0.55368
+  ],
+  "fovy": 44.738,
+  "azimuth": -0.1514,
+  "elevation": 0.4602,
+  "distance": 1.4416
+ },
+ "path": "hy_000893",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "934b6343b913b6dc38387e44c23258bd7d6e966f9adafaf97869216aa317a7b8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.011,
+ "max_track": 0.0802,
+ "eef_max_step": 0.0503,
+ "grasp_success": false,
+ "finite": true
+}

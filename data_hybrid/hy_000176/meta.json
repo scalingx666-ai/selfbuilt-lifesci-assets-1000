@@ -1,0 +1,95 @@
+{
+ "seed": 176,
+ "asset_id": "molecular_prep_workstation",
+ "name_en": "molecular_prep_workstation",
+ "name_zh": "样本前处理工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.38723,
+  "main_pos": [
+   -0.2222,
+   0.0518,
+   0.8
+  ],
+  "yaw": 2.3189,
+  "base": [
+   0.3,
+   -0.023,
+   0.8
+  ],
+  "bg_ids": [
+   "sand_replacement_cylinder",
+   "flow_cell_sorter"
+  ],
+  "op": [
+   0.1175,
+   -0.028,
+   0.818
+  ],
+  "op2": [
+   -0.0517,
+   -0.0789,
+   0.818
+  ],
+  "obj_src": [
+   0.1175,
+   -0.028,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0517,
+   -0.0789,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.15488,
+   -0.64942,
+   1.55906
+  ],
+  "quat": [
+   0.86768,
+   0.433,
+   0.10905,
+   0.21852
+  ],
+  "fovy": 54.249,
+  "azimuth": -1.0774,
+  "elevation": 0.645,
+  "distance": 0.9964
+ },
+ "path": "hy_000176",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e0be4ad4d207e0b61a81f17cd1298260a8323ca7f451c9a318ce203c3ea2cebf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1016,
+ "obj_lift": 0.0119,
+ "max_obj_step": 0.0209,
+ "max_track": 0.3713,
+ "eef_max_step": 0.3468,
+ "grasp_success": true,
+ "finite": true
+}

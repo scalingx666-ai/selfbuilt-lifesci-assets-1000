@@ -1,0 +1,93 @@
+{
+ "seed": 490,
+ "asset_id": "hotplate_magnetic_stirrer",
+ "name_en": "hotplate_magnetic_stirrer",
+ "name_zh": "加热磁力搅拌器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.31022,
+  "main_pos": [
+   -0.2017,
+   0.0364,
+   0.8
+  ],
+  "yaw": -1.9381,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "liquid_nitrogen_dewar",
+   "engler_viscometer"
+  ],
+  "op": [
+   0.0831,
+   -0.0654,
+   0.818
+  ],
+  "op2": [
+   -0.0674,
+   -0.0255,
+   0.818
+  ],
+  "obj_src": [
+   0.0831,
+   -0.0654,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0674,
+   -0.0255,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.8507,
+   -0.89823,
+   1.9473
+  ],
+  "quat": [
+   0.8682,
+   0.39615,
+   -0.12405,
+   -0.27187
+  ],
+  "fovy": 46.107,
+  "azimuth": -2.1777,
+  "elevation": 0.7147,
+  "distance": 1.5065
+ },
+ "path": "hy_000490",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "82ee5e82bfbfb8fbbb1b4cf3c52f69d4a485869754630950061092aa426d8c70",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0012,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1939,
+ "eef_max_step": 0.084,
+ "grasp_success": false,
+ "finite": true
+}

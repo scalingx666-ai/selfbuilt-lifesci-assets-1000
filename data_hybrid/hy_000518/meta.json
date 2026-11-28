@@ -1,0 +1,94 @@
+{
+ "seed": 518,
+ "asset_id": "ftir_spectrometer",
+ "name_en": "ftir_spectrometer",
+ "name_zh": "红外光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1249,
+  "main_pos": [
+   -0.1291,
+   -0.0069,
+   0.8
+  ],
+  "yaw": 1.547,
+  "base": [
+   0.3,
+   0.0346,
+   0.8
+  ],
+  "bg_ids": [
+   "fluidized_bed_dryer_2",
+   "evoked_potential_analyzer"
+  ],
+  "op": [
+   0.0805,
+   -0.0486,
+   0.818
+  ],
+  "op2": [
+   -0.092,
+   -0.0486,
+   0.818
+  ],
+  "obj_src": [
+   0.0805,
+   -0.0486,
+   0.826
+  ],
+  "obj_dst": [
+   -0.092,
+   -0.0486,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.09573,
+   0.19939,
+   1.92319
+  ],
+  "quat": [
+   0.57986,
+   0.28411,
+   0.33597,
+   0.68569
+  ],
+  "fovy": 44.578,
+  "azimuth": 0.1669,
+  "elevation": 0.6596,
+  "distance": 1.5718
+ },
+ "path": "hy_000518",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "31995b70ce22104b0e806ee80a690a66c88718d5791966f6f1045670b9d219f5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0,
+ "max_track": 0.3968,
+ "eef_max_step": 0.0536,
+ "grasp_success": false,
+ "finite": true
+}

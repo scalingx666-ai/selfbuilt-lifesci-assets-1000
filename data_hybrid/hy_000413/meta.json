@@ -1,0 +1,95 @@
+{
+ "seed": 413,
+ "asset_id": "servo_fatigue_testing_machine",
+ "name_en": "servo_fatigue_testing_machine",
+ "name_zh": "电液伺服疲劳试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.16783,
+  "main_pos": [
+   -0.1816,
+   -0.0561,
+   0.8
+  ],
+  "yaw": -2.6484,
+  "base": [
+   0.3,
+   -0.0086,
+   0.8
+  ],
+  "bg_ids": [
+   "constant_temperature_incubator",
+   "media_plate_pourer"
+  ],
+  "op": [
+   0.1299,
+   0.0585,
+   0.818
+  ],
+  "op2": [
+   0.0014,
+   0.0114,
+   0.818
+  ],
+  "obj_src": [
+   0.1299,
+   0.0585,
+   0.826
+  ],
+  "obj_dst": [
+   0.0014,
+   0.0114,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.74159,
+   -0.25094,
+   1.27517
+  ],
+  "quat": [
+   0.63021,
+   0.45393,
+   0.36815,
+   0.51112
+  ],
+  "fovy": 50.696,
+  "azimuth": -0.2079,
+  "elevation": 0.3224,
+  "distance": 0.9948
+ },
+ "path": "hy_000413",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "777727e6a5a7a1804adcd2cfb6aac4f4ebc51817051213db94ec3ff465284bed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9761,
+ "obj_lift": 0.0372,
+ "max_obj_step": 0.1771,
+ "max_track": 0.1395,
+ "eef_max_step": 0.0591,
+ "grasp_success": true,
+ "finite": true
+}

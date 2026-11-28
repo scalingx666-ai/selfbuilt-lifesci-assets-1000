@@ -1,0 +1,93 @@
+{
+ "seed": 575,
+ "asset_id": "c_arm_xray_system",
+ "name_en": "c_arm_xray_system",
+ "name_zh": "C 形臂 X 光机",
+ "archetype": "imager",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.1614,
+  "main_pos": [
+   -0.1906,
+   0.0194,
+   0.8
+  ],
+  "yaw": 0.9013,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "wave_gauge",
+   "echo_sounder"
+  ],
+  "op": [
+   0.1155,
+   0.078,
+   0.818
+  ],
+  "op2": [
+   -0.0334,
+   -0.0007,
+   0.818
+  ],
+  "obj_src": [
+   0.1155,
+   0.078,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0334,
+   -0.0007,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.30053,
+   -1.21992,
+   1.46449
+  ],
+  "quat": [
+   0.82858,
+   0.55813,
+   -0.02471,
+   -0.03668
+  ],
+  "fovy": 56.322,
+  "azimuth": -1.6593,
+  "elevation": 0.3852,
+  "distance": 1.3425
+ },
+ "path": "hy_000575",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7c03a37b0dc736334c0843887156fb4b06015aa65eb036c3600256c48ca9cc98",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.3329,
+ "eef_max_step": 0.108,
+ "grasp_success": false,
+ "finite": true
+}

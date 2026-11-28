@@ -1,0 +1,93 @@
+{
+ "seed": 928,
+ "asset_id": "high_performance_compute_cluster",
+ "name_en": "high_performance_compute_cluster",
+ "name_zh": "高性能计算集群",
+ "archetype": "cabinet",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.12457,
+  "main_pos": [
+   -0.2043,
+   -0.0478,
+   0.8
+  ],
+  "yaw": 2.8232,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "ent_endoscope",
+   "standard_light_source_box"
+  ],
+  "op": [
+   0.1093,
+   -0.0103,
+   0.818
+  ],
+  "op2": [
+   -0.0189,
+   0.051,
+   0.818
+  ],
+  "obj_src": [
+   0.1093,
+   -0.0103,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0189,
+   0.051,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.00051,
+   -0.94212,
+   1.32145
+  ],
+  "quat": [
+   0.82137,
+   0.55923,
+   0.06322,
+   0.09285
+  ],
+  "fovy": 44.225,
+  "azimuth": -1.3457,
+  "elevation": 0.3753,
+  "distance": 0.9861
+ },
+ "path": "hy_000928",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "3d013db0be0e7539c32e507c7902fdc06397262dd2401bd14549750aaf334d55",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0105,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

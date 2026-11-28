@@ -1,0 +1,95 @@
+{
+ "seed": 663,
+ "asset_id": "platelet_aggregometer",
+ "name_en": "platelet_aggregometer",
+ "name_zh": "血小板聚集仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.34376,
+  "main_pos": [
+   -0.2262,
+   0.0304,
+   0.8
+  ],
+  "yaw": -0.8671,
+  "base": [
+   0.3,
+   0.0244,
+   0.8
+  ],
+  "bg_ids": [
+   "traction_table",
+   "purified_water_system"
+  ],
+  "op": [
+   0.0749,
+   -0.0266,
+   0.818
+  ],
+  "op2": [
+   -0.0658,
+   -0.1006,
+   0.818
+  ],
+  "obj_src": [
+   0.0749,
+   -0.0266,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0658,
+   -0.1006,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60639,
+   -0.78638,
+   1.48047
+  ],
+  "quat": [
+   0.84563,
+   0.48807,
+   -0.10803,
+   -0.18716
+  ],
+  "fovy": 57.733,
+  "azimuth": -2.0064,
+  "elevation": 0.5239,
+  "distance": 1.0404
+ },
+ "path": "hy_000663",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "07b4ba9838204c05351a0723625a5835bc2666bd5da9fcbd8cce3416d0639950",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9707,
+ "obj_lift": 0.0057,
+ "max_obj_step": 0.1731,
+ "max_track": 0.1106,
+ "eef_max_step": 0.0527,
+ "grasp_success": false,
+ "finite": true
+}

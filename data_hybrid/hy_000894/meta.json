@@ -1,0 +1,94 @@
+{
+ "seed": 894,
+ "asset_id": "patient_monitor",
+ "name_en": "patient_monitor",
+ "name_zh": "多参数监护仪",
+ "archetype": "monitor",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.32563,
+  "main_pos": [
+   -0.1903,
+   0.0442,
+   0.8
+  ],
+  "yaw": 0.2417,
+  "base": [
+   0.3,
+   -0.019,
+   0.8
+  ],
+  "bg_ids": [
+   "audio_electrotherapy_unit",
+   "spray_dryer"
+  ],
+  "op": [
+   0.0708,
+   0.0809,
+   0.818
+  ],
+  "op2": [
+   -0.1065,
+   0.0679,
+   0.818
+  ],
+  "obj_src": [
+   0.0708,
+   0.0809,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1065,
+   0.0679,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.73622,
+   -0.04246,
+   1.67517
+  ],
+  "quat": [
+   0.66317,
+   0.32672,
+   0.2976,
+   0.60406
+  ],
+  "fovy": 57.196,
+  "azimuth": -0.0932,
+  "elevation": 0.6553,
+  "distance": 1.1736
+ },
+ "path": "hy_000894",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "76de02b2f7ac0fc7d5bc4493d269dd52038754f3b598dfb56f61a27aa8460a08",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0,
+ "max_track": 2.3327,
+ "eef_max_step": 0.6194,
+ "grasp_success": false,
+ "finite": true
+}

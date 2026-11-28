@@ -1,0 +1,96 @@
+{
+ "seed": 94,
+ "asset_id": "in_situ_sequencing_tissue_processor",
+ "name_en": "in_situ_sequencing_tissue_processor",
+ "name_zh": "原位测序切片处理设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.37326,
+  "main_pos": [
+   -0.1454,
+   0.0266,
+   0.8
+  ],
+  "yaw": -2.854,
+  "base": [
+   0.3,
+   -0.0156,
+   0.8
+  ],
+  "bg_ids": [
+   "electrophoresis_power_supply",
+   "brinell_viscometer"
+  ],
+  "op": [
+   0.0831,
+   -0.0476,
+   0.818
+  ],
+  "op2": [
+   -0.0708,
+   0.0143,
+   0.818
+  ],
+  "obj_src": [
+   0.0831,
+   -0.0476,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0708,
+   0.0143,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.71316,
+   -0.87891,
+   1.42684
+  ],
+  "quat": [
+   0.80414,
+   0.52627,
+   -0.15135,
+   -0.23126
+  ],
+  "fovy": 54.336,
+  "azimuth": -2.1308,
+  "elevation": 0.4118,
+  "distance": 1.1663
+ },
+ "path": "hy_000094",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "926ebe22e7d772230f6c23c5350d5ed593da2309a8f046a53b58b01e51fe93f1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.124,
+ "obj_lift": 0.0003,
+ "max_obj_step": 0.0187,
+ "max_track": 0.2359,
+ "eef_max_step": 0.0606,
+ "grasp_success": false,
+ "finite": true
+}

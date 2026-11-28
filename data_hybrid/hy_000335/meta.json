@@ -1,0 +1,93 @@
+{
+ "seed": 335,
+ "asset_id": "purified_water_system",
+ "name_en": "purified_water_system",
+ "name_zh": "实验室纯化水系统",
+ "archetype": "water_system",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.1575,
+  "main_pos": [
+   -0.1842,
+   -0.0313,
+   0.8
+  ],
+  "yaw": -0.7731,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "sampling_bottles_case",
+   "injection_water_system"
+  ],
+  "op": [
+   0.1262,
+   -0.0374,
+   0.818
+  ],
+  "op2": [
+   -0.0132,
+   -0.0506,
+   0.818
+  ],
+  "obj_src": [
+   0.1262,
+   -0.0374,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0132,
+   -0.0506,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.31432,
+   -0.40625,
+   1.55808
+  ],
+  "quat": [
+   0.69012,
+   0.42564,
+   -0.30724,
+   -0.49816
+  ],
+  "fovy": 47.558,
+  "azimuth": -2.8213,
+  "elevation": 0.4655,
+  "distance": 1.3324
+ },
+ "path": "hy_000335",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "27974652b1ed35efd9570bf00433d48044b7cf3efa71b04dd0253034502ccf7f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0004,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1943,
+ "eef_max_step": 0.0733,
+ "grasp_success": false,
+ "finite": true
+}

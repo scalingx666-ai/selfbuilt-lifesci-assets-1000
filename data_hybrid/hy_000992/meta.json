@@ -1,0 +1,95 @@
+{
+ "seed": 992,
+ "asset_id": "sterility_testing_system",
+ "name_en": "sterility_testing_system",
+ "name_zh": "无菌检查设备",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.12035,
+  "main_pos": [
+   -0.2024,
+   0.0456,
+   0.8
+  ],
+  "yaw": 2.1163,
+  "base": [
+   0.3,
+   0.0059,
+   0.8
+  ],
+  "bg_ids": [
+   "aerosol_particle_monitor",
+   "scanning_electron_microscope"
+  ],
+  "op": [
+   0.1102,
+   0.088,
+   0.818
+  ],
+  "op2": [
+   -0.015,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1102,
+   0.088,
+   0.826
+  ],
+  "obj_dst": [
+   -0.015,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4758,
+   -0.95375,
+   1.95714
+  ],
+  "quat": [
+   0.86472,
+   0.40741,
+   0.12519,
+   0.26571
+  ],
+  "fovy": 55.013,
+  "azimuth": -0.9746,
+  "elevation": 0.6902,
+  "distance": 1.5661
+ },
+ "path": "hy_000992",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "8e599705801b0c10d0350d92b7e61d12e1bfef0a3dfbd61b17cf44a07543a1e4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0884,
+ "obj_lift": 0.0085,
+ "max_obj_step": 0.1719,
+ "max_track": 0.1244,
+ "eef_max_step": 0.0544,
+ "grasp_success": true,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 714,
+ "asset_id": "molecular_diagnostics_prep_area",
+ "name_en": "molecular_diagnostics_prep_area",
+ "name_zh": "分子诊断前处理区",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.15095,
+  "main_pos": [
+   -0.2291,
+   -0.0351,
+   0.8
+  ],
+  "yaw": 1.9756,
+  "base": [
+   0.3,
+   0.0258,
+   0.8
+  ],
+  "bg_ids": [
+   "flash_point_tester",
+   "insulation_resistance_tester"
+  ],
+  "op": [
+   0.0786,
+   -0.0766,
+   0.818
+  ],
+  "op2": [
+   -0.0753,
+   -0.0042,
+   0.818
+  ],
+  "obj_src": [
+   0.0786,
+   -0.0766,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0753,
+   -0.0042,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.13292,
+   -0.14584,
+   2.19494
+  ],
+  "quat": [
+   0.71139,
+   0.23391,
+   -0.20701,
+   -0.62957
+  ],
+  "fovy": 42.032,
+  "azimuth": -3.0197,
+  "elevation": 0.9354,
+  "distance": 1.5343
+ },
+ "path": "hy_000714",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b69810528f857f9143674892a139284dd5e1de9ff7f9e0dd49821fecd6f6d6d5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0361,
+ "obj_lift": 0.0027,
+ "max_obj_step": 0.1845,
+ "max_track": 0.0945,
+ "eef_max_step": 0.0525,
+ "grasp_success": false,
+ "finite": true
+}

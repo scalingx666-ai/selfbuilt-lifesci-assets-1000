@@ -1,0 +1,93 @@
+{
+ "seed": 257,
+ "asset_id": "thermal_pain_test_instrument",
+ "name_en": "thermal_pain_test_instrument",
+ "name_zh": "热痛觉测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.36626,
+  "main_pos": [
+   -0.1386,
+   0.0061,
+   0.8
+  ],
+  "yaw": 2.7566,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "library_cleanup_system",
+   "thickness_gauge"
+  ],
+  "op": [
+   0.1264,
+   -0.031,
+   0.818
+  ],
+  "op2": [
+   -0.0532,
+   -0.0085,
+   0.818
+  ],
+  "obj_src": [
+   0.1264,
+   -0.031,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0532,
+   -0.0085,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.58694,
+   -0.33768,
+   1.48069
+  ],
+  "quat": [
+   0.74251,
+   0.40346,
+   0.25528,
+   0.46982
+  ],
+  "fovy": 58.24,
+  "azimuth": -0.4425,
+  "elevation": 0.5753,
+  "distance": 0.957
+ },
+ "path": "hy_000257",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "981a1f9f1d05e6573f681332233c06ce5b9044581cb43ab4394a491033eba2c1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0336,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0098,
+ "max_track": 0.0414,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

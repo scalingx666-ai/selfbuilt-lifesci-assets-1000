@@ -1,0 +1,93 @@
+{
+ "seed": 662,
+ "asset_id": "sieve",
+ "name_en": "sieve",
+ "name_zh": "筛分机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.36329,
+  "main_pos": [
+   -0.2295,
+   -0.013,
+   0.8
+  ],
+  "yaw": -0.5359,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "small_animal_echocardiography",
+   "formaldehyde_detector"
+  ],
+  "op": [
+   0.1088,
+   -0.0077,
+   0.818
+  ],
+  "op2": [
+   -0.0349,
+   0.034,
+   0.818
+  ],
+  "obj_src": [
+   0.1088,
+   -0.0077,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0349,
+   0.034,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.42922,
+   -0.93903,
+   2.14751
+  ],
+  "quat": [
+   0.93853,
+   0.32851,
+   -0.03502,
+   -0.10006
+  ],
+  "fovy": 60.462,
+  "azimuth": -1.7832,
+  "elevation": 0.8974,
+  "distance": 1.5191
+ },
+ "path": "hy_000662",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "6dfb59dff70adf4c2a633118b8115b90e83c930acf8f0bf0414f78b085e3e0ef",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0153,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

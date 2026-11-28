@@ -1,0 +1,95 @@
+{
+ "seed": 952,
+ "asset_id": "fire_coating_thickness_gauge",
+ "name_en": "fire_coating_thickness_gauge",
+ "name_zh": "防火涂层厚度仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.2014,
+   0.0092,
+   0.8
+  ],
+  "yaw": -2.9802,
+  "base": [
+   0.3,
+   -0.0303,
+   0.8
+  ],
+  "bg_ids": [
+   "refractometer_eye",
+   "protein_extract_aliquoter"
+  ],
+  "op": [
+   0.1125,
+   -0.0597,
+   0.818
+  ],
+  "op2": [
+   -0.0468,
+   -0.1092,
+   0.818
+  ],
+  "obj_src": [
+   0.1125,
+   -0.0597,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0468,
+   -0.1092,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.41087,
+   -0.84947,
+   2.01612
+  ],
+  "quat": [
+   0.88005,
+   0.36417,
+   0.11654,
+   0.28164
+  ],
+  "fovy": 57.464,
+  "azimuth": -0.9513,
+  "elevation": 0.7861,
+  "distance": 1.4925
+ },
+ "path": "hy_000952",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1952f3a2a7709879db38dc818c3105e9a1c2b33d9882e793dfbfbe06e27ef315",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9511,
+ "obj_lift": 0.0,
+ "max_obj_step": 0.1764,
+ "max_track": 0.3538,
+ "eef_max_step": 0.3789,
+ "grasp_success": false,
+ "finite": true
+}

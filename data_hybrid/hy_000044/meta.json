@@ -1,0 +1,96 @@
+{
+ "seed": 44,
+ "asset_id": "microscopy_image_analysis_system",
+ "name_en": "microscopy_image_analysis_system",
+ "name_zh": "显微图像分析系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.3239,
+  "main_pos": [
+   -0.209,
+   -0.0113,
+   0.8
+  ],
+  "yaw": 2.948,
+  "base": [
+   0.3,
+   0.0142,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_aging_chamber",
+   "ventilator"
+  ],
+  "op": [
+   0.0714,
+   0.0715,
+   0.818
+  ],
+  "op2": [
+   -0.0584,
+   0.0456,
+   0.818
+  ],
+  "obj_src": [
+   0.0714,
+   0.0715,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0584,
+   0.0456,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.91079,
+   0.49348,
+   1.60431
+  ],
+  "quat": [
+   -0.40765,
+   -0.20459,
+   0.39918,
+   0.79538
+  ],
+  "fovy": 45.616,
+  "azimuth": 2.518,
+  "elevation": 0.6405,
+  "distance": 1.0782
+ },
+ "path": "hy_000044",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7198f5fd500ea5929bffca35187f9f985fd63a35c9f1ddd0dca0366ae0f040c0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.02,
+ "obj_lift": 0.0028,
+ "max_obj_step": 0.0084,
+ "max_track": 0.0612,
+ "eef_max_step": 0.0551,
+ "grasp_success": false,
+ "finite": true
+}

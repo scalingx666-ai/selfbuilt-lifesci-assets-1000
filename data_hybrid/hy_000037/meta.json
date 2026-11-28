@@ -1,0 +1,93 @@
+{
+ "seed": 37,
+ "asset_id": "asphalt_ductility_apparatus",
+ "name_en": "asphalt_ductility_apparatus",
+ "name_zh": "沥青延度仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.40309,
+  "main_pos": [
+   -0.1606,
+   -0.0517,
+   0.8
+  ],
+  "yaw": 1.2742,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "fire_extinguisher",
+   "chemiluminescence_imager"
+  ],
+  "op": [
+   0.0823,
+   -0.01,
+   0.818
+  ],
+  "op2": [
+   -0.0965,
+   -0.0797,
+   0.818
+  ],
+  "obj_src": [
+   0.0823,
+   -0.01,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0965,
+   -0.0797,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.01411,
+   -0.75671,
+   1.64288
+  ],
+  "quat": [
+   0.91391,
+   0.39281,
+   0.04038,
+   0.09395
+  ],
+  "fovy": 48.19,
+  "azimuth": -1.3659,
+  "elevation": 0.7589,
+  "distance": 0.9924
+ },
+ "path": "hy_000037",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "cfa579b94f5c3ebaad2c13bdc939d94d83770d6024a2e3eb943bd790f729f77c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0367,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0117,
+ "max_track": 0.042,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

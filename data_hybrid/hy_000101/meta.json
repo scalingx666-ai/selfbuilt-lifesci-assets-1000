@@ -1,0 +1,95 @@
+{
+ "seed": 101,
+ "asset_id": "anaerobic_chamber_incubator",
+ "name_en": "anaerobic_chamber_incubator",
+ "name_zh": "厌氧培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.2183,
+  "main_pos": [
+   -0.1969,
+   0.0342,
+   0.8
+  ],
+  "yaw": 0.5735,
+  "base": [
+   0.3,
+   0.0379,
+   0.8
+  ],
+  "bg_ids": [
+   "ultrasonic_flaw_detector",
+   "media_plate_pourer"
+  ],
+  "op": [
+   0.0806,
+   0.0845,
+   0.818
+  ],
+  "op2": [
+   -0.0916,
+   0.0628,
+   0.818
+  ],
+  "obj_src": [
+   0.0806,
+   0.0845,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0916,
+   0.0628,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.34161,
+   -0.66293,
+   1.73849
+  ],
+  "quat": [
+   0.8628,
+   0.38894,
+   0.13273,
+   0.29443
+  ],
+  "fovy": 52.152,
+  "azimuth": -0.9131,
+  "elevation": 0.7238,
+  "distance": 1.1756
+ },
+ "path": "hy_000101",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1d4308a7814fee29ec30aa4107445052de1c0686c716a4b5b69441a4b6543237",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2528,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0245,
+ "max_track": 0.113,
+ "eef_max_step": 0.0524,
+ "grasp_success": false,
+ "finite": true
+}

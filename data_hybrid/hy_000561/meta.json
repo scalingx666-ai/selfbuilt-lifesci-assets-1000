@@ -1,0 +1,95 @@
+{
+ "seed": 561,
+ "asset_id": "suction_unit",
+ "name_en": "suction_unit",
+ "name_zh": "吸引器",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.50608,
+  "main_pos": [
+   -0.1444,
+   -0.0459,
+   0.8
+  ],
+  "yaw": 0.911,
+  "base": [
+   0.3,
+   0.014,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_disinfection_lamp",
+   "cold_chain_logger"
+  ],
+  "op": [
+   0.1144,
+   -0.0857,
+   0.818
+  ],
+  "op2": [
+   -0.0596,
+   -0.054,
+   0.818
+  ],
+  "obj_src": [
+   0.1144,
+   -0.0857,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0596,
+   -0.054,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.10397,
+   0.67477,
+   1.36815
+  ],
+  "quat": [
+   -0.36336,
+   -0.26022,
+   0.52085,
+   0.7273
+  ],
+  "fovy": 45.952,
+  "azimuth": 2.4975,
+  "elevation": 0.3278,
+  "distance": 1.2676
+ },
+ "path": "hy_000561",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "1f3d76b457296f355642d9270b8563fa20d30740c5d829e2e897d7f81b333e94",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1454,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0405,
+ "max_track": 0.2449,
+ "eef_max_step": 0.0558,
+ "grasp_success": false,
+ "finite": true
+}

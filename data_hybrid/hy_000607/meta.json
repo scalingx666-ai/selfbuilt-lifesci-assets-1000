@@ -1,0 +1,93 @@
+{
+ "seed": 607,
+ "asset_id": "gel_filtration_column",
+ "name_en": "gel_filtration_column",
+ "name_zh": "凝胶过滤层析柱",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.41719,
+  "main_pos": [
+   -0.1631,
+   0.0586,
+   0.8
+  ],
+  "yaw": -3.0698,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "purified_water_system",
+   "implant_device_tester"
+  ],
+  "op": [
+   0.0789,
+   -0.0311,
+   0.818
+  ],
+  "op2": [
+   -0.0726,
+   -0.1096,
+   0.818
+  ],
+  "obj_src": [
+   0.0789,
+   -0.0311,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0726,
+   -0.1096,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.05494,
+   1.11792,
+   1.44945
+  ],
+  "quat": [
+   0.04281,
+   0.02744,
+   0.53891,
+   0.84083
+  ],
+  "fovy": 46.407,
+  "azimuth": 1.4691,
+  "elevation": 0.4309,
+  "distance": 1.1719
+ },
+ "path": "hy_000607",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "90b080ebc3a8dc0812572960772220b563c4cf6c992b26ed9e3c0c59b11c3d3e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0202,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

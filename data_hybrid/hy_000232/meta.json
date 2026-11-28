@@ -1,0 +1,93 @@
+{
+ "seed": 232,
+ "asset_id": "sequencing_reagent_kit",
+ "name_en": "sequencing_reagent_kit",
+ "name_zh": "测序试剂盒",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.3654,
+  "main_pos": [
+   -0.1598,
+   0.0062,
+   0.8
+  ],
+  "yaw": -1.4467,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "barcode_printer",
+   "cold_chain_transport_box"
+  ],
+  "op": [
+   0.0856,
+   -0.0446,
+   0.818
+  ],
+  "op2": [
+   -0.0552,
+   -0.0654,
+   0.818
+  ],
+  "obj_src": [
+   0.0856,
+   -0.0446,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0552,
+   -0.0654,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83766,
+   -0.68958,
+   1.96233
+  ],
+  "quat": [
+   0.8586,
+   0.34777,
+   -0.1414,
+   -0.3491
+  ],
+  "fovy": 57.446,
+  "azimuth": -2.3431,
+  "elevation": 0.8011,
+  "distance": 1.3958
+ },
+ "path": "hy_000232",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "31fd2131af4502c7d4fe40283019ac0a30d6f01a051b479c484ad17abd707c56",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0157,
+ "max_track": 0.0599,
+ "eef_max_step": 0.05,
+ "grasp_success": false,
+ "finite": true
+}

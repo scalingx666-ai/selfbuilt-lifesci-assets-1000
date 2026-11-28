@@ -1,0 +1,93 @@
+{
+ "seed": 766,
+ "asset_id": "viscometer",
+ "name_en": "viscometer",
+ "name_zh": "粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.334,
+  "main_pos": [
+   -0.1504,
+   0.0283,
+   0.8
+  ],
+  "yaw": 2.7553,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "liquid_handler",
+   "magnetic_stirrer"
+  ],
+  "op": [
+   0.0785,
+   -0.0459,
+   0.818
+  ],
+  "op2": [
+   -0.0944,
+   0.0004,
+   0.818
+  ],
+  "obj_src": [
+   0.0785,
+   -0.0459,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0944,
+   0.0004,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72596,
+   -1.06253,
+   1.94029
+  ],
+  "quat": [
+   0.87421,
+   0.42187,
+   -0.10447,
+   -0.21649
+  ],
+  "fovy": 60.038,
+  "azimuth": -2.0563,
+  "elevation": 0.6716,
+  "distance": 1.5755
+ },
+ "path": "hy_000766",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7433941a7f5ee2b0c292c955b11a671a7237e492a6c0411829ac4f1b8348769d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0008,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2935,
+ "eef_max_step": 0.0863,
+ "grasp_success": false,
+ "finite": true
+}

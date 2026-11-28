@@ -1,0 +1,94 @@
+{
+ "seed": 263,
+ "asset_id": "library_prep_workstation",
+ "name_en": "library_prep_workstation",
+ "name_zh": "文库构建工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.32381,
+  "main_pos": [
+   -0.2258,
+   -0.0509,
+   0.8
+  ],
+  "yaw": 0.5672,
+  "base": [
+   0.3,
+   0.0327,
+   0.8
+  ],
+  "bg_ids": [
+   "magnetic_bead_separation_system",
+   "ion_chromatograph"
+  ],
+  "op": [
+   0.0826,
+   -0.0686,
+   0.818
+  ],
+  "op2": [
+   -0.0617,
+   -0.0819,
+   0.818
+  ],
+  "obj_src": [
+   0.0826,
+   -0.0686,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0617,
+   -0.0819,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.16413,
+   -0.32307,
+   1.58226
+  ],
+  "quat": [
+   0.70097,
+   0.38462,
+   -0.28891,
+   -0.52654
+  ],
+  "fovy": 44.623,
+  "azimuth": -2.8593,
+  "elevation": 0.5671,
+  "distance": 1.1583
+ },
+ "path": "hy_000263",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "048e18f78e3083beb9e93999efc4e6c3a0d150672655da54e75e5d0fbf930950",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0,
+ "max_track": 0.749,
+ "eef_max_step": 0.515,
+ "grasp_success": false,
+ "finite": true
+}

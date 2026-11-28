@@ -1,0 +1,93 @@
+{
+ "seed": 460,
+ "asset_id": "slide_stainer",
+ "name_en": "slide_stainer",
+ "name_zh": "玻片染色机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.11233,
+  "main_pos": [
+   -0.1404,
+   0.0194,
+   0.8
+  ],
+  "yaw": 0.0536,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "flue_gas_analyzer",
+   "media_dispenser"
+  ],
+  "op": [
+   0.1033,
+   0.0624,
+   0.818
+  ],
+  "op2": [
+   -0.0243,
+   0.0127,
+   0.818
+  ],
+  "obj_src": [
+   0.1033,
+   0.0624,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0243,
+   0.0127,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.77989,
+   0.85674,
+   1.57369
+  ],
+  "quat": [
+   0.34341,
+   0.21353,
+   0.48294,
+   0.77669
+  ],
+  "fovy": 43.995,
+  "azimuth": 0.7382,
+  "elevation": 0.4582,
+  "distance": 1.3873
+ },
+ "path": "hy_000460",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4b288beea34e5c7c1a2d65ea8c19eca5452186d45d70d7a5f998fe69e3e12bf1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.4302,
+ "eef_max_step": 0.0905,
+ "grasp_success": false,
+ "finite": true
+}

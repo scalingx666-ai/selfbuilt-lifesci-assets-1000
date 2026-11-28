@@ -1,0 +1,94 @@
+{
+ "seed": 508,
+ "asset_id": "visible_light_transmittance_meter",
+ "name_en": "visible_light_transmittance_meter",
+ "name_zh": "可见光透射比遮阳系数检测仪",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.16201,
+  "main_pos": [
+   -0.2137,
+   0.0523,
+   0.8
+  ],
+  "yaw": -2.1893,
+  "base": [
+   0.3,
+   -0.0069,
+   0.8
+  ],
+  "bg_ids": [
+   "metal_block_heater",
+   "electrophoresis_transfer_box"
+  ],
+  "op": [
+   0.0824,
+   0.0063,
+   0.818
+  ],
+  "op2": [
+   -0.0935,
+   -0.0064,
+   0.818
+  ],
+  "obj_src": [
+   0.0824,
+   0.0063,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0935,
+   -0.0064,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.4084,
+   0.59054,
+   1.65064
+  ],
+  "quat": [
+   -0.46476,
+   -0.2804,
+   0.43387,
+   0.71912
+  ],
+  "fovy": 42.579,
+  "azimuth": 2.7183,
+  "elevation": 0.4851,
+  "distance": 1.4812
+ },
+ "path": "hy_000508",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "12fdc1a36c8326f8df60386a2b128deae74c90fe22b76b3eaa72960630e22a8a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9921,
+ "obj_lift": 0.0027,
+ "max_obj_step": 0.1739,
+ "max_track": 0.2614,
+ "eef_max_step": 0.3639,
+ "grasp_success": false,
+ "finite": true
+}

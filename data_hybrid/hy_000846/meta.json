@@ -1,0 +1,93 @@
+{
+ "seed": 846,
+ "asset_id": "pathology_specimen_cabinet",
+ "name_en": "pathology_specimen_cabinet",
+ "name_zh": "病理标本柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.17306,
+  "main_pos": [
+   -0.1754,
+   -0.0034,
+   0.8
+  ],
+  "yaw": -1.8293,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "ultrasonic_cleaner",
+   "fiber_photometer"
+  ],
+  "op": [
+   0.1222,
+   -0.0166,
+   0.818
+  ],
+  "op2": [
+   -0.011,
+   0.0141,
+   0.818
+  ],
+  "obj_src": [
+   0.1222,
+   -0.0166,
+   0.826
+  ],
+  "obj_dst": [
+   -0.011,
+   0.0141,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.93987,
+   0.35689,
+   1.62565
+  ],
+  "quat": [
+   0.50858,
+   0.29604,
+   0.40674,
+   0.69876
+  ],
+  "fovy": 61.653,
+  "azimuth": 0.3125,
+  "elevation": 0.5165,
+  "distance": 1.3479
+ },
+ "path": "hy_000846",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "493342ba8b421439e6ca96d1da1b050e85cf0729177e59264ad33c88ac6ee320",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.8939,
+ "eef_max_step": 0.1714,
+ "grasp_success": false,
+ "finite": true
+}

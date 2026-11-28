@@ -1,0 +1,95 @@
+{
+ "seed": 882,
+ "asset_id": "real_time_pcr_system",
+ "name_en": "real_time_pcr_system",
+ "name_zh": "荧光定量 PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.35991,
+  "main_pos": [
+   -0.234,
+   0.0089,
+   0.8
+  ],
+  "yaw": 0.0643,
+  "base": [
+   0.3,
+   0.0038,
+   0.8
+  ],
+  "bg_ids": [
+   "sieve",
+   "bending_testing_machine"
+  ],
+  "op": [
+   0.0967,
+   -0.0298,
+   0.818
+  ],
+  "op2": [
+   -0.0454,
+   -0.0302,
+   0.818
+  ],
+  "obj_src": [
+   0.0967,
+   -0.0298,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0454,
+   -0.0302,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.51776,
+   -0.54794,
+   2.18328
+  ],
+  "quat": [
+   0.84592,
+   0.28639,
+   0.14427,
+   0.42612
+  ],
+  "fovy": 54.337,
+  "azimuth": -0.6375,
+  "elevation": 0.9179,
+  "distance": 1.54
+ },
+ "path": "hy_000882",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "09f0f60e01910076f6d8146ad64419c0b8ac7f0078d45aa50c0dfd2a5ea7832b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.1001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.1874,
+ "max_track": 0.1228,
+ "eef_max_step": 0.0572,
+ "grasp_success": false,
+ "finite": true
+}

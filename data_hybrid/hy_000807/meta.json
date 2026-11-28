@@ -1,0 +1,95 @@
+{
+ "seed": 807,
+ "asset_id": "treatment_planning_system",
+ "name_en": "treatment_planning_system",
+ "name_zh": "剂量计划系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.41936,
+  "main_pos": [
+   -0.1371,
+   -0.0084,
+   0.8
+  ],
+  "yaw": 1.8429,
+  "base": [
+   0.3,
+   0.0206,
+   0.8
+  ],
+  "bg_ids": [
+   "vacuum_drying_oven",
+   "viral_nucleic_acid_extractor"
+  ],
+  "op": [
+   0.0963,
+   0.0972,
+   0.818
+  ],
+  "op2": [
+   -0.0689,
+   0.1005,
+   0.818
+  ],
+  "obj_src": [
+   0.0963,
+   0.0972,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0689,
+   0.1005,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.86281,
+   -0.37422,
+   1.65005
+  ],
+  "quat": [
+   0.72011,
+   0.39142,
+   0.2736,
+   0.50335
+  ],
+  "fovy": 43.328,
+  "azimuth": -0.3507,
+  "elevation": 0.575,
+  "distance": 1.2688
+ },
+ "path": "hy_000807",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ca2cc1f13aa7fc6d8982c14856f0753601028ce11a3c0bcafcb41cf6883bb148",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0674,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0337,
+ "max_track": 0.2614,
+ "eef_max_step": 0.4025,
+ "grasp_success": false,
+ "finite": true
+}

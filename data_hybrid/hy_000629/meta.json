@@ -1,0 +1,96 @@
+{
+ "seed": 629,
+ "asset_id": "torque_wrench",
+ "name_en": "torque_wrench",
+ "name_zh": "扭矩扳手",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.31507,
+  "main_pos": [
+   -0.2287,
+   0.0184,
+   0.8
+  ],
+  "yaw": 2.0843,
+  "base": [
+   0.3,
+   0.0395,
+   0.8
+  ],
+  "bg_ids": [
+   "grout_penetration_apparatus",
+   "ftir_spectrometer"
+  ],
+  "op": [
+   0.0996,
+   0.0735,
+   0.818
+  ],
+  "op2": [
+   -0.032,
+   0.0557,
+   0.818
+  ],
+  "obj_src": [
+   0.0996,
+   0.0735,
+   0.826
+  ],
+  "obj_dst": [
+   -0.032,
+   0.0557,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.39116,
+   -0.06961,
+   1.43429
+  ],
+  "quat": [
+   0.60845,
+   0.40933,
+   -0.3795,
+   -0.56411
+  ],
+  "fovy": 55.91,
+  "azimuth": -3.066,
+  "elevation": 0.3864,
+  "distance": 1.2585
+ },
+ "path": "hy_000629",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "93c8b523778946d0f98cbca90ad1e62350a4deba30802e3206918ab44e3b6de4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0273,
+ "obj_lift": 0.0038,
+ "max_obj_step": 0.0213,
+ "max_track": 0.1935,
+ "eef_max_step": 0.0543,
+ "grasp_success": false,
+ "finite": true
+}

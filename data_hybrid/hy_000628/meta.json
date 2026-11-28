@@ -1,0 +1,94 @@
+{
+ "seed": 628,
+ "asset_id": "dental_cadcam_furnace",
+ "name_en": "dental_cadcam_furnace",
+ "name_zh": "CAD/CAM 烤瓷炉",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.36801,
+  "main_pos": [
+   -0.1723,
+   -0.0432,
+   0.8
+  ],
+  "yaw": -0.9646,
+  "base": [
+   0.3,
+   0.0192,
+   0.8
+  ],
+  "bg_ids": [
+   "temperature_logger",
+   "particulate_matter_sampler"
+  ],
+  "op": [
+   0.1012,
+   0.0738,
+   0.818
+  ],
+  "op2": [
+   -0.0336,
+   0.0706,
+   0.818
+  ],
+  "obj_src": [
+   0.1012,
+   0.0738,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0336,
+   0.0706,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.49051,
+   1.0678,
+   1.40314
+  ],
+  "quat": [
+   0.21621,
+   0.15448,
+   0.56046,
+   0.7844
+  ],
+  "fovy": 43.737,
+  "azimuth": 1.0329,
+  "elevation": 0.33,
+  "distance": 1.3675
+ },
+ "path": "hy_000628",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e8761ce5aba410de0b7a911ab0706f9cf0833eecb7b5abe58f35e3a313f29a86",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0579,
+ "obj_lift": 0.0047,
+ "max_obj_step": 0.0366,
+ "max_track": 0.6139,
+ "eef_max_step": 0.3963,
+ "grasp_success": false,
+ "finite": true
+}

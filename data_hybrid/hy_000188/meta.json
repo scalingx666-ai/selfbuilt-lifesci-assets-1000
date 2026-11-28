@@ -1,0 +1,94 @@
+{
+ "seed": 188,
+ "asset_id": "electrosurgical_unit",
+ "name_en": "electrosurgical_unit",
+ "name_zh": "高频电刀",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.27253,
+  "main_pos": [
+   -0.1537,
+   0.0405,
+   0.8
+  ],
+  "yaw": 0.7059,
+  "base": [
+   0.3,
+   0.0118,
+   0.8
+  ],
+  "bg_ids": [
+   "cation_exchange_capacity_titration_unit",
+   "audio_electrotherapy_unit"
+  ],
+  "op": [
+   0.1107,
+   -0.0133,
+   0.818
+  ],
+  "op2": [
+   -0.0503,
+   -0.0463,
+   0.818
+  ],
+  "obj_src": [
+   0.1107,
+   -0.0133,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0503,
+   -0.0463,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.41619,
+   0.00477,
+   1.60808
+  ],
+  "quat": [
+   0.61191,
+   0.37378,
+   -0.36335,
+   -0.59484
+  ],
+  "fovy": 49.086,
+  "azimuth": -3.1133,
+  "elevation": 0.4741,
+  "distance": 1.4196
+ },
+ "path": "hy_000188",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "fcfd7831f35f61b72b9d4722803801e2a6a39e7a89e46a522b1212ed22423e4b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1386,
+ "obj_lift": 0.0018,
+ "max_obj_step": 0.0086,
+ "max_track": 1.0966,
+ "eef_max_step": 0.7715,
+ "grasp_success": false,
+ "finite": true
+}

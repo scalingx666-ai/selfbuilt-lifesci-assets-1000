@@ -1,0 +1,96 @@
+{
+ "seed": 154,
+ "asset_id": "endurance_testing_machine",
+ "name_en": "endurance_testing_machine",
+ "name_zh": "持久试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.1484,
+  "main_pos": [
+   -0.1609,
+   -0.0355,
+   0.8
+  ],
+  "yaw": -1.8895,
+  "base": [
+   0.3,
+   0.0317,
+   0.8
+  ],
+  "bg_ids": [
+   "gradient_diffusion_disk",
+   "burette"
+  ],
+  "op": [
+   0.1235,
+   -0.0842,
+   0.818
+  ],
+  "op2": [
+   -0.0281,
+   -0.0241,
+   0.818
+  ],
+  "obj_src": [
+   0.1235,
+   -0.0842,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0281,
+   -0.0241,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.23363,
+   -0.83502,
+   1.96091
+  ],
+  "quat": [
+   0.94244,
+   0.33127,
+   -0.01504,
+   -0.0428
+  ],
+  "fovy": 54.593,
+  "azimuth": -1.6616,
+  "elevation": 0.8948,
+  "distance": 1.2831
+ },
+ "path": "hy_000154",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e6482aa01ab4ef2bf149790b62449f5db9db258e930746efa37c2da84924b927",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0352,
+ "obj_lift": 0.001,
+ "max_obj_step": 0.0098,
+ "max_track": 0.1425,
+ "eef_max_step": 0.0443,
+ "grasp_success": false,
+ "finite": true
+}

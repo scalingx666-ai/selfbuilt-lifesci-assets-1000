@@ -1,0 +1,93 @@
+{
+ "seed": 472,
+ "asset_id": "mycoplasma_pcr_system",
+ "name_en": "mycoplasma_pcr_system",
+ "name_zh": "支原体检测 PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.39561,
+  "main_pos": [
+   -0.1818,
+   0.0353,
+   0.8
+  ],
+  "yaw": -2.8743,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "uv_disinfection_lamp",
+   "extraction_shaker"
+  ],
+  "op": [
+   0.1085,
+   0.0266,
+   0.818
+  ],
+  "op2": [
+   -0.0295,
+   0.096,
+   0.818
+  ],
+  "obj_src": [
+   0.1085,
+   0.0266,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0295,
+   0.096,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.15183,
+   0.97654,
+   1.46467
+  ],
+  "quat": [
+   0.01368,
+   0.00819,
+   0.51357,
+   0.8579
+  ],
+  "fovy": 50.277,
+  "azimuth": 1.5389,
+  "elevation": 0.492,
+  "distance": 1.0684
+ },
+ "path": "hy_000472",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e03f0a2f4052476266a3260c212609b39102fa373a9c80a5821c25c95fe3f12a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0348,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0134,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

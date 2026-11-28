@@ -1,0 +1,95 @@
+{
+ "seed": 681,
+ "asset_id": "bioluminescence_tomography_system",
+ "name_en": "bioluminescence_tomography_system",
+ "name_zh": "生物发光断层成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.1277,
+  "main_pos": [
+   -0.2031,
+   0.0352,
+   0.8
+  ],
+  "yaw": 2.6922,
+  "base": [
+   0.3,
+   -0.0186,
+   0.8
+  ],
+  "bg_ids": [
+   "aerosol_monitor",
+   "glassware_verification_system"
+  ],
+  "op": [
+   0.1142,
+   -0.0527,
+   0.818
+  ],
+  "op2": [
+   -0.0464,
+   0.0122,
+   0.818
+  ],
+  "obj_src": [
+   0.1142,
+   -0.0527,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0464,
+   0.0122,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.04354,
+   -0.39665,
+   2.03945
+  ],
+  "quat": [
+   0.79896,
+   0.3003,
+   -0.18332,
+   -0.48772
+  ],
+  "fovy": 56.075,
+  "azimuth": -2.6669,
+  "elevation": 0.8517,
+  "distance": 1.4346
+ },
+ "path": "hy_000681",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "313d78bedb875e394eb45d8a919efd7fd18e59bb68b4663c080c296534b6bc09",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0748,
+ "obj_lift": 0.0026,
+ "max_obj_step": 0.0305,
+ "max_track": 0.3715,
+ "eef_max_step": 0.3364,
+ "grasp_success": false,
+ "finite": true
+}

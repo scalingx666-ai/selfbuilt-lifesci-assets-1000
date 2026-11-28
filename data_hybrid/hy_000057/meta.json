@@ -1,0 +1,93 @@
+{
+ "seed": 57,
+ "asset_id": "wave_gauge",
+ "name_en": "wave_gauge",
+ "name_zh": "波高仪",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1838,
+   0.0409,
+   0.8
+  ],
+  "yaw": -1.0033,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "immunofluorescence_analyzer",
+   "intraoral_scanner"
+  ],
+  "op": [
+   0.0876,
+   -0.0687,
+   0.818
+  ],
+  "op2": [
+   -0.0582,
+   -0.0325,
+   0.818
+  ],
+  "obj_src": [
+   0.0876,
+   -0.0687,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0582,
+   -0.0325,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.24087,
+   -0.46488,
+   1.54549
+  ],
+  "quat": [
+   0.71964,
+   0.44491,
+   -0.28033,
+   -0.45342
+  ],
+  "fovy": 51.862,
+  "azimuth": -2.6953,
+  "elevation": 0.4633,
+  "distance": 1.31
+ },
+ "path": "hy_000057",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b727ab80b8118e9404c19f6c22a4c3764f796686675425dd20760cb6944ef41b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0358,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0099,
+ "max_track": 0.0417,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

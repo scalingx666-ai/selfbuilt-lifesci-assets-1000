@@ -1,0 +1,93 @@
+{
+ "seed": 692,
+ "asset_id": "non_invasive_ventilator",
+ "name_en": "non_invasive_ventilator",
+ "name_zh": "无创通气机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.10328,
+  "main_pos": [
+   -0.2227,
+   -0.038,
+   0.8
+  ],
+  "yaw": -0.3133,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "radioimmunoassay_analyzer",
+   "heated_water_bath"
+  ],
+  "op": [
+   0.0967,
+   -0.0799,
+   0.818
+  ],
+  "op2": [
+   -0.0515,
+   -0.0358,
+   0.818
+  ],
+  "obj_src": [
+   0.0967,
+   -0.0799,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0515,
+   -0.0358,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61024,
+   0.60708,
+   1.67543
+  ],
+  "quat": [
+   -0.24553,
+   -0.10535,
+   0.37999,
+   0.88556
+  ],
+  "fovy": 58.824,
+  "azimuth": 2.1117,
+  "elevation": 0.7601,
+  "distance": 1.0383
+ },
+ "path": "hy_000692",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5f713ceecf3343ac9ef7db85837b31bb0a9f086c3334e752453e5ba7593f6129",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0208,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

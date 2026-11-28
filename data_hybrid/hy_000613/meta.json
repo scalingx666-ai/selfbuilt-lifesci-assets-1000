@@ -1,0 +1,94 @@
+{
+ "seed": 613,
+ "asset_id": "gas_regulator",
+ "name_en": "gas_regulator",
+ "name_zh": "气体减压器",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1445,
+   0.0308,
+   0.8
+  ],
+  "yaw": -0.1939,
+  "base": [
+   0.3,
+   0.0306,
+   0.8
+  ],
+  "bg_ids": [
+   "coating_thickness_gauge",
+   "medical_gas_terminal"
+  ],
+  "op": [
+   0.1069,
+   0.092,
+   0.818
+  ],
+  "op2": [
+   -0.0686,
+   0.1138,
+   0.818
+  ],
+  "obj_src": [
+   0.1069,
+   0.092,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0686,
+   0.1138,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.27197,
+   1.21233,
+   1.76917
+  ],
+  "quat": [
+   -0.04748,
+   -0.02511,
+   0.46687,
+   0.88269
+  ],
+  "fovy": 44.305,
+  "azimuth": 1.6783,
+  "elevation": 0.5978,
+  "distance": 1.4377
+ },
+ "path": "hy_000613",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "31e5681093a89045fedbbb0b49fe97ce624f0270a9eb9083fa8e1076be412d47",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0529,
+ "obj_lift": 0.0046,
+ "max_obj_step": 0.0137,
+ "max_track": 0.1277,
+ "eef_max_step": 0.0514,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 998,
+ "asset_id": "time_of_flight_mass_spectrometer",
+ "name_en": "time_of_flight_mass_spectrometer",
+ "name_zh": "飞行时间质谱",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.11977,
+  "main_pos": [
+   -0.2018,
+   0.0074,
+   0.8
+  ],
+  "yaw": -1.533,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "elisa_analyzer",
+   "flue_gas_analyzer"
+  ],
+  "op": [
+   0.1197,
+   0.0773,
+   0.818
+  ],
+  "op2": [
+   -0.0404,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1197,
+   0.0773,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0404,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.32555,
+   0.97587,
+   2.03435
+  ],
+  "quat": [
+   -0.05925,
+   -0.0229,
+   0.35978,
+   0.93087
+  ],
+  "fovy": 51.429,
+  "azimuth": 1.6979,
+  "elevation": 0.8332,
+  "distance": 1.4517
+ },
+ "path": "hy_000998",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d5634791987f15a667bc8b7c00c490bb78ce9619f971db3218288cec4efb5b09",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0124,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,95 @@
+{
+ "seed": 418,
+ "asset_id": "electric_incubator",
+ "name_en": "electric_incubator",
+ "name_zh": "电热恒温培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.24907,
+  "main_pos": [
+   -0.1212,
+   -0.0331,
+   0.8
+  ],
+  "yaw": -1.2802,
+  "base": [
+   0.3,
+   -0.0354,
+   0.8
+  ],
+  "bg_ids": [
+   "vitamin_d_immunoassay_analyzer",
+   "inverted_microscope"
+  ],
+  "op": [
+   0.1239,
+   0.0792,
+   0.818
+  ],
+  "op2": [
+   -0.0394,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1239,
+   0.0792,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0394,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30482,
+   0.77017,
+   2.10039
+  ],
+  "quat": [
+   0.22788,
+   0.07973,
+   0.32047,
+   0.91598
+  ],
+  "fovy": 61.827,
+  "azimuth": 1.0831,
+  "elevation": 0.8977,
+  "distance": 1.4585
+ },
+ "path": "hy_000418",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c1e67300f1e1c3b1cb92fef41410e6f1cd2dccfe8a33a2d9f4f81c89e0e1726f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0998,
+ "obj_lift": 0.0154,
+ "max_obj_step": 0.0757,
+ "max_track": 0.1204,
+ "eef_max_step": 0.0541,
+ "grasp_success": true,
+ "finite": true
+}

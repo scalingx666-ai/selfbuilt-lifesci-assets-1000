@@ -1,0 +1,95 @@
+{
+ "seed": 151,
+ "asset_id": "profilometer",
+ "name_en": "profilometer",
+ "name_zh": "轮廓仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.37076,
+  "main_pos": [
+   -0.1968,
+   0.0251,
+   0.8
+  ],
+  "yaw": 1.1907,
+  "base": [
+   0.3,
+   -0.0053,
+   0.8
+  ],
+  "bg_ids": [
+   "surgical_lamp",
+   "nuclear_density_gauge"
+  ],
+  "op": [
+   0.0931,
+   -0.0042,
+   0.818
+  ],
+  "op2": [
+   -0.0273,
+   0.0605,
+   0.818
+  ],
+  "obj_src": [
+   0.0931,
+   -0.0042,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0273,
+   0.0605,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.44837,
+   0.88787,
+   1.4528
+  ],
+  "quat": [
+   -0.3761,
+   -0.27345,
+   0.52061,
+   0.71606
+  ],
+  "fovy": 48.286,
+  "azimuth": 2.5381,
+  "elevation": 0.3135,
+  "distance": 1.598
+ },
+ "path": "hy_000151",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2e773d57d82db7275c22972f821af2c811101fd8bc987ff0440ce6ddf8ccf025",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0466,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0241,
+ "max_track": 0.3549,
+ "eef_max_step": 0.3954,
+ "grasp_success": false,
+ "finite": true
+}

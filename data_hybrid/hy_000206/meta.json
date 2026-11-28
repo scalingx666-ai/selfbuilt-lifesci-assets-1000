@@ -1,0 +1,95 @@
+{
+ "seed": 206,
+ "asset_id": "aliquoting_system",
+ "name_en": "aliquoting_system",
+ "name_zh": "样本分杯机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.35124,
+  "main_pos": [
+   -0.1934,
+   0.0596,
+   0.8
+  ],
+  "yaw": -1.1193,
+  "base": [
+   0.3,
+   0.0102,
+   0.8
+  ],
+  "bg_ids": [
+   "uv_irradiance_meter",
+   "tonometer"
+  ],
+  "op": [
+   0.1224,
+   -0.0786,
+   0.818
+  ],
+  "op2": [
+   -0.0485,
+   -0.0209,
+   0.818
+  ],
+  "obj_src": [
+   0.1224,
+   -0.0786,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0485,
+   -0.0209,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63046,
+   0.39577,
+   1.53126
+  ],
+  "quat": [
+   0.48949,
+   0.26743,
+   0.39793,
+   0.72837
+  ],
+  "fovy": 53.679,
+  "azimuth": 0.3874,
+  "elevation": 0.5708,
+  "distance": 1.0574
+ },
+ "path": "hy_000206",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4cbc6696e165ec4680900ba45e1bbe5cebd60be24ed3ac494ff99140f0c07d10",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0478,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0474,
+ "max_track": 0.262,
+ "eef_max_step": 0.0577,
+ "grasp_success": false,
+ "finite": true
+}

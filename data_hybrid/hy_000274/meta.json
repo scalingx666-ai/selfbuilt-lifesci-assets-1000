@@ -1,0 +1,96 @@
+{
+ "seed": 274,
+ "asset_id": "roughness_tester",
+ "name_en": "roughness_tester",
+ "name_zh": "粗糙度仪",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.2126,
+   -0.0045,
+   0.8
+  ],
+  "yaw": 2.2815,
+  "base": [
+   0.3,
+   -0.0343,
+   0.8
+  ],
+  "bg_ids": [
+   "glassware_verification_system",
+   "air_sampler"
+  ],
+  "op": [
+   0.0999,
+   0.0297,
+   0.818
+  ],
+  "op2": [
+   -0.023,
+   0.0639,
+   0.818
+  ],
+  "obj_src": [
+   0.0999,
+   0.0297,
+   0.826
+  ],
+  "obj_dst": [
+   -0.023,
+   0.0639,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.06759,
+   1.39808,
+   1.41348
+  ],
+  "quat": [
+   0.07942,
+   0.05813,
+   0.5878,
+   0.803
+  ],
+  "fovy": 55.324,
+  "azimuth": 1.3736,
+  "elevation": 0.307,
+  "distance": 1.5005
+ },
+ "path": "hy_000274",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "de3790f05bfbc11434a94c7294b376e8a85b1c91ffe46c9f38d66160b49c07eb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.6028,
+ "obj_lift": 0.0028,
+ "max_obj_step": 0.1416,
+ "max_track": 0.2077,
+ "eef_max_step": 0.0409,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,94 @@
+{
+ "seed": 203,
+ "asset_id": "high_performance_compute_cluster",
+ "name_en": "high_performance_compute_cluster",
+ "name_zh": "高性能计算集群",
+ "archetype": "cabinet",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.12457,
+  "main_pos": [
+   -0.1987,
+   -0.0495,
+   0.8
+  ],
+  "yaw": -1.6903,
+  "base": [
+   0.3,
+   0.0172,
+   0.8
+  ],
+  "bg_ids": [
+   "audio_electrotherapy_unit",
+   "softgel_capsule_machine"
+  ],
+  "op": [
+   0.0822,
+   0.0724,
+   0.818
+  ],
+  "op2": [
+   -0.0749,
+   0.0627,
+   0.818
+  ],
+  "obj_src": [
+   0.0822,
+   0.0724,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0749,
+   0.0627,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.18851,
+   -0.21445,
+   1.92994
+  ],
+  "quat": [
+   0.70242,
+   0.29797,
+   -0.25243,
+   -0.59506
+  ],
+  "fovy": 56.877,
+  "azimuth": -2.9765,
+  "elevation": 0.7684,
+  "distance": 1.3956
+ },
+ "path": "hy_000203",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "97518542cb8966c1df0e4ec83e473f2e35053bbc8be9b7edcbe4088d7e56e233",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0027,
+ "obj_lift": 0.001,
+ "max_obj_step": 0.0026,
+ "max_track": 0.7682,
+ "eef_max_step": 0.5108,
+ "grasp_success": false,
+ "finite": true
+}

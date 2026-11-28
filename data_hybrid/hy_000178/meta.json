@@ -1,0 +1,94 @@
+{
+ "seed": 178,
+ "asset_id": "thickness_gauge",
+ "name_en": "thickness_gauge",
+ "name_zh": "测厚仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.0924,
+  "main_pos": [
+   -0.2344,
+   -0.0596,
+   0.8
+  ],
+  "yaw": 1.6368,
+  "base": [
+   0.3,
+   -0.0301,
+   0.8
+  ],
+  "bg_ids": [
+   "aerosol_particle_monitor",
+   "atp_bioluminescence_detector"
+  ],
+  "op": [
+   0.0794,
+   0.0189,
+   0.818
+  ],
+  "op2": [
+   -0.0888,
+   0.0573,
+   0.818
+  ],
+  "obj_src": [
+   0.0794,
+   0.0189,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0888,
+   0.0573,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.94893,
+   0.57112,
+   1.7386
+  ],
+  "quat": [
+   0.44598,
+   0.25676,
+   0.4278,
+   0.74308
+  ],
+  "fovy": 51.695,
+  "azimuth": 0.4897,
+  "elevation": 0.5261,
+  "distance": 1.5506
+ },
+ "path": "hy_000178",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9de6c06a7c31f89641ca5813bcb1ccd7a7a8c41cd6e0ec96a6bbf1d87f6659e3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0555,
+ "obj_lift": 0.004,
+ "max_obj_step": 0.0094,
+ "max_track": 0.2745,
+ "eef_max_step": 0.3886,
+ "grasp_success": false,
+ "finite": true
+}

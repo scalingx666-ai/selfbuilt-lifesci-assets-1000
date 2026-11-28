@@ -1,0 +1,96 @@
+{
+ "seed": 304,
+ "asset_id": "sampling_pump",
+ "name_en": "sampling_pump",
+ "name_zh": "采样泵",
+ "archetype": "pump",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.50884,
+  "main_pos": [
+   -0.1321,
+   -0.014,
+   0.8
+  ],
+  "yaw": 0.7947,
+  "base": [
+   0.3,
+   -0.0128,
+   0.8
+  ],
+  "bg_ids": [
+   "compressed_air_tank",
+   "pet_ct_scanner"
+  ],
+  "op": [
+   0.0748,
+   0.0582,
+   0.818
+  ],
+  "op2": [
+   -0.0546,
+   -0.0207,
+   0.818
+  ],
+  "obj_src": [
+   0.0748,
+   0.0582,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0546,
+   -0.0207,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43581,
+   1.09687,
+   1.57217
+  ],
+  "quat": [
+   0.19869,
+   0.12383,
+   0.51422,
+   0.82509
+  ],
+  "fovy": 44.478,
+  "azimuth": 1.0982,
+  "elevation": 0.4561,
+  "distance": 1.3897
+ },
+ "path": "hy_000304",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b71dc391c11158ab2441bf7b541cbc67668f000e1883afd20895f7399b6adbdd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1269,
+ "obj_lift": 0.0146,
+ "max_obj_step": 0.0204,
+ "max_track": 0.2809,
+ "eef_max_step": 0.0455,
+ "grasp_success": true,
+ "finite": true
+}

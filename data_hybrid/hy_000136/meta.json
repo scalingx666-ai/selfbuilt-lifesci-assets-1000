@@ -1,0 +1,95 @@
+{
+ "seed": 136,
+ "asset_id": "kjeldahl_nitrogen_analyzer",
+ "name_en": "kjeldahl_nitrogen_analyzer",
+ "name_zh": "凯氏定氮仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.28286,
+  "main_pos": [
+   -0.2316,
+   -0.046,
+   0.8
+  ],
+  "yaw": -0.8062,
+  "base": [
+   0.3,
+   -0.026,
+   0.8
+  ],
+  "bg_ids": [
+   "corneal_topographer",
+   "anemometer"
+  ],
+  "op": [
+   0.1185,
+   0.0012,
+   0.818
+  ],
+  "op2": [
+   -0.0582,
+   -0.0446,
+   0.818
+  ],
+  "obj_src": [
+   0.1185,
+   0.0012,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0582,
+   -0.0446,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10236,
+   -0.83231,
+   1.66606
+  ],
+  "quat": [
+   0.9089,
+   0.40901,
+   0.03338,
+   0.07418
+  ],
+  "fovy": 61.169,
+  "azimuth": -1.4079,
+  "elevation": 0.7251,
+  "distance": 1.0646
+ },
+ "path": "hy_000136",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "42d7f66b8e7aa4530fcd2d27084d79932d802beaeca581e16819f9bca9053026",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0846,
+ "obj_lift": 0.0075,
+ "max_obj_step": 0.1744,
+ "max_track": 0.1389,
+ "eef_max_step": 0.0574,
+ "grasp_success": true,
+ "finite": true
+}

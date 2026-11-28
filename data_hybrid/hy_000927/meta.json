@@ -1,0 +1,95 @@
+{
+ "seed": 927,
+ "asset_id": "ms_vacuum_pump",
+ "name_en": "ms_vacuum_pump",
+ "name_zh": "质谱真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.51953,
+  "main_pos": [
+   -0.2319,
+   -0.0239,
+   0.8
+  ],
+  "yaw": -2.0722,
+  "base": [
+   0.3,
+   -0.0218,
+   0.8
+  ],
+  "bg_ids": [
+   "torque_wrench",
+   "vibration_monitor"
+  ],
+  "op": [
+   0.0705,
+   -0.0546,
+   0.818
+  ],
+  "op2": [
+   -0.0983,
+   0.0011,
+   0.818
+  ],
+  "obj_src": [
+   0.0705,
+   -0.0546,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0983,
+   0.0011,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22261,
+   -0.69743,
+   1.54444
+  ],
+  "quat": [
+   0.851,
+   0.43616,
+   0.13342,
+   0.26031
+  ],
+  "fovy": 61.278,
+  "azimuth": -0.9771,
+  "elevation": 0.6236,
+  "distance": 1.0009
+ },
+ "path": "hy_000927",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e968a1d18fa7796f8a6ca57b6b31e7f4bfc8d5e5be217425c1d75a93fd5177b6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0465,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.024,
+ "max_track": 0.4155,
+ "eef_max_step": 0.4078,
+ "grasp_success": false,
+ "finite": true
+}

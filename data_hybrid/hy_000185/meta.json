@@ -1,0 +1,93 @@
+{
+ "seed": 185,
+ "asset_id": "sediment_thickness_profiler",
+ "name_en": "sediment_thickness_profiler",
+ "name_zh": "沉积物厚度检测设备",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1756,
+   -0.0167,
+   0.8
+  ],
+  "yaw": -0.7252,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "friction_coefficient_tester",
+   "constant_humidity_chamber"
+  ],
+  "op": [
+   0.0826,
+   -0.0636,
+   0.818
+  ],
+  "op2": [
+   -0.0389,
+   -0.0949,
+   0.818
+  ],
+  "obj_src": [
+   0.0826,
+   -0.0636,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0389,
+   -0.0949,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.07872,
+   1.02929,
+   1.80366
+  ],
+  "quat": [
+   0.10697,
+   0.05207,
+   0.43458,
+   0.89274
+  ],
+  "fovy": 51.681,
+  "azimuth": 1.3323,
+  "elevation": 0.6647,
+  "distance": 1.3677
+ },
+ "path": "hy_000185",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "6d67ab378b4d6f875892acddeb4e826655c2376d038e03278f6d1d80d867f608",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0004,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1944,
+ "eef_max_step": 0.0787,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 130,
+ "asset_id": "rapid_test_reader",
+ "name_en": "rapid_test_reader",
+ "name_zh": "快速检测试剂盒读卡仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.49533,
+  "main_pos": [
+   -0.2306,
+   -0.0233,
+   0.8
+  ],
+  "yaw": -0.584,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "pharma_purified_water_system",
+   "universal_testing_machine"
+  ],
+  "op": [
+   0.1127,
+   -0.0087,
+   0.818
+  ],
+  "op2": [
+   -0.0079,
+   -0.0076,
+   0.818
+  ],
+  "obj_src": [
+   0.1127,
+   -0.0087,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0079,
+   -0.0076,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.02398,
+   -0.19003,
+   1.68708
+  ],
+  "quat": [
+   0.65106,
+   0.37683,
+   0.33006,
+   0.57025
+  ],
+  "fovy": 57.977,
+  "azimuth": -0.1321,
+  "elevation": 0.5214,
+  "distance": 1.4596
+ },
+ "path": "hy_000130",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b6ba6dd9454607811ab42b1bc71a7784c745392a47532a1476b4a69b916c971d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0004,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1376,
+ "eef_max_step": 0.0424,
+ "grasp_success": false,
+ "finite": true
+}

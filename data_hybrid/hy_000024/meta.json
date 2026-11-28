@@ -1,0 +1,96 @@
+{
+ "seed": 24,
+ "asset_id": "spinal_cord_injury_instrument",
+ "name_en": "spinal_cord_injury_instrument",
+ "name_zh": "脊髓损伤打击器",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.23177,
+  "main_pos": [
+   -0.1914,
+   0.009,
+   0.8
+  ],
+  "yaw": 0.0402,
+  "base": [
+   0.3,
+   0.0194,
+   0.8
+  ],
+  "bg_ids": [
+   "microwave_therapy_unit",
+   "open_field_behavior_system"
+  ],
+  "op": [
+   0.0995,
+   0.0139,
+   0.818
+  ],
+  "op2": [
+   -0.0729,
+   -0.0523,
+   0.818
+  ],
+  "obj_src": [
+   0.0995,
+   0.0139,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0729,
+   -0.0523,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.25886,
+   -0.78154,
+   1.51262
+  ],
+  "quat": [
+   0.8425,
+   0.47399,
+   0.12551,
+   0.2231
+  ],
+  "fovy": 54.852,
+  "azimuth": -1.0531,
+  "elevation": 0.5459,
+  "distance": 1.0644
+ },
+ "path": "hy_000024",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "05ca161fb64256b24776965f7254b09be41bc9d6796d476f26c05374e1e4c567",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9743,
+ "obj_lift": 0.0028,
+ "max_obj_step": 0.1733,
+ "max_track": 0.3858,
+ "eef_max_step": 0.3894,
+ "grasp_success": false,
+ "finite": true
+}

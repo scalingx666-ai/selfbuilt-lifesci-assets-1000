@@ -1,0 +1,93 @@
+{
+ "seed": 250,
+ "asset_id": "metabolic_cage",
+ "name_en": "metabolic_cage",
+ "name_zh": "代谢笼",
+ "archetype": "rack",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.54845,
+  "main_pos": [
+   -0.1614,
+   -0.0509,
+   0.8
+  ],
+  "yaw": -1.7173,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "chemiluminescence_immunoassay_analyzer",
+   "millimeter_wave_therapy_unit"
+  ],
+  "op": [
+   0.0616,
+   0.0653,
+   0.818
+  ],
+  "op2": [
+   -0.0677,
+   0.0708,
+   0.818
+  ],
+  "obj_src": [
+   0.0616,
+   0.0653,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0677,
+   0.0708,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.27731,
+   -0.40272,
+   1.77823
+  ],
+  "quat": [
+   0.7152,
+   0.37259,
+   -0.2732,
+   -0.52443
+  ],
+  "fovy": 56.183,
+  "azimuth": -2.8362,
+  "elevation": 0.6102,
+  "distance": 1.4278
+ },
+ "path": "hy_000250",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "be1789964591eeb26523d1cc38a4e4112464d74e6ac7f95f34206ce8e519116d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0005,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 2.5064,
+ "eef_max_step": 0.095,
+ "grasp_success": false,
+ "finite": true
+}

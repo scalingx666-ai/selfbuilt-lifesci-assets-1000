@@ -1,0 +1,93 @@
+{
+ "seed": 886,
+ "asset_id": "hplc_system",
+ "name_en": "hplc_system",
+ "name_zh": "高效液相色谱仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.13116,
+  "main_pos": [
+   -0.2272,
+   -0.0151,
+   0.8
+  ],
+  "yaw": -1.8596,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "temperature_rise_test_chamber",
+   "purified_water_system"
+  ],
+  "op": [
+   0.0852,
+   -0.0094,
+   0.818
+  ],
+  "op2": [
+   -0.0397,
+   0.0676,
+   0.818
+  ],
+  "obj_src": [
+   0.0852,
+   -0.0094,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0397,
+   0.0676,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78294,
+   -0.20773,
+   1.30211
+  ],
+  "quat": [
+   0.62491,
+   0.45069,
+   0.37289,
+   0.51703
+  ],
+  "fovy": 47.732,
+  "azimuth": -0.1884,
+  "elevation": 0.3212,
+  "distance": 1.0838
+ },
+ "path": "hy_000886",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "cf1a554eeb7735a6462bad6a2dd1cf0d3244a05af79da0cb5396262c39e19287",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1934,
+ "eef_max_step": 0.2465,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 850,
+ "asset_id": "swab",
+ "name_en": "swab",
+ "name_zh": "擦拭棒",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.64197,
+  "main_pos": [
+   -0.1954,
+   -0.0196,
+   0.8
+  ],
+  "yaw": 0.2508,
+  "base": [
+   0.3,
+   -0.0219,
+   0.8
+  ],
+  "bg_ids": [
+   "electronic_pipette",
+   "sequencer_analyzer"
+  ],
+  "op": [
+   0.0914,
+   0.0454,
+   0.818
+  ],
+  "op2": [
+   -0.0881,
+   0.0994,
+   0.818
+  ],
+  "obj_src": [
+   0.0914,
+   0.0454,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0881,
+   0.0994,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.18325,
+   1.28249,
+   1.61991
+  ],
+  "quat": [
+   0.11957,
+   0.07479,
+   0.52499,
+   0.83934
+  ],
+  "fovy": 57.155,
+  "azimuth": 1.2878,
+  "elevation": 0.4529,
+  "distance": 1.5081
+ },
+ "path": "hy_000850",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a2c16840b92ae1c897d2f4d6d4c2b104ef6dba19556331b0a366c7d7e25b8ce7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1038,
+ "obj_lift": 0.0068,
+ "max_obj_step": 0.0356,
+ "max_track": 0.0986,
+ "eef_max_step": 0.0525,
+ "grasp_success": true,
+ "finite": true
+}

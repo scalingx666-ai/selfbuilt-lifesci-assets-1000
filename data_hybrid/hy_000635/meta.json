@@ -1,0 +1,93 @@
+{
+ "seed": 635,
+ "asset_id": "affinity_chromatography_system",
+ "name_en": "affinity_chromatography_system",
+ "name_zh": "亲和层析系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.12644,
+  "main_pos": [
+   -0.1918,
+   0.0326,
+   0.8
+  ],
+  "yaw": 0.272,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "asphalt_softening_point_apparatus",
+   "erythrocyte_sedimentation_analyzer"
+  ],
+  "op": [
+   0.0927,
+   0.0759,
+   0.818
+  ],
+  "op2": [
+   -0.0691,
+   0.1137,
+   0.818
+  ],
+  "obj_src": [
+   0.0927,
+   0.0759,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0691,
+   0.1137,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.97626,
+   0.24626,
+   1.74414
+  ],
+  "quat": [
+   0.5639,
+   0.30338,
+   0.36392,
+   0.67642
+  ],
+  "fovy": 49.449,
+  "azimuth": 0.1809,
+  "elevation": 0.5836,
+  "distance": 1.423
+ },
+ "path": "hy_000635",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "943715396dd0bb259ccd52b53d2cd7ce22bc9d5ad50b2bdacf2df60f0822149c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1782,
+ "eef_max_step": 0.0755,
+ "grasp_success": false,
+ "finite": true
+}

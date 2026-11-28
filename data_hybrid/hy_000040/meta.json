@@ -1,0 +1,93 @@
+{
+ "seed": 40,
+ "asset_id": "backpack_sprayer",
+ "name_en": "backpack_sprayer",
+ "name_zh": "背负式喷雾器",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.12068,
+  "main_pos": [
+   -0.1568,
+   0.053,
+   0.8
+  ],
+  "yaw": -2.7668,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "vernier_caliper",
+   "tension_tester"
+  ],
+  "op": [
+   0.1083,
+   0.0845,
+   0.818
+  ],
+  "op2": [
+   -0.0402,
+   0.0586,
+   0.818
+  ],
+  "obj_src": [
+   0.1083,
+   0.0845,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0402,
+   0.0586,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.4025,
+   -0.93497,
+   2.01788
+  ],
+  "quat": [
+   0.92062,
+   0.37104,
+   -0.04545,
+   -0.11276
+  ],
+  "fovy": 45.436,
+  "azimuth": -1.8145,
+  "elevation": 0.8046,
+  "distance": 1.4682
+ },
+ "path": "hy_000040",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f95fd3fc3073c9a49b743445c5031e77d0c806a6739a390b0b2100013415892b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0005,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2027,
+ "eef_max_step": 0.0829,
+ "grasp_success": false,
+ "finite": true
+}

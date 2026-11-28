@@ -1,0 +1,93 @@
+{
+ "seed": 921,
+ "asset_id": "automated_sample_storage_system",
+ "name_en": "automated_sample_storage_system",
+ "name_zh": "自动化样本存储系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.10947,
+  "main_pos": [
+   -0.1969,
+   -0.0368,
+   0.8
+  ],
+  "yaw": -2.9643,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "electromagnetic_field_meter",
+   "laparoscopy_system"
+  ],
+  "op": [
+   0.1234,
+   0.0634,
+   0.818
+  ],
+  "op2": [
+   -0.0394,
+   0.0476,
+   0.818
+  ],
+  "obj_src": [
+   0.1234,
+   0.0634,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0394,
+   0.0476,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.05193,
+   1.2537,
+   1.66352
+  ],
+  "quat": [
+   0.08159,
+   0.04887,
+   0.51151,
+   0.854
+  ],
+  "fovy": 47.518,
+  "azimuth": 1.3803,
+  "elevation": 0.4915,
+  "distance": 1.4907
+ },
+ "path": "hy_000921",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "806a3138f0b515a112da3a700ebbbd25626777cd21f2ad35447d1aa66f4c82b8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2019,
+ "eef_max_step": 0.1011,
+ "grasp_success": false,
+ "finite": true
+}

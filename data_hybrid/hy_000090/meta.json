@@ -1,0 +1,93 @@
+{
+ "seed": 90,
+ "asset_id": "video_laryngoscope",
+ "name_en": "video_laryngoscope",
+ "name_zh": "视频喉镜",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.20429,
+  "main_pos": [
+   -0.1582,
+   0.0022,
+   0.8
+  ],
+  "yaw": -0.513,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "measuring_microscope",
+   "fire_point_tester"
+  ],
+  "op": [
+   0.1087,
+   -0.0749,
+   0.818
+  ],
+  "op2": [
+   -0.0533,
+   -0.0178,
+   0.818
+  ],
+  "obj_src": [
+   0.1087,
+   -0.0749,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0533,
+   -0.0178,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.87794,
+   1.26741,
+   1.47592
+  ],
+  "quat": [
+   -0.20887,
+   -0.14757,
+   0.55784,
+   0.78956
+  ],
+  "fovy": 44.413,
+  "azimuth": 2.088,
+  "elevation": 0.3406,
+  "distance": 1.5443
+ },
+ "path": "hy_000090",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4e8b2dd15971b67fb9d02a270c37ec6c68d286c3bad8d539173f4612a114d28c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1489,
+ "obj_lift": 0.0022,
+ "max_obj_step": 0.0199,
+ "max_track": 3.1707,
+ "eef_max_step": 0.3471,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,94 @@
+{
+ "seed": 318,
+ "asset_id": "indoor_formaldehyde_detector",
+ "name_en": "indoor_formaldehyde_detector",
+ "name_zh": "甲醛检测仪_室内",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1484,
+   0.0542,
+   0.8
+  ],
+  "yaw": -2.4912,
+  "base": [
+   0.3,
+   0.017,
+   0.8
+  ],
+  "bg_ids": [
+   "tonometer",
+   "oxygen_index_tester"
+  ],
+  "op": [
+   0.0918,
+   0.0133,
+   0.818
+  ],
+  "op2": [
+   -0.0863,
+   0.0118,
+   0.818
+  ],
+  "obj_src": [
+   0.0918,
+   0.0133,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0863,
+   0.0118,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.09305,
+   -0.21768,
+   1.95976
+  ],
+  "quat": [
+   0.73939,
+   0.30262,
+   -0.22781,
+   -0.55662
+  ],
+  "fovy": 51.245,
+  "azimuth": -2.8614,
+  "elevation": 0.7938,
+  "distance": 1.4021
+ },
+ "path": "hy_000318",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "24c750ef9c15dc225626bf2a69a2f587e043598f32940749de0531d80703cf48",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1398,
+ "obj_lift": 0.0022,
+ "max_obj_step": 0.046,
+ "max_track": 0.3886,
+ "eef_max_step": 0.1682,
+ "grasp_success": false,
+ "finite": true
+}

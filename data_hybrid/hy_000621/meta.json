@@ -1,0 +1,95 @@
+{
+ "seed": 621,
+ "asset_id": "mic_mic_measurement_instrument",
+ "name_en": "mic_mic_measurement_instrument",
+ "name_zh": "微生物定量 MIC 测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.31652,
+  "main_pos": [
+   -0.1801,
+   0.0549,
+   0.8
+  ],
+  "yaw": -0.7737,
+  "base": [
+   0.3,
+   0.0054,
+   0.8
+  ],
+  "bg_ids": [
+   "pet_mr_scanner",
+   "concrete_mixer"
+  ],
+  "op": [
+   0.0667,
+   -0.0317,
+   0.818
+  ],
+  "op2": [
+   -0.1059,
+   0.0455,
+   0.818
+  ],
+  "obj_src": [
+   0.0667,
+   -0.0317,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1059,
+   0.0455,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.4332,
+   -0.94665,
+   2.11637
+  ],
+  "quat": [
+   0.92714,
+   0.3538,
+   -0.04401,
+   -0.11533
+  ],
+  "fovy": 52.943,
+  "azimuth": -1.8183,
+  "elevation": 0.8417,
+  "distance": 1.5506
+ },
+ "path": "hy_000621",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "684bbe32a2fe2b7905398cdbd1f1ce979d6e0ddeb217212920087cb028152860",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1468,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.0446,
+ "max_track": 0.4387,
+ "eef_max_step": 0.3286,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 564,
+ "asset_id": "tension_tester",
+ "name_en": "tension_tester",
+ "name_zh": "拉力测试机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.17164,
+  "main_pos": [
+   -0.1771,
+   -0.0186,
+   0.8
+  ],
+  "yaw": -0.8039,
+  "base": [
+   0.3,
+   -0.0194,
+   0.8
+  ],
+  "bg_ids": [
+   "rotational_viscometer",
+   "suspension_test_apparatus"
+  ],
+  "op": [
+   0.0795,
+   -0.0716,
+   0.818
+  ],
+  "op2": [
+   -0.0955,
+   -0.0304,
+   0.818
+  ],
+  "obj_src": [
+   0.0795,
+   -0.0716,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0955,
+   -0.0304,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.7905,
+   0.69816,
+   1.76649
+  ],
+  "quat": [
+   -0.31477,
+   -0.14503,
+   0.39252,
+   0.85195
+  ],
+  "fovy": 59.296,
+  "azimuth": 2.2786,
+  "elevation": 0.7073,
+  "distance": 1.2412
+ },
+ "path": "hy_000564",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "0ce9748068aa72b14c28c734e30fe583ffb3be15f4c31344fd7d04a300111aa9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1762,
+ "obj_lift": 0.0026,
+ "max_obj_step": 0.0119,
+ "max_track": 0.9633,
+ "eef_max_step": 0.1855,
+ "grasp_success": false,
+ "finite": true
+}

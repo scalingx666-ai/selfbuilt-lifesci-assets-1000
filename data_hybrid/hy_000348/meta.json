@@ -1,0 +1,94 @@
+{
+ "seed": 348,
+ "asset_id": "ent_endoscope",
+ "name_en": "ent_endoscope",
+ "name_zh": "耳鼻喉内镜",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1638,
+   -0.0119,
+   0.8
+  ],
+  "yaw": 0.8371,
+  "base": [
+   0.3,
+   -0.0117,
+   0.8
+  ],
+  "bg_ids": [
+   "pendulum_skid_resistance_tester",
+   "colloidal_gold_analyzer"
+  ],
+  "op": [
+   0.1119,
+   -0.087,
+   0.818
+  ],
+  "op2": [
+   -0.045,
+   -0.0327,
+   0.818
+  ],
+  "obj_src": [
+   0.1119,
+   -0.087,
+   0.826
+  ],
+  "obj_dst": [
+   -0.045,
+   -0.0327,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03424,
+   -0.83065,
+   1.70908
+  ],
+  "quat": [
+   0.90587,
+   0.40668,
+   0.04848,
+   0.10799
+  ],
+  "fovy": 56.763,
+  "azimuth": -1.3335,
+  "elevation": 0.7269,
+  "distance": 1.1272
+ },
+ "path": "hy_000348",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b74c1892e5c65cbef5499dcc8f62a97917ad64a99263027b60c1ee2e33e2006c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0,
+ "max_track": 0.0743,
+ "eef_max_step": 0.0515,
+ "grasp_success": false,
+ "finite": true
+}

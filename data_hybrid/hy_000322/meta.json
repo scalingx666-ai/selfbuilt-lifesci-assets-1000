@@ -1,0 +1,93 @@
+{
+ "seed": 322,
+ "asset_id": "image_acquisition_workstation",
+ "name_en": "image_acquisition_workstation",
+ "name_zh": "图像采集工作站",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.30289,
+  "main_pos": [
+   -0.1829,
+   -0.0269,
+   0.8
+  ],
+  "yaw": -1.5042,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "straight_edge",
+   "tissue_processor"
+  ],
+  "op": [
+   0.1005,
+   -0.0623,
+   0.818
+  ],
+  "op2": [
+   -0.0326,
+   -0.0644,
+   0.818
+  ],
+  "obj_src": [
+   0.1005,
+   -0.0623,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0326,
+   -0.0644,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.07957,
+   -0.05288,
+   1.80337
+  ],
+  "quat": [
+   0.62996,
+   0.33679,
+   0.32994,
+   0.61714
+  ],
+  "fovy": 53.403,
+  "azimuth": -0.0206,
+  "elevation": 0.5889,
+  "distance": 1.5184
+ },
+ "path": "hy_000322",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "48a83c4c5ee3b3f0b89796e588e7b951f4a5ddda3c73f9c3b5a4cbc0e8d6cf64",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0172,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,96 @@
+{
+ "seed": 900,
+ "asset_id": "radioimmunoassay_analyzer",
+ "name_en": "radioimmunoassay_analyzer",
+ "name_zh": "放射免疫分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.09656,
+  "main_pos": [
+   -0.2347,
+   0.0489,
+   0.8
+  ],
+  "yaw": -2.1209,
+  "base": [
+   0.3,
+   0.0006,
+   0.8
+  ],
+  "bg_ids": [
+   "specimen_weighing_station",
+   "dissection_table"
+  ],
+  "op": [
+   0.1135,
+   -0.0004,
+   0.818
+  ],
+  "op2": [
+   -0.055,
+   -0.0497,
+   0.818
+  ],
+  "obj_src": [
+   0.1135,
+   -0.0004,
+   0.826
+  ],
+  "obj_dst": [
+   -0.055,
+   -0.0497,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.27881,
+   1.30242,
+   1.54463
+  ],
+  "quat": [
+   0.16139,
+   0.10613,
+   0.53908,
+   0.8198
+  ],
+  "fovy": 54.976,
+  "azimuth": 1.182,
+  "elevation": 0.4074,
+  "distance": 1.4754
+ },
+ "path": "hy_000900",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7a822807f0e7fdf3db153f6834e2fe3b71c8fd14d7aff34cb22348574b834d6f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0434,
+ "obj_lift": 0.0176,
+ "max_obj_step": 0.1845,
+ "max_track": 0.5194,
+ "eef_max_step": 0.6733,
+ "grasp_success": true,
+ "finite": true
+}

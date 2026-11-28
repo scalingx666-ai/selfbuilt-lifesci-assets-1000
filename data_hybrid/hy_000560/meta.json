@@ -1,0 +1,93 @@
+{
+ "seed": 560,
+ "asset_id": "hematology_analyzer",
+ "name_en": "hematology_analyzer",
+ "name_zh": "血液分析仪",
+ "archetype": "analyzer",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.14883,
+  "main_pos": [
+   -0.2388,
+   0.0026,
+   0.8
+  ],
+  "yaw": -2.2202,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "analytical_balance",
+   "frozen_section_microtome"
+  ],
+  "op": [
+   0.0727,
+   0.0125,
+   0.818
+  ],
+  "op2": [
+   -0.0793,
+   0.0275,
+   0.818
+  ],
+  "obj_src": [
+   0.0727,
+   0.0125,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0793,
+   0.0275,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.33091,
+   0.65368,
+   1.78847
+  ],
+  "quat": [
+   -0.06627,
+   -0.0231,
+   0.32839,
+   0.94193
+  ],
+  "fovy": 46.374,
+  "azimuth": 1.7113,
+  "elevation": 0.8999,
+  "distance": 1.0577
+ },
+ "path": "hy_000560",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2b19c03efc4afdbbed38ebca0a826a7d0a1a676cd03f10828584bd83421b5d48",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.0639,
+ "eef_max_step": 0.0297,
+ "grasp_success": false,
+ "finite": true
+}

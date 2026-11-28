@@ -1,0 +1,95 @@
+{
+ "seed": 606,
+ "asset_id": "gas_chromatograph",
+ "name_en": "gas_chromatograph",
+ "name_zh": "气相色谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.14908,
+  "main_pos": [
+   -0.1522,
+   -0.0568,
+   0.8
+  ],
+  "yaw": -0.4018,
+  "base": [
+   0.3,
+   -0.0261,
+   0.8
+  ],
+  "bg_ids": [
+   "joint_range_motion_measure",
+   "tissue_processor"
+  ],
+  "op": [
+   0.0668,
+   -0.0911,
+   0.818
+  ],
+  "op2": [
+   -0.0732,
+   -0.0604,
+   0.818
+  ],
+  "obj_src": [
+   0.0668,
+   -0.0911,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0732,
+   -0.0604,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.12071,
+   -0.47465,
+   1.44363
+  ],
+  "quat": [
+   0.66283,
+   0.46542,
+   0.33707,
+   0.48003
+  ],
+  "fovy": 50.73,
+  "azimuth": -0.3172,
+  "elevation": 0.3464,
+  "distance": 1.4244
+ },
+ "path": "hy_000606",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f2889a091c5b176a17fb565a42a0cdabfade1ecc2fc81267012b5df3c6422c99",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1353,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0276,
+ "max_track": 0.2282,
+ "eef_max_step": 0.0491,
+ "grasp_success": false,
+ "finite": true
+}

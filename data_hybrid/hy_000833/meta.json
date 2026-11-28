@@ -1,0 +1,93 @@
+{
+ "seed": 833,
+ "asset_id": "cleanroom_validation_system",
+ "name_en": "cleanroom_validation_system",
+ "name_zh": "洁净室验证仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.11977,
+  "main_pos": [
+   -0.1962,
+   -0.0146,
+   0.8
+  ],
+  "yaw": -1.5446,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "mobile_laboratory_vehicle",
+   "formaldehyde_detector"
+  ],
+  "op": [
+   0.0697,
+   -0.0252,
+   0.818
+  ],
+  "op2": [
+   -0.0838,
+   -0.0327,
+   0.818
+  ],
+  "obj_src": [
+   0.0697,
+   -0.0252,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0838,
+   -0.0327,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.14652,
+   0.99571,
+   1.47036
+  ],
+  "quat": [
+   0.02093,
+   0.01288,
+   0.52403,
+   0.85134
+  ],
+  "fovy": 46.052,
+  "azimuth": 1.5216,
+  "elevation": 0.4673,
+  "distance": 1.133
+ },
+ "path": "hy_000833",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "88f9558d8dcdd0fa7ab32821cd0bb35b0683e372631dad738a6d21111564f109",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0136,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

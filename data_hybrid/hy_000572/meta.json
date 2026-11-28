@@ -1,0 +1,93 @@
+{
+ "seed": 572,
+ "asset_id": "cardiac_pacemaker",
+ "name_en": "cardiac_pacemaker",
+ "name_zh": "心脏起搏器",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.04621,
+  "main_pos": [
+   -0.2115,
+   0.0469,
+   0.8
+  ],
+  "yaw": 3.02,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "slump_cone",
+   "automated_microbiology_detection_system"
+  ],
+  "op": [
+   0.1112,
+   -0.0491,
+   0.818
+  ],
+  "op2": [
+   -0.0149,
+   0.0141,
+   0.818
+  ],
+  "obj_src": [
+   0.1112,
+   -0.0491,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0149,
+   0.0141,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63879,
+   -0.0383,
+   2.01324
+  ],
+  "quat": [
+   0.69888,
+   0.24786,
+   0.22426,
+   0.63233
+  ],
+  "fovy": 58.071,
+  "azimuth": -0.0999,
+  "elevation": 0.8892,
+  "distance": 1.3563
+ },
+ "path": "hy_000572",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "349552943e74538f6f8bd21867f5c3110d362fc15b84a776cb70b8e73bf66f06",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9475,
+ "obj_lift": 0.0186,
+ "max_obj_step": 0.1772,
+ "max_track": 0.043,
+ "eef_max_step": 0.0519,
+ "grasp_success": true,
+ "finite": true
+}

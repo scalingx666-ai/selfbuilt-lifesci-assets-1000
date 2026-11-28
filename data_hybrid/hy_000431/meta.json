@@ -1,0 +1,95 @@
+{
+ "seed": 431,
+ "asset_id": "specimen_prep_workstation",
+ "name_en": "specimen_prep_workstation",
+ "name_zh": "样本前处理工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.35127,
+  "main_pos": [
+   -0.1394,
+   0.0068,
+   0.8
+  ],
+  "yaw": 0.3843,
+  "base": [
+   0.3,
+   -0.0162,
+   0.8
+  ],
+  "bg_ids": [
+   "coating_thickness_gauge",
+   "vacuum_drying_oven"
+  ],
+  "op": [
+   0.068,
+   0.0773,
+   0.818
+  ],
+  "op2": [
+   -0.0769,
+   0.027,
+   0.818
+  ],
+  "obj_src": [
+   0.068,
+   0.0773,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0769,
+   0.027,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.12432,
+   1.19173,
+   1.97394
+  ],
+  "quat": [
+   0.00577,
+   0.00266,
+   0.41825,
+   0.90831
+  ],
+  "fovy": 59.482,
+  "azimuth": 1.5581,
+  "elevation": 0.7077,
+  "distance": 1.5596
+ },
+ "path": "hy_000431",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7eb2219369bdd12b0b40336e8e2b9d65278fb1993a1296bb5832c5fd50f8daac",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1509,
+ "obj_lift": 0.0023,
+ "max_obj_step": 0.0308,
+ "max_track": 0.3502,
+ "eef_max_step": 0.0421,
+ "grasp_success": false,
+ "finite": true
+}

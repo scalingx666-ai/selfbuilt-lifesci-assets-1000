@@ -1,0 +1,94 @@
+{
+ "seed": 458,
+ "asset_id": "fire_extinguisher",
+ "name_en": "fire_extinguisher",
+ "name_zh": "灭火器",
+ "archetype": "safety_fixture",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.1791,
+  "main_pos": [
+   -0.2026,
+   -0.0492,
+   0.8
+  ],
+  "yaw": -2.5642,
+  "base": [
+   0.3,
+   0.0252,
+   0.8
+  ],
+  "bg_ids": [
+   "total_colony_counter",
+   "intraoral_scanner"
+  ],
+  "op": [
+   0.1279,
+   0.03,
+   0.818
+  ],
+  "op2": [
+   -0.049,
+   0.0226,
+   0.818
+  ],
+  "obj_src": [
+   0.1279,
+   0.03,
+   0.826
+  ],
+  "obj_dst": [
+   -0.049,
+   0.0226,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45057,
+   -0.91551,
+   1.53019
+  ],
+  "quat": [
+   0.81166,
+   0.49036,
+   0.16414,
+   0.27168
+  ],
+  "fovy": 43.897,
+  "azimuth": -0.9248,
+  "elevation": 0.4839,
+  "distance": 1.2257
+ },
+ "path": "hy_000458",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b1fd5bf88c43f5ed553bfea006e817b2e32a3c0ea7c34bec6ada80379b3143ad",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1477,
+ "obj_lift": 0.0057,
+ "max_obj_step": 0.023,
+ "max_track": 0.0839,
+ "eef_max_step": 0.0507,
+ "grasp_success": false,
+ "finite": true
+}

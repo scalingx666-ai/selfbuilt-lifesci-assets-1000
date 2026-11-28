@@ -1,0 +1,94 @@
+{
+ "seed": 428,
+ "asset_id": "portable_food_safety_test_kit",
+ "name_en": "portable_food_safety_test_kit",
+ "name_zh": "便携式食品安全检测箱",
+ "archetype": "cooler_box",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.56191,
+  "main_pos": [
+   -0.1681,
+   0.0142,
+   0.8
+  ],
+  "yaw": -1.1603,
+  "base": [
+   0.3,
+   0.0115,
+   0.8
+  ],
+  "bg_ids": [
+   "total_station",
+   "hand_wash_sink"
+  ],
+  "op": [
+   0.1122,
+   0.0149,
+   0.818
+  ],
+  "op2": [
+   -0.061,
+   -0.0481,
+   0.818
+  ],
+  "obj_src": [
+   0.1122,
+   0.0149,
+   0.826
+  ],
+  "obj_dst": [
+   -0.061,
+   -0.0481,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.22418,
+   -0.24613,
+   1.97661
+  ],
+  "quat": [
+   0.72209,
+   0.31349,
+   -0.24559,
+   -0.56568
+  ],
+  "fovy": 59.394,
+  "azimuth": -2.8999,
+  "elevation": 0.7516,
+  "distance": 1.4888
+ },
+ "path": "hy_000428",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "8fcc4dd99fc2752996e0dbea60c7b8d564e166004640e5fae6a17ef752e91f51",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0934,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0173,
+ "max_track": 0.7237,
+ "eef_max_step": 0.619,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 562,
+ "asset_id": "falling_weight_deflectometer",
+ "name_en": "falling_weight_deflectometer",
+ "name_zh": "落锤式弯沉仪",
+ "archetype": "vehicle",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.05,
+  "main_pos": [
+   -0.2261,
+   0.0467,
+   0.8
+  ],
+  "yaw": -2.2264,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "time_of_flight_mass_spectrometer",
+   "solid_waste_sampling_tools"
+  ],
+  "op": [
+   0.0604,
+   0.0659,
+   0.818
+  ],
+  "op2": [
+   -0.1077,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0604,
+   0.0659,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1077,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.06024,
+   1.02621,
+   1.63368
+  ],
+  "quat": [
+   0.12481,
+   0.06716,
+   0.46908,
+   0.87171
+  ],
+  "fovy": 56.647,
+  "azimuth": 1.2864,
+  "elevation": 0.5835,
+  "distance": 1.2228
+ },
+ "path": "hy_000562",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "dd41e1470a875527b799834e8eb0612d1e505161fb8356923c4c305be4a1f50d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0148,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

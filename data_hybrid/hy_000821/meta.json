@@ -1,0 +1,93 @@
+{
+ "seed": 821,
+ "asset_id": "shaking_incubator",
+ "name_en": "shaking_incubator",
+ "name_zh": "恒温摇床",
+ "archetype": "incubator",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.28352,
+  "main_pos": [
+   -0.1883,
+   0.0255,
+   0.8
+  ],
+  "yaw": -1.0558,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "cation_exchange_capacity_titration_unit",
+   "liquid_handling_workstation"
+  ],
+  "op": [
+   0.1097,
+   0.0313,
+   0.818
+  ],
+  "op2": [
+   -0.0687,
+   0.0498,
+   0.818
+  ],
+  "obj_src": [
+   0.1097,
+   0.0313,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0687,
+   0.0498,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47239,
+   0.82188,
+   1.972
+  ],
+  "quat": [
+   0.31283,
+   0.13162,
+   0.36479,
+   0.86703
+  ],
+  "fovy": 57.286,
+  "azimuth": 0.8783,
+  "elevation": 0.7743,
+  "distance": 1.4473
+ },
+ "path": "hy_000821",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "52d32e7f927b1991f62e6fcaeea65275ced9c871737758dd0b59956b5e80a4e8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.3698,
+ "eef_max_step": 0.1072,
+ "grasp_success": false,
+ "finite": true
+}

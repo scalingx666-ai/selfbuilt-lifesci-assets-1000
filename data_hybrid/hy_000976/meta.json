@@ -1,0 +1,93 @@
+{
+ "seed": 976,
+ "asset_id": "mycoplasma_naat_system",
+ "name_en": "mycoplasma_naat_system",
+ "name_zh": "支原体核酸检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.39,
+  "main_pos": [
+   -0.213,
+   0.04,
+   0.8
+  ],
+  "yaw": -0.5057,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "gradient_medium_prep_system",
+   "bioinformatics_workstation"
+  ],
+  "op": [
+   0.0824,
+   -0.0023,
+   0.818
+  ],
+  "op2": [
+   -0.041,
+   -0.0124,
+   0.818
+  ],
+  "obj_src": [
+   0.0824,
+   -0.0023,
+   0.826
+  ],
+  "obj_dst": [
+   -0.041,
+   -0.0124,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.80973,
+   0.06421,
+   1.75331
+  ],
+  "quat": [
+   0.62742,
+   0.30743,
+   0.31479,
+   0.64245
+  ],
+  "fovy": 52.291,
+  "azimuth": 0.0237,
+  "elevation": 0.6596,
+  "distance": 1.2946
+ },
+ "path": "hy_000976",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9b50eeb4fbd704662b4891b98a232a467c1732cdbcf749ca0f6a579a5124d32b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2263,
+ "eef_max_step": 0.0867,
+ "grasp_success": false,
+ "finite": true
+}

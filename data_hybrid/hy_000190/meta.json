@@ -1,0 +1,93 @@
+{
+ "seed": 190,
+ "asset_id": "affinity_chromatography_column",
+ "name_en": "affinity_chromatography_column",
+ "name_zh": "亲和层析柱",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.31449,
+  "main_pos": [
+   -0.23,
+   0.0588,
+   0.8
+  ],
+  "yaw": 0.9665,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "mobile_xray_system",
+   "electronic_pipette"
+  ],
+  "op": [
+   0.1012,
+   0.0779,
+   0.818
+  ],
+  "op2": [
+   -0.0557,
+   0.017,
+   0.818
+  ],
+  "obj_src": [
+   0.1012,
+   0.0779,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0557,
+   0.017,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.0218,
+   -0.60798,
+   1.686
+  ],
+  "quat": [
+   0.8044,
+   0.41836,
+   -0.19462,
+   -0.37421
+  ],
+  "fovy": 43.131,
+  "azimuth": -2.4417,
+  "elevation": 0.6116,
+  "distance": 1.2644
+ },
+ "path": "hy_000190",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "81dc156b138ddef7e9390747d2891ff251c256fd713bd0ee07a9a320b9930f79",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0007,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1956,
+ "eef_max_step": 0.0916,
+ "grasp_success": false,
+ "finite": true
+}

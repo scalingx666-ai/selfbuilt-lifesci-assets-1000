@@ -1,0 +1,93 @@
+{
+ "seed": 420,
+ "asset_id": "diaphragm_vacuum_pump",
+ "name_en": "diaphragm_vacuum_pump",
+ "name_zh": "隔膜真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.6067,
+  "main_pos": [
+   -0.1266,
+   0.0587,
+   0.8
+  ],
+  "yaw": -0.5599,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "temp_humidity_chamber",
+   "chemiluminescence_detector"
+  ],
+  "op": [
+   0.1051,
+   0.0505,
+   0.818
+  ],
+  "op2": [
+   -0.0161,
+   0.0501,
+   0.818
+  ],
+  "obj_src": [
+   0.1051,
+   0.0505,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0161,
+   0.0501,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.87468,
+   0.30762,
+   1.59992
+  ],
+  "quat": [
+   0.52809,
+   0.25151,
+   -0.34876,
+   -0.73227
+  ],
+  "fovy": 57.487,
+  "azimuth": 2.8204,
+  "elevation": 0.6818,
+  "distance": 1.0154
+ },
+ "path": "hy_000420",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5d7f56bf98cf60864907ea470090965fc8c372277b27356738726bbc2e570cd3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0004,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 5.1182,
+ "eef_max_step": 0.0297,
+ "grasp_success": false,
+ "finite": true
+}

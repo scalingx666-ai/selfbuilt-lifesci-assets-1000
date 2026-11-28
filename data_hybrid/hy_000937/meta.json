@@ -1,0 +1,95 @@
+{
+ "seed": 937,
+ "asset_id": "cone_calorimeter",
+ "name_en": "cone_calorimeter",
+ "name_zh": "锥形量热仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.10932,
+  "main_pos": [
+   -0.1836,
+   0.029,
+   0.8
+  ],
+  "yaw": 1.0283,
+  "base": [
+   0.3,
+   0.0252,
+   0.8
+  ],
+  "bg_ids": [
+   "gel_permeation_chromatography_system",
+   "concrete_mixer"
+  ],
+  "op": [
+   0.0677,
+   0.0412,
+   0.818
+  ],
+  "op2": [
+   -0.1111,
+   0.0707,
+   0.818
+  ],
+  "obj_src": [
+   0.0677,
+   0.0412,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1111,
+   0.0707,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.06041,
+   -0.17171,
+   1.4165
+  ],
+  "quat": [
+   0.66646,
+   0.40913,
+   -0.32607,
+   -0.53116
+  ],
+  "fovy": 53.271,
+  "azimuth": -2.9166,
+  "elevation": 0.4697,
+  "distance": 1.0087
+ },
+ "path": "hy_000937",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "245eb13e01b06eff6b0b9aa6fda3678211b724eff6a7394b6869868cecdaac9f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1346,
+ "obj_lift": 0.0097,
+ "max_obj_step": 0.0477,
+ "max_track": 0.3026,
+ "eef_max_step": 0.0509,
+ "grasp_success": true,
+ "finite": true
+}

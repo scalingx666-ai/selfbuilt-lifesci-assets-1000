@@ -1,0 +1,93 @@
+{
+ "seed": 422,
+ "asset_id": "portable_ecg",
+ "name_en": "portable_ecg",
+ "name_zh": "便携式心电图机",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 1.68015,
+  "main_pos": [
+   -0.1575,
+   -0.0101,
+   0.8
+  ],
+  "yaw": -1.6165,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "stable_isotope_ratio_ms",
+   "point_of_care_ultrasound"
+  ],
+  "op": [
+   0.0711,
+   0.0082,
+   0.818
+  ],
+  "op2": [
+   -0.055,
+   0.0522,
+   0.818
+  ],
+  "obj_src": [
+   0.0711,
+   0.0082,
+   0.826
+  ],
+  "obj_dst": [
+   -0.055,
+   0.0522,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.7634,
+   -0.36243,
+   1.65482
+  ],
+  "quat": [
+   0.80009,
+   0.33345,
+   -0.19183,
+   -0.46029
+  ],
+  "fovy": 46.347,
+  "azimuth": -2.6149,
+  "elevation": 0.781,
+  "distance": 0.9869
+ },
+ "path": "hy_000422",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "4da252fb0b6bc5bac0323033b5c3e380193db5f29aa93ec56ad538b0fc04f685",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0344,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0202,
+ "max_track": 0.0488,
+ "eef_max_step": 0.0503,
+ "grasp_success": false,
+ "finite": true
+}

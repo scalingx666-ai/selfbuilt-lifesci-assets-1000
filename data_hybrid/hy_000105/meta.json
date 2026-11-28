@@ -1,0 +1,93 @@
+{
+ "seed": 105,
+ "asset_id": "volumetric_flask",
+ "name_en": "volumetric_flask",
+ "name_zh": "容量瓶",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.9955,
+  "main_pos": [
+   -0.121,
+   -0.0484,
+   0.8
+  ],
+  "yaw": 0.0421,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "metallographic_microscope",
+   "fat_analyzer_soxhlet"
+  ],
+  "op": [
+   0.0878,
+   -0.0588,
+   0.818
+  ],
+  "op2": [
+   -0.0852,
+   -0.0523,
+   0.818
+  ],
+  "obj_src": [
+   0.0878,
+   -0.0588,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0852,
+   -0.0523,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.92765,
+   -0.34684,
+   1.74066
+  ],
+  "quat": [
+   0.70979,
+   0.36477,
+   0.27544,
+   0.53597
+  ],
+  "fovy": 57.732,
+  "azimuth": -0.2773,
+  "elevation": 0.6214,
+  "distance": 1.341
+ },
+ "path": "hy_000105",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "26860723743257a9e4197d0fa167b8226e4e22fb31de5ac937bdac536dbb86d0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.6702,
+ "eef_max_step": 0.1298,
+ "grasp_success": false,
+ "finite": true
+}

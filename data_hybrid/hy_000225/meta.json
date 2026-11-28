@@ -1,0 +1,93 @@
+{
+ "seed": 225,
+ "asset_id": "paraffin_embedding_station",
+ "name_en": "paraffin_embedding_station",
+ "name_zh": "石蜡包埋机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.1151,
+  "main_pos": [
+   -0.1881,
+   0.0598,
+   0.8
+  ],
+  "yaw": -1.6964,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "molecular_diagnostics_prep_area",
+   "laparoscopy_system"
+  ],
+  "op": [
+   0.106,
+   0.0812,
+   0.818
+  ],
+  "op2": [
+   -0.038,
+   0.118,
+   0.818
+  ],
+  "obj_src": [
+   0.106,
+   0.0812,
+   0.826
+  ],
+  "obj_dst": [
+   -0.038,
+   0.118,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.03814,
+   0.60425,
+   2.12115
+  ],
+  "quat": [
+   -0.44954,
+   -0.16809,
+   0.30726,
+   0.82174
+  ],
+  "fovy": 60.675,
+  "azimuth": 2.572,
+  "elevation": 0.8552,
+  "distance": 1.5386
+ },
+ "path": "hy_000225",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e11ba8cfb9c1d74395d1fc70853d97cefc90a92e0399d7df1f519365241e4c9a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0027,
+ "max_track": 0.1833,
+ "eef_max_step": 0.0756,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 70,
+ "asset_id": "air_sampler",
+ "name_en": "air_sampler",
+ "name_zh": "空气采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.1531,
+   -0.0213,
+   0.8
+  ],
+  "yaw": 2.9231,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "medical_linear_accelerator",
+   "hemocytometer"
+  ],
+  "op": [
+   0.1118,
+   -0.0084,
+   0.818
+  ],
+  "op2": [
+   -0.0207,
+   -0.0879,
+   0.818
+  ],
+  "obj_src": [
+   0.1118,
+   -0.0084,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0207,
+   -0.0879,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.02788,
+   0.84366,
+   1.34341
+  ],
+  "quat": [
+   0.08609,
+   0.05649,
+   0.54572,
+   0.83162
+  ],
+  "fovy": 43.68,
+  "azimuth": 1.3645,
+  "elevation": 0.4093,
+  "distance": 0.9633
+ },
+ "path": "hy_000070",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "81f3a8fed1e56721cede11710c222f249b89339a319c14e315944fcc1d142d12",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1573,
+ "eef_max_step": 0.066,
+ "grasp_success": false,
+ "finite": true
+}

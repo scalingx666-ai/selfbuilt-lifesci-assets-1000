@@ -1,0 +1,94 @@
+{
+ "seed": 631,
+ "asset_id": "blood_gas_analyzer",
+ "name_en": "blood_gas_analyzer",
+ "name_zh": "血气分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.37574,
+  "main_pos": [
+   -0.2258,
+   -0.0192,
+   0.8
+  ],
+  "yaw": 1.9402,
+  "base": [
+   0.3,
+   -0.0156,
+   0.8
+  ],
+  "bg_ids": [
+   "dissection_table",
+   "asphalt_penetration_apparatus"
+  ],
+  "op": [
+   0.0895,
+   0.0655,
+   0.818
+  ],
+  "op2": [
+   -0.0452,
+   0.08,
+   0.818
+  ],
+  "obj_src": [
+   0.0895,
+   0.0655,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0452,
+   0.08,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63389,
+   -0.26885,
+   1.64223
+  ],
+  "quat": [
+   0.71661,
+   0.35486,
+   0.26646,
+   0.53809
+  ],
+  "fovy": 51.654,
+  "azimuth": -0.2827,
+  "elevation": 0.6512,
+  "distance": 1.1255
+ },
+ "path": "hy_000631",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "929f6f6a854856e74a047be3db63c73fe8baf11f25ccae21203fb44e420fbfc5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0,
+ "max_track": 0.2083,
+ "eef_max_step": 0.393,
+ "grasp_success": false,
+ "finite": true
+}

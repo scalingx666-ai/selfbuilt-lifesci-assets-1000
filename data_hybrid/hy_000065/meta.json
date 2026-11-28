@@ -1,0 +1,93 @@
+{
+ "seed": 65,
+ "asset_id": "temperature_rise_test_chamber",
+ "name_en": "temperature_rise_test_chamber",
+ "name_zh": "温升测试箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.40016,
+  "main_pos": [
+   -0.1778,
+   -0.015,
+   0.8
+  ],
+  "yaw": -1.7048,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "personal_dosimeter",
+   "automatic_cell_counter"
+  ],
+  "op": [
+   0.1259,
+   0.0189,
+   0.818
+  ],
+  "op2": [
+   -0.0108,
+   -0.0542,
+   0.818
+  ],
+  "obj_src": [
+   0.1259,
+   0.0189,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0108,
+   -0.0542,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68795,
+   0.89865,
+   1.8479
+  ],
+  "quat": [
+   0.32868,
+   0.17038,
+   0.42751,
+   0.82473
+  ],
+  "fovy": 49.271,
+  "azimuth": 0.8123,
+  "elevation": 0.6143,
+  "distance": 1.5404
+ },
+ "path": "hy_000065",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "a1a88b39ddf4601246dfee8c0c53b1350f2d2a6aa7ecf6f53cd78681f2a6bd96",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.7269,
+ "eef_max_step": 0.1844,
+ "grasp_success": false,
+ "finite": true
+}

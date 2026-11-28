@@ -1,0 +1,93 @@
+{
+ "seed": 858,
+ "asset_id": "sterile_operating_table",
+ "name_en": "sterile_operating_table",
+ "name_zh": "无菌手术台",
+ "archetype": "bed",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.11742,
+  "main_pos": [
+   -0.1615,
+   -0.0404,
+   0.8
+  ],
+  "yaw": 1.4084,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "tension_tester",
+   "sampling_sponge"
+  ],
+  "op": [
+   0.1276,
+   -0.0426,
+   0.818
+  ],
+  "op2": [
+   -0.0276,
+   -0.06,
+   0.818
+  ],
+  "obj_src": [
+   0.1276,
+   -0.0426,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0276,
+   -0.06,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.16319,
+   -1.19843,
+   1.3562
+  ],
+  "quat": [
+   0.81355,
+   0.5815,
+   -0.00041,
+   -0.00058
+  ],
+  "fovy": 54.784,
+  "azimuth": -1.5722,
+  "elevation": 0.3297,
+  "distance": 1.2239
+ },
+ "path": "hy_000858",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "6a6fe94a7f7c2c500ad08ad37a5e674a72511d1f07eb8b2868dbe7658524f9aa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0347,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0116,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0503,
+ "grasp_success": false,
+ "finite": true
+}

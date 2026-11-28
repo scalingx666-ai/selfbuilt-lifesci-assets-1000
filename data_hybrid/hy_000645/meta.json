@@ -1,0 +1,93 @@
+{
+ "seed": 645,
+ "asset_id": "air_change_rate_meter",
+ "name_en": "air_change_rate_meter",
+ "name_zh": "换气次数检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.06667,
+  "main_pos": [
+   -0.2178,
+   0.0144,
+   0.8
+  ],
+  "yaw": -1.8909,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "swab",
+   "ion_analyzer"
+  ],
+  "op": [
+   0.0881,
+   -0.0084,
+   0.818
+  ],
+  "op2": [
+   -0.0393,
+   0.008,
+   0.818
+  ],
+  "obj_src": [
+   0.0881,
+   -0.0084,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0393,
+   0.008,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5001,
+   0.99176,
+   1.8508
+  ],
+  "quat": [
+   -0.12761,
+   -0.05788,
+   0.40897,
+   0.90172
+  ],
+  "fovy": 58.087,
+  "azimuth": 1.852,
+  "elevation": 0.7192,
+  "distance": 1.3522
+ },
+ "path": "hy_000645",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d1131836eb883f840b9b4ab73e04b9381c27a63ddfeff297cd80caa219de7175",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2148,
+ "eef_max_step": 0.0822,
+ "grasp_success": false,
+ "finite": true
+}

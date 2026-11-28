@@ -1,0 +1,93 @@
+{
+ "seed": 55,
+ "asset_id": "chromatography_system",
+ "name_en": "chromatography_system",
+ "name_zh": "层析系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.1235,
+  "main_pos": [
+   -0.1355,
+   -0.0338,
+   0.8
+  ],
+  "yaw": -1.6958,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "medical_low_temperature_freezer",
+   "refrigerated_display_cabinet"
+  ],
+  "op": [
+   0.0945,
+   0.0506,
+   0.818
+  ],
+  "op2": [
+   -0.0678,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0945,
+   0.0506,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0678,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.95277,
+   0.64521,
+   1.89525
+  ],
+  "quat": [
+   0.43242,
+   0.21987,
+   0.39634,
+   0.77948
+  ],
+  "fovy": 49.407,
+  "azimuth": 0.5578,
+  "elevation": 0.63,
+  "distance": 1.5875
+ },
+ "path": "hy_000055",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "55564af1fdf0b6d5648f15ecd58a8116d793b7c4930df92de37cca7348d9c56e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 5.7655,
+ "eef_max_step": 0.3346,
+ "grasp_success": false,
+ "finite": true
+}

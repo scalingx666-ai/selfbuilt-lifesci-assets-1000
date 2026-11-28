@@ -1,0 +1,94 @@
+{
+ "seed": 223,
+ "asset_id": "microbial_limit_test_system",
+ "name_en": "microbial_limit_test_system",
+ "name_zh": "微生物限度检测设备",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.10118,
+  "main_pos": [
+   -0.1908,
+   0.021,
+   0.8
+  ],
+  "yaw": -1.1822,
+  "base": [
+   0.3,
+   -0.0135,
+   0.8
+  ],
+  "bg_ids": [
+   "inverted_microscope",
+   "gamma_camera"
+  ],
+  "op": [
+   0.1089,
+   -0.0593,
+   0.818
+  ],
+  "op2": [
+   -0.0349,
+   -0.0356,
+   0.818
+  ],
+  "obj_src": [
+   0.1089,
+   -0.0593,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0349,
+   -0.0356,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47241,
+   0.51266,
+   1.51034
+  ],
+  "quat": [
+   0.39651,
+   0.21222,
+   0.42146,
+   0.78747
+  ],
+  "fovy": 55.369,
+  "azimuth": 0.6379,
+  "elevation": 0.588,
+  "distance": 0.9922
+ },
+ "path": "hy_000223",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "baf755e6593f07e632cb0bf68687449846226c03d21617bad9d39650c02909cf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1949,
+ "obj_lift": 0.0037,
+ "max_obj_step": 0.0358,
+ "max_track": 0.0738,
+ "eef_max_step": 0.0514,
+ "grasp_success": false,
+ "finite": true
+}

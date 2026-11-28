@@ -1,0 +1,93 @@
+{
+ "seed": 670,
+ "asset_id": "evoked_potential_analyzer",
+ "name_en": "evoked_potential_analyzer",
+ "name_zh": "诱发电位仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.14052,
+  "main_pos": [
+   -0.1873,
+   -0.0345,
+   0.8
+  ],
+  "yaw": 2.9782,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "hand_dryer",
+   "grip_strength_meter"
+  ],
+  "op": [
+   0.1261,
+   0.0839,
+   0.818
+  ],
+  "op2": [
+   -0.043,
+   0.0282,
+   0.818
+  ],
+  "obj_src": [
+   0.1261,
+   0.0839,
+   0.826
+  ],
+  "obj_dst": [
+   -0.043,
+   0.0282,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78888,
+   -0.28212,
+   2.15133
+  ],
+  "quat": [
+   0.74116,
+   0.27131,
+   0.21108,
+   0.57664
+  ],
+  "fovy": 49.204,
+  "azimuth": -0.2484,
+  "elevation": 0.869,
+  "distance": 1.56
+ },
+ "path": "hy_000670",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ff656bb40143b82745eadd54a29e470980ee9e1452a6f7ec58f551601b0c052b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0005,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1968,
+ "eef_max_step": 0.0961,
+ "grasp_success": false,
+ "finite": true
+}

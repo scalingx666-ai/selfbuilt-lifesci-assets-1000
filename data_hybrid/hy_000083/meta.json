@@ -1,0 +1,94 @@
+{
+ "seed": 83,
+ "asset_id": "withstand_voltage_tester",
+ "name_en": "withstand_voltage_tester",
+ "name_zh": "耐压测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.35368,
+  "main_pos": [
+   -0.2346,
+   0.0155,
+   0.8
+  ],
+  "yaw": -1.2096,
+  "base": [
+   0.3,
+   -0.0103,
+   0.8
+  ],
+  "bg_ids": [
+   "muffle_furnace",
+   "wax_therapy_machine"
+  ],
+  "op": [
+   0.084,
+   -0.0505,
+   0.818
+  ],
+  "op2": [
+   -0.0893,
+   -0.0654,
+   0.818
+  ],
+  "obj_src": [
+   0.084,
+   -0.0505,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0893,
+   -0.0654,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.18806,
+   0.82124,
+   1.918
+  ],
+  "quat": [
+   -0.37761,
+   -0.1862,
+   0.40115,
+   0.81353
+  ],
+  "fovy": 57.516,
+  "azimuth": 2.4399,
+  "elevation": 0.6546,
+  "distance": 1.5735
+ },
+ "path": "hy_000083",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b3b13d27dcb3aa842bf8b96411efd10a0b46d3549bfd12259777539a4171020d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0728,
+ "obj_lift": 0.0567,
+ "max_obj_step": 0.1753,
+ "max_track": 0.7196,
+ "eef_max_step": 0.3967,
+ "grasp_success": true,
+ "finite": true
+}

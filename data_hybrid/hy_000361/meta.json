@@ -1,0 +1,95 @@
+{
+ "seed": 361,
+ "asset_id": "ultra_low_volume_sprayer",
+ "name_en": "ultra_low_volume_sprayer",
+ "name_zh": "超低容量喷雾机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.09966,
+  "main_pos": [
+   -0.1818,
+   -0.0366,
+   0.8
+  ],
+  "yaw": -1.7855,
+  "base": [
+   0.3,
+   -0.0062,
+   0.8
+  ],
+  "bg_ids": [
+   "colony_counter",
+   "analytical_balance"
+  ],
+  "op": [
+   0.1035,
+   0.0871,
+   0.818
+  ],
+  "op2": [
+   -0.0427,
+   0.0505,
+   0.818
+  ],
+  "obj_src": [
+   0.1035,
+   0.0871,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0427,
+   0.0505,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.16945,
+   0.99302,
+   1.56705
+  ],
+  "quat": [
+   0.00521,
+   0.00298,
+   0.49605,
+   0.86828
+  ],
+  "fovy": 52.879,
+  "azimuth": 1.5588,
+  "elevation": 0.5327,
+  "distance": 1.1953
+ },
+ "path": "hy_000361",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "6103b21c23650afb19aa3768ce4f2906f17b91aa598c689a4fff665a76972546",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0694,
+ "obj_lift": 0.0057,
+ "max_obj_step": 0.1875,
+ "max_track": 0.1165,
+ "eef_max_step": 0.0515,
+ "grasp_success": false,
+ "finite": true
+}

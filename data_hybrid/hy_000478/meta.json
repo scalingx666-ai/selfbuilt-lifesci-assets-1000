@@ -1,0 +1,94 @@
+{
+ "seed": 478,
+ "asset_id": "portable_gas_detector",
+ "name_en": "portable_gas_detector",
+ "name_zh": "便携式气体检测仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.24696,
+  "main_pos": [
+   -0.1987,
+   -0.0292,
+   0.8
+  ],
+  "yaw": -1.7585,
+  "base": [
+   0.3,
+   -0.0271,
+   0.8
+  ],
+  "bg_ids": [
+   "microscopy_image_analysis_system",
+   "ion_chromatograph"
+  ],
+  "op": [
+   0.109,
+   -0.0051,
+   0.818
+  ],
+  "op2": [
+   -0.0527,
+   0.0504,
+   0.818
+  ],
+  "obj_src": [
+   0.109,
+   -0.0051,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0527,
+   0.0504,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.21631,
+   -0.80823,
+   1.72556
+  ],
+  "quat": [
+   0.88261,
+   0.40284,
+   0.10061,
+   0.22043
+  ],
+  "fovy": 56.016,
+  "azimuth": -1.0813,
+  "elevation": 0.7144,
+  "distance": 1.1684
+ },
+ "path": "hy_000478",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5ed5b91970becb361c1908287516762653d55213b1a793672595f95cbc1c9607",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0978,
+ "obj_lift": 0.0099,
+ "max_obj_step": 0.0265,
+ "max_track": 0.0959,
+ "eef_max_step": 0.0506,
+ "grasp_success": true,
+ "finite": true
+}

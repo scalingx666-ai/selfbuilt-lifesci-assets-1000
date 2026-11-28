@@ -1,0 +1,93 @@
+{
+ "seed": 717,
+ "asset_id": "road_roughness_profilometer",
+ "name_en": "road_roughness_profilometer",
+ "name_zh": "路面平整度仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.13896,
+  "main_pos": [
+   -0.1862,
+   -0.0401,
+   0.8
+  ],
+  "yaw": 1.3937,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "microaerophilic_incubator",
+   "mosquito_netting_cage"
+  ],
+  "op": [
+   0.1004,
+   0.0552,
+   0.818
+  ],
+  "op2": [
+   -0.0251,
+   0.0723,
+   0.818
+  ],
+  "obj_src": [
+   0.1004,
+   0.0552,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0251,
+   0.0723,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.80217,
+   0.56417,
+   1.70296
+  ],
+  "quat": [
+   -0.35188,
+   -0.16136,
+   0.38434,
+   0.83811
+  ],
+  "fovy": 56.098,
+  "azimuth": 2.3658,
+  "elevation": 0.7109,
+  "distance": 1.1387
+ },
+ "path": "hy_000717",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "f5d367645fffd1e80c70139484274c257bb9f0918363805e9732aad9cbee1ffc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0121,
+ "max_track": 0.0418,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

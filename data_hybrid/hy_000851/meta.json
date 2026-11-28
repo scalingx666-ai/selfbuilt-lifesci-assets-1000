@@ -1,0 +1,93 @@
+{
+ "seed": 851,
+ "asset_id": "steel_tape",
+ "name_en": "steel_tape",
+ "name_zh": "钢卷尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.18694,
+  "main_pos": [
+   -0.1552,
+   -0.0326,
+   0.8
+  ],
+  "yaw": 2.238,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "glycated_hemoglobin_analyzer",
+   "thickness_gauge"
+  ],
+  "op": [
+   0.0925,
+   -0.0436,
+   0.818
+  ],
+  "op2": [
+   -0.0491,
+   -0.1007,
+   0.818
+  ],
+  "obj_src": [
+   0.0925,
+   -0.0436,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0491,
+   -0.1007,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.39368,
+   -0.66507,
+   1.504
+  ],
+  "quat": [
+   0.82332,
+   0.44695,
+   0.1669,
+   0.30745
+  ],
+  "fovy": 46.083,
+  "azimuth": -0.856,
+  "elevation": 0.5761,
+  "distance": 0.9986
+ },
+ "path": "hy_000851",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "75289fe81277b7c18508753b1f60c7046e324dc1ddd7b2664592d749b97f5157",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0026,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 1.0827,
+ "eef_max_step": 0.1373,
+ "grasp_success": false,
+ "finite": true
+}

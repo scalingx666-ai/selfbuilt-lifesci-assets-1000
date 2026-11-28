@@ -1,0 +1,93 @@
+{
+ "seed": 580,
+ "asset_id": "dental_treatment_chair",
+ "name_en": "dental_treatment_chair",
+ "name_zh": "牙科综合治疗台",
+ "archetype": "bed",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.08482,
+  "main_pos": [
+   -0.228,
+   -0.0527,
+   0.8
+  ],
+  "yaw": 1.4233,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "centrifuge_aliquoter",
+   "anaerobic_gas_generator"
+  ],
+  "op": [
+   0.1224,
+   -0.0901,
+   0.818
+  ],
+  "op2": [
+   -0.026,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1224,
+   -0.0901,
+   0.826
+  ],
+  "obj_dst": [
+   -0.026,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.24292,
+   -0.66571,
+   1.40148
+  ],
+  "quat": [
+   0.71525,
+   0.4969,
+   -0.28039,
+   -0.40359
+  ],
+  "fovy": 51.229,
+  "azimuth": -2.5983,
+  "elevation": 0.3564,
+  "distance": 1.2652
+ },
+ "path": "hy_000580",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c1aa66ed3add1571fd61baf016261acdc8833b482b33cc00bc4440202f0b224c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.183,
+ "eef_max_step": 0.0752,
+ "grasp_success": false,
+ "finite": true
+}

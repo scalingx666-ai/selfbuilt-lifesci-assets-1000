@@ -1,0 +1,93 @@
+{
+ "seed": 380,
+ "asset_id": "vacuum_pump",
+ "name_en": "vacuum_pump",
+ "name_zh": "真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.43838,
+  "main_pos": [
+   -0.2369,
+   0.0196,
+   0.8
+  ],
+  "yaw": 2.7133,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "rebound_hammer",
+   "asphalt_softening_point_apparatus"
+  ],
+  "op": [
+   0.1087,
+   -0.0507,
+   0.818
+  ],
+  "op2": [
+   -0.0427,
+   -0.1198,
+   0.818
+  ],
+  "obj_src": [
+   0.1087,
+   -0.0507,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0427,
+   -0.1198,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.35132,
+   0.82157,
+   1.93388
+  ],
+  "quat": [
+   0.28685,
+   0.12058,
+   0.36829,
+   0.87609
+  ],
+  "fovy": 49.306,
+  "azimuth": 0.938,
+  "elevation": 0.7749,
+  "distance": 1.392
+ },
+ "path": "hy_000380",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c5676383b78f04144e922a575d421904fdfb4be89aea707ca40259207234f294",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0004,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1889,
+ "eef_max_step": 0.0839,
+ "grasp_success": false,
+ "finite": true
+}

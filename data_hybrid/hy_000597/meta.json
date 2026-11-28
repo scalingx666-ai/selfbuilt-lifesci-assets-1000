@@ -1,0 +1,93 @@
+{
+ "seed": 597,
+ "asset_id": "moisture_analyzer",
+ "name_en": "moisture_analyzer",
+ "name_zh": "水分测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.33694,
+  "main_pos": [
+   -0.1702,
+   -0.0103,
+   0.8
+  ],
+  "yaw": 0.0399,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "evaporative_light_scattering_detector",
+   "conductivity_meter"
+  ],
+  "op": [
+   0.0668,
+   0.0688,
+   0.818
+  ],
+  "op2": [
+   -0.0591,
+   0.0937,
+   0.818
+  ],
+  "obj_src": [
+   0.0668,
+   0.0688,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0591,
+   0.0937,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.80163,
+   -0.56675,
+   1.78666
+  ],
+  "quat": [
+   0.84041,
+   0.35255,
+   -0.15922,
+   -0.37956
+  ],
+  "fovy": 54.673,
+  "azimuth": -2.4192,
+  "elevation": 0.7764,
+  "distance": 1.1797
+ },
+ "path": "hy_000597",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9b4a761be0a68621404bac4056ddd4b02ddfb3526c7d99d23b3fefb97608c496",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0349,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0144,
+ "max_track": 0.0416,
+ "eef_max_step": 0.0508,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,95 @@
+{
+ "seed": 31,
+ "asset_id": "marshall_compaction_hammer",
+ "name_en": "marshall_compaction_hammer",
+ "name_zh": "马歇尔击实仪",
+ "archetype": "pump",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.70148,
+  "main_pos": [
+   -0.2319,
+   0.0207,
+   0.8
+  ],
+  "yaw": -0.1725,
+  "base": [
+   0.3,
+   0.0383,
+   0.8
+  ],
+  "bg_ids": [
+   "allergen_specific_ige_analyzer",
+   "formaldehyde_detector"
+  ],
+  "op": [
+   0.1074,
+   -0.0921,
+   0.818
+  ],
+  "op2": [
+   -0.0157,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1074,
+   -0.0921,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0157,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.2274,
+   -1.32828,
+   1.4205
+  ],
+  "quat": [
+   0.79769,
+   0.58053,
+   0.09611,
+   0.13207
+  ],
+  "fovy": 59.938,
+  "azimuth": -1.2426,
+  "elevation": 0.3126,
+  "distance": 1.4976
+ },
+ "path": "hy_000031",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "29cdd786f67894268476fd89a55e0483480442b76939d63fd89b7697262c80d7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.3085,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.0201,
+ "max_track": 0.2226,
+ "eef_max_step": 0.4081,
+ "grasp_success": false,
+ "finite": true
+}

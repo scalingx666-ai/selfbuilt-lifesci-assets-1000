@@ -1,0 +1,96 @@
+{
+ "seed": 399,
+ "asset_id": "indirect_calorimetry_system",
+ "name_en": "indirect_calorimetry_system",
+ "name_zh": "间接能量测定仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.10549,
+  "main_pos": [
+   -0.1547,
+   0.0079,
+   0.8
+  ],
+  "yaw": -0.0715,
+  "base": [
+   0.3,
+   0.0035,
+   0.8
+  ],
+  "bg_ids": [
+   "transmission_electron_microscope",
+   "kidney_function_module"
+  ],
+  "op": [
+   0.1285,
+   0.0641,
+   0.818
+  ],
+  "op2": [
+   0.0015,
+   0.0687,
+   0.818
+  ],
+  "obj_src": [
+   0.1285,
+   0.0641,
+   0.826
+  ],
+  "obj_dst": [
+   0.0015,
+   0.0687,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.96029,
+   -1.11316,
+   1.47851
+  ],
+  "quat": [
+   0.7825,
+   0.54197,
+   -0.17454,
+   -0.252
+  ],
+  "fovy": 47.153,
+  "azimuth": -2.1939,
+  "elevation": 0.3593,
+  "distance": 1.4746
+ },
+ "path": "hy_000399",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "da43c2cae092b985e701b04adab378cfd93c2002ec1a8a77a7935ed110d283e3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0357,
+ "obj_lift": -0.0002,
+ "max_obj_step": 0.0158,
+ "max_track": 0.1856,
+ "eef_max_step": 0.0433,
+ "grasp_success": false,
+ "finite": true
+}

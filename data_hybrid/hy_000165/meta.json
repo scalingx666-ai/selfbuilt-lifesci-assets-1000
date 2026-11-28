@@ -1,0 +1,93 @@
+{
+ "seed": 165,
+ "asset_id": "quadrupole_mass_spectrometer",
+ "name_en": "quadrupole_mass_spectrometer",
+ "name_zh": "四极杆质谱",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.12244,
+  "main_pos": [
+   -0.1707,
+   0.0325,
+   0.8
+  ],
+  "yaw": 2.7811,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "reference_glassware_set",
+   "balance_function_analyzer"
+  ],
+  "op": [
+   0.1201,
+   -0.0763,
+   0.818
+  ],
+  "op2": [
+   -0.0067,
+   0.0011,
+   0.818
+  ],
+  "obj_src": [
+   0.1201,
+   -0.0763,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0067,
+   0.0011,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.11394,
+   0.1234,
+   1.51089
+  ],
+  "quat": [
+   0.56898,
+   0.37546,
+   0.40297,
+   0.61066
+  ],
+  "fovy": 61.862,
+  "azimuth": 0.0706,
+  "elevation": 0.4042,
+  "distance": 1.4007
+ },
+ "path": "hy_000165",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c341c353fc0ece2a5ef42e1d2947250f9dbcaaf582e1a66ef8524867a0a7b035",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0007,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1878,
+ "eef_max_step": 0.074,
+ "grasp_success": false,
+ "finite": true
+}

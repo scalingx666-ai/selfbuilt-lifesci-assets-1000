@@ -1,0 +1,93 @@
+{
+ "seed": 245,
+ "asset_id": "primer_synthesis_system",
+ "name_en": "primer_synthesis_system",
+ "name_zh": "引物合成设备",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.09682,
+  "main_pos": [
+   -0.1838,
+   -0.0463,
+   0.8
+  ],
+  "yaw": -2.4256,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "stable_isotope_ratio_ms",
+   "total_colony_counter"
+  ],
+  "op": [
+   0.0939,
+   -0.0012,
+   0.818
+  ],
+  "op2": [
+   -0.0772,
+   -0.0384,
+   0.818
+  ],
+  "obj_src": [
+   0.0939,
+   -0.0012,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0772,
+   -0.0384,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.27405,
+   0.65169,
+   1.40092
+  ],
+  "quat": [
+   -0.39033,
+   -0.2794,
+   0.51062,
+   0.71334
+  ],
+  "fovy": 42.183,
+  "azimuth": 2.5722,
+  "elevation": 0.3283,
+  "distance": 1.3676
+ },
+ "path": "hy_000245",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e072215c4295158eed369261e3704cc625a37748ffd7362305ad80ce6bc4feed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1611,
+ "obj_lift": 0.0053,
+ "max_obj_step": 0.0406,
+ "max_track": 3.7944,
+ "eef_max_step": 0.1976,
+ "grasp_success": false,
+ "finite": true
+}

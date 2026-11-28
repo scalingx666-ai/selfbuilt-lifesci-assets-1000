@@ -1,0 +1,96 @@
+{
+ "seed": 679,
+ "asset_id": "fluorescence_tomography_system",
+ "name_en": "fluorescence_tomography_system",
+ "name_zh": "荧光断层成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.11604,
+  "main_pos": [
+   -0.2229,
+   -0.0541,
+   0.8
+  ],
+  "yaw": -2.4953,
+  "base": [
+   0.3,
+   -0.0389,
+   0.8
+  ],
+  "bg_ids": [
+   "weather_station",
+   "surgical_lamp"
+  ],
+  "op": [
+   0.0714,
+   0.0529,
+   0.818
+  ],
+  "op2": [
+   -0.1071,
+   0.1036,
+   0.818
+  ],
+  "obj_src": [
+   0.0714,
+   0.0529,
+   0.826
+  ],
+  "obj_dst": [
+   -0.1071,
+   0.1036,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52507,
+   0.62093,
+   1.69585
+  ],
+  "quat": [
+   -0.19288,
+   -0.08018,
+   0.37537,
+   0.90303
+  ],
+  "fovy": 46.938,
+  "azimuth": 1.9917,
+  "elevation": 0.7829,
+  "distance": 1.0433
+ },
+ "path": "hy_000679",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9d1175240ec8f81680cf0ef5bd2a21de91ab73bc2b677a7d7d7ee8bd7e185a92",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0684,
+ "obj_lift": 0.0029,
+ "max_obj_step": 0.0152,
+ "max_track": 0.0628,
+ "eef_max_step": 0.0537,
+ "grasp_success": false,
+ "finite": true
+}

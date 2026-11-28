@@ -1,0 +1,96 @@
+{
+ "seed": 484,
+ "asset_id": "animal_barrier_system",
+ "name_en": "animal_barrier_system",
+ "name_zh": "动物实验屏障系统",
+ "archetype": "room_shell",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.05317,
+  "main_pos": [
+   -0.1301,
+   0.045,
+   0.8
+  ],
+  "yaw": -1.7131,
+  "base": [
+   0.3,
+   -0.0053,
+   0.8
+  ],
+  "bg_ids": [
+   "fire_extinguisher",
+   "shaking_incubator"
+  ],
+  "op": [
+   0.0935,
+   0.0353,
+   0.818
+  ],
+  "op2": [
+   -0.0825,
+   -0.036,
+   0.818
+  ],
+  "obj_src": [
+   0.0935,
+   0.0353,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0825,
+   -0.036,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.5595,
+   0.80804,
+   1.27998
+  ],
+  "quat": [
+   0.28929,
+   0.21296,
+   0.55327,
+   0.75157
+  ],
+  "fovy": 48.036,
+  "azimuth": 0.8359,
+  "elevation": 0.3016,
+  "distance": 1.0771
+ },
+ "path": "hy_000484",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "08755b3b78ceaf3afe72f836c50319122d5554294cc77cf6d4bce48d439f8bf0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0674,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0378,
+ "max_track": 1.1265,
+ "eef_max_step": 0.0929,
+ "grasp_success": false,
+ "finite": true
+}

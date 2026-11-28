@@ -1,0 +1,93 @@
+{
+ "seed": 869,
+ "asset_id": "tissue_embedding_station",
+ "name_en": "tissue_embedding_station",
+ "name_zh": "组织包埋机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.12501,
+  "main_pos": [
+   -0.1699,
+   -0.0316,
+   0.8
+  ],
+  "yaw": -2.7814,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "spiral_plating_inoculator",
+   "heated_water_bath"
+  ],
+  "op": [
+   0.1267,
+   0.0949,
+   0.818
+  ],
+  "op2": [
+   -0.0183,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1267,
+   0.0949,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0183,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13712,
+   0.6359,
+   1.63428
+  ],
+  "quat": [
+   0.19582,
+   0.08608,
+   0.39309,
+   0.89427
+  ],
+  "fovy": 60.027,
+  "azimuth": 1.1396,
+  "elevation": 0.7425,
+  "distance": 0.9973
+ },
+ "path": "hy_000869",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "8ef026f4894c1861ac09a62ff72970b56aa9b288a023d57b1441f0f43f623fc3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0008,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1846,
+ "eef_max_step": 0.0747,
+ "grasp_success": false,
+ "finite": true
+}

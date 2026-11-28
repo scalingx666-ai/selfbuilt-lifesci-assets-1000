@@ -1,0 +1,96 @@
+{
+ "seed": 619,
+ "asset_id": "flue_gas_analyzer",
+ "name_en": "flue_gas_analyzer",
+ "name_zh": "烟气参数分析仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.1151,
+  "main_pos": [
+   -0.1809,
+   0.0554,
+   0.8
+  ],
+  "yaw": -0.9381,
+  "base": [
+   0.3,
+   -0.0031,
+   0.8
+  ],
+  "bg_ids": [
+   "medical_waste_microwave_disinfector",
+   "differential_refractive_index_detector"
+  ],
+  "op": [
+   0.1041,
+   -0.068,
+   0.818
+  ],
+  "op2": [
+   -0.0442,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1041,
+   -0.068,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0442,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.03484,
+   0.39464,
+   1.63761
+  ],
+  "quat": [
+   0.51892,
+   0.31039,
+   0.40885,
+   0.68354
+  ],
+  "fovy": 44.928,
+  "azimuth": 0.2721,
+  "elevation": 0.4927,
+  "distance": 1.4326
+ },
+ "path": "hy_000619",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ed1b85d49dd6a8bb93a62b2558fa2519088498be26d631ab171a9d497cce0bc1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2392,
+ "obj_lift": 0.0012,
+ "max_obj_step": 0.0221,
+ "max_track": 0.2112,
+ "eef_max_step": 0.0443,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 630,
+ "asset_id": "conductivity_meter",
+ "name_en": "conductivity_meter",
+ "name_zh": "电导率仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 1.20361,
+  "main_pos": [
+   -0.239,
+   -0.0472,
+   0.8
+  ],
+  "yaw": 1.5684,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "small_animal_live_imaging_system",
+   "nitrogen_evaporator"
+  ],
+  "op": [
+   0.119,
+   0.0122,
+   0.818
+  ],
+  "op2": [
+   -0.0347,
+   0.0274,
+   0.818
+  ],
+  "obj_src": [
+   0.119,
+   0.0122,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0347,
+   0.0274,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.11403,
+   0.76665,
+   1.54199
+  ],
+  "quat": [
+   0.06757,
+   0.03498,
+   0.45845,
+   0.88546
+  ],
+  "fovy": 54.212,
+  "azimuth": 1.4185,
+  "elevation": 0.6153,
+  "distance": 1.0083
+ },
+ "path": "hy_000630",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "57025139ad4de6dfbdc6c2f831348e64fd771085c719a959d4486c65e32dd8bf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2192,
+ "eef_max_step": 0.1646,
+ "grasp_success": false,
+ "finite": true
+}

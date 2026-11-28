@@ -1,0 +1,95 @@
+{
+ "seed": 121,
+ "asset_id": "pathology_specimen_cabinet",
+ "name_en": "pathology_specimen_cabinet",
+ "name_zh": "病理标本柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.17306,
+  "main_pos": [
+   -0.2043,
+   0.0389,
+   0.8
+  ],
+  "yaw": 0.5072,
+  "base": [
+   0.3,
+   -0.0229,
+   0.8
+  ],
+  "bg_ids": [
+   "temperature_logger",
+   "flow_cell_loader"
+  ],
+  "op": [
+   0.1015,
+   0.0586,
+   0.818
+  ],
+  "op2": [
+   -0.0452,
+   0.0405,
+   0.818
+  ],
+  "obj_src": [
+   0.1015,
+   0.0586,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0452,
+   0.0405,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.18831,
+   -0.70247,
+   1.58148
+  ],
+  "quat": [
+   0.90613,
+   0.42287,
+   0.00454,
+   0.00974
+  ],
+  "fovy": 55.684,
+  "azimuth": -1.5493,
+  "elevation": 0.6975,
+  "distance": 0.9675
+ },
+ "path": "hy_000121",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "2fab1a0fcf8cfea43db155c14ce9b6dc8a259892979a78b7a88c1d9ac3c86ca1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.0185,
+ "obj_lift": 0.0161,
+ "max_obj_step": 0.1804,
+ "max_track": 0.1183,
+ "eef_max_step": 0.0476,
+ "grasp_success": true,
+ "finite": true
+}

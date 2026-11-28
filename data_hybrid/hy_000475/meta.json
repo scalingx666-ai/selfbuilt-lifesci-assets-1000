@@ -1,0 +1,93 @@
+{
+ "seed": 475,
+ "asset_id": "kidney_function_module",
+ "name_en": "kidney_function_module",
+ "name_zh": "肾功能检测模块",
+ "archetype": "analyzer",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.13836,
+  "main_pos": [
+   -0.1595,
+   -0.0479,
+   0.8
+  ],
+  "yaw": 2.6486,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "genome_sequencer",
+   "pcr_clean_bench"
+  ],
+  "op": [
+   0.0796,
+   -0.0412,
+   0.818
+  ],
+  "op2": [
+   -0.0629,
+   -0.0308,
+   0.818
+  ],
+  "obj_src": [
+   0.0796,
+   -0.0412,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0629,
+   -0.0308,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57119,
+   -0.51611,
+   1.68
+  ],
+  "quat": [
+   0.87674,
+   0.32683,
+   -0.12325,
+   -0.33063
+  ],
+  "fovy": 52.166,
+  "azimuth": -2.292,
+  "elevation": 0.8572,
+  "distance": 0.9524
+ },
+ "path": "hy_000475",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7b7d0f116c3d665ab7a7a0f6ce4055e318f6200570c9234cd7efd4ad08fc34ce",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0015,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 5.3114,
+ "eef_max_step": 0.0688,
+ "grasp_success": false,
+ "finite": true
+}

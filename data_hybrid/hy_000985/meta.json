@@ -1,0 +1,96 @@
+{
+ "seed": 985,
+ "asset_id": "co2_inhalation_cabinet",
+ "name_en": "co2_inhalation_cabinet",
+ "name_zh": "CO2 吸入柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.22386,
+  "main_pos": [
+   -0.2387,
+   -0.0284,
+   0.8
+  ],
+  "yaw": -2.2318,
+  "base": [
+   0.3,
+   -0.0034,
+   0.8
+  ],
+  "bg_ids": [
+   "sequencing_reagent_kit",
+   "defibrillator"
+  ],
+  "op": [
+   0.0805,
+   0.0521,
+   0.818
+  ],
+  "op2": [
+   -0.0694,
+   -0.0229,
+   0.818
+  ],
+  "obj_src": [
+   0.0805,
+   0.0521,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0694,
+   -0.0229,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.09527,
+   0.84635,
+   1.35271
+  ],
+  "quat": [
+   0.06802,
+   0.04426,
+   0.54361,
+   0.8354
+  ],
+  "fovy": 53.376,
+  "azimuth": 1.4083,
+  "elevation": 0.417,
+  "distance": 0.9695
+ },
+ "path": "hy_000985",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "24d9120ea8423418aa48062c44050b2dd06eb143aef739e9bc728f38c1953cb4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0795,
+ "obj_lift": 0.002,
+ "max_obj_step": 0.0279,
+ "max_track": 0.201,
+ "eef_max_step": 0.3619,
+ "grasp_success": false,
+ "finite": true
+}

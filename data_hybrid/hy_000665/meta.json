@@ -1,0 +1,93 @@
+{
+ "seed": 665,
+ "asset_id": "in_vivo_imaging_system",
+ "name_en": "in_vivo_imaging_system",
+ "name_zh": "活体成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.10327,
+  "main_pos": [
+   -0.2089,
+   0.0013,
+   0.8
+  ],
+  "yaw": -2.6242,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "thermal_pain_test_instrument",
+   "shaker_mixer"
+  ],
+  "op": [
+   0.0796,
+   -0.0532,
+   0.818
+  ],
+  "op2": [
+   -0.0903,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0796,
+   -0.0532,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0903,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6008,
+   0.75363,
+   1.61755
+  ],
+  "quat": [
+   0.34734,
+   0.19752,
+   0.45316,
+   0.79686
+  ],
+  "fovy": 50.033,
+  "azimuth": 0.7487,
+  "elevation": 0.5367,
+  "distance": 1.2861
+ },
+ "path": "hy_000665",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "98952e5164f722e25d081b05cc914f6345bf2d579eac8a3dde81185c3678bd6d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0003,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1779,
+ "eef_max_step": 0.0754,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 210,
+ "asset_id": "disinfection_cabinet",
+ "name_en": "disinfection_cabinet",
+ "name_zh": "消毒灭菌柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.17656,
+  "main_pos": [
+   -0.158,
+   -0.0102,
+   0.8
+  ],
+  "yaw": 0.7336,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "multi_parameter_water_analyzer",
+   "corneal_topographer"
+  ],
+  "op": [
+   0.0611,
+   0.0132,
+   0.818
+  ],
+  "op2": [
+   -0.0836,
+   0.007,
+   0.818
+  ],
+  "obj_src": [
+   0.0611,
+   0.0132,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0836,
+   0.007,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.03388,
+   1.33773,
+   1.79094
+  ],
+  "quat": [
+   0.04004,
+   0.0224,
+   0.48777,
+   0.87176
+  ],
+  "fovy": 43.83,
+  "azimuth": 1.479,
+  "elevation": 0.5505,
+  "distance": 1.5883
+ },
+ "path": "hy_000210",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e0395e3e38e470481bab396a3f1c44a3ded8b4f9eb8218c28c47761d3e79860a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0002,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.5334,
+ "eef_max_step": 0.0297,
+ "grasp_success": false,
+ "finite": true
+}

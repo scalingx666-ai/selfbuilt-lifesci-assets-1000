@@ -1,0 +1,94 @@
+{
+ "seed": 638,
+ "asset_id": "carbohydrate_analyzer",
+ "name_en": "carbohydrate_analyzer",
+ "name_zh": "碳水化合物测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.36359,
+  "main_pos": [
+   -0.1593,
+   0.0348,
+   0.8
+  ],
+  "yaw": 0.3874,
+  "base": [
+   0.3,
+   0.0007,
+   0.8
+  ],
+  "bg_ids": [
+   "xray_shield_door",
+   "circular_dichroism_spectrometer"
+  ],
+  "op": [
+   0.0816,
+   -0.0202,
+   0.818
+  ],
+  "op2": [
+   -0.0431,
+   0.0002,
+   0.818
+  ],
+  "obj_src": [
+   0.0816,
+   -0.0202,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0431,
+   0.0002,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.77882,
+   -0.74154,
+   1.28837
+  ],
+  "quat": [
+   0.765,
+   0.5528,
+   -0.19354,
+   -0.26783
+  ],
+  "fovy": 61.512,
+  "azimuth": -2.2443,
+  "elevation": 0.3193,
+  "distance": 1.0461
+ },
+ "path": "hy_000638",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "7aef88aa7090f2f267a73957d2a4d4e4ff53b02a51684417f197bb71b73f7a2d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.336,
+ "obj_lift": 0.0383,
+ "max_obj_step": 0.0838,
+ "max_track": 0.5727,
+ "eef_max_step": 0.3258,
+ "grasp_success": true,
+ "finite": true
+}

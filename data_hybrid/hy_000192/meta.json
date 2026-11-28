@@ -1,0 +1,93 @@
+{
+ "seed": 192,
+ "asset_id": "rinsing_machine",
+ "name_en": "rinsing_machine",
+ "name_zh": "漂洗机",
+ "archetype": "washer",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.23966,
+  "main_pos": [
+   -0.1673,
+   -0.0589,
+   0.8
+  ],
+  "yaw": -2.5462,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "spatial_transcriptomics_slicer",
+   "cryostat"
+  ],
+  "op": [
+   0.1274,
+   0.03,
+   0.818
+  ],
+  "op2": [
+   -0.0086,
+   0.052,
+   0.818
+  ],
+  "obj_src": [
+   0.1274,
+   0.03,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0086,
+   0.052,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17867,
+   0.6673,
+   1.58047
+  ],
+  "quat": [
+   0.19787,
+   0.09727,
+   0.4303,
+   0.87535
+  ],
+  "fovy": 61.621,
+  "azimuth": 1.1262,
+  "elevation": 0.657,
+  "distance": 1.0159
+ },
+ "path": "hy_000192",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "73047a06ecd5549c1d07e68ef2064b4a6b8f8f8fd49ccab47eb9091862be0ee0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0101,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0517,
+ "grasp_success": false,
+ "finite": true
+}

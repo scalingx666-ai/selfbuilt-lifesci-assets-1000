@@ -1,0 +1,93 @@
+{
+ "seed": 12,
+ "asset_id": "pathology_workstation",
+ "name_en": "pathology_workstation",
+ "name_zh": "病理工作站",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.41672,
+  "main_pos": [
+   -0.1264,
+   -0.0373,
+   0.8
+  ],
+  "yaw": -2.0151,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "spray_dryer",
+   "microscopy_image_analysis_system"
+  ],
+  "op": [
+   0.0845,
+   -0.0539,
+   0.818
+  ],
+  "op2": [
+   -0.0757,
+   -0.1155,
+   0.818
+  ],
+  "obj_src": [
+   0.0845,
+   -0.0539,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0757,
+   -0.1155,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.55234,
+   -0.17497,
+   1.83792
+  ],
+  "quat": [
+   0.73144,
+   0.25377,
+   0.20746,
+   0.59796
+  ],
+  "fovy": 45.758,
+  "azimuth": -0.2001,
+  "elevation": 0.9029,
+  "distance": 1.1182
+ },
+ "path": "hy_000012",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "aab125459e06be72f0e22a818d61172111c3b19883b226132088e6e908d6f047",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0348,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0115,
+ "max_track": 0.0417,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

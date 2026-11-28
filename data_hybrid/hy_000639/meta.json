@@ -1,0 +1,96 @@
+{
+ "seed": 639,
+ "asset_id": "mri_scanner",
+ "name_en": "mri_scanner",
+ "name_zh": "磁共振成像系统",
+ "archetype": "imager",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.173,
+  "main_pos": [
+   -0.139,
+   -0.0325,
+   0.8
+  ],
+  "yaw": 1.5878,
+  "base": [
+   0.3,
+   0.0002,
+   0.8
+  ],
+  "bg_ids": [
+   "microarray_hybridizer",
+   "blood_gas_analyzer"
+  ],
+  "op": [
+   0.0617,
+   -0.0477,
+   0.818
+  ],
+  "op2": [
+   -0.0907,
+   -0.0996,
+   0.818
+  ],
+  "obj_src": [
+   0.0617,
+   -0.0477,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0907,
+   -0.0996,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.12851,
+   -0.13645,
+   2.10047
+  ],
+  "quat": [
+   0.69583,
+   0.26086,
+   -0.2349,
+   -0.62657
+  ],
+  "fovy": 45.987,
+  "azimuth": -3.0369,
+  "elevation": 0.8534,
+  "distance": 1.5135
+ },
+ "path": "hy_000639",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "957e70877e11ed10eee2523159763b71b7aff9ef3b46fa71813bfb307b14e49d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1279,
+ "obj_lift": 0.0649,
+ "max_obj_step": 0.0361,
+ "max_track": 0.3983,
+ "eef_max_step": 0.0553,
+ "grasp_success": true,
+ "finite": true
+}

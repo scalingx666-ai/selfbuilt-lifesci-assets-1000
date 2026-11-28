@@ -1,0 +1,96 @@
+{
+ "seed": 669,
+ "asset_id": "magnetic_bead_nucleic_acid_extractor",
+ "name_en": "magnetic_bead_nucleic_acid_extractor",
+ "name_zh": "磁珠法核酸提取仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.38896,
+  "main_pos": [
+   -0.2278,
+   0.0519,
+   0.8
+  ],
+  "yaw": -2.2418,
+  "base": [
+   0.3,
+   0.019,
+   0.8
+  ],
+  "bg_ids": [
+   "high_speed_refrigerated_centrifuge",
+   "library_prep_workstation"
+  ],
+  "op": [
+   0.1174,
+   0.0023,
+   0.818
+  ],
+  "op2": [
+   -0.0161,
+   0.0182,
+   0.818
+  ],
+  "obj_src": [
+   0.1174,
+   0.0023,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0161,
+   0.0182,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.31765,
+   0.75516,
+   2.13138
+  ],
+  "quat": [
+   0.30694,
+   0.10338,
+   0.30197,
+   0.89661
+  ],
+  "fovy": 59.213,
+  "azimuth": 0.9111,
+  "elevation": 0.9211,
+  "distance": 1.4711
+ },
+ "path": "hy_000669",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ed0190e196850220168e09ff0ba22ff046afa48593d240792b70f0e46b34e24f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0338,
+ "obj_lift": 0.003,
+ "max_obj_step": 0.0115,
+ "max_track": 0.2536,
+ "eef_max_step": 0.3733,
+ "grasp_success": false,
+ "finite": true
+}

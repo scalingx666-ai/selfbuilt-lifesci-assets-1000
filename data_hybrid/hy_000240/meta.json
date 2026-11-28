@@ -1,0 +1,93 @@
+{
+ "seed": 240,
+ "asset_id": "chemiluminescence_detector",
+ "name_en": "chemiluminescence_detector",
+ "name_zh": "发光检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.32932,
+  "main_pos": [
+   -0.2382,
+   -0.0313,
+   0.8
+  ],
+  "yaw": -0.5139,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "reference_glassware_set",
+   "grossing_station"
+  ],
+  "op": [
+   0.0964,
+   -0.087,
+   0.818
+  ],
+  "op2": [
+   -0.038,
+   -0.052,
+   0.818
+  ],
+  "obj_src": [
+   0.0964,
+   -0.087,
+   0.826
+  ],
+  "obj_dst": [
+   -0.038,
+   -0.052,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4973,
+   0.25124,
+   1.65596
+  ],
+  "quat": [
+   0.51626,
+   0.23281,
+   0.33881,
+   0.75132
+  ],
+  "fovy": 54.336,
+  "azimuth": 0.3667,
+  "elevation": 0.7235,
+  "distance": 1.0513
+ },
+ "path": "hy_000240",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "9a5ac052affc4385630830d6dceb967903c867662e48a9a82eb99573ad59ca93",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0004,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1962,
+ "eef_max_step": 0.0811,
+ "grasp_success": false,
+ "finite": true
+}

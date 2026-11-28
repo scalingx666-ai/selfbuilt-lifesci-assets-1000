@@ -1,0 +1,95 @@
+{
+ "seed": 521,
+ "asset_id": "radiation_shield",
+ "name_en": "radiation_shield",
+ "name_zh": "防辐射屏",
+ "archetype": "shield_panel",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.2117,
+  "main_pos": [
+   -0.2086,
+   -0.0022,
+   0.8
+  ],
+  "yaw": -2.7642,
+  "base": [
+   0.3,
+   -0.0124,
+   0.8
+  ],
+  "bg_ids": [
+   "audiology_test_system",
+   "co2_sensor"
+  ],
+  "op": [
+   0.1183,
+   0.0353,
+   0.818
+  ],
+  "op2": [
+   -0.0042,
+   -0.0338,
+   0.818
+  ],
+  "obj_src": [
+   0.1183,
+   0.0353,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0042,
+   -0.0338,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56562,
+   0.80496,
+   1.33122
+  ],
+  "quat": [
+   -0.17221,
+   -0.11439,
+   0.54135,
+   0.81499
+  ],
+  "fovy": 47.235,
+  "azimuth": 1.9873,
+  "elevation": 0.3982,
+  "distance": 0.9575
+ },
+ "path": "hy_000521",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "3ca5f1cd2c31037156cfe49041cfaee9e4292d358b650cb5925605096b909de9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.3637,
+ "obj_lift": 0.0206,
+ "max_obj_step": 0.0476,
+ "max_track": 0.2526,
+ "eef_max_step": 0.2675,
+ "grasp_success": true,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 801,
+ "asset_id": "confocal_raman_microscope",
+ "name_en": "confocal_raman_microscope",
+ "name_zh": "共聚焦拉曼显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.45662,
+  "main_pos": [
+   -0.204,
+   -0.0301,
+   0.8
+  ],
+  "yaw": -0.4668,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "tissue_processor",
+   "powder_characterization_system"
+  ],
+  "op": [
+   0.1258,
+   0.0066,
+   0.818
+  ],
+  "op2": [
+   -0.0152,
+   0.0108,
+   0.818
+  ],
+  "obj_src": [
+   0.1258,
+   0.0066,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0152,
+   0.0108,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.19135,
+   1.06305,
+   1.37943
+  ],
+  "quat": [
+   0.00477,
+   0.00328,
+   0.56647,
+   0.82406
+  ],
+  "fovy": 55.693,
+  "azimuth": 1.5592,
+  "elevation": 0.3663,
+  "distance": 1.1709
+ },
+ "path": "hy_000801",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "be7d4e4bd31099be99c8db61ed6e7385a00ce43a3f9bfcfbaafcf2dbe072c6f3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0001,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2271,
+ "eef_max_step": 0.181,
+ "grasp_success": false,
+ "finite": true
+}

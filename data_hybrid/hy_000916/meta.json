@@ -1,0 +1,93 @@
+{
+ "seed": 916,
+ "asset_id": "nitrogen_evaporator",
+ "name_en": "nitrogen_evaporator",
+ "name_zh": "氮吹仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.32153,
+  "main_pos": [
+   -0.1737,
+   0.0341,
+   0.8
+  ],
+  "yaw": 2.8008,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "road_roughness_profilometer",
+   "curtain_wall_tester"
+  ],
+  "op": [
+   0.1256,
+   -0.0772,
+   0.818
+  ],
+  "op2": [
+   -0.0273,
+   -0.0056,
+   0.818
+  ],
+  "obj_src": [
+   0.1256,
+   -0.0772,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0273,
+   -0.0056,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.47227,
+   0.85976,
+   2.00462
+  ],
+  "quat": [
+   -0.1622,
+   -0.05911,
+   0.33727,
+   0.92545
+  ],
+  "fovy": 55.831,
+  "azimuth": 1.9178,
+  "elevation": 0.8718,
+  "distance": 1.3646
+ },
+ "path": "hy_000916",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "d9ccb2ac95aa1659aaf3a74b31c58e8e1a3df2321fb0206a5a3b2daef5b611b6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0028,
+ "max_track": 0.385,
+ "eef_max_step": 0.1183,
+ "grasp_success": false,
+ "finite": true
+}

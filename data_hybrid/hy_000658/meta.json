@@ -1,0 +1,94 @@
+{
+ "seed": 658,
+ "asset_id": "pipette",
+ "name_en": "pipette",
+ "name_zh": "移液器",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 1.1713,
+  "main_pos": [
+   -0.2377,
+   0.0201,
+   0.8
+  ],
+  "yaw": 0.234,
+  "base": [
+   0.3,
+   0.0319,
+   0.8
+  ],
+  "bg_ids": [
+   "atp_bioluminescence_detector",
+   "fluorometer"
+  ],
+  "op": [
+   0.1276,
+   0.0927,
+   0.818
+  ],
+  "op2": [
+   -0.0524,
+   0.0464,
+   0.818
+  ],
+  "obj_src": [
+   0.1276,
+   0.0927,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0524,
+   0.0464,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.53565,
+   0.91213,
+   1.54116
+  ],
+  "quat": [
+   0.2968,
+   0.18471,
+   0.49503,
+   0.79545
+  ],
+  "fovy": 60.081,
+  "azimuth": 0.8565,
+  "elevation": 0.4575,
+  "distance": 1.3158
+ },
+ "path": "hy_000658",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "c177af755a698c08f12fa201cfca958cef62152aa188cd5bf34da7034dc669ae",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.3019,
+ "obj_lift": 0.031,
+ "max_obj_step": 0.0825,
+ "max_track": 0.3535,
+ "eef_max_step": 0.2152,
+ "grasp_success": true,
+ "finite": true
+}

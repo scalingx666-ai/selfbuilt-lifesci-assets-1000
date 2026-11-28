@@ -1,0 +1,93 @@
+{
+ "seed": 465,
+ "asset_id": "gait_analyzer",
+ "name_en": "gait_analyzer",
+ "name_zh": "步态分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.10897,
+  "main_pos": [
+   -0.22,
+   0.0255,
+   0.8
+  ],
+  "yaw": -0.5111,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "liquid_nitrogen_dewar",
+   "servo_fatigue_testing_machine"
+  ],
+  "op": [
+   0.0732,
+   0.0527,
+   0.818
+  ],
+  "op2": [
+   -0.0816,
+   0.016,
+   0.818
+  ],
+  "obj_src": [
+   0.0732,
+   0.0527,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0816,
+   0.016,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.46912,
+   -0.57908,
+   1.78267
+  ],
+  "quat": [
+   0.83184,
+   0.37118,
+   0.16815,
+   0.37683
+  ],
+  "fovy": 49.578,
+  "azimuth": -0.7201,
+  "elevation": 0.7314,
+  "distance": 1.2317
+ },
+ "path": "hy_000465",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "dd60757d3fdb74770cec9ea83b791c680b887dbf65727d75967143af1e01ec04",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0009,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 5.4683,
+ "eef_max_step": 0.0297,
+ "grasp_success": false,
+ "finite": true
+}

@@ -1,0 +1,93 @@
+{
+ "seed": 382,
+ "asset_id": "powder_characterization_system",
+ "name_en": "powder_characterization_system",
+ "name_zh": "粉体特性测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.42106,
+  "main_pos": [
+   -0.177,
+   0.0387,
+   0.8
+  ],
+  "yaw": 2.1489,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "defibrillator",
+   "spatial_transcriptomics_slicer"
+  ],
+  "op": [
+   0.0964,
+   -0.092,
+   0.818
+  ],
+  "op2": [
+   -0.0317,
+   -0.026,
+   0.818
+  ],
+  "obj_src": [
+   0.0964,
+   -0.092,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0317,
+   -0.026,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7921,
+   0.65502,
+   1.70426
+  ],
+  "quat": [
+   0.42288,
+   0.22987,
+   0.41862,
+   0.77012
+  ],
+  "fovy": 51.477,
+  "azimuth": 0.5665,
+  "elevation": 0.575,
+  "distance": 1.3685
+ },
+ "path": "hy_000382",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "16e421bb15cf56e0df1950296be62245cc25afe627df2c8e955afce9d1ab9153",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0346,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0167,
+ "max_track": 0.0414,
+ "eef_max_step": 0.0518,
+ "grasp_success": false,
+ "finite": true
+}

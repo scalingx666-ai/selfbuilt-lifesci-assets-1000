@@ -1,0 +1,93 @@
+{
+ "seed": 848,
+ "asset_id": "sample_dilution_workstation",
+ "name_en": "sample_dilution_workstation",
+ "name_zh": "样本稀释工作站",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.33019,
+  "main_pos": [
+   -0.1992,
+   -0.0555,
+   0.8
+  ],
+  "yaw": -2.2906,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "genome_sequencer",
+   "friction_coefficient_tester"
+  ],
+  "op": [
+   0.063,
+   0.0426,
+   0.818
+  ],
+  "op2": [
+   -0.0602,
+   0.017,
+   0.818
+  ],
+  "obj_src": [
+   0.063,
+   0.0426,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0602,
+   0.017,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76599,
+   0.34003,
+   1.4059
+  ],
+  "quat": [
+   0.46498,
+   0.30691,
+   0.45746,
+   0.69306
+  ],
+  "fovy": 47.864,
+  "azimuth": 0.3889,
+  "elevation": 0.404,
+  "distance": 1.1344
+ },
+ "path": "hy_000848",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "173b50b0983802715df848a14a30e441a29c30ffb64425b93186036d0fa8ad01",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0343,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0105,
+ "max_track": 0.0416,
+ "eef_max_step": 0.052,
+ "grasp_success": false,
+ "finite": true
+}

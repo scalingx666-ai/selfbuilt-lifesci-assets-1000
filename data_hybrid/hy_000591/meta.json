@@ -1,0 +1,95 @@
+{
+ "seed": 591,
+ "asset_id": "small_animal_blood_pressure_meter",
+ "name_en": "small_animal_blood_pressure_meter",
+ "name_zh": "小动物血压测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 0.39539,
+  "main_pos": [
+   -0.1981,
+   -0.0383,
+   0.8
+  ],
+  "yaw": 2.7001,
+  "base": [
+   0.3,
+   0.0352,
+   0.8
+  ],
+  "bg_ids": [
+   "compressed_air_tank",
+   "lever_compaction_device"
+  ],
+  "op": [
+   0.0875,
+   -0.0356,
+   0.818
+  ],
+  "op2": [
+   -0.0831,
+   -0.0903,
+   0.818
+  ],
+  "obj_src": [
+   0.0875,
+   -0.0356,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0831,
+   -0.0903,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.60548,
+   0.42496,
+   1.48345
+  ],
+  "quat": [
+   -0.47861,
+   -0.33851,
+   0.46782,
+   0.66143
+  ],
+  "fovy": 49.225,
+  "azimuth": 2.8236,
+  "elevation": 0.3396,
+  "distance": 1.5714
+ },
+ "path": "hy_000591",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "fdb49959b1b711a6a870c9e6bfacac3fe861fba28f4f65940a39df78cd94e537",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0844,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.0245,
+ "max_track": 0.2187,
+ "eef_max_step": 0.3992,
+ "grasp_success": false,
+ "finite": true
+}

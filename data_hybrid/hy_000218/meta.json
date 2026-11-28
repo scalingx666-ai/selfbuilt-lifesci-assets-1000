@@ -1,0 +1,95 @@
+{
+ "seed": 218,
+ "asset_id": "laser_distance_meter",
+ "name_en": "laser_distance_meter",
+ "name_zh": "激光测距仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "scene": {
+  "scale": 2.19202,
+  "main_pos": [
+   -0.1682,
+   0.0359,
+   0.8
+  ],
+  "yaw": 0.8625,
+  "base": [
+   0.3,
+   0.0183,
+   0.8
+  ],
+  "bg_ids": [
+   "fluorescence_tomography_system",
+   "urinalysis_analyzer"
+  ],
+  "op": [
+   0.0712,
+   -0.0481,
+   0.818
+  ],
+  "op2": [
+   -0.0613,
+   -0.1087,
+   0.818
+  ],
+  "obj_src": [
+   0.0712,
+   -0.0481,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0613,
+   -0.1087,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.06738,
+   0.90789,
+   1.3727
+  ],
+  "quat": [
+   0.04857,
+   0.03084,
+   0.53508,
+   0.84284
+  ],
+  "fovy": 51.335,
+  "azimuth": 1.4557,
+  "elevation": 0.4395,
+  "distance": 0.97
+ },
+ "path": "hy_000218",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "811c6da50d3bf420f8f5e2fe03e45535cf206f0b3a90c54915dcf56e9b128de0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0972,
+ "obj_lift": 0.043,
+ "max_obj_step": 0.0881,
+ "max_track": 0.2225,
+ "eef_max_step": 0.0568,
+ "grasp_success": true,
+ "finite": true
+}

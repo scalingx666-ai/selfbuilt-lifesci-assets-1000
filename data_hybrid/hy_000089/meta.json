@@ -1,0 +1,96 @@
+{
+ "seed": 89,
+ "asset_id": "constant_temperature_incubator",
+ "name_en": "constant_temperature_incubator",
+ "name_zh": "恒温培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.29447,
+  "main_pos": [
+   -0.1476,
+   0.0277,
+   0.8
+  ],
+  "yaw": -3.0181,
+  "base": [
+   0.3,
+   -0.0163,
+   0.8
+  ],
+  "bg_ids": [
+   "nucleic_acid_quantifier",
+   "western_blot_electrophoresis_system"
+  ],
+  "op": [
+   0.0978,
+   0.0802,
+   0.818
+  ],
+  "op2": [
+   -0.0689,
+   0.106,
+   0.818
+  ],
+  "obj_src": [
+   0.0978,
+   0.0802,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0689,
+   0.106,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33561,
+   -0.87391,
+   1.48296
+  ],
+  "quat": [
+   0.82731,
+   0.50621,
+   0.1271,
+   0.20772
+  ],
+  "fovy": 56.848,
+  "azimuth": -1.0788,
+  "elevation": 0.4726,
+  "distance": 1.1489
+ },
+ "path": "hy_000089",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "8be4b93ce180b8a68b9727895bac564020c8d4200d74920759ed76b67e80b22e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.9595,
+ "obj_lift": 0.01,
+ "max_obj_step": 0.1683,
+ "max_track": 0.5759,
+ "eef_max_step": 0.1219,
+ "grasp_success": true,
+ "finite": true
+}

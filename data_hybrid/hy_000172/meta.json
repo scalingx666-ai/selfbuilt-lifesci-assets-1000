@@ -1,0 +1,93 @@
+{
+ "seed": 172,
+ "asset_id": "spatial_transcriptomics_slicer",
+ "name_en": "spatial_transcriptomics_slicer",
+ "name_zh": "空间转录组切片处理设备",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "scene": {
+  "scale": 0.38747,
+  "main_pos": [
+   -0.1292,
+   0.0105,
+   0.8
+  ],
+  "yaw": -1.2161,
+  "base": [
+   0.3,
+   0.0,
+   0.9
+  ],
+  "bg_ids": [
+   "refractometer",
+   "tissue_culture_processor"
+  ],
+  "op": [
+   0.0933,
+   -0.026,
+   0.818
+  ],
+  "op2": [
+   -0.052,
+   -0.0161,
+   0.818
+  ],
+  "obj_src": [
+   0.0933,
+   -0.026,
+   0.826
+  ],
+  "obj_dst": [
+   -0.052,
+   -0.0161,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.54806,
+   0.60909,
+   1.80321
+  ],
+  "quat": [
+   -0.2816,
+   -0.10502,
+   0.33328,
+   0.89364
+  ],
+  "fovy": 61.576,
+  "azimuth": 2.1813,
+  "elevation": 0.8569,
+  "distance": 1.1157
+ },
+ "path": "hy_000172",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "e4280e42a49839def3140415acc88f91764c97894e5c9217766cbe4f34134cde",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0345,
+ "obj_lift": -0.0004,
+ "max_obj_step": 0.015,
+ "max_track": 0.0416,
+ "eef_max_step": 0.0502,
+ "grasp_success": false,
+ "finite": true
+}

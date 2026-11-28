@@ -1,0 +1,96 @@
+{
+ "seed": 364,
+ "asset_id": "thermal_conductivity_meter",
+ "name_en": "thermal_conductivity_meter",
+ "name_zh": "导热系数测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.31511,
+  "main_pos": [
+   -0.1573,
+   -0.0589,
+   0.8
+  ],
+  "yaw": -2.0166,
+  "base": [
+   0.3,
+   0.0049,
+   0.8
+  ],
+  "bg_ids": [
+   "straight_edge",
+   "ventilator"
+  ],
+  "op": [
+   0.0708,
+   0.0393,
+   0.818
+  ],
+  "op2": [
+   -0.0749,
+   -0.0049,
+   0.818
+  ],
+  "obj_src": [
+   0.0708,
+   0.0393,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0749,
+   -0.0049,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.9376,
+   0.80022,
+   1.86633
+  ],
+  "quat": [
+   -0.32388,
+   -0.15801,
+   0.40901,
+   0.83836
+  ],
+  "fovy": 57.925,
+  "azimuth": 2.3081,
+  "elevation": 0.663,
+  "distance": 1.4725
+ },
+ "path": "hy_000364",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "5ca7dc4ff49319f7f77ca7080bc69e301138764af0b26bacedb2b98a8979492f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.1233,
+ "obj_lift": 0.018,
+ "max_obj_step": 0.0219,
+ "max_track": 0.6081,
+ "eef_max_step": 0.2207,
+ "grasp_success": true,
+ "finite": true
+}

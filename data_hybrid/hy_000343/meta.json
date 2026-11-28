@@ -1,0 +1,94 @@
+{
+ "seed": 343,
+ "asset_id": "atp_bioluminescence_detector",
+ "name_en": "atp_bioluminescence_detector",
+ "name_zh": "ATP 生物荧光检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.427,
+  "main_pos": [
+   -0.2304,
+   -0.0282,
+   0.8
+  ],
+  "yaw": -2.5407,
+  "base": [
+   0.3,
+   -0.0376,
+   0.8
+  ],
+  "bg_ids": [
+   "molecular_diagnostics_prep_area",
+   "constant_temperature_incubator"
+  ],
+  "op": [
+   0.0815,
+   -0.0465,
+   0.818
+  ],
+  "op2": [
+   -0.0543,
+   -0.0997,
+   0.818
+  ],
+  "obj_src": [
+   0.0815,
+   -0.0465,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0543,
+   -0.0997,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.63648,
+   0.8524,
+   1.29144
+  ],
+  "quat": [
+   -0.17438,
+   -0.12469,
+   0.56811,
+   0.79454
+  ],
+  "fovy": 55.507,
+  "azimuth": 2.0029,
+  "elevation": 0.3293,
+  "distance": 1.0248
+ },
+ "path": "hy_000343",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "aa2fd7dc6b4f759059bf7a18cf0b86d9c15118d21b6b23c37aece3009548bfe9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.2318,
+ "obj_lift": 0.0029,
+ "max_obj_step": 0.0127,
+ "max_track": 0.2629,
+ "eef_max_step": 0.3107,
+ "grasp_success": false,
+ "finite": true
+}

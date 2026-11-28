@@ -1,0 +1,94 @@
+{
+ "seed": 23,
+ "asset_id": "aging_test_chamber",
+ "name_en": "aging_test_chamber",
+ "name_zh": "老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "scene": {
+  "scale": 0.31339,
+  "main_pos": [
+   -0.163,
+   -0.0446,
+   0.8
+  ],
+  "yaw": -2.4271,
+  "base": [
+   0.3,
+   0.0173,
+   0.8
+  ],
+  "bg_ids": [
+   "eeg_monitor",
+   "exercise_fatigue_meter"
+  ],
+  "op": [
+   0.1057,
+   0.0707,
+   0.818
+  ],
+  "op2": [
+   -0.0264,
+   0.0256,
+   0.818
+  ],
+  "obj_src": [
+   0.1057,
+   0.0707,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0264,
+   0.0256,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.27879,
+   0.95209,
+   1.88966
+  ],
+  "quat": [
+   0.18806,
+   0.08679,
+   0.40992,
+   0.88829
+  ],
+  "fovy": 42.364,
+  "azimuth": 1.1535,
+  "elevation": 0.7061,
+  "distance": 1.4328
+ },
+ "path": "hy_000023",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "727d2a3fd921ef800b2825b9c9b4f9d9105cf2ae5d84f3866db36c9aac87fb1a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.006,
+ "obj_lift": 0.0025,
+ "max_obj_step": 0.0075,
+ "max_track": 1.831,
+ "eef_max_step": 0.6444,
+ "grasp_success": false,
+ "finite": true
+}

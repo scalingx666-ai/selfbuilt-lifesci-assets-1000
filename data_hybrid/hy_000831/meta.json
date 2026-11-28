@@ -1,0 +1,93 @@
+{
+ "seed": 831,
+ "asset_id": "water_bath",
+ "name_en": "water_bath",
+ "name_zh": "恒温水浴锅",
+ "archetype": "bath",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.42026,
+  "main_pos": [
+   -0.21,
+   -0.0585,
+   0.8
+  ],
+  "yaw": 2.2826,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "sand_replacement_cylinder",
+   "automatic_colony_counting_system"
+  ],
+  "op": [
+   0.0816,
+   0.0838,
+   0.818
+  ],
+  "op2": [
+   -0.0614,
+   0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.0816,
+   0.0838,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0614,
+   0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.65814,
+   0.59411,
+   2.07419
+  ],
+  "quat": [
+   0.4138,
+   0.16831,
+   0.33709,
+   0.82874
+  ],
+  "fovy": 50.178,
+  "azimuth": 0.6446,
+  "elevation": 0.7982,
+  "distance": 1.5559
+ },
+ "path": "hy_000831",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "ef54d3c11eac0fad1fa509800b65308a691d885d24d4824e039f8f7584f022c2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2471,
+ "eef_max_step": 0.1561,
+ "grasp_success": false,
+ "finite": true
+}

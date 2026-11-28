@@ -1,0 +1,93 @@
+{
+ "seed": 605,
+ "asset_id": "free_fatty_acid_analyzer",
+ "name_en": "free_fatty_acid_analyzer",
+ "name_zh": "游离脂肪酸分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.27262,
+  "main_pos": [
+   -0.1407,
+   0.0122,
+   0.8
+  ],
+  "yaw": 0.0938,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "sieve",
+   "electromagnetic_field_meter"
+  ],
+  "op": [
+   0.0811,
+   -0.0427,
+   0.818
+  ],
+  "op2": [
+   -0.0597,
+   -0.0439,
+   0.818
+  ],
+  "obj_src": [
+   0.0811,
+   -0.0427,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0597,
+   -0.0439,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.11848,
+   0.63259,
+   1.83722
+  ],
+  "quat": [
+   0.18619,
+   0.06315,
+   0.31492,
+   0.92853
+  ],
+  "fovy": 58.214,
+  "azimuth": 1.175,
+  "elevation": 0.9168,
+  "distance": 1.1053
+ },
+ "path": "hy_000605",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "8dcc68a30f0c700b6109b66ca993b51640c6494f5b9bc88ea3d94d3bb444906c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0008,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.2312,
+ "eef_max_step": 0.1128,
+ "grasp_success": false,
+ "finite": true
+}

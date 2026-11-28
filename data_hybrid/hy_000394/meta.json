@@ -1,0 +1,96 @@
+{
+ "seed": 394,
+ "asset_id": "nerve_conduction_tester",
+ "name_en": "nerve_conduction_tester",
+ "name_zh": "神经传导检测仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "scene": {
+  "scale": 0.12975,
+  "main_pos": [
+   -0.2316,
+   0.0013,
+   0.8
+  ],
+  "yaw": 1.3178,
+  "base": [
+   0.3,
+   0.0247,
+   0.8
+  ],
+  "bg_ids": [
+   "freezer_minus20",
+   "platelet_aggregometer"
+  ],
+  "op": [
+   0.1121,
+   0.0297,
+   0.818
+  ],
+  "op2": [
+   -0.0204,
+   -0.0483,
+   0.818
+  ],
+  "obj_src": [
+   0.1121,
+   0.0297,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0204,
+   -0.0483,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.61632,
+   0.8462,
+   1.95671
+  ],
+  "quat": [
+   0.34728,
+   0.16273,
+   0.39188,
+   0.83627
+  ],
+  "fovy": 48.064,
+  "azimuth": 0.7836,
+  "elevation": 0.6944,
+  "distance": 1.5576
+ },
+ "path": "hy_000394",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "dfce2e67173b4841ecc1d423100666b3d6e3dae6cfdb8c3c56937f3d3ec5bfa6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 1.1301,
+ "obj_lift": 0.0106,
+ "max_obj_step": 0.1684,
+ "max_track": 0.3543,
+ "eef_max_step": 0.352,
+ "grasp_success": true,
+ "finite": true
+}

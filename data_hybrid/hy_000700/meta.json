@@ -1,0 +1,93 @@
+{
+ "seed": 700,
+ "asset_id": "micro_balance",
+ "name_en": "micro_balance",
+ "name_zh": "十万分之一电子天平",
+ "archetype": "balance",
+ "robot_kind": "arm_scara",
+ "scene": {
+  "scale": 0.72499,
+  "main_pos": [
+   -0.2093,
+   0.0513,
+   0.8
+  ],
+  "yaw": -0.2732,
+  "base": [
+   0.1,
+   0.0,
+   0.925
+  ],
+  "bg_ids": [
+   "area_dose_monitoring_system",
+   "soil_sampler"
+  ],
+  "op": [
+   0.1238,
+   -0.0813,
+   0.818
+  ],
+  "op2": [
+   -0.0118,
+   -0.12,
+   0.818
+  ],
+  "obj_src": [
+   0.1238,
+   -0.0813,
+   0.826
+  ],
+  "obj_dst": [
+   -0.0118,
+   -0.12,
+   0.83
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.03615,
+   0.90347,
+   1.46804
+  ],
+  "quat": [
+   0.08678,
+   0.0498,
+   0.49526,
+   0.86296
+  ],
+  "fovy": 51.871,
+  "azimuth": 1.3704,
+  "elevation": 0.5288,
+  "distance": 1.0071
+ },
+ "path": "hy_000700",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 65,
+ "physics_frames": 65,
+ "state_sha256": "b14d2d87dbf428c25ed738539bf46f9c5b1e09b831a82246823776767bf0b31c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "obj_travel": 0.0006,
+ "obj_lift": -0.0003,
+ "max_obj_step": 0.0028,
+ "max_track": 0.1912,
+ "eef_max_step": 0.0782,
+ "grasp_success": false,
+ "finite": true
+}
