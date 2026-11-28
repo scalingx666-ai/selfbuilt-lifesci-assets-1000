@@ -1,0 +1,115 @@
+{
+ "seed": 715,
+ "asset_id": "uv_vis_spectrophotometer",
+ "name_en": "uv_vis_spectrophotometer",
+ "name_zh": "紫外-可见分光光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000715",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "948393521faa7e3aac4ca281e91ad8de6fc247605b3ea1a7865c0b1b7574dba4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1954,
+   -0.1209,
+   0.8
+  ],
+  "main_yaw": -2.219,
+  "main_scale": 0.10096,
+  "bg": [
+   {
+    "id": "infrared_thermometer",
+    "x": -0.2768,
+    "y": 0.0806,
+    "z": 0.7917,
+    "yaw": -1.2451,
+    "scale": 0.82523
+   },
+   {
+    "id": "humidity_logger",
+    "x": -0.3564,
+    "y": -0.1211,
+    "z": 0.7918,
+    "yaw": -1.6226,
+    "scale": 0.81774
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.39401,
+   -0.44456,
+   1.46813
+  ],
+  "quat": [
+   0.86484,
+   0.33764,
+   0.13512,
+   0.34611
+  ],
+  "fovy": 54.984,
+  "azimuth": -0.8094,
+  "elevation": 0.587,
+  "distance": 0.6341
+ },
+ "obj_src": [
+  0.053,
+  -0.0137,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0386,
+  -0.0779,
+  0.835
+ ],
+ "obj_travel": 0.11126,
+ "obj_final": [
+  -0.0378,
+  -0.078,
+  0.83496
+ ],
+ "obj_start": [
+  0.053,
+  -0.01371,
+  0.83493
+ ],
+ "obj_lift": 0.12441,
+ "max_obj_step": 0.02966,
+ "max_track": 0.03246,
+ "finite": true,
+ "state_min": -3.09964,
+ "state_max": 1.81585,
+ "eef_max_step": 0.03092,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0008,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00388,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

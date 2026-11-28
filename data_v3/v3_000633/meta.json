@@ -1,0 +1,113 @@
+{
+ "seed": 633,
+ "asset_id": "temp_humidity_chamber",
+ "name_en": "temp_humidity_chamber",
+ "name_zh": "高低温交变湿热试验箱",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000633",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a9dc37def701bc48c8dc844c052482c3556e8828c4ffe9a26d2cda15f21d6929",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3555,
+   -0.0496,
+   0.8
+  ],
+  "main_yaw": 1.7245,
+  "main_scale": 0.35891,
+  "bg": [
+   {
+    "id": "extraction_shaker",
+    "x": -0.1973,
+    "y": 0.1063,
+    "z": 0.8,
+    "yaw": 3.0849,
+    "scale": 0.16806
+   },
+   {
+    "id": "uv_vis_spectrophotometer",
+    "x": -0.2778,
+    "y": -0.2105,
+    "z": 0.8,
+    "yaw": -2.5817,
+    "scale": 0.06731
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.05997,
+   0.94884,
+   1.89708
+  ],
+  "quat": [
+   -0.04013,
+   -0.01557,
+   0.36148,
+   0.93139
+  ],
+  "fovy": 40.56,
+  "azimuth": 1.6569,
+  "elevation": 0.592,
+  "distance": 1.1114
+ },
+ "obj_src": [
+  0.1319,
+  0.0923,
+  0.835
+ ],
+ "obj_dst": [
+  0.001,
+  0.0773,
+  0.835
+ ],
+ "obj_travel": 0.13105,
+ "obj_final": [
+  0.00171,
+  0.07727,
+  0.83493
+ ],
+ "obj_start": [
+  0.1319,
+  0.09229,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03066,
+ "max_track": 0.01046,
+ "finite": true,
+ "state_min": -0.33891,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03111,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00071,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

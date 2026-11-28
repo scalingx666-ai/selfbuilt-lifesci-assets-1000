@@ -1,0 +1,115 @@
+{
+ "seed": 755,
+ "asset_id": "heat_transfer_coefficient_meter",
+ "name_en": "heat_transfer_coefficient_meter",
+ "name_zh": "传热系数测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000755",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "68c963b86ee78d8627d82cb903a322630cf200e6d9ab91b2a8e4e9f6f5bab067",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2888,
+   -0.0275,
+   0.8
+  ],
+  "main_yaw": 2.7025,
+  "main_scale": 0.34475,
+  "bg": [
+   {
+    "id": "antiglobulin_test_system",
+    "x": -0.1952,
+    "y": 0.1609,
+    "z": 0.8,
+    "yaw": 0.1901,
+    "scale": 0.20439
+   },
+   {
+    "id": "rapid_test_reader",
+    "x": -0.2136,
+    "y": -0.2218,
+    "z": 0.7913,
+    "yaw": -1.8582,
+    "scale": 0.87233
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.19139,
+   0.60252,
+   1.38434
+  ],
+  "quat": [
+   -0.16393,
+   -0.07574,
+   0.41255,
+   0.89286
+  ],
+  "fovy": 53.024,
+  "azimuth": 1.9339,
+  "elevation": 0.4353,
+  "distance": 0.675
+ },
+ "obj_src": [
+  0.098,
+  0.0761,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0051,
+  0.0686,
+  0.835
+ ],
+ "obj_travel": 0.10203,
+ "obj_final": [
+  -0.0038,
+  0.06912,
+  0.83493
+ ],
+ "obj_start": [
+  0.09799,
+  0.07611,
+  0.83493
+ ],
+ "obj_lift": 0.10244,
+ "max_obj_step": 0.02326,
+ "max_track": 0.02832,
+ "finite": true,
+ "state_min": -3.09988,
+ "state_max": 2.09703,
+ "eef_max_step": 0.02524,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00368,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

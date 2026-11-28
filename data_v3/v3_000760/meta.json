@@ -1,0 +1,115 @@
+{
+ "seed": 760,
+ "asset_id": "aging_test_chamber",
+ "name_en": "aging_test_chamber",
+ "name_zh": "老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000760",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "dd0e240fe7ebf10762ea442e7c8cfdda5cb1b99697bc4ae8c97d0a8e49283943",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.306,
+   -0.0513,
+   0.8
+  ],
+  "main_yaw": -0.4835,
+  "main_scale": 0.30175,
+  "bg": [
+   {
+    "id": "flow_cell_loader",
+    "x": -0.3586,
+    "y": 0.1881,
+    "z": 0.8,
+    "yaw": -0.8985,
+    "scale": 0.24663
+   },
+   {
+    "id": "hpv_genotyping_system",
+    "x": -0.1515,
+    "y": 0.1515,
+    "z": 0.8,
+    "yaw": 2.0261,
+    "scale": 0.14369
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83745,
+   -0.02036,
+   1.54441
+  ],
+  "quat": [
+   0.63453,
+   0.30863,
+   -0.30994,
+   -0.63723
+  ],
+  "fovy": 41.533,
+  "azimuth": 3.1374,
+  "elevation": 0.3864,
+  "distance": 0.922
+ },
+ "obj_src": [
+  0.0997,
+  -0.0065,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0274,
+  -0.0132,
+  0.835
+ ],
+ "obj_travel": 0.1259,
+ "obj_final": [
+  -0.02603,
+  -0.01278,
+  0.83497
+ ],
+ "obj_start": [
+  0.09971,
+  -0.0065,
+  0.83493
+ ],
+ "obj_lift": 0.10152,
+ "max_obj_step": 0.02281,
+ "max_track": 0.02819,
+ "finite": true,
+ "state_min": -3.09978,
+ "state_max": 2.24697,
+ "eef_max_step": 0.02563,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00143,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00353,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

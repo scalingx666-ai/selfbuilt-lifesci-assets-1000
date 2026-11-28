@@ -1,0 +1,113 @@
+{
+ "seed": 653,
+ "asset_id": "confocal_raman_microscope",
+ "name_en": "confocal_raman_microscope",
+ "name_zh": "共聚焦拉曼显微镜",
+ "archetype": "microscope",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000653",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "56dff9c8d5118245e1a2f54097b9192bec83f81779dc71f95ba40e333aa84009",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3591,
+   -0.1545,
+   0.8
+  ],
+  "main_yaw": 0.6285,
+  "main_scale": 0.39564,
+  "bg": [
+   {
+    "id": "glycated_hemoglobin_analyzer",
+    "x": -0.3857,
+    "y": 0.2394,
+    "z": 0.8,
+    "yaw": -0.9004,
+    "scale": 0.09207
+   },
+   {
+    "id": "curtain_wall_tester",
+    "x": -0.2795,
+    "y": 0.1459,
+    "z": 0.8,
+    "yaw": -0.7114,
+    "scale": 0.08121
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.20852,
+   -1.01154,
+   1.84458
+  ],
+  "quat": [
+   0.91394,
+   0.39128,
+   0.04242,
+   0.09909
+  ],
+  "fovy": 39.732,
+  "azimuth": -1.3548,
+  "elevation": 0.5057,
+  "distance": 1.138
+ },
+ "obj_src": [
+  0.0743,
+  0.0367,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0346,
+  -0.0387,
+  0.835
+ ],
+ "obj_travel": 0.13205,
+ "obj_final": [
+  -0.03435,
+  -0.03834,
+  0.83493
+ ],
+ "obj_start": [
+  0.07429,
+  0.03671,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03068,
+ "max_track": 0.03457,
+ "finite": true,
+ "state_min": -0.35062,
+ "state_max": 1.09022,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00043,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 681,
+ "asset_id": "anemometer",
+ "name_en": "anemometer",
+ "name_zh": "风速计",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_000681",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0c52aff1b825a2972a7ca4a07a33a3363b688f3ff81227597253711cdfaaa56f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2133,
+   0.18,
+   0.7825
+  ],
+  "main_yaw": -1.2073,
+  "main_scale": 1.75367,
+  "bg": [
+   {
+    "id": "chromatography_system",
+    "x": -0.1554,
+    "y": -0.1117,
+    "z": 0.8,
+    "yaw": 1.113,
+    "scale": 0.07204
+   },
+   {
+    "id": "gamma_camera_spect",
+    "x": -0.2856,
+    "y": -0.2353,
+    "z": 0.8,
+    "yaw": 1.8646,
+    "scale": 0.07781
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.55567,
+   -0.37151,
+   1.53341
+  ],
+  "quat": [
+   0.80951,
+   0.35055,
+   -0.18715,
+   -0.43218
+  ],
+  "fovy": 47.763,
+  "azimuth": -2.5516,
+  "elevation": 0.4954,
+  "distance": 0.7637
+ },
+ "obj_src": [
+  0.0549,
+  -0.1184,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0462,
+  -0.0524,
+  0.835
+ ],
+ "obj_travel": 0.1202,
+ "obj_final": [
+  -0.04606,
+  -0.0532,
+  0.83493
+ ],
+ "obj_start": [
+  0.05491,
+  -0.11841,
+  0.83493
+ ],
+ "obj_lift": 0.06407,
+ "max_obj_step": 0.02072,
+ "max_track": 0.02302,
+ "finite": true,
+ "state_min": -2.37648,
+ "state_max": 0.0451,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00081,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

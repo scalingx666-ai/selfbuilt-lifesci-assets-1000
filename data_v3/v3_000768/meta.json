@@ -1,0 +1,113 @@
+{
+ "seed": 768,
+ "asset_id": "spatial_transcriptomics_slicer",
+ "name_en": "spatial_transcriptomics_slicer",
+ "name_zh": "空间转录组切片处理设备",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000768",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "32499225ed61a67ae73f59e061a3bf933418a741ecc93ea73f737594a6e5dd3b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2942,
+   0.2022,
+   0.8
+  ],
+  "main_yaw": 0.5046,
+  "main_scale": 0.45266,
+  "bg": [
+   {
+    "id": "tissue_processor",
+    "x": -0.2924,
+    "y": -0.2198,
+    "z": 0.8,
+    "yaw": -2.7293,
+    "scale": 0.07916
+   },
+   {
+    "id": "liquid_handler",
+    "x": -0.3364,
+    "y": -0.0519,
+    "z": 0.8,
+    "yaw": 0.3368,
+    "scale": 0.19121
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67805,
+   -0.49135,
+   1.37386
+  ],
+  "quat": [
+   0.78481,
+   0.45036,
+   0.2119,
+   0.36926
+  ],
+  "fovy": 46.038,
+  "azimuth": -0.6912,
+  "elevation": 0.2219,
+  "distance": 0.8734
+ },
+ "obj_src": [
+  0.0871,
+  0.0371,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0063,
+  -0.0322,
+  0.835
+ ],
+ "obj_travel": 0.11604,
+ "obj_final": [
+  -0.00601,
+  -0.03213,
+  0.83494
+ ],
+ "obj_start": [
+  0.0871,
+  0.03711,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00749,
+ "finite": true,
+ "state_min": -0.3434,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00029,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

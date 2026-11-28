@@ -1,0 +1,113 @@
+{
+ "seed": 668,
+ "asset_id": "glove_box",
+ "name_en": "glove_box",
+ "name_zh": "厌氧手套箱",
+ "archetype": "glovebox",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000668",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4bbd131b7353c71a1d0cea0bed0f709a77bcc8e1229774dfe44cac48a083985d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2163,
+   -0.1934,
+   0.8
+  ],
+  "main_yaw": 0.8923,
+  "main_scale": 0.233,
+  "bg": [
+   {
+    "id": "small_animal_echocardiography",
+    "x": -0.3935,
+    "y": 0.1248,
+    "z": 0.8,
+    "yaw": 1.898,
+    "scale": 0.08135
+   },
+   {
+    "id": "nerve_conduction_tester",
+    "x": -0.2226,
+    "y": 0.1457,
+    "z": 0.8,
+    "yaw": 0.7816,
+    "scale": 0.07493
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76906,
+   -0.13813,
+   1.72307
+  ],
+  "quat": [
+   0.70913,
+   0.27118,
+   0.23247,
+   0.60791
+  ],
+  "fovy": 43.006,
+  "azimuth": -0.1534,
+  "elevation": 0.6046,
+  "distance": 0.9074
+ },
+ "obj_src": [
+  0.0691,
+  0.049,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0277,
+  0.0482,
+  0.835
+ ],
+ "obj_travel": 0.09542,
+ "obj_final": [
+  -0.02633,
+  0.04837,
+  0.83494
+ ],
+ "obj_start": [
+  0.06909,
+  0.04899,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.02238,
+ "finite": true,
+ "state_min": -0.35056,
+ "state_max": 0.70705,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00138,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

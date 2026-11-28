@@ -1,0 +1,113 @@
+{
+ "seed": 643,
+ "asset_id": "centrifuge_aliquoter",
+ "name_en": "centrifuge_aliquoter",
+ "name_zh": "样本离心分杯一体机",
+ "archetype": "analyzer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000643",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1cc4fa609f17eb0491fab5a2bb74d66ef73407bd8e0de0f93f47ff58b7ab1ade",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2444,
+   0.1117,
+   0.8
+  ],
+  "main_yaw": -2.6654,
+  "main_scale": 0.147,
+  "bg": [
+   {
+    "id": "micromanipulator",
+    "x": -0.3803,
+    "y": -0.1161,
+    "z": 0.8,
+    "yaw": -1.4654,
+    "scale": 0.34962
+   },
+   {
+    "id": "culture_flask",
+    "x": -0.2087,
+    "y": -0.186,
+    "z": 0.8,
+    "yaw": -0.9299,
+    "scale": 1.02076
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79025,
+   -0.10737,
+   1.75193
+  ],
+  "quat": [
+   0.73081,
+   0.27548,
+   0.22028,
+   0.58439
+  ],
+  "fovy": 44.265,
+  "azimuth": -0.2217,
+  "elevation": 0.6167,
+  "distance": 0.9231
+ },
+ "obj_src": [
+  0.144,
+  0.0612,
+  0.835
+ ],
+ "obj_dst": [
+  0.023,
+  0.0601,
+  0.835
+ ],
+ "obj_travel": 0.12081,
+ "obj_final": [
+  0.02319,
+  0.06008,
+  0.83493
+ ],
+ "obj_start": [
+  0.14399,
+  0.06121,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00969,
+ "finite": true,
+ "state_min": -0.31618,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00019,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

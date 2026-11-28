@@ -1,0 +1,114 @@
+{
+ "seed": 737,
+ "asset_id": "kidney_function_module",
+ "name_en": "kidney_function_module",
+ "name_zh": "肾功能检测模块",
+ "archetype": "analyzer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000737",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f5c225efd2a6b5a50da4791cc3fc408de06e341bdceba60dad27c94bfb9bdafe",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2902,
+   0.1589,
+   0.8
+  ],
+  "main_yaw": -2.1868,
+  "main_scale": 0.12106,
+  "bg": [
+   {
+    "id": "hotplate_magnetic_stirrer",
+    "x": -0.2566,
+    "y": -0.0446,
+    "z": 0.8,
+    "yaw": 0.8224,
+    "scale": 0.20425
+   },
+   {
+    "id": "evaporative_light_scattering_detector",
+    "x": -0.2448,
+    "y": -0.1909,
+    "z": 0.8,
+    "yaw": -0.2699,
+    "scale": 0.09161
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57688,
+   -0.89459,
+   1.57117
+  ],
+  "quat": [
+   0.84472,
+   0.46798,
+   0.12586,
+   0.22717
+  ],
+  "fovy": 40.243,
+  "azimuth": -1.0454,
+  "elevation": 0.2577,
+  "distance": 1.1179
+ },
+ "obj_src": [
+  0.128,
+  -0.0091,
+  0.835
+ ],
+ "obj_dst": [
+  0.0009,
+  -0.0314,
+  0.835
+ ],
+ "obj_travel": 0.12977,
+ "obj_final": [
+  -0.00018,
+  -0.02928,
+  0.83495
+ ],
+ "obj_start": [
+  0.12801,
+  -0.0091,
+  0.83493
+ ],
+ "obj_lift": 0.12109,
+ "max_obj_step": 0.02631,
+ "max_track": 0.03158,
+ "finite": true,
+ "state_min": -3.09965,
+ "state_max": 2.09495,
+ "eef_max_step": 0.02964,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00238,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

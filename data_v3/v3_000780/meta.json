@@ -1,0 +1,115 @@
+{
+ "seed": 780,
+ "asset_id": "raman_spectrometer",
+ "name_en": "raman_spectrometer",
+ "name_zh": "拉曼光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000780",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "21447ea02eca4a6e4bbd332c7337e7dd54249f677441aa2d9bc81fb4ed1cbc48",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3292,
+   0.0412,
+   0.8
+  ],
+  "main_yaw": 0.4976,
+  "main_scale": 0.10855,
+  "bg": [
+   {
+    "id": "qc_beads",
+    "x": -0.2002,
+    "y": -0.1456,
+    "z": 0.8,
+    "yaw": -2.7842,
+    "scale": 0.76266
+   },
+   {
+    "id": "labeler_2",
+    "x": -0.3662,
+    "y": 0.2309,
+    "z": 0.8,
+    "yaw": 1.9662,
+    "scale": 0.23552
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47637,
+   -0.65638,
+   1.39219
+  ],
+  "quat": [
+   0.83076,
+   0.47063,
+   0.14651,
+   0.25862
+  ],
+  "fovy": 46.616,
+  "azimuth": -0.9672,
+  "elevation": 0.235,
+  "distance": 0.853
+ },
+ "obj_src": [
+  0.0726,
+  0.0478,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0214,
+  0.046,
+  0.835
+ ],
+ "obj_travel": 0.09335,
+ "obj_final": [
+  -0.02074,
+  0.04659,
+  0.83495
+ ],
+ "obj_start": [
+  0.0726,
+  0.04779,
+  0.83493
+ ],
+ "obj_lift": 0.12416,
+ "max_obj_step": 0.02934,
+ "max_track": 0.03236,
+ "finite": true,
+ "state_min": -0.9678,
+ "state_max": 3.09965,
+ "eef_max_step": 0.03072,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00088,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00441,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

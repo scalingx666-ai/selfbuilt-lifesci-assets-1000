@@ -1,0 +1,114 @@
+{
+ "seed": 642,
+ "asset_id": "multiplex_pcr_chip_reader",
+ "name_en": "multiplex_pcr_chip_reader",
+ "name_zh": "多重 PCR 芯片检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000642",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bd9a2428373cf7f2f35a3855a958693b3831203aca14dec44cae2e6a8056ff19",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3669,
+   -0.1222,
+   0.8
+  ],
+  "main_yaw": 0.2097,
+  "main_scale": 0.32878,
+  "bg": [
+   {
+    "id": "ultrapure_water_system",
+    "x": -0.1759,
+    "y": -0.1655,
+    "z": 0.8,
+    "yaw": -1.3776,
+    "scale": 0.08849
+   },
+   {
+    "id": "sequencing_reagent_kit",
+    "x": -0.2855,
+    "y": 0.1927,
+    "z": 0.8,
+    "yaw": 0.1503,
+    "scale": 0.17323
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.41813,
+   -0.58622,
+   1.79128
+  ],
+  "quat": [
+   0.89302,
+   0.28622,
+   0.10599,
+   0.33069
+  ],
+  "fovy": 47.327,
+  "azimuth": -0.8615,
+  "elevation": 0.7456,
+  "distance": 0.8913
+ },
+ "obj_src": [
+  0.0801,
+  -0.0899,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0467,
+  -0.0966,
+  0.835
+ ],
+ "obj_travel": 0.12876,
+ "obj_final": [
+  -0.04859,
+  -0.09432,
+  0.835
+ ],
+ "obj_start": [
+  0.08009,
+  -0.08991,
+  0.83493
+ ],
+ "obj_lift": 0.13885,
+ "max_obj_step": 0.02989,
+ "max_track": 0.04638,
+ "finite": true,
+ "state_min": -2.3996,
+ "state_max": 3.1,
+ "eef_max_step": 0.03582,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00296,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

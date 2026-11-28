@@ -1,0 +1,116 @@
+{
+ "seed": 694,
+ "asset_id": "laminar_flow_hood",
+ "name_en": "laminar_flow_hood",
+ "name_zh": "生物安全柜内层流罩",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000694",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "87519dee6e307632decaaedb653f30a3352becf4561d3ab98852e603034ec3ed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3118,
+   -0.0321,
+   0.8
+  ],
+  "main_yaw": 0.9035,
+  "main_scale": 0.13514,
+  "bg": [
+   {
+    "id": "dexa_bone_densitometer",
+    "x": -0.3877,
+    "y": 0.1995,
+    "z": 0.8,
+    "yaw": -2.4112,
+    "scale": 0.06101
+   },
+   {
+    "id": "pesticide_residue_analyzer",
+    "x": -0.1528,
+    "y": 0.1378,
+    "z": 0.8,
+    "yaw": -1.4678,
+    "scale": 0.07161
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6929,
+   0.22238,
+   1.45498
+  ],
+  "quat": [
+   0.49891,
+   0.24074,
+   0.36181,
+   0.74982
+  ],
+  "fovy": 52.947,
+  "azimuth": 0.3966,
+  "elevation": 0.3941,
+  "distance": 0.7836
+ },
+ "obj_src": [
+  0.1292,
+  -0.1018,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0154,
+  -0.1182,
+  0.835
+ ],
+ "obj_travel": 0.14156,
+ "obj_final": [
+  -0.01144,
+  -0.11774,
+  0.83493
+ ],
+ "obj_start": [
+  0.12922,
+  -0.10178,
+  0.83494
+ ],
+ "obj_lift": 0.12277,
+ "max_obj_step": 0.02707,
+ "max_track": 0.03498,
+ "finite": true,
+ "state_min": -2.27223,
+ "state_max": 1.93956,
+ "eef_max_step": 0.03156,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00399,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00299,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

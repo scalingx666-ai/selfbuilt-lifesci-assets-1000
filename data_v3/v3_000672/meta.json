@@ -1,0 +1,114 @@
+{
+ "seed": 672,
+ "asset_id": "integrating_sphere",
+ "name_en": "integrating_sphere",
+ "name_zh": "积分球",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000672",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "44011d21bfcb1e75159c3541a499ab6c59736f40b1490f3bf6ae04b5483db350",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3626,
+   0.1351,
+   0.8
+  ],
+  "main_yaw": 0.8106,
+  "main_scale": 0.122,
+  "bg": [
+   {
+    "id": "hardness_tester",
+    "x": -0.3427,
+    "y": -0.1143,
+    "z": 0.8,
+    "yaw": -1.3529,
+    "scale": 0.20233
+   },
+   {
+    "id": "asphalt_mixing_plant",
+    "x": -0.2027,
+    "y": 0.2283,
+    "z": 0.8,
+    "yaw": -1.6206,
+    "scale": 0.0646
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56578,
+   -0.6938,
+   2.07105
+  ],
+  "quat": [
+   0.89943,
+   0.31037,
+   0.10038,
+   0.29091
+  ],
+  "fovy": 43.132,
+  "azimuth": -0.9452,
+  "elevation": 0.6887,
+  "distance": 1.1933
+ },
+ "obj_src": [
+  0.1477,
+  0.0285,
+  0.835
+ ],
+ "obj_dst": [
+  0.0198,
+  0.0058,
+  0.835
+ ],
+ "obj_travel": 0.1309,
+ "obj_final": [
+  0.01842,
+  0.00799,
+  0.83495
+ ],
+ "obj_start": [
+  0.1477,
+  0.0285,
+  0.83493
+ ],
+ "obj_lift": 0.11939,
+ "max_obj_step": 0.02489,
+ "max_track": 0.03467,
+ "finite": true,
+ "state_min": -3.09982,
+ "state_max": 2.2285,
+ "eef_max_step": 0.02905,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00259,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

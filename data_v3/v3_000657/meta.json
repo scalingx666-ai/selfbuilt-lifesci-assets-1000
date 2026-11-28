@@ -1,0 +1,114 @@
+{
+ "seed": 657,
+ "asset_id": "live_cell_imaging_system",
+ "name_en": "live_cell_imaging_system",
+ "name_zh": "视频活细胞成像系统",
+ "archetype": "microscope",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000657",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "26935de4983c6bef86d9fec0762e9ae93b5f3bb31cb3f2358c061eaac863fc0b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2327,
+   0.1606,
+   0.8
+  ],
+  "main_yaw": 1.171,
+  "main_scale": 0.40587,
+  "bg": [
+   {
+    "id": "cryostat",
+    "x": -0.1972,
+    "y": 0.0161,
+    "z": 0.8,
+    "yaw": -1.3851,
+    "scale": 0.06065
+   },
+   {
+    "id": "capsule_filling_machine",
+    "x": -0.187,
+    "y": -0.1818,
+    "z": 0.8,
+    "yaw": 2.4397,
+    "scale": 0.23973
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.63699,
+   0.47391,
+   1.81207
+  ],
+  "quat": [
+   -0.43485,
+   -0.16336,
+   0.31142,
+   0.829
+  ],
+  "fovy": 40.269,
+  "azimuth": 2.537,
+  "elevation": 0.6196,
+  "distance": 0.9854
+ },
+ "obj_src": [
+  0.0609,
+  -0.0232,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0361,
+  -0.0858,
+  0.835
+ ],
+ "obj_travel": 0.11754,
+ "obj_final": [
+  -0.03949,
+  -0.08432,
+  0.83499
+ ],
+ "obj_start": [
+  0.06089,
+  -0.02318,
+  0.83493
+ ],
+ "obj_lift": 0.1395,
+ "max_obj_step": 0.03134,
+ "max_track": 0.04423,
+ "finite": true,
+ "state_min": -2.32253,
+ "state_max": 3.10011,
+ "eef_max_step": 0.03593,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0037,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

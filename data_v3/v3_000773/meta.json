@@ -1,0 +1,113 @@
+{
+ "seed": 773,
+ "asset_id": "ultrasonic_cleaner",
+ "name_en": "ultrasonic_cleaner",
+ "name_zh": "超声波清洗器",
+ "archetype": "washer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000773",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "910e7f13e860ad35f400a4fdb4a67eb8f3d2b6d4f15feb71d03b8a4c39ea57a3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2847,
+   -0.0023,
+   0.8
+  ],
+  "main_yaw": 2.3611,
+  "main_scale": 0.14918,
+  "bg": [
+   {
+    "id": "electronic_balance",
+    "x": -0.2125,
+    "y": -0.2056,
+    "z": 0.8,
+    "yaw": -2.9592,
+    "scale": 0.47877
+   },
+   {
+    "id": "refractometer",
+    "x": -0.3252,
+    "y": 0.2004,
+    "z": 0.8,
+    "yaw": 2.2272,
+    "scale": 0.18287
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.40425,
+   0.60546,
+   1.61785
+  ],
+  "quat": [
+   0.24695,
+   0.10017,
+   0.3623,
+   0.89315
+  ],
+  "fovy": 47.521,
+  "azimuth": 1.0313,
+  "elevation": 0.5538,
+  "distance": 0.8253
+ },
+ "obj_src": [
+  0.1456,
+  0.0469,
+  0.835
+ ],
+ "obj_dst": [
+  0.0137,
+  -0.0317,
+  0.835
+ ],
+ "obj_travel": 0.15283,
+ "obj_final": [
+  0.01453,
+  -0.03173,
+  0.83493
+ ],
+ "obj_start": [
+  0.14559,
+  0.04689,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03066,
+ "max_track": 0.01056,
+ "finite": true,
+ "state_min": -0.3263,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00083,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

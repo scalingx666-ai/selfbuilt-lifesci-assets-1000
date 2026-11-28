@@ -1,0 +1,116 @@
+{
+ "seed": 744,
+ "asset_id": "heavy_metal_detector",
+ "name_en": "heavy_metal_detector",
+ "name_zh": "重金属检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000744",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3ce0e481e8d854aa2852ed326b6f52059550916a2487f02ec542f82b3ae40530",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3155,
+   0.0027,
+   0.8
+  ],
+  "main_yaw": -1.6053,
+  "main_scale": 0.38111,
+  "bg": [
+   {
+    "id": "bioluminescence_tomography_system",
+    "x": -0.3249,
+    "y": 0.2171,
+    "z": 0.8,
+    "yaw": -2.7053,
+    "scale": 0.06131
+   },
+   {
+    "id": "sediment_thickness_profiler",
+    "x": -0.1944,
+    "y": -0.2292,
+    "z": 0.8,
+    "yaw": 2.0639,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.35446,
+   0.65461,
+   1.56325
+  ],
+  "quat": [
+   -0.23851,
+   -0.10671,
+   0.39418,
+   0.8811
+  ],
+  "fovy": 51.241,
+  "azimuth": 2.0995,
+  "elevation": 0.4655,
+  "distance": 0.8658
+ },
+ "obj_src": [
+  0.1324,
+  -0.0481,
+  0.835
+ ],
+ "obj_dst": [
+  0.0264,
+  -0.0444,
+  0.835
+ ],
+ "obj_travel": 0.10315,
+ "obj_final": [
+  0.02939,
+  -0.04264,
+  0.83493
+ ],
+ "obj_start": [
+  0.1324,
+  -0.04809,
+  0.83493
+ ],
+ "obj_lift": 0.10119,
+ "max_obj_step": 0.02253,
+ "max_track": 0.03044,
+ "finite": true,
+ "state_min": -3.01205,
+ "state_max": 2.6227,
+ "eef_max_step": 0.02499,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00347,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00493,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

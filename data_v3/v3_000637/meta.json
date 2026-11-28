@@ -1,0 +1,114 @@
+{
+ "seed": 637,
+ "asset_id": "supercritical_fluid_chromatograph",
+ "name_en": "supercritical_fluid_chromatograph",
+ "name_zh": "超临界流体色谱仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000637",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "cad15a747db50582bc3237509f9d4fa0b826f348f653735aa0e11d7276460ca2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1705,
+   -0.2078,
+   0.8
+  ],
+  "main_yaw": -1.9865,
+  "main_scale": 0.0858,
+  "bg": [
+   {
+    "id": "live_cell_imaging_system",
+    "x": -0.3834,
+    "y": -0.2275,
+    "z": 0.8,
+    "yaw": 2.7927,
+    "scale": 0.27058
+   },
+   {
+    "id": "analyzer_pure_water_unit",
+    "x": -0.179,
+    "y": 0.2104,
+    "z": 0.8,
+    "yaw": -0.6633,
+    "scale": 0.09272
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67151,
+   -0.27421,
+   1.31156
+  ],
+  "quat": [
+   0.71575,
+   0.40197,
+   0.27963,
+   0.49792
+  ],
+  "fovy": 48.415,
+  "azimuth": -0.3552,
+  "elevation": 0.2439,
+  "distance": 0.7043
+ },
+ "obj_src": [
+  0.0421,
+  0.0415,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0487,
+  0.0114,
+  0.835
+ ],
+ "obj_travel": 0.10039,
+ "obj_final": [
+  -0.05295,
+  0.00919,
+  0.83496
+ ],
+ "obj_start": [
+  0.0421,
+  0.04149,
+  0.83493
+ ],
+ "obj_lift": 0.14737,
+ "max_obj_step": 0.03402,
+ "max_track": 0.03893,
+ "finite": true,
+ "state_min": -3.09957,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03586,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00479,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00517,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

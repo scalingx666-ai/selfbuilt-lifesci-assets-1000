@@ -1,0 +1,113 @@
+{
+ "seed": 673,
+ "asset_id": "fluorescence_microplate_reader",
+ "name_en": "fluorescence_microplate_reader",
+ "name_zh": "荧光酶标仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000673",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "80f3d74b6446b8b476573b2f2929f4c9d83c10045b15e30210cb63f5c4c3f38a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2135,
+   -0.1528,
+   0.8
+  ],
+  "main_yaw": 1.108,
+  "main_scale": 0.4155,
+  "bg": [
+   {
+    "id": "evaporative_light_scattering_detector",
+    "x": -0.2514,
+    "y": 0.2173,
+    "z": 0.8,
+    "yaw": -1.5192,
+    "scale": 0.09161
+   },
+   {
+    "id": "colony_counter",
+    "x": -0.3549,
+    "y": 0.0557,
+    "z": 0.8,
+    "yaw": -0.6219,
+    "scale": 0.20735
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68727,
+   -0.163,
+   1.59045
+  ],
+  "quat": [
+   0.72087,
+   0.28489,
+   0.23222,
+   0.58759
+  ],
+  "fovy": 46.815,
+  "azimuth": -0.203,
+  "elevation": 0.5764,
+  "distance": 0.7947
+ },
+ "obj_src": [
+  0.0901,
+  0.0623,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0378,
+  -0.0242,
+  0.835
+ ],
+ "obj_travel": 0.15368,
+ "obj_final": [
+  -0.03658,
+  -0.02472,
+  0.83494
+ ],
+ "obj_start": [
+  0.09009,
+  0.06229,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.03968,
+ "finite": true,
+ "state_min": -1.25042,
+ "state_max": 0.13901,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00132,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 636,
+ "asset_id": "chemiluminescence_imager",
+ "name_en": "chemiluminescence_imager",
+ "name_zh": "化学发光成像仪",
+ "archetype": "optical",
+ "robot_kind": "arm_scara",
+ "path": "v3_000636",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "86a6809ffa38d189050d336f2bb93e2f268cb12d4900a2d32eff7b2713b92195",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3599,
+   0.0423,
+   0.8
+  ],
+  "main_yaw": -2.5361,
+  "main_scale": 0.1139,
+  "bg": [
+   {
+    "id": "uv_aging_chamber",
+    "x": -0.1849,
+    "y": 0.2081,
+    "z": 0.8,
+    "yaw": -1.9309,
+    "scale": 0.22111
+   },
+   {
+    "id": "vitamin_analyzer",
+    "x": -0.166,
+    "y": -0.2245,
+    "z": 0.8,
+    "yaw": -3.1099,
+    "scale": 0.07074
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64713,
+   0.2613,
+   1.88484
+  ],
+  "quat": [
+   0.507,
+   0.16564,
+   -0.26269,
+   -0.80406
+  ],
+  "fovy": 45.424,
+  "azimuth": 2.696,
+  "elevation": 0.7311,
+  "distance": 0.9419
+ },
+ "obj_src": [
+  0.1058,
+  -0.0968,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0185,
+  -0.1093,
+  0.835
+ ],
+ "obj_travel": 0.1255,
+ "obj_final": [
+  -0.01896,
+  -0.11036,
+  0.83493
+ ],
+ "obj_start": [
+  0.10581,
+  -0.09678,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.0207,
+ "max_track": 0.04383,
+ "finite": true,
+ "state_min": -2.48764,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00115,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 675,
+ "asset_id": "digestion_unit",
+ "name_en": "digestion_unit",
+ "name_zh": "消解仪",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000675",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4fed59e53754dd0ebc1a5df4f57c982edfb22319cf405366498366d9b5584bc0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.29,
+   -0.0112,
+   0.8
+  ],
+  "main_yaw": 2.9566,
+  "main_scale": 0.32033,
+  "bg": [
+   {
+    "id": "arthroscopy_system",
+    "x": -0.2495,
+    "y": 0.2372,
+    "z": 0.8,
+    "yaw": 1.9008,
+    "scale": 0.08531
+   },
+   {
+    "id": "stereo_microscope",
+    "x": -0.1738,
+    "y": -0.2325,
+    "z": 0.8,
+    "yaw": -2.8477,
+    "scale": 0.2875
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84143,
+   0.26208,
+   1.53503
+  ],
+  "quat": [
+   0.50704,
+   0.25856,
+   -0.37352,
+   -0.73249
+  ],
+  "fovy": 39.504,
+  "azimuth": 2.7818,
+  "elevation": 0.3404,
+  "distance": 0.9635
+ },
+ "obj_src": [
+  0.0618,
+  -0.1296,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0375,
+  -0.0546,
+  0.835
+ ],
+ "obj_travel": 0.1274,
+ "obj_final": [
+  -0.04037,
+  -0.0535,
+  0.83496
+ ],
+ "obj_start": [
+  0.06181,
+  -0.1296,
+  0.83493
+ ],
+ "obj_lift": 0.14232,
+ "max_obj_step": 0.03305,
+ "max_track": 0.04113,
+ "finite": true,
+ "state_min": -2.24556,
+ "state_max": 3.09956,
+ "eef_max_step": 0.03606,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00307,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0045,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

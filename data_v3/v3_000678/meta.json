@@ -1,0 +1,113 @@
+{
+ "seed": 678,
+ "asset_id": "sequencing_reagent_kit",
+ "name_en": "sequencing_reagent_kit",
+ "name_zh": "测序试剂盒",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000678",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6e10e1beda0b3909e7c37fd0a6800e7208abe182031f7b6f236835834fc1d576",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3733,
+   0.0644,
+   0.8
+  ],
+  "main_yaw": 0.9489,
+  "main_scale": 0.32221,
+  "bg": [
+   {
+    "id": "frozen_section_microtome",
+    "x": -0.2055,
+    "y": 0.1184,
+    "z": 0.8,
+    "yaw": -2.7557,
+    "scale": 0.07675
+   },
+   {
+    "id": "glassware_verification_system",
+    "x": -0.2538,
+    "y": -0.1886,
+    "z": 0.8,
+    "yaw": -1.5113,
+    "scale": 0.12372
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.02184,
+   0.01828,
+   1.55734
+  ],
+  "quat": [
+   0.6322,
+   0.33706,
+   -0.32822,
+   -0.61562
+  ],
+  "fovy": 41.305,
+  "azimuth": -3.115,
+  "elevation": 0.2963,
+  "distance": 1.0673
+ },
+ "obj_src": [
+  0.0831,
+  0.0859,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0155,
+  0.0313,
+  0.835
+ ],
+ "obj_travel": 0.11196,
+ "obj_final": [
+  -0.01463,
+  0.0313,
+  0.83494
+ ],
+ "obj_start": [
+  0.0831,
+  0.08591,
+  0.83493
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02207,
+ "max_track": 0.00788,
+ "finite": true,
+ "state_min": -0.35078,
+ "state_max": 0.13899,
+ "eef_max_step": 0.0224,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00087,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

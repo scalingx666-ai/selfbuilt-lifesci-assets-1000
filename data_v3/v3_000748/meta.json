@@ -1,0 +1,113 @@
+{
+ "seed": 748,
+ "asset_id": "gel_documentation_system",
+ "name_en": "gel_documentation_system",
+ "name_zh": "凝胶成像分析系统",
+ "archetype": "optical",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000748",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c6cd21c26dae9f0df89c68ed426395c86178a86a35ae7d854eb26adeaff47ee4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2545,
+   0.0034,
+   0.8
+  ],
+  "main_yaw": 0.6348,
+  "main_scale": 0.13553,
+  "bg": [
+   {
+    "id": "window_airtightness_tester",
+    "x": -0.3722,
+    "y": -0.2275,
+    "z": 0.8,
+    "yaw": -1.3131,
+    "scale": 0.09628
+   },
+   {
+    "id": "embryo_cryo_dewar",
+    "x": -0.2302,
+    "y": 0.1822,
+    "z": 0.8,
+    "yaw": -0.4641,
+    "scale": 0.23794
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.38771,
+   -0.62914,
+   1.35409
+  ],
+  "quat": [
+   0.83871,
+   0.46201,
+   -0.13909,
+   -0.2525
+  ],
+  "fovy": 49.631,
+  "azimuth": -2.1557,
+  "elevation": 0.2635,
+  "distance": 0.7521
+ },
+ "obj_src": [
+  0.0504,
+  -0.0813,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0432,
+  -0.0169,
+  0.835
+ ],
+ "obj_travel": 0.1099,
+ "obj_final": [
+  -0.03901,
+  -0.01738,
+  0.83493
+ ],
+ "obj_start": [
+  0.05038,
+  -0.0813,
+  0.83493
+ ],
+ "obj_lift": 0.12008,
+ "max_obj_step": 0.02635,
+ "max_track": 0.03902,
+ "finite": true,
+ "state_min": -1.23494,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02675,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00422,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 691,
+ "asset_id": "sweetener_preservative_detector",
+ "name_en": "sweetener_preservative_detector",
+ "name_zh": "甜蜜剂防腐剂检测设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000691",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "43065dfee2d1a3af9d1de31696cd86ed0f849048e8ba7bb05656bc1963092f60",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3685,
+   0.1361,
+   0.8
+  ],
+  "main_yaw": -0.2945,
+  "main_scale": 0.36313,
+  "bg": [
+   {
+    "id": "glove_box",
+    "x": -0.3569,
+    "y": -0.1535,
+    "z": 0.8,
+    "yaw": -2.7714,
+    "scale": 0.12664
+   },
+   {
+    "id": "auto_sampler_injector",
+    "x": -0.1798,
+    "y": -0.2211,
+    "z": 0.8,
+    "yaw": 1.5384,
+    "scale": 0.2453
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.85729,
+   0.43588,
+   1.45813
+  ],
+  "quat": [
+   -0.44725,
+   -0.25316,
+   0.42256,
+   0.74654
+  ],
+  "fovy": 43.245,
+  "azimuth": 2.6503,
+  "elevation": 0.2359,
+  "distance": 0.9633
+ },
+ "obj_src": [
+  0.076,
+  -0.0947,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0483,
+  -0.0653,
+  0.835
+ ],
+ "obj_travel": 0.12837,
+ "obj_final": [
+  -0.04899,
+  -0.0655,
+  0.83493
+ ],
+ "obj_start": [
+  0.07601,
+  -0.09471,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.03486,
+ "finite": true,
+ "state_min": -2.39371,
+ "state_max": 1.37663,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00072,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

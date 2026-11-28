@@ -1,0 +1,115 @@
+{
+ "seed": 775,
+ "asset_id": "metabolic_cage",
+ "name_en": "metabolic_cage",
+ "name_zh": "代谢笼",
+ "archetype": "rack",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000775",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "23a249ee77577e0463c71fd4876255d3260fdbb78187ed610db53c48418a2da2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3257,
+   0.0695,
+   0.8
+  ],
+  "main_yaw": 0.0062,
+  "main_scale": 0.47989,
+  "bg": [
+   {
+    "id": "mortar_mixer",
+    "x": -0.3555,
+    "y": -0.2355,
+    "z": 0.8,
+    "yaw": 0.0634,
+    "scale": 0.33244
+   },
+   {
+    "id": "penetration_resistance_device",
+    "x": -0.1998,
+    "y": 0.237,
+    "z": 0.8,
+    "yaw": 0.0349,
+    "scale": 0.25192
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.53008,
+   -0.55938,
+   1.52633
+  ],
+  "quat": [
+   0.84354,
+   0.41486,
+   -0.15053,
+   -0.30607
+  ],
+  "fovy": 44.61,
+  "azimuth": -2.2669,
+  "elevation": 0.3758,
+  "distance": 0.8805
+ },
+ "obj_src": [
+  0.0551,
+  0.0558,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0487,
+  0.1313,
+  0.835
+ ],
+ "obj_travel": 0.12976,
+ "obj_final": [
+  -0.05117,
+  0.13027,
+  0.83503
+ ],
+ "obj_start": [
+  0.0551,
+  0.05582,
+  0.83493
+ ],
+ "obj_lift": 0.11852,
+ "max_obj_step": 0.02725,
+ "max_track": 0.03635,
+ "finite": true,
+ "state_min": -3.09985,
+ "state_max": 0.14902,
+ "eef_max_step": 0.03149,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00268,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00472,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 733,
+ "asset_id": "sample_dilution_workstation",
+ "name_en": "sample_dilution_workstation",
+ "name_zh": "样本稀释工作站",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000733",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b6fef3c6843e00013c8ca47f328f99316a66a86d1c942e0a200f6e677649a1fa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2658,
+   0.0584,
+   0.8
+  ],
+  "main_yaw": 1.912,
+  "main_scale": 0.25511,
+  "bg": [
+   {
+    "id": "liquid_nitrogen_dewar",
+    "x": -0.3832,
+    "y": -0.2219,
+    "z": 0.8,
+    "yaw": -0.3777,
+    "scale": 0.1957
+   },
+   {
+    "id": "mic_mic_measurement_instrument",
+    "x": -0.1878,
+    "y": -0.2211,
+    "z": 0.8,
+    "yaw": 1.1626,
+    "scale": 0.19935
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.41723,
+   0.83555,
+   1.40259
+  ],
+  "quat": [
+   -0.22596,
+   -0.12853,
+   0.47741,
+   0.83934
+  ],
+  "fovy": 38.765,
+  "azimuth": 2.0968,
+  "elevation": 0.2309,
+  "distance": 0.9269
+ },
+ "obj_src": [
+  0.0997,
+  0.1239,
+  0.835
+ ],
+ "obj_dst": [
+  0.0091,
+  0.0386,
+  0.835
+ ],
+ "obj_travel": 0.12424,
+ "obj_final": [
+  0.00932,
+  0.03863,
+  0.83493
+ ],
+ "obj_start": [
+  0.09968,
+  0.1239,
+  0.83494
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00723,
+ "finite": true,
+ "state_min": -0.32775,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00023,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

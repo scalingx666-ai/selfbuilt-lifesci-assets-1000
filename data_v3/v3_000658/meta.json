@@ -1,0 +1,113 @@
+{
+ "seed": 658,
+ "asset_id": "molecular_prep_workstation",
+ "name_en": "molecular_prep_workstation",
+ "name_zh": "样本前处理工作站",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000658",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d8ce47ea55f81bdb423bf4a6417b7b81a7e538b4c84d57274661b5b705456542",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2398,
+   0.0156,
+   0.8
+  ],
+  "main_yaw": -3.0195,
+  "main_scale": 0.27307,
+  "bg": [
+   {
+    "id": "swab",
+    "x": -0.3431,
+    "y": 0.1916,
+    "z": 0.8,
+    "yaw": 3.1378,
+    "scale": 0.47038
+   },
+   {
+    "id": "servo_fatigue_testing_machine",
+    "x": -0.1558,
+    "y": -0.1399,
+    "z": 0.8,
+    "yaw": -2.1656,
+    "scale": 0.09791
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.2193,
+   0.5489,
+   1.42869
+  ],
+  "quat": [
+   0.1589,
+   0.06455,
+   0.3708,
+   0.91274
+  ],
+  "fovy": 54.235,
+  "azimuth": 1.2261,
+  "elevation": 0.5525,
+  "distance": 0.6467
+ },
+ "obj_src": [
+  0.0953,
+  0.032,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0224,
+  0.0757,
+  0.835
+ ],
+ "obj_travel": 0.1228,
+ "obj_final": [
+  -0.01945,
+  0.07569,
+  0.83494
+ ],
+ "obj_start": [
+  0.09532,
+  0.03199,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00916,
+ "finite": true,
+ "state_min": -0.35065,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00295,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

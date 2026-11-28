@@ -1,0 +1,113 @@
+{
+ "seed": 706,
+ "asset_id": "scanning_electron_microscope",
+ "name_en": "scanning_electron_microscope",
+ "name_zh": "扫描电镜",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000706",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bd28de5c31c8ffad8dbcc92888009835229fd576ffb932f10d7f79d6e40b2052",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2723,
+   -0.0496,
+   0.8
+  ],
+  "main_yaw": -0.4681,
+  "main_scale": 0.12207,
+  "bg": [
+   {
+    "id": "personal_dosimeter",
+    "x": -0.3416,
+    "y": -0.2048,
+    "z": 0.7928,
+    "yaw": 1.8653,
+    "scale": 0.71946
+   },
+   {
+    "id": "mosquito_lure_lamp",
+    "x": -0.1495,
+    "y": -0.1325,
+    "z": 0.8,
+    "yaw": 2.0338,
+    "scale": 0.09076
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.15984,
+   0.75542,
+   1.78094
+  ],
+  "quat": [
+   0.0919,
+   0.03594,
+   0.3624,
+   0.92679
+  ],
+  "fovy": 38.684,
+  "azimuth": 1.3731,
+  "elevation": 0.5856,
+  "distance": 0.9468
+ },
+ "obj_src": [
+  0.0934,
+  0.0182,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0166,
+  -0.0417,
+  0.835
+ ],
+ "obj_travel": 0.12656,
+ "obj_final": [
+  -0.01835,
+  -0.04126,
+  0.83493
+ ],
+ "obj_start": [
+  0.09339,
+  0.01818,
+  0.83494
+ ],
+ "obj_lift": 0.0639,
+ "max_obj_step": 0.02076,
+ "max_track": 0.04671,
+ "finite": true,
+ "state_min": -0.02065,
+ "state_max": 2.89132,
+ "eef_max_step": 0.02074,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0018,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

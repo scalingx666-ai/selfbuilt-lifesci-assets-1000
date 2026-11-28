@@ -1,0 +1,116 @@
+{
+ "seed": 704,
+ "asset_id": "co2_sensor",
+ "name_en": "co2_sensor",
+ "name_zh": "二氧化碳传感器",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000704",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2945e1d96a05442788afafd9687211d46925d5e55ef7a44bfc277789388a1c06",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2364,
+   0.1348,
+   0.7876
+  ],
+  "main_yaw": 2.3129,
+  "main_scale": 1.2429,
+  "bg": [
+   {
+    "id": "impact_echo_device",
+    "x": -0.3566,
+    "y": -0.1028,
+    "z": 0.8,
+    "yaw": 2.7865,
+    "scale": 0.20306
+   },
+   {
+    "id": "animal_barrier_system",
+    "x": -0.1822,
+    "y": -0.1107,
+    "z": 0.8,
+    "yaw": 2.1089,
+    "scale": 0.03496
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5189,
+   0.29303,
+   1.59955
+  ],
+  "quat": [
+   0.52539,
+   0.19225,
+   -0.28483,
+   -0.77838
+  ],
+  "fovy": 46.051,
+  "azimuth": 2.7583,
+  "elevation": 0.6414,
+  "distance": 0.7462
+ },
+ "obj_src": [
+  0.0934,
+  0.0242,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0144,
+  0.089,
+  0.835
+ ],
+ "obj_travel": 0.12446,
+ "obj_final": [
+  -0.01245,
+  0.08965,
+  0.83493
+ ],
+ "obj_start": [
+  0.0934,
+  0.02419,
+  0.83493
+ ],
+ "obj_lift": 0.10198,
+ "max_obj_step": 0.02319,
+ "max_track": 0.02942,
+ "finite": true,
+ "state_min": -2.7172,
+ "state_max": 2.95941,
+ "eef_max_step": 0.02573,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.00063,
+ "dst_error": 0.00206,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0048,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

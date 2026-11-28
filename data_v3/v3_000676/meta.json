@@ -1,0 +1,113 @@
+{
+ "seed": 676,
+ "asset_id": "ultrasonic_surgical_scalpel",
+ "name_en": "ultrasonic_surgical_scalpel",
+ "name_zh": "超声刀",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_000676",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "96d68031591a2cd0736aa57f1d293fae94fa75b1bc3b4e552a5263b135afae45",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3697,
+   0.0524,
+   0.7877
+  ],
+  "main_yaw": -0.0384,
+  "main_scale": 1.23104,
+  "bg": [
+   {
+    "id": "radon_detector",
+    "x": -0.321,
+    "y": -0.122,
+    "z": 0.8,
+    "yaw": 1.2764,
+    "scale": 0.62222
+   },
+   {
+    "id": "millimeter_wave_therapy_unit",
+    "x": -0.184,
+    "y": -0.0421,
+    "z": 0.8,
+    "yaw": -0.966,
+    "scale": 0.15716
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.38167,
+   -1.12762,
+   1.74332
+  ],
+  "quat": [
+   0.87435,
+   0.45179,
+   0.08134,
+   0.15742
+  ],
+  "fovy": 38.25,
+  "azimuth": -1.2145,
+  "elevation": 0.3274,
+  "distance": 1.2239
+ },
+ "obj_src": [
+  0.0899,
+  -0.106,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0252,
+  -0.1126,
+  0.835
+ ],
+ "obj_travel": 0.118,
+ "obj_final": [
+  -0.028,
+  -0.11046,
+  0.83493
+ ],
+ "obj_start": [
+  0.08991,
+  -0.10599,
+  0.83493
+ ],
+ "obj_lift": 0.06389,
+ "max_obj_step": 0.02075,
+ "max_track": 0.10508,
+ "finite": true,
+ "state_min": -2.07188,
+ "state_max": 2.58795,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00353,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

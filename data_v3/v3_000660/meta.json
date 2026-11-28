@@ -1,0 +1,115 @@
+{
+ "seed": 660,
+ "asset_id": "wave_gauge",
+ "name_en": "wave_gauge",
+ "name_zh": "波高仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000660",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "27ca64e7b9d1acdaed90c8861f23954a75b615128d4cabd74f6fcfe793e6f17e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2868,
+   0.0327,
+   0.8
+  ],
+  "main_yaw": 2.3552,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "torque_tester",
+    "x": -0.1876,
+    "y": 0.1181,
+    "z": 0.8,
+    "yaw": -0.2372,
+    "scale": 0.24514
+   },
+   {
+    "id": "isoflurane_vaporizer",
+    "x": -0.351,
+    "y": -0.2349,
+    "z": 0.8,
+    "yaw": -1.0379,
+    "scale": 0.19811
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.10858,
+   0.94038,
+   1.91932
+  ],
+  "quat": [
+   -0.07181,
+   -0.02766,
+   0.3584,
+   0.93039
+  ],
+  "fovy": 38.89,
+  "azimuth": 1.7249,
+  "elevation": 0.5984,
+  "distance": 1.1216
+ },
+ "obj_src": [
+  0.119,
+  0.0553,
+  0.835
+ ],
+ "obj_dst": [
+  0.0023,
+  0.0177,
+  0.835
+ ],
+ "obj_travel": 0.12553,
+ "obj_final": [
+  -0.0011,
+  0.01875,
+  0.835
+ ],
+ "obj_start": [
+  0.11899,
+  0.05532,
+  0.83494
+ ],
+ "obj_lift": 0.13947,
+ "max_obj_step": 0.03135,
+ "max_track": 0.03608,
+ "finite": true,
+ "state_min": -0.50451,
+ "state_max": 3.09929,
+ "eef_max_step": 0.03516,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00356,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00439,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

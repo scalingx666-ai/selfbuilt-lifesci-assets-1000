@@ -1,0 +1,113 @@
+{
+ "seed": 723,
+ "asset_id": "compression_testing_machine",
+ "name_en": "compression_testing_machine",
+ "name_zh": "压缩试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000723",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "68095fad11d92d0fba5de122dbb93e6ce09b3335871ce0ab23285a70d19ae810",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3404,
+   0.1214,
+   0.8
+  ],
+  "main_yaw": -0.2831,
+  "main_scale": 0.17032,
+  "bg": [
+   {
+    "id": "small_animal_live_imaging_system",
+    "x": -0.371,
+    "y": -0.2257,
+    "z": 0.8,
+    "yaw": 0.152,
+    "scale": 0.06136
+   },
+   {
+    "id": "bioluminescence_tomography_system",
+    "x": -0.2898,
+    "y": -0.0367,
+    "z": 0.8,
+    "yaw": 1.4936,
+    "scale": 0.07449
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56021,
+   -0.97511,
+   1.84487
+  ],
+  "quat": [
+   0.8796,
+   0.40942,
+   0.10222,
+   0.21961
+  ],
+  "fovy": 38.672,
+  "azimuth": -1.0815,
+  "elevation": 0.4284,
+  "distance": 1.241
+ },
+ "obj_src": [
+  0.1448,
+  -0.0586,
+  0.835
+ ],
+ "obj_dst": [
+  0.0141,
+  0.0221,
+  0.835
+ ],
+ "obj_travel": 0.1531,
+ "obj_final": [
+  0.0147,
+  0.02213,
+  0.83493
+ ],
+ "obj_start": [
+  0.1448,
+  -0.05859,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03067,
+ "max_track": 0.01044,
+ "finite": true,
+ "state_min": -0.32579,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0006,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

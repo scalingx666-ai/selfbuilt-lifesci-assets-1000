@@ -1,0 +1,113 @@
+{
+ "seed": 746,
+ "asset_id": "bending_testing_machine",
+ "name_en": "bending_testing_machine",
+ "name_zh": "弯曲试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "path": "v3_000746",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "61aa68535c8d51895fc2e0387e8246fc9e6b71a8204971e4a0ca87dcfb823cdd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1913,
+   -0.0752,
+   0.8
+  ],
+  "main_yaw": 0.3498,
+  "main_scale": 0.11764,
+  "bg": [
+   {
+    "id": "traffic_sign_inspection_system",
+    "x": -0.1589,
+    "y": 0.1124,
+    "z": 0.8,
+    "yaw": 0.7638,
+    "scale": 0.13831
+   },
+   {
+    "id": "slide_sealer",
+    "x": -0.2988,
+    "y": 0.2344,
+    "z": 0.8,
+    "yaw": 2.6979,
+    "scale": 0.19852
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72465,
+   0.46171,
+   1.57974
+  ],
+  "quat": [
+   -0.44544,
+   -0.22452,
+   0.3901,
+   0.77395
+  ],
+  "fovy": 38.028,
+  "azimuth": 2.6153,
+  "elevation": 0.3519,
+  "distance": 0.9408
+ },
+ "obj_src": [
+  0.1153,
+  0.1036,
+  0.835
+ ],
+ "obj_dst": [
+  0.0168,
+  0.0439,
+  0.835
+ ],
+ "obj_travel": 0.11538,
+ "obj_final": [
+  0.01625,
+  0.04443,
+  0.83494
+ ],
+ "obj_start": [
+  0.11531,
+  0.10358,
+  0.83494
+ ],
+ "obj_lift": 0.0639,
+ "max_obj_step": 0.02076,
+ "max_track": 0.02209,
+ "finite": true,
+ "state_min": -0.02065,
+ "state_max": 2.32514,
+ "eef_max_step": 0.02074,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00076,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

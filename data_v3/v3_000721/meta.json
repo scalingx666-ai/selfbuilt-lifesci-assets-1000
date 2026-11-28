@@ -1,0 +1,113 @@
+{
+ "seed": 721,
+ "asset_id": "viral_nucleic_acid_extractor",
+ "name_en": "viral_nucleic_acid_extractor",
+ "name_zh": "病毒核酸提取仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000721",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "aaeecc1430167e30a0fa11c6e2b08eca8d43bf8ce4f69dfa96c70d2655745eca",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1814,
+   0.1888,
+   0.8
+  ],
+  "main_yaw": -1.6722,
+  "main_scale": 0.30944,
+  "bg": [
+   {
+    "id": "micro_ct_scanner",
+    "x": -0.2175,
+    "y": 0.0111,
+    "z": 0.8,
+    "yaw": 0.7712,
+    "scale": 0.0957
+   },
+   {
+    "id": "mammography_system",
+    "x": -0.3447,
+    "y": -0.0318,
+    "z": 0.8,
+    "yaw": 0.9766,
+    "scale": 0.08148
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45096,
+   -0.59128,
+   1.41562
+  ],
+  "quat": [
+   0.84325,
+   0.45486,
+   0.13598,
+   0.25208
+  ],
+  "fovy": 39.022,
+  "azimuth": -0.9898,
+  "elevation": 0.2846,
+  "distance": 0.8133
+ },
+ "obj_src": [
+  0.0948,
+  0.0228,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0382,
+  0.0333,
+  0.835
+ ],
+ "obj_travel": 0.1337,
+ "obj_final": [
+  -0.03851,
+  0.03282,
+  0.83493
+ ],
+ "obj_start": [
+  0.09481,
+  0.02281,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.02087,
+ "max_track": 0.04791,
+ "finite": true,
+ "state_min": -0.02066,
+ "state_max": 2.31616,
+ "eef_max_step": 0.02085,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00057,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 747,
+ "asset_id": "electronic_pipette",
+ "name_en": "electronic_pipette",
+ "name_zh": "电动移液器",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000747",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ec828442002514cbbf8f50c1fa37509a1ea369fc89db286b1e1bfc388949b8de",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2065,
+   -0.1379,
+   0.7882
+  ],
+  "main_yaw": 0.4628,
+  "main_scale": 1.18124,
+  "bg": [
+   {
+    "id": "electronic_balance",
+    "x": -0.3573,
+    "y": 0.015,
+    "z": 0.8,
+    "yaw": -2.6303,
+    "scale": 0.52155
+   },
+   {
+    "id": "temperature_humidity_data_logger",
+    "x": -0.1985,
+    "y": 0.121,
+    "z": 0.7922,
+    "yaw": -2.9724,
+    "scale": 0.78407
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22381,
+   0.77123,
+   1.69828
+  ],
+  "quat": [
+   0.11095,
+   0.04674,
+   0.38538,
+   0.91487
+  ],
+  "fovy": 39.429,
+  "azimuth": 1.3294,
+  "elevation": 0.5203,
+  "distance": 0.9517
+ },
+ "obj_src": [
+  0.0589,
+  -0.0184,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0467,
+  0.0208,
+  0.835
+ ],
+ "obj_travel": 0.11612,
+ "obj_final": [
+  -0.04953,
+  0.02313,
+  0.83497
+ ],
+ "obj_start": [
+  0.05891,
+  -0.01839,
+  0.83493
+ ],
+ "obj_lift": 0.1395,
+ "max_obj_step": 0.03136,
+ "max_track": 0.04421,
+ "finite": true,
+ "state_min": -2.32168,
+ "state_max": 3.09992,
+ "eef_max_step": 0.03572,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00367,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 756,
+ "asset_id": "diagnostic_display",
+ "name_en": "diagnostic_display",
+ "name_zh": "诊断显示器",
+ "archetype": "monitor",
+ "robot_kind": "arm_scara",
+ "path": "v3_000756",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "874fb5e5be265c19952380446ada3e0cc8674c422ac0edb1d8c85fec82cc62db",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2843,
+   0.0434,
+   0.8
+  ],
+  "main_yaw": -1.3702,
+  "main_scale": 0.31474,
+  "bg": [
+   {
+    "id": "slide_sealer_2",
+    "x": -0.3176,
+    "y": -0.1706,
+    "z": 0.8,
+    "yaw": -1.176,
+    "scale": 0.22362
+   },
+   {
+    "id": "radioimmunoassay_analyzer",
+    "x": -0.1619,
+    "y": 0.2268,
+    "z": 0.8,
+    "yaw": -1.51,
+    "scale": 0.05632
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57104,
+   -0.64293,
+   1.88295
+  ],
+  "quat": [
+   0.86978,
+   0.32044,
+   -0.12972,
+   -0.3521
+  ],
+  "fovy": 39.724,
+  "azimuth": -2.3401,
+  "elevation": 0.6358,
+  "distance": 1.029
+ },
+ "obj_src": [
+  0.1132,
+  -0.0954,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0243,
+  -0.1406,
+  0.835
+ ],
+ "obj_travel": 0.1404,
+ "obj_final": [
+  -0.01686,
+  -0.14831,
+  0.83493
+ ],
+ "obj_start": [
+  0.11318,
+  -0.0954,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.04098,
+ "max_track": 0.11076,
+ "finite": true,
+ "state_min": -3.00483,
+ "state_max": 1.6649,
+ "eef_max_step": 0.04009,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01071,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

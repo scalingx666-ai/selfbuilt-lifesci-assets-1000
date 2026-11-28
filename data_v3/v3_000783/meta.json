@@ -1,0 +1,113 @@
+{
+ "seed": 783,
+ "asset_id": "vibration_meter",
+ "name_en": "vibration_meter",
+ "name_zh": "测振仪",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000783",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7477a1c0c8eba3a0ebd68e9ea436b5b80df3ed72a3cc34915dfdc391871c30df",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.351,
+   -0.0126,
+   0.8
+  ],
+  "main_yaw": 0.3494,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "gel_filtration_column",
+    "x": -0.3133,
+    "y": -0.1864,
+    "z": 0.8,
+    "yaw": -1.5261,
+    "scale": 0.18201
+   },
+   {
+    "id": "lever_compaction_device",
+    "x": -0.2444,
+    "y": 0.195,
+    "z": 0.8,
+    "yaw": 0.9437,
+    "scale": 0.13161
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.89103,
+   0.30362,
+   1.78062
+  ],
+  "quat": [
+   0.51957,
+   0.22789,
+   0.33077,
+   0.75413
+  ],
+  "fovy": 39.108,
+  "azimuth": 0.3642,
+  "elevation": 0.4837,
+  "distance": 1.0866
+ },
+ "obj_src": [
+  0.0585,
+  -0.0349,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0387,
+  -0.1087,
+  0.835
+ ],
+ "obj_travel": 0.11929,
+ "obj_final": [
+  -0.03552,
+  -0.10829,
+  0.83493
+ ],
+ "obj_start": [
+  0.05851,
+  -0.0349,
+  0.83493
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02204,
+ "max_track": 0.03525,
+ "finite": true,
+ "state_min": -0.35047,
+ "state_max": 1.10935,
+ "eef_max_step": 0.02237,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0032,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

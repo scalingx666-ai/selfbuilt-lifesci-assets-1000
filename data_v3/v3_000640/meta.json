@@ -1,0 +1,115 @@
+{
+ "seed": 640,
+ "asset_id": "colloidal_gold_analyzer",
+ "name_en": "colloidal_gold_analyzer",
+ "name_zh": "胶体金试纸分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000640",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ffb11c5562fb41d98aa2fc78fde227ca17df90340ff63ed6fe932c315b8d31c4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2416,
+   -0.0562,
+   0.8
+  ],
+  "main_yaw": -1.0952,
+  "main_scale": 0.30506,
+  "bg": [
+   {
+    "id": "concrete_mixer",
+    "x": -0.3527,
+    "y": 0.2218,
+    "z": 0.8,
+    "yaw": -2.4391,
+    "scale": 0.39996
+   },
+   {
+    "id": "anesthesia_machine",
+    "x": -0.3602,
+    "y": -0.2382,
+    "z": 0.8,
+    "yaw": 0.5114,
+    "scale": 0.06493
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.58157,
+   -0.08439,
+   1.61859
+  ],
+  "quat": [
+   0.66311,
+   0.23775,
+   -0.23954,
+   -0.66811
+  ],
+  "fovy": 44.587,
+  "azimuth": 3.1341,
+  "elevation": 0.658,
+  "distance": 0.783
+ },
+ "obj_src": [
+  0.1091,
+  -0.1167,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0158,
+  -0.1363,
+  0.835
+ ],
+ "obj_travel": 0.12398,
+ "obj_final": [
+  -0.0133,
+  -0.13649,
+  0.83503
+ ],
+ "obj_start": [
+  0.10909,
+  -0.1167,
+  0.83493
+ ],
+ "obj_lift": 0.0985,
+ "max_obj_step": 0.02128,
+ "max_track": 0.0315,
+ "finite": true,
+ "state_min": -3.09997,
+ "state_max": 1.31657,
+ "eef_max_step": 0.02534,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0025,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00332,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

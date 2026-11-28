@@ -1,0 +1,114 @@
+{
+ "seed": 762,
+ "asset_id": "xenon_aging_chamber",
+ "name_en": "xenon_aging_chamber",
+ "name_zh": "氙灯老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000762",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2a5a67ba92fde9c81aebcd250627c279976c9830c3aca251bcb0d1e72463f436",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3331,
+   0.0823,
+   0.8
+  ],
+  "main_yaw": -0.5569,
+  "main_scale": 0.28069,
+  "bg": [
+   {
+    "id": "adhesion_pull_off_tester",
+    "x": -0.2624,
+    "y": -0.2267,
+    "z": 0.8,
+    "yaw": -2.7258,
+    "scale": 0.09081
+   },
+   {
+    "id": "blood_type_analyzer",
+    "x": -0.1595,
+    "y": 0.1973,
+    "z": 0.8,
+    "yaw": -1.0343,
+    "scale": 0.22602
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.04935,
+   -0.57263,
+   1.67215
+  ],
+  "quat": [
+   0.94244,
+   0.33065,
+   -0.01649,
+   -0.047
+  ],
+  "fovy": 55.143,
+  "azimuth": -1.6705,
+  "elevation": 0.6755,
+  "distance": 0.8034
+ },
+ "obj_src": [
+  0.0968,
+  0.1078,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0116,
+  0.0218,
+  0.835
+ ],
+ "obj_travel": 0.13991,
+ "obj_final": [
+  -0.01553,
+  0.02438,
+  0.83496
+ ],
+ "obj_start": [
+  0.09679,
+  0.10781,
+  0.83493
+ ],
+ "obj_lift": 0.12101,
+ "max_obj_step": 0.0277,
+ "max_track": 0.03668,
+ "finite": true,
+ "state_min": -2.37628,
+ "state_max": 3.09971,
+ "eef_max_step": 0.02964,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0047,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

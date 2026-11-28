@@ -1,0 +1,115 @@
+{
+ "seed": 765,
+ "asset_id": "moisture_analyzer",
+ "name_en": "moisture_analyzer",
+ "name_zh": "水分测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000765",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d88d0b36617068046f908e0b378c4e93fac154d35df2714e3f7f3b47970a7278",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3774,
+   0.0292,
+   0.8
+  ],
+  "main_yaw": 1.2723,
+  "main_scale": 0.28994,
+  "bg": [
+   {
+    "id": "eeg_monitor",
+    "x": -0.2149,
+    "y": 0.1476,
+    "z": 0.8,
+    "yaw": 1.529,
+    "scale": 0.06119
+   },
+   {
+    "id": "radiation_shield",
+    "x": -0.318,
+    "y": 0.2255,
+    "z": 0.8,
+    "yaw": 2.5269,
+    "scale": 0.11523
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.71171,
+   -0.55513,
+   1.76562
+  ],
+  "quat": [
+   0.83352,
+   0.33965,
+   -0.16444,
+   -0.40354
+  ],
+  "fovy": 42.381,
+  "azimuth": -2.4726,
+  "elevation": 0.5498,
+  "distance": 1.0327
+ },
+ "obj_src": [
+  0.0421,
+  -0.0424,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0486,
+  -0.029,
+  0.835
+ ],
+ "obj_travel": 0.09051,
+ "obj_final": [
+  -0.04803,
+  -0.03429,
+  0.83494
+ ],
+ "obj_start": [
+  0.04211,
+  -0.04239,
+  0.83493
+ ],
+ "obj_lift": 0.10447,
+ "max_obj_step": 0.02465,
+ "max_track": 0.02825,
+ "finite": true,
+ "state_min": -1.69477,
+ "state_max": 3.09993,
+ "eef_max_step": 0.02614,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00532,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00363,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

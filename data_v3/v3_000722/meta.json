@@ -1,0 +1,114 @@
+{
+ "seed": 722,
+ "asset_id": "uv_disinfection_lamp",
+ "name_en": "uv_disinfection_lamp",
+ "name_zh": "紫外消毒灯",
+ "archetype": "lamp",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000722",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c68df3459a6c1d913550a91e195433372834306ed9c7845207791f1b7a081ba4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2915,
+   0.0046,
+   0.8
+  ],
+  "main_yaw": 2.4909,
+  "main_scale": 0.0961,
+  "bg": [
+   {
+    "id": "plant_sampling_tools",
+    "x": -0.3987,
+    "y": -0.1285,
+    "z": 0.8,
+    "yaw": -2.6968,
+    "scale": 0.57985
+   },
+   {
+    "id": "adhesion_pull_off_tester",
+    "x": -0.2169,
+    "y": 0.1789,
+    "z": 0.8,
+    "yaw": 1.0499,
+    "scale": 0.09339
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57009,
+   0.66867,
+   1.44616
+  ],
+  "quat": [
+   0.28517,
+   0.15914,
+   0.4606,
+   0.82535
+  ],
+  "fovy": 42.958,
+  "azimuth": 0.9055,
+  "elevation": 0.2503,
+  "distance": 0.9221
+ },
+ "obj_src": [
+  0.1012,
+  -0.1089,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0354,
+  -0.0486,
+  0.835
+ ],
+ "obj_travel": 0.15072,
+ "obj_final": [
+  -0.03818,
+  -0.05153,
+  0.83498
+ ],
+ "obj_start": [
+  0.1012,
+  -0.10891,
+  0.83493
+ ],
+ "obj_lift": 0.13838,
+ "max_obj_step": 0.03064,
+ "max_track": 0.0456,
+ "finite": true,
+ "state_min": -3.10008,
+ "state_max": 0.56232,
+ "eef_max_step": 0.03551,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00404,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00533,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

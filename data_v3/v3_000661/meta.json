@@ -1,0 +1,113 @@
+{
+ "seed": 661,
+ "asset_id": "implant_device_tester",
+ "name_en": "implant_device_tester",
+ "name_zh": "植入类器械检测设备",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "path": "v3_000661",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a1f8f9531c4027d50cf4e5f6720d06dfa07f54fc85f1c09f1fc0142eee2a1468",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2316,
+   0.1475,
+   0.8
+  ],
+  "main_yaw": 0.2992,
+  "main_scale": 0.12695,
+  "bg": [
+   {
+    "id": "peel_strength_tester",
+    "x": -0.3899,
+    "y": -0.0263,
+    "z": 0.8,
+    "yaw": 2.6325,
+    "scale": 0.10451
+   },
+   {
+    "id": "compressed_air_tank",
+    "x": -0.1554,
+    "y": -0.1804,
+    "z": 0.8,
+    "yaw": 1.4053,
+    "scale": 0.14155
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.2556,
+   -0.67697,
+   1.82896
+  ],
+  "quat": [
+   0.92508,
+   0.33712,
+   -0.05986,
+   -0.16426
+  ],
+  "fovy": 39.06,
+  "azimuth": -1.9223,
+  "elevation": 0.6447,
+  "distance": 0.9492
+ },
+ "obj_src": [
+  0.0844,
+  -0.0166,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0454,
+  0.0105,
+  0.835
+ ],
+ "obj_travel": 0.13348,
+ "obj_final": [
+  -0.0463,
+  0.01049,
+  0.83493
+ ],
+ "obj_start": [
+  0.0844,
+  -0.01661,
+  0.83493
+ ],
+ "obj_lift": 0.06391,
+ "max_obj_step": 0.02083,
+ "max_track": 0.04465,
+ "finite": true,
+ "state_min": -2.52202,
+ "state_max": 1.0829,
+ "eef_max_step": 0.02081,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0009,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

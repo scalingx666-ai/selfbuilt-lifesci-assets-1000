@@ -1,0 +1,113 @@
+{
+ "seed": 698,
+ "asset_id": "wet_granulator",
+ "name_en": "wet_granulator",
+ "name_zh": "湿法制粒机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000698",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "46c1b822f7590e72e9c91db202910ef0cf868cedd56399a8cc29fa6f4a14983d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3075,
+   0.0114,
+   0.8
+  ],
+  "main_yaw": 2.5101,
+  "main_scale": 0.0989,
+  "bg": [
+   {
+    "id": "microplate_shaker",
+    "x": -0.3638,
+    "y": -0.1588,
+    "z": 0.8,
+    "yaw": 0.341,
+    "scale": 0.17918
+   },
+   {
+    "id": "mortar_mixer",
+    "x": -0.1755,
+    "y": 0.1807,
+    "z": 0.8,
+    "yaw": 0.5991,
+    "scale": 0.29787
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30764,
+   -0.69983,
+   1.89402
+  ],
+  "quat": [
+   0.92565,
+   0.32942,
+   0.06242,
+   0.17541
+  ],
+  "fovy": 40.864,
+  "azimuth": -1.1962,
+  "elevation": 0.664,
+  "distance": 1.0339
+ },
+ "obj_src": [
+  0.0745,
+  0.1183,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0279,
+  0.1019,
+  0.835
+ ],
+ "obj_travel": 0.10408,
+ "obj_final": [
+  -0.02801,
+  0.1002,
+  0.83497
+ ],
+ "obj_start": [
+  0.07448,
+  0.11829,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.03413,
+ "finite": true,
+ "state_min": -1.07235,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00171,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 670,
+ "asset_id": "insulation_resistance_tester",
+ "name_en": "insulation_resistance_tester",
+ "name_zh": "绝缘电阻测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000670",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fb0067352833efac2a13bdc18c9ce52a06e6c818509d01d732236f44d24ee2f8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3354,
+   0.1991,
+   0.8
+  ],
+  "main_yaw": -0.3844,
+  "main_scale": 0.33327,
+  "bg": [
+   {
+    "id": "mortar_segregation_measuring_device",
+    "x": -0.3696,
+    "y": -0.1514,
+    "z": 0.8,
+    "yaw": -2.3578,
+    "scale": 0.27082
+   },
+   {
+    "id": "mobile_laboratory_vehicle",
+    "x": -0.1421,
+    "y": -0.2144,
+    "z": 0.8,
+    "yaw": -1.1139,
+    "scale": 0.03
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.20549,
+   0.7898,
+   1.75914
+  ],
+  "quat": [
+   0.12843,
+   0.0469,
+   0.33981,
+   0.9305
+  ],
+  "fovy": 47.306,
+  "azimuth": 1.2965,
+  "elevation": 0.643,
+  "distance": 0.9392
+ },
+ "obj_src": [
+  0.0685,
+  0.0376,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0256,
+  0.0709,
+  0.835
+ ],
+ "obj_travel": 0.09949,
+ "obj_final": [
+  -0.02495,
+  0.07167,
+  0.83494
+ ],
+ "obj_start": [
+  0.06852,
+  0.03759,
+  0.83493
+ ],
+ "obj_lift": 0.09947,
+ "max_obj_step": 0.02298,
+ "max_track": 0.03189,
+ "finite": true,
+ "state_min": -2.29695,
+ "state_max": 3.09972,
+ "eef_max_step": 0.02575,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00101,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0025,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

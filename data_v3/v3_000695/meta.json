@@ -1,0 +1,115 @@
+{
+ "seed": 695,
+ "asset_id": "ihc_autostainer",
+ "name_en": "ihc_autostainer",
+ "name_zh": "免疫组化自动染色机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000695",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "32582788ed0aa73b456a8e1f1dc4985115fcfaad7a319749092fe1de5ccb3252",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1809,
+   0.1383,
+   0.8
+  ],
+  "main_yaw": -1.1459,
+  "main_scale": 0.13355,
+  "bg": [
+   {
+    "id": "backpack_sprayer",
+    "x": -0.1974,
+    "y": -0.0863,
+    "z": 0.8,
+    "yaw": 1.2896,
+    "scale": 0.0704
+   },
+   {
+    "id": "tension_tester",
+    "x": -0.2057,
+    "y": -0.2113,
+    "z": 0.8,
+    "yaw": -2.9305,
+    "scale": 0.10012
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85839,
+   -0.0382,
+   1.65626
+  ],
+  "quat": [
+   0.6778,
+   0.28849,
+   0.26485,
+   0.62226
+  ],
+  "fovy": 39.896,
+  "azimuth": -0.0854,
+  "elevation": 0.511,
+  "distance": 0.9073
+ },
+ "obj_src": [
+  0.1399,
+  -0.0482,
+  0.835
+ ],
+ "obj_dst": [
+  0.0205,
+  0.0264,
+  0.835
+ ],
+ "obj_travel": 0.13892,
+ "obj_final": [
+  0.02153,
+  0.02451,
+  0.83498
+ ],
+ "obj_start": [
+  0.13991,
+  -0.0482,
+  0.83493
+ ],
+ "obj_lift": 0.09912,
+ "max_obj_step": 0.02156,
+ "max_track": 0.02935,
+ "finite": true,
+ "state_min": -3.09972,
+ "state_max": 2.24949,
+ "eef_max_step": 0.02432,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00215,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00456,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

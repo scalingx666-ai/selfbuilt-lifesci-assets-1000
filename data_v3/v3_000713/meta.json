@@ -1,0 +1,113 @@
+{
+ "seed": 713,
+ "asset_id": "ventilator",
+ "name_en": "ventilator",
+ "name_zh": "呼吸机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000713",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2b21cfc2edc24f796060d84c975f90d2406072231bcd5eda15088eda51e1d6d4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1957,
+   -0.199,
+   0.8
+  ],
+  "main_yaw": -0.0948,
+  "main_scale": 0.09059,
+  "bg": [
+   {
+    "id": "thermocouple_logger",
+    "x": -0.3906,
+    "y": 0.0616,
+    "z": 0.7925,
+    "yaw": 2.189,
+    "scale": 0.75056
+   },
+   {
+    "id": "food_sampling_tools",
+    "x": -0.3596,
+    "y": -0.1486,
+    "z": 0.8,
+    "yaw": 1.853,
+    "scale": 0.38296
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67883,
+   -0.40813,
+   1.73
+  ],
+  "quat": [
+   0.79996,
+   0.29889,
+   0.18211,
+   0.48741
+  ],
+  "fovy": 39.56,
+  "azimuth": -0.4763,
+  "elevation": 0.6241,
+  "distance": 0.8937
+ },
+ "obj_src": [
+  0.0709,
+  -0.0387,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0378,
+  -0.0647,
+  0.835
+ ],
+ "obj_travel": 0.1116,
+ "obj_final": [
+  -0.03772,
+  -0.06425,
+  0.83493
+ ],
+ "obj_start": [
+  0.07091,
+  -0.0387,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.03821,
+ "finite": true,
+ "state_min": -0.35065,
+ "state_max": 1.20327,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00046,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

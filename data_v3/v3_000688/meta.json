@@ -1,0 +1,113 @@
+{
+ "seed": 688,
+ "asset_id": "reagent_cabinet",
+ "name_en": "reagent_cabinet",
+ "name_zh": "试剂柜",
+ "archetype": "cabinet",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000688",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a527eaebba20e5e6b49c7808be6cdeaad0f7eb5ae86ec55c4e9b52cc999d3912",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2954,
+   -0.0154,
+   0.8
+  ],
+  "main_yaw": -0.1224,
+  "main_scale": 0.1729,
+  "bg": [
+   {
+    "id": "laser_plummet",
+    "x": -0.3731,
+    "y": 0.1402,
+    "z": 0.8,
+    "yaw": 0.2594,
+    "scale": 0.12273
+   },
+   {
+    "id": "dialysis_unit",
+    "x": -0.1649,
+    "y": 0.1196,
+    "z": 0.8,
+    "yaw": -1.041,
+    "scale": 0.16506
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78216,
+   0.36127,
+   1.5271
+  ],
+  "quat": [
+   0.45112,
+   0.22729,
+   0.38832,
+   0.77074
+  ],
+  "fovy": 44.774,
+  "azimuth": 0.5117,
+  "elevation": 0.3523,
+  "distance": 0.9347
+ },
+ "obj_src": [
+  0.1049,
+  -0.1158,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0407,
+  -0.1421,
+  0.835
+ ],
+ "obj_travel": 0.14341,
+ "obj_final": [
+  -0.03599,
+  -0.14249,
+  0.83494
+ ],
+ "obj_start": [
+  0.10492,
+  -0.11579,
+  0.83494
+ ],
+ "obj_lift": 0.14013,
+ "max_obj_step": 0.0307,
+ "max_track": 0.03498,
+ "finite": true,
+ "state_min": -1.10708,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00473,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

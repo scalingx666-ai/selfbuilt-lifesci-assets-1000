@@ -1,0 +1,113 @@
+{
+ "seed": 758,
+ "asset_id": "total_colony_counter",
+ "name_en": "total_colony_counter",
+ "name_zh": "菌落总数计数器",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000758",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "75afb2c1bd93635841ce7f57c13a9366f33e0233458a9f794509235e2fe7ba59",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2317,
+   0.1988,
+   0.8
+  ],
+  "main_yaw": -2.2274,
+  "main_scale": 0.39339,
+  "bg": [
+   {
+    "id": "hand_grip_dynamometer",
+    "x": -0.3506,
+    "y": -0.1489,
+    "z": 0.7922,
+    "yaw": 2.6128,
+    "scale": 0.77735
+   },
+   {
+    "id": "allergen_specific_ige_analyzer",
+    "x": -0.1408,
+    "y": -0.1871,
+    "z": 0.8,
+    "yaw": -1.8238,
+    "scale": 0.27066
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75416,
+   0.47612,
+   1.61757
+  ],
+  "quat": [
+   0.47855,
+   0.20835,
+   0.34049,
+   0.78208
+  ],
+  "fovy": 39.502,
+  "azimuth": 0.4725,
+  "elevation": 0.4905,
+  "distance": 0.9078
+ },
+ "obj_src": [
+  0.117,
+  0.1146,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0209,
+  0.1331,
+  0.835
+ ],
+ "obj_travel": 0.13783,
+ "obj_final": [
+  -0.01958,
+  0.13308,
+  0.83493
+ ],
+ "obj_start": [
+  0.117,
+  0.11461,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03067,
+ "max_track": 0.0109,
+ "finite": true,
+ "state_min": -0.35082,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00132,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

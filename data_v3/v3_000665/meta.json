@@ -1,0 +1,115 @@
+{
+ "seed": 665,
+ "asset_id": "ultrasonic_flaw_detector",
+ "name_en": "ultrasonic_flaw_detector",
+ "name_zh": "超声波探伤仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000665",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "eb5a02ab618eb6bc2fc79a4a108ac14eb80e88700307fe02b095f664732dc62f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2728,
+   -0.1754,
+   0.8
+  ],
+  "main_yaw": -1.5144,
+  "main_scale": 0.34714,
+  "bg": [
+   {
+    "id": "pcr_reagent_aliquoter",
+    "x": -0.2715,
+    "y": 0.1027,
+    "z": 0.8,
+    "yaw": -2.3912,
+    "scale": 0.15806
+   },
+   {
+    "id": "blood_type_analyzer",
+    "x": -0.1405,
+    "y": 0.2387,
+    "z": 0.8,
+    "yaw": -2.0892,
+    "scale": 0.24057
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.59177,
+   -0.3094,
+   1.26309
+  ],
+  "quat": [
+   0.73434,
+   0.42172,
+   -0.26488,
+   -0.46123
+  ],
+  "fovy": 53.289,
+  "azimuth": -2.6924,
+  "elevation": 0.2211,
+  "distance": 0.679
+ },
+ "obj_src": [
+  0.0426,
+  0.0531,
+  0.835
+ ],
+ "obj_dst": [
+  -0.05,
+  -0.0002,
+  0.835
+ ],
+ "obj_travel": 0.10602,
+ "obj_final": [
+  -0.04895,
+  -0.00038,
+  0.83495
+ ],
+ "obj_start": [
+  0.0426,
+  0.05309,
+  0.83493
+ ],
+ "obj_lift": 0.12474,
+ "max_obj_step": 0.02996,
+ "max_track": 0.03254,
+ "finite": true,
+ "state_min": -3.09975,
+ "state_max": 1.7896,
+ "eef_max_step": 0.0311,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00107,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00365,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 767,
+ "asset_id": "rapid_test_reader",
+ "name_en": "rapid_test_reader",
+ "name_zh": "快速检测试剂盒读卡仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000767",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8e1f19a8f93e324fcd9c2f449be73414f40c0220d5c2661e1709337c298f06a7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2293,
+   0.1672,
+   0.7869
+  ],
+  "main_yaw": 0.4049,
+  "main_scale": 1.30849,
+  "bg": [
+   {
+    "id": "mic_mic_measurement_instrument",
+    "x": -0.3596,
+    "y": -0.1042,
+    "z": 0.8,
+    "yaw": 2.1931,
+    "scale": 0.15119
+   },
+   {
+    "id": "dental_cadcam_furnace",
+    "x": -0.1656,
+    "y": -0.163,
+    "z": 0.8,
+    "yaw": 2.9826,
+    "scale": 0.15469
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22042,
+   0.73269,
+   1.7683
+  ],
+  "quat": [
+   0.13864,
+   0.04751,
+   0.32067,
+   0.93578
+  ],
+  "fovy": 39.862,
+  "azimuth": 1.2766,
+  "elevation": 0.6942,
+  "distance": 0.8857
+ },
+ "obj_src": [
+  0.0669,
+  0.0991,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0454,
+  0.0096,
+  0.835
+ ],
+ "obj_travel": 0.14504,
+ "obj_final": [
+  -0.0487,
+  0.01148,
+  0.835
+ ],
+ "obj_start": [
+  0.0669,
+  0.09908,
+  0.83493
+ ],
+ "obj_lift": 0.13912,
+ "max_obj_step": 0.03096,
+ "max_track": 0.04502,
+ "finite": true,
+ "state_min": -2.34375,
+ "state_max": 3.10016,
+ "eef_max_step": 0.03575,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0038,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00532,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

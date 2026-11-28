@@ -1,0 +1,114 @@
+{
+ "seed": 702,
+ "asset_id": "laser_distance_meter",
+ "name_en": "laser_distance_meter",
+ "name_zh": "激光测距仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000702",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "207bac02c80e453cbc1314018009a51db70b68eb91bbee5bb1d6a69c0cee00d1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2579,
+   0.1506,
+   0.7804
+  ],
+  "main_yaw": -1.9386,
+  "main_scale": 1.96243,
+  "bg": [
+   {
+    "id": "burette",
+    "x": -0.1887,
+    "y": -0.1716,
+    "z": 0.7928,
+    "yaw": -1.125,
+    "scale": 0.71572
+   },
+   {
+    "id": "protein_extract_aliquoter",
+    "x": -0.3397,
+    "y": -0.2221,
+    "z": 0.8,
+    "yaw": -0.6182,
+    "scale": 0.19206
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.10388,
+   0.89532,
+   1.77886
+  ],
+  "quat": [
+   0.03371,
+   0.01365,
+   0.375,
+   0.92631
+  ],
+  "fovy": 38.373,
+  "azimuth": 1.498,
+  "elevation": 0.5555,
+  "distance": 1.013
+ },
+ "obj_src": [
+  0.1168,
+  -0.0203,
+  0.835
+ ],
+ "obj_dst": [
+  0.0064,
+  0.0469,
+  0.835
+ ],
+ "obj_travel": 0.12935,
+ "obj_final": [
+  0.0051,
+  0.04493,
+  0.83497
+ ],
+ "obj_start": [
+  0.1168,
+  -0.0203,
+  0.83493
+ ],
+ "obj_lift": 0.10179,
+ "max_obj_step": 0.02252,
+ "max_track": 0.02632,
+ "finite": true,
+ "state_min": 0.0081,
+ "state_max": 3.09963,
+ "eef_max_step": 0.0248,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00236,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 770,
+ "asset_id": "tube_sorter",
+ "name_en": "tube_sorter",
+ "name_zh": "试管分拣机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000770",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "64059eb6370300b7c0c8f3a7f592334590b4ab54578cd37a17009c2625f2947b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1921,
+   0.1254,
+   0.8
+  ],
+  "main_yaw": 0.4927,
+  "main_scale": 0.09698,
+  "bg": [
+   {
+    "id": "rf_therapy_controller",
+    "x": -0.3905,
+    "y": 0.0929,
+    "z": 0.8,
+    "yaw": -1.318,
+    "scale": 0.1936
+   },
+   {
+    "id": "microscopy_image_analysis_system",
+    "x": -0.2144,
+    "y": -0.221,
+    "z": 0.8,
+    "yaw": -1.393,
+    "scale": 0.2048
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.35172,
+   0.34626,
+   1.50286
+  ],
+  "quat": [
+   -0.38983,
+   -0.1473,
+   0.32132,
+   0.85035
+  ],
+  "fovy": 52.625,
+  "azimuth": 2.4305,
+  "elevation": 0.6146,
+  "distance": 0.656
+ },
+ "obj_src": [
+  0.1207,
+  -0.045,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0114,
+  -0.0763,
+  0.835
+ ],
+ "obj_travel": 0.13556,
+ "obj_final": [
+  -0.01115,
+  -0.07647,
+  0.835
+ ],
+ "obj_start": [
+  0.1207,
+  -0.04499,
+  0.83493
+ ],
+ "obj_lift": 0.12069,
+ "max_obj_step": 0.02661,
+ "max_track": 0.03249,
+ "finite": true,
+ "state_min": -3.09937,
+ "state_max": 2.11196,
+ "eef_max_step": 0.03037,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0003,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00449,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

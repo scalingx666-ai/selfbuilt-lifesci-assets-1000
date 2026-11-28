@@ -1,0 +1,113 @@
+{
+ "seed": 778,
+ "asset_id": "emergency_shower",
+ "name_en": "emergency_shower",
+ "name_zh": "紧急喷淋装置",
+ "archetype": "safety_fixture",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000778",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f622e19c4343dc922d64e3360437cf53f333b403e27b12657ed369932c540845",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3277,
+   -0.1027,
+   0.8
+  ],
+  "main_yaw": -3.0879,
+  "main_scale": 0.15672,
+  "bg": [
+   {
+    "id": "ultrasonic_surgical_scalpel",
+    "x": -0.2041,
+    "y": 0.1923,
+    "z": 0.7933,
+    "yaw": 0.2535,
+    "scale": 0.66849
+   },
+   {
+    "id": "in_situ_sequencing_tissue_processor",
+    "x": -0.3675,
+    "y": 0.224,
+    "z": 0.8,
+    "yaw": -1.5044,
+    "scale": 0.21286
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.85095,
+   -0.20068,
+   1.78169
+  ],
+  "quat": [
+   0.73033,
+   0.30071,
+   -0.23352,
+   -0.56716
+  ],
+  "fovy": 42.363,
+  "azimuth": -2.8914,
+  "elevation": 0.5406,
+  "distance": 1.0255
+ },
+ "obj_src": [
+  0.0784,
+  0.1154,
+  0.835
+ ],
+ "obj_dst": [
+  -0.047,
+  0.0554,
+  0.835
+ ],
+ "obj_travel": 0.13783,
+ "obj_final": [
+  -0.04599,
+  0.0561,
+  0.83493
+ ],
+ "obj_start": [
+  0.07842,
+  0.11541,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03068,
+ "max_track": 0.04626,
+ "finite": true,
+ "state_min": -0.35055,
+ "state_max": 1.4614,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00123,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

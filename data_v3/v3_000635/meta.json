@@ -1,0 +1,115 @@
+{
+ "seed": 635,
+ "asset_id": "uv_weathering_chamber",
+ "name_en": "uv_weathering_chamber",
+ "name_zh": "紫外耐候试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000635",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a6222a5e9356261e2f9a79503196ed6eb34b13f022973404a58885cf4c3defc2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.351,
+   0.1699,
+   0.8
+  ],
+  "main_yaw": -0.3759,
+  "main_scale": 0.32195,
+  "bg": [
+   {
+    "id": "noise_meter",
+    "x": -0.2994,
+    "y": -0.0954,
+    "z": 0.7933,
+    "yaw": 1.4307,
+    "scale": 0.66603
+   },
+   {
+    "id": "water_sampler",
+    "x": -0.1429,
+    "y": -0.0936,
+    "z": 0.8,
+    "yaw": 0.9234,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73733,
+   -0.14386,
+   1.63375
+  ],
+  "quat": [
+   0.72685,
+   0.2964,
+   -0.23394,
+   -0.57368
+  ],
+  "fovy": 48.087,
+  "azimuth": -2.9071,
+  "elevation": 0.5491,
+  "distance": 0.8789
+ },
+ "obj_src": [
+  0.0596,
+  -0.0317,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0412,
+  -0.0079,
+  0.835
+ ],
+ "obj_travel": 0.10874,
+ "obj_final": [
+  -0.0482,
+  -0.01758,
+  0.83496
+ ],
+ "obj_start": [
+  0.05961,
+  -0.0317,
+  0.83493
+ ],
+ "obj_lift": 0.12125,
+ "max_obj_step": 0.02895,
+ "max_track": 0.03142,
+ "finite": true,
+ "state_min": -3.10012,
+ "state_max": 3.10017,
+ "eef_max_step": 0.03102,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01195,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00451,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

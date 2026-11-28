@@ -1,0 +1,113 @@
+{
+ "seed": 718,
+ "asset_id": "cone_calorimeter",
+ "name_en": "cone_calorimeter",
+ "name_zh": "锥形量热仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000718",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6fef57c3316e1d938dcdb19b27d500be0d3e0cb0186b052e4cd17968b9a9633a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2704,
+   0.1598,
+   0.8
+  ],
+  "main_yaw": -0.5114,
+  "main_scale": 0.09566,
+  "bg": [
+   {
+    "id": "ultra_low_volume_sprayer",
+    "x": -0.3898,
+    "y": -0.1105,
+    "z": 0.8,
+    "yaw": 0.5879,
+    "scale": 0.05813
+   },
+   {
+    "id": "gel_filtration_column",
+    "x": -0.2402,
+    "y": -0.1441,
+    "z": 0.8,
+    "yaw": -0.7492,
+    "scale": 0.25212
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.04422,
+   -0.06218,
+   1.69503
+  ],
+  "quat": [
+   0.66716,
+   0.32084,
+   0.29136,
+   0.60586
+  ],
+  "fovy": 42.291,
+  "azimuth": -0.0962,
+  "elevation": 0.3974,
+  "distance": 1.0855
+ },
+ "obj_src": [
+  0.1369,
+  -0.0517,
+  0.835
+ ],
+ "obj_dst": [
+  0.0251,
+  0.0279,
+  0.835
+ ],
+ "obj_travel": 0.13716,
+ "obj_final": [
+  0.02519,
+  0.02789,
+  0.83493
+ ],
+ "obj_start": [
+  0.1369,
+  -0.0517,
+  0.83493
+ ],
+ "obj_lift": 0.12008,
+ "max_obj_step": 0.02634,
+ "max_track": 0.00893,
+ "finite": true,
+ "state_min": -0.31336,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02674,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 9e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

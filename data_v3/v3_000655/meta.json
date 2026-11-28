@@ -1,0 +1,115 @@
+{
+ "seed": 655,
+ "asset_id": "gamma_camera_spect",
+ "name_en": "gamma_camera_spect",
+ "name_zh": "SPECT",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000655",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4cd95664cf8d67455dd9ff160a32b327b1a1dbc041cbf0a348b9f94551c9dbaa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2968,
+   0.0754,
+   0.8
+  ],
+  "main_yaw": -3.0135,
+  "main_scale": 0.11671,
+  "bg": [
+   {
+    "id": "anesthesia_machine",
+    "x": -0.3572,
+    "y": -0.1565,
+    "z": 0.8,
+    "yaw": -2.1524,
+    "scale": 0.06613
+   },
+   {
+    "id": "disinfection_cabinet",
+    "x": -0.1467,
+    "y": 0.17,
+    "z": 0.8,
+    "yaw": -1.5656,
+    "scale": 0.103
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47821,
+   0.25749,
+   1.64188
+  ],
+  "quat": [
+   0.46989,
+   0.15387,
+   0.2705,
+   0.82605
+  ],
+  "fovy": 52.01,
+  "azimuth": 0.5364,
+  "elevation": 0.7293,
+  "distance": 0.7348
+ },
+ "obj_src": [
+  0.0586,
+  -0.0993,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0328,
+  -0.0243,
+  0.835
+ ],
+ "obj_travel": 0.12376,
+ "obj_final": [
+  -0.03777,
+  -0.02164,
+  0.83509
+ ],
+ "obj_start": [
+  0.05858,
+  -0.0993,
+  0.83493
+ ],
+ "obj_lift": 0.11769,
+ "max_obj_step": 0.02718,
+ "max_track": 0.0363,
+ "finite": true,
+ "state_min": -2.29004,
+ "state_max": 3.09944,
+ "eef_max_step": 0.0311,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00564,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00457,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 699,
+ "asset_id": "reagent_dispenser",
+ "name_en": "reagent_dispenser",
+ "name_zh": "试剂分装系统",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000699",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "612386ce544e222297793c453827afe1d7cbdcdd2d9448009a3dbcc250a73169",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2043,
+   0.1655,
+   0.8
+  ],
+  "main_yaw": -1.287,
+  "main_scale": 0.37777,
+  "bg": [
+   {
+    "id": "medical_waste_microwave_disinfector",
+    "x": -0.3096,
+    "y": -0.1435,
+    "z": 0.8,
+    "yaw": 2.2555,
+    "scale": 0.07575
+   },
+   {
+    "id": "supercritical_fluid_chromatograph",
+    "x": -0.3051,
+    "y": 0.0145,
+    "z": 0.8,
+    "yaw": 0.7308,
+    "scale": 0.0572
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.08178,
+   -0.6578,
+   1.34243
+  ],
+  "quat": [
+   0.87129,
+   0.4836,
+   -0.04054,
+   -0.07304
+  ],
+  "fovy": 46.158,
+  "azimuth": -1.7381,
+  "elevation": 0.2558,
+  "distance": 0.77
+ },
+ "obj_src": [
+  0.085,
+  0.0648,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0117,
+  0.0808,
+  0.835
+ ],
+ "obj_travel": 0.09499,
+ "obj_final": [
+  -0.00885,
+  0.07956,
+  0.83494
+ ],
+ "obj_start": [
+  0.08499,
+  0.06481,
+  0.83493
+ ],
+ "obj_lift": 0.1019,
+ "max_obj_step": 0.02301,
+ "max_track": 0.02927,
+ "finite": true,
+ "state_min": -1.68871,
+ "state_max": 2.56502,
+ "eef_max_step": 0.02597,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00311,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00374,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

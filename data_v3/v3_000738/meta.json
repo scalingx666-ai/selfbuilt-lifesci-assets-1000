@@ -1,0 +1,113 @@
+{
+ "seed": 738,
+ "asset_id": "high_speed_refrigerated_centrifuge",
+ "name_en": "high_speed_refrigerated_centrifuge",
+ "name_zh": "高速冷冻离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000738",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4fcd1df7e446a4f7a9e8bf8e10152ab282bd872aa752cd049ec00b7130e6602e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2068,
+   0.195,
+   0.8
+  ],
+  "main_yaw": 0.583,
+  "main_scale": 0.43383,
+  "bg": [
+   {
+    "id": "tablet_press",
+    "x": -0.224,
+    "y": -0.0219,
+    "z": 0.8,
+    "yaw": 1.8135,
+    "scale": 0.08527
+   },
+   {
+    "id": "ultrasonic_homogenizer",
+    "x": -0.1914,
+    "y": -0.237,
+    "z": 0.8,
+    "yaw": 0.8834,
+    "scale": 0.22361
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.28605,
+   0.63252,
+   1.28685
+  ],
+  "quat": [
+   0.17832,
+   0.10061,
+   0.48099,
+   0.85249
+  ],
+  "fovy": 53.729,
+  "azimuth": 1.1584,
+  "elevation": 0.2392,
+  "distance": 0.6677
+ },
+ "obj_src": [
+  0.0568,
+  -0.0413,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0458,
+  -0.0008,
+  0.835
+ ],
+ "obj_travel": 0.10866,
+ "obj_final": [
+  -0.04437,
+  -0.0017,
+  0.83494
+ ],
+ "obj_start": [
+  0.05681,
+  -0.0413,
+  0.83493
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02203,
+ "max_track": 0.05023,
+ "finite": true,
+ "state_min": -1.58397,
+ "state_max": 0.139,
+ "eef_max_step": 0.02237,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00169,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

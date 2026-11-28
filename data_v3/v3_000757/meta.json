@@ -1,0 +1,114 @@
+{
+ "seed": 757,
+ "asset_id": "purified_water_system",
+ "name_en": "purified_water_system",
+ "name_zh": "实验室纯化水系统",
+ "archetype": "water_system",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000757",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "61aeaf45fcd280d49eea517243f5bc68bf76d20ba9e1ad0b51b6312ef6903566",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3536,
+   0.0429,
+   0.8
+  ],
+  "main_yaw": -0.5889,
+  "main_scale": 0.13782,
+  "bg": [
+   {
+    "id": "adhesion_pull_off_tester",
+    "x": -0.2027,
+    "y": -0.19,
+    "z": 0.8,
+    "yaw": -1.5477,
+    "scale": 0.09339
+   },
+   {
+    "id": "sweetener_preservative_detector",
+    "x": -0.2214,
+    "y": 0.1863,
+    "z": 0.8,
+    "yaw": -0.6954,
+    "scale": 0.20957
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.50793,
+   -0.67782,
+   1.62969
+  ],
+  "quat": [
+   0.86737,
+   0.3886,
+   0.12712,
+   0.28373
+  ],
+  "fovy": 53.11,
+  "azimuth": -0.9385,
+  "elevation": 0.4641,
+  "distance": 0.9211
+ },
+ "obj_src": [
+  0.1294,
+  -0.1124,
+  0.835
+ ],
+ "obj_dst": [
+  0.0089,
+  -0.0232,
+  0.835
+ ],
+ "obj_travel": 0.15329,
+ "obj_final": [
+  0.00601,
+  -0.02145,
+  0.83495
+ ],
+ "obj_start": [
+  0.12941,
+  -0.11239,
+  0.83493
+ ],
+ "obj_lift": 0.11968,
+ "max_obj_step": 0.02666,
+ "max_track": 0.03626,
+ "finite": true,
+ "state_min": -2.3911,
+ "state_max": 3.09977,
+ "eef_max_step": 0.02952,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00338,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00526,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

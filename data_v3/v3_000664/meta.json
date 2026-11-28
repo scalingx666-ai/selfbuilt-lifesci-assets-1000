@@ -1,0 +1,116 @@
+{
+ "seed": 664,
+ "asset_id": "sterile_operating_table",
+ "name_en": "sterile_operating_table",
+ "name_zh": "无菌手术台",
+ "archetype": "bed",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000664",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c03603ce492abdc20396311f100056b6675c7084e766bb251e06e8f206b7b488",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.367,
+   -0.1927,
+   0.8
+  ],
+  "main_yaw": -2.841,
+  "main_scale": 0.21654,
+  "bg": [
+   {
+    "id": "metabolic_analyzer",
+    "x": -0.338,
+    "y": 0.1984,
+    "z": 0.8,
+    "yaw": -2.7799,
+    "scale": 0.05666
+   },
+   {
+    "id": "digital_slide_scanner",
+    "x": -0.2245,
+    "y": 0.0726,
+    "z": 0.8,
+    "yaw": 1.1954,
+    "scale": 0.0574
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.79074,
+   -0.21166,
+   1.52026
+  ],
+  "quat": [
+   0.70619,
+   0.34712,
+   -0.27222,
+   -0.5538
+  ],
+  "fovy": 51.64,
+  "azimuth": -2.9009,
+  "elevation": 0.3763,
+  "distance": 0.8895
+ },
+ "obj_src": [
+  0.1333,
+  0.0282,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0156,
+  0.1072,
+  0.835
+ ],
+ "obj_travel": 0.16588,
+ "obj_final": [
+  -0.01387,
+  0.10477,
+  0.83493
+ ],
+ "obj_start": [
+  0.13329,
+  0.02821,
+  0.83493
+ ],
+ "obj_lift": 0.10124,
+ "max_obj_step": 0.02224,
+ "max_track": 0.02793,
+ "finite": true,
+ "state_min": -2.39939,
+ "state_max": 0.30586,
+ "eef_max_step": 0.02636,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00298,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0035,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 710,
+ "asset_id": "flow_cytometer",
+ "name_en": "flow_cytometer",
+ "name_zh": "流式细胞仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000710",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1d21b63f76e4f191481391ccfe6b58fbca557d8249585bb862aefc60740c36e6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2245,
+   -0.0867,
+   0.8
+  ],
+  "main_yaw": -2.5775,
+  "main_scale": 0.09849,
+  "bg": [
+   {
+    "id": "digital_pcr_system",
+    "x": -0.3751,
+    "y": -0.1732,
+    "z": 0.8,
+    "yaw": 2.7679,
+    "scale": 0.15926
+   },
+   {
+    "id": "thickness_gauge",
+    "x": -0.3998,
+    "y": 0.0041,
+    "z": 0.7936,
+    "yaw": 0.7393,
+    "scale": 0.63726
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25541,
+   0.77772,
+   1.58463
+  ],
+  "quat": [
+   -0.14371,
+   -0.07178,
+   0.44104,
+   0.88299
+  ],
+  "fovy": 38.062,
+  "azimuth": 1.8935,
+  "elevation": 0.3607,
+  "distance": 0.9811
+ },
+ "obj_src": [
+  0.0858,
+  -0.1219,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0186,
+  -0.1367,
+  0.835
+ ],
+ "obj_travel": 0.10539,
+ "obj_final": [
+  -0.01831,
+  -0.13834,
+  0.83494
+ ],
+ "obj_start": [
+  0.08579,
+  -0.12191,
+  0.83493
+ ],
+ "obj_lift": 0.14333,
+ "max_obj_step": 0.03388,
+ "max_track": 0.03658,
+ "finite": true,
+ "state_min": -3.09986,
+ "state_max": 0.43308,
+ "eef_max_step": 0.0354,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00167,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00442,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 708,
+ "asset_id": "treatment_planning_system",
+ "name_en": "treatment_planning_system",
+ "name_zh": "剂量计划系统",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000708",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e1da5fa28098e2c7a327f21df8a25b6e788a0237b7e4dee8937c068056023309",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1884,
+   -0.1635,
+   0.8
+  ],
+  "main_yaw": 3.0969,
+  "main_scale": 0.35054,
+  "bg": [
+   {
+    "id": "thermal_conductivity_meter",
+    "x": -0.3779,
+    "y": -0.1364,
+    "z": 0.8,
+    "yaw": 1.2351,
+    "scale": 0.18472
+   },
+   {
+    "id": "viral_nucleic_acid_extractor",
+    "x": -0.1727,
+    "y": 0.1384,
+    "z": 0.8,
+    "yaw": 3.0459,
+    "scale": 0.20662
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.11907,
+   0.70449,
+   1.49885
+  ],
+  "quat": [
+   0.04581,
+   0.02135,
+   0.42193,
+   0.90522
+  ],
+  "fovy": 46.147,
+  "azimuth": 1.4697,
+  "elevation": 0.4271,
+  "distance": 0.8089
+ },
+ "obj_src": [
+  0.0941,
+  -0.015,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0267,
+  0.0667,
+  0.835
+ ],
+ "obj_travel": 0.14226,
+ "obj_final": [
+  -0.02237,
+  0.06668,
+  0.83493
+ ],
+ "obj_start": [
+  0.09411,
+  -0.015,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.01428,
+ "finite": true,
+ "state_min": -0.4497,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00433,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

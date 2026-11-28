@@ -1,0 +1,114 @@
+{
+ "seed": 662,
+ "asset_id": "frozen_sample_transport_box",
+ "name_en": "frozen_sample_transport_box",
+ "name_zh": "冷冻转运箱",
+ "archetype": "cooler_box",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000662",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "888c3ac5d1c498c24cdf006da5cc5892306465fec8fee2fcd8862b6154a16232",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2977,
+   -0.0358,
+   0.8
+  ],
+  "main_yaw": -2.591,
+  "main_scale": 0.45546,
+  "bg": [
+   {
+    "id": "barcode_scanning_station",
+    "x": -0.3416,
+    "y": 0.2012,
+    "z": 0.8,
+    "yaw": -2.9498,
+    "scale": 0.16988
+   },
+   {
+    "id": "proctor_compaction_apparatus",
+    "x": -0.1897,
+    "y": 0.146,
+    "z": 0.8,
+    "yaw": 0.8137,
+    "scale": 0.08351
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.02717,
+   0.67458,
+   1.44595
+  ],
+  "quat": [
+   0.00914,
+   0.00432,
+   0.42773,
+   0.90385
+  ],
+  "fovy": 51.378,
+  "azimuth": 1.5506,
+  "elevation": 0.4127,
+  "distance": 0.7408
+ },
+ "obj_src": [
+  0.0752,
+  0.0138,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0237,
+  0.0166,
+  0.835
+ ],
+ "obj_travel": 0.09994,
+ "obj_final": [
+  -0.02475,
+  0.01432,
+  0.83497
+ ],
+ "obj_start": [
+  0.07519,
+  0.0138,
+  0.83493
+ ],
+ "obj_lift": 0.09558,
+ "max_obj_step": 0.02092,
+ "max_track": 0.03306,
+ "finite": true,
+ "state_min": -3.10016,
+ "state_max": 0.02865,
+ "eef_max_step": 0.0252,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00251,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00248,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

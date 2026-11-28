@@ -1,0 +1,116 @@
+{
+ "seed": 779,
+ "asset_id": "paraffin_microtome",
+ "name_en": "paraffin_microtome",
+ "name_zh": "石蜡切片机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000779",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6e263cd8210508c8a6f2642d49f8af8ce83364406f140b8ee3690aff999da70e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2664,
+   0.1617,
+   0.8
+  ],
+  "main_yaw": -3.1373,
+  "main_scale": 0.12501,
+  "bg": [
+   {
+    "id": "waste_sampler",
+    "x": -0.2736,
+    "y": -0.1121,
+    "z": 0.8,
+    "yaw": 2.9238,
+    "scale": 0.62222
+   },
+   {
+    "id": "powder_characterization_system",
+    "x": -0.3848,
+    "y": -0.0404,
+    "z": 0.8,
+    "yaw": -1.0952,
+    "scale": 0.27469
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.18765,
+   0.77832,
+   1.55314
+  ],
+  "quat": [
+   0.11781,
+   0.05106,
+   0.39436,
+   0.90994
+  ],
+  "fovy": 49.143,
+  "azimuth": 1.3133,
+  "elevation": 0.4946,
+  "distance": 0.798
+ },
+ "obj_src": [
+  0.0458,
+  0.128,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0443,
+  0.1378,
+  0.835
+ ],
+ "obj_travel": 0.08829,
+ "obj_final": [
+  -0.04193,
+  0.13786,
+  0.83494
+ ],
+ "obj_start": [
+  0.0458,
+  0.12801,
+  0.83493
+ ],
+ "obj_lift": 0.10496,
+ "max_obj_step": 0.02615,
+ "max_track": 0.02953,
+ "finite": true,
+ "state_min": -1.95076,
+ "state_max": 0.02863,
+ "eef_max_step": 0.02694,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00237,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00253,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

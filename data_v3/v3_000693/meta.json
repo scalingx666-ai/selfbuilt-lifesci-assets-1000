@@ -1,0 +1,113 @@
+{
+ "seed": 693,
+ "asset_id": "portable_food_safety_test_kit",
+ "name_en": "portable_food_safety_test_kit",
+ "name_zh": "便携式食品安全检测箱",
+ "archetype": "cooler_box",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000693",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "38faeb9a417e13701a4df343b1f62dac9e38ed6222eda0529dc1b2dc7e9092d0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2837,
+   -0.1076,
+   0.8
+  ],
+  "main_yaw": -0.0162,
+  "main_scale": 0.51487,
+  "bg": [
+   {
+    "id": "instrument_drying_cabinet",
+    "x": -0.1781,
+    "y": 0.2144,
+    "z": 0.8,
+    "yaw": -0.3683,
+    "scale": 0.1813
+   },
+   {
+    "id": "plant_sampling_tools",
+    "x": -0.382,
+    "y": 0.1561,
+    "z": 0.8,
+    "yaw": -1.2096,
+    "scale": 0.57315
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.12185,
+   0.57867,
+   1.33042
+  ],
+  "quat": [
+   0.069,
+   0.03718,
+   0.47292,
+   0.87761
+  ],
+  "fovy": 55.053,
+  "azimuth": 1.4139,
+  "elevation": 0.2856,
+  "distance": 0.6892
+ },
+ "obj_src": [
+  0.0906,
+  -0.1256,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0329,
+  -0.0648,
+  0.835
+ ],
+ "obj_travel": 0.13519,
+ "obj_final": [
+  -0.03002,
+  -0.06454,
+  0.83493
+ ],
+ "obj_start": [
+  0.0906,
+  -0.12558,
+  0.83493
+ ],
+ "obj_lift": 0.12009,
+ "max_obj_step": 0.02635,
+ "max_track": 0.02788,
+ "finite": true,
+ "state_min": -0.35063,
+ "state_max": 0.87609,
+ "eef_max_step": 0.02675,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00289,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

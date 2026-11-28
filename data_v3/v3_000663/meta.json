@@ -1,0 +1,113 @@
+{
+ "seed": 663,
+ "asset_id": "blood_storage_refrigerator",
+ "name_en": "blood_storage_refrigerator",
+ "name_zh": "血液冷藏箱",
+ "archetype": "freezer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000663",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a95dd128b26e13fc8acb422ccaeacf773b2d0fe811dac745773b371e264129d9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.303,
+   -0.0648,
+   0.8
+  ],
+  "main_yaw": -1.8048,
+  "main_scale": 0.24636,
+  "bg": [
+   {
+    "id": "sample_concentrator_centrifuge",
+    "x": -0.1435,
+    "y": 0.1825,
+    "z": 0.8,
+    "yaw": -2.1738,
+    "scale": 0.30602
+   },
+   {
+    "id": "medical_gas_terminal",
+    "x": -0.3158,
+    "y": 0.1321,
+    "z": 0.8,
+    "yaw": 1.9313,
+    "scale": 0.08498
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.70572,
+   -0.02055,
+   1.34949
+  ],
+  "quat": [
+   0.62097,
+   0.33266,
+   0.33515,
+   0.62562
+  ],
+  "fovy": 52.858,
+  "azimuth": 0.0075,
+  "elevation": 0.2915,
+  "distance": 0.7172
+ },
+ "obj_src": [
+  0.0977,
+  -0.0417,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0194,
+  0.0038,
+  0.835
+ ],
+ "obj_travel": 0.12573,
+ "obj_final": [
+  -0.0195,
+  0.00381,
+  0.83493
+ ],
+ "obj_start": [
+  0.0977,
+  -0.04171,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00936,
+ "finite": true,
+ "state_min": -0.35067,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0001,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

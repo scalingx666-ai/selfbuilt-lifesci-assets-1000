@@ -1,0 +1,114 @@
+{
+ "seed": 772,
+ "asset_id": "stainless_steel_pump",
+ "name_en": "stainless_steel_pump",
+ "name_zh": "不锈钢泵",
+ "archetype": "pump",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000772",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f0fed527f86acbd3ed603020f781dd7745eca74e2572f6c112027554b4e51a53",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3255,
+   -0.0723,
+   0.8025
+  ],
+  "main_yaw": 1.3853,
+  "main_scale": 0.33162,
+  "bg": [
+   {
+    "id": "vortex_mixer",
+    "x": -0.1804,
+    "y": 0.1533,
+    "z": 0.7941,
+    "yaw": -1.4808,
+    "scale": 0.58753
+   },
+   {
+    "id": "straight_edge",
+    "x": -0.3676,
+    "y": 0.1708,
+    "z": 0.7899,
+    "yaw": -1.1643,
+    "scale": 1.0121
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73529,
+   0.09755,
+   1.62928
+  ],
+  "quat": [
+   0.57627,
+   0.243,
+   -0.30318,
+   -0.71898
+  ],
+  "fovy": 50.305,
+  "azimuth": 2.9221,
+  "elevation": 0.5194,
+  "distance": 0.9013
+ },
+ "obj_src": [
+  0.1243,
+  -0.1275,
+  0.835
+ ],
+ "obj_dst": [
+  0.0146,
+  -0.085,
+  0.835
+ ],
+ "obj_travel": 0.11808,
+ "obj_final": [
+  0.01304,
+  -0.08794,
+  0.83498
+ ],
+ "obj_start": [
+  0.12429,
+  -0.12752,
+  0.83493
+ ],
+ "obj_lift": 0.14085,
+ "max_obj_step": 0.03209,
+ "max_track": 0.03332,
+ "finite": true,
+ "state_min": -2.87556,
+ "state_max": 3.10008,
+ "eef_max_step": 0.03461,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00333,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
