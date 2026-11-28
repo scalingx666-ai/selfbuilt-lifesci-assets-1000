@@ -1,0 +1,113 @@
+{
+ "seed": 1126,
+ "asset_id": "pet_mr_scanner",
+ "name_en": "pet_mr_scanner",
+ "name_zh": "PET/MR",
+ "archetype": "imager",
+ "robot_kind": "arm_scara",
+ "path": "v3_001126",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "40cb3cc592371329991d2cd5a076344bedf1d3543239fac99dbecc9fb862d71b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2556,
+   0.0871,
+   0.8
+  ],
+  "main_yaw": 1.6057,
+  "main_scale": 0.18709,
+  "bg": [
+   {
+    "id": "gas_chromatograph",
+    "x": -0.1553,
+    "y": -0.1874,
+    "z": 0.8,
+    "yaw": 1.537,
+    "scale": 0.08696
+   },
+   {
+    "id": "bioluminescence_tomography_system",
+    "x": -0.3142,
+    "y": -0.1093,
+    "z": 0.8,
+    "yaw": 1.211,
+    "scale": 0.06547
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7277,
+   -0.48999,
+   1.68613
+  ],
+  "quat": [
+   0.80588,
+   0.36834,
+   0.1927,
+   0.4216
+  ],
+  "fovy": 39.358,
+  "azimuth": -0.6068,
+  "elevation": 0.4455,
+  "distance": 0.9731
+ },
+ "obj_src": [
+  0.106,
+  -0.0507,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0399,
+  0.0065,
+  0.835
+ ],
+ "obj_travel": 0.15627,
+ "obj_final": [
+  -0.03947,
+  0.00638,
+  0.83494
+ ],
+ "obj_start": [
+  0.10601,
+  -0.0507,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02072,
+ "max_track": 0.03727,
+ "finite": true,
+ "state_min": -2.44266,
+ "state_max": 0.26754,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00045,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 1051,
+ "asset_id": "formaldehyde_detector",
+ "name_en": "formaldehyde_detector",
+ "name_zh": "甲醛检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "path": "v3_001051",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c6dd67ea29d261036c2b03d9a298e8429d532febe551390cc2d301cf41be0130",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3391,
+   -0.1307,
+   0.8
+  ],
+  "main_yaw": -1.8926,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "portable_spirometer",
+    "x": -0.1634,
+    "y": 0.1765,
+    "z": 0.7915,
+    "yaw": 0.5837,
+    "scale": 0.85064
+   },
+   {
+    "id": "fatigue_testing_machine",
+    "x": -0.3181,
+    "y": -0.226,
+    "z": 0.8,
+    "yaw": 0.4192,
+    "scale": 0.07538
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.79994,
+   0.5081,
+   1.65139
+  ],
+  "quat": [
+   -0.40215,
+   -0.20369,
+   0.40333,
+   0.79631
+  ],
+  "fovy": 38.159,
+  "azimuth": 2.5061,
+  "elevation": 0.3471,
+  "distance": 1.0507
+ },
+ "obj_src": [
+  0.1134,
+  -0.118,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0084,
+  -0.0648,
+  0.835
+ ],
+ "obj_travel": 0.13292,
+ "obj_final": [
+  -0.00835,
+  -0.06467,
+  0.83493
+ ],
+ "obj_start": [
+  0.11341,
+  -0.11798,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02072,
+ "max_track": 0.03169,
+ "finite": true,
+ "state_min": -2.22959,
+ "state_max": 0.18429,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

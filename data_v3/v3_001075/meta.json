@@ -1,0 +1,115 @@
+{
+ "seed": 1075,
+ "asset_id": "vacuum_concentrator",
+ "name_en": "vacuum_concentrator",
+ "name_zh": "真空浓缩仪",
+ "archetype": "vacuum_dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001075",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "92cef9d07b15e904037776cddc7c0224479995bf37b87ea6b7dadba2aab94676",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3526,
+   -0.1012,
+   0.8
+  ],
+  "main_yaw": 2.974,
+  "main_scale": 0.20461,
+  "bg": [
+   {
+    "id": "particulate_matter_sampler",
+    "x": -0.2119,
+    "y": 0.1143,
+    "z": 0.8,
+    "yaw": 1.3791,
+    "scale": 0.08284
+   },
+   {
+    "id": "frozen_section_microtome",
+    "x": -0.2035,
+    "y": -0.0358,
+    "z": 0.8,
+    "yaw": 0.7939,
+    "scale": 0.07675
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.3976,
+   0.55434,
+   1.77833
+  ],
+  "quat": [
+   0.27938,
+   0.09679,
+   0.31273,
+   0.90265
+  ],
+  "fovy": 52.591,
+  "azimuth": 0.9705,
+  "elevation": 0.6855,
+  "distance": 0.8985
+ },
+ "obj_src": [
+  0.1025,
+  -0.0297,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0312,
+  0.0279,
+  0.835
+ ],
+ "obj_travel": 0.14326,
+ "obj_final": [
+  -0.02933,
+  0.02634,
+  0.83495
+ ],
+ "obj_start": [
+  0.1025,
+  -0.02971,
+  0.83493
+ ],
+ "obj_lift": 0.12014,
+ "max_obj_step": 0.02706,
+ "max_track": 0.03273,
+ "finite": true,
+ "state_min": -3.09992,
+ "state_max": 2.1008,
+ "eef_max_step": 0.03076,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00243,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00257,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

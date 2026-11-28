@@ -1,0 +1,113 @@
+{
+ "seed": 1086,
+ "asset_id": "microbial_maldi_tof_ms",
+ "name_en": "microbial_maldi_tof_ms",
+ "name_zh": "微生物 MALDI-TOF 质谱",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001086",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "63084c2eb1f78426f52b0029456e467c0cea492c3332d99385e4d4354022afc0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2129,
+   0.2032,
+   0.8
+  ],
+  "main_yaw": -2.2019,
+  "main_scale": 0.10522,
+  "bg": [
+   {
+    "id": "corneal_topographer",
+    "x": -0.2453,
+    "y": -0.0031,
+    "z": 0.8,
+    "yaw": -3.0062,
+    "scale": 0.06105
+   },
+   {
+    "id": "muffle_furnace_2",
+    "x": -0.3905,
+    "y": -0.0323,
+    "z": 0.8,
+    "yaw": 2.494,
+    "scale": 0.21259
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.20282,
+   -0.4529,
+   1.29965
+  ],
+  "quat": [
+   0.86223,
+   0.47254,
+   -0.08766,
+   -0.15996
+  ],
+  "fovy": 55.092,
+  "azimuth": -1.9377,
+  "elevation": 0.2686,
+  "distance": 0.6067
+ },
+ "obj_src": [
+  0.0758,
+  0.1142,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0499,
+  0.0552,
+  0.835
+ ],
+ "obj_travel": 0.13839,
+ "obj_final": [
+  -0.04975,
+  0.05604,
+  0.83494
+ ],
+ "obj_start": [
+  0.07581,
+  0.11422,
+  0.83494
+ ],
+ "obj_lift": 0.0639,
+ "max_obj_step": 0.02075,
+ "max_track": 0.02794,
+ "finite": true,
+ "state_min": -2.97377,
+ "state_max": 2.67958,
+ "eef_max_step": 0.02074,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00085,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

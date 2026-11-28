@@ -1,0 +1,115 @@
+{
+ "seed": 1095,
+ "asset_id": "differential_pressure_gauge",
+ "name_en": "differential_pressure_gauge",
+ "name_zh": "压差计",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001095",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9c00762b1f7976c1faaf66901b88948beec7028ca56627ff00ba3b39eb0060e8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.314,
+   -0.1995,
+   0.7873
+  ],
+  "main_yaw": -1.2627,
+  "main_scale": 1.26854,
+  "bg": [
+   {
+    "id": "gmo_detector",
+    "x": -0.1733,
+    "y": 0.1925,
+    "z": 0.8,
+    "yaw": 0.2606,
+    "scale": 0.21246
+   },
+   {
+    "id": "level",
+    "x": -0.332,
+    "y": 0.0455,
+    "z": 0.8,
+    "yaw": 0.2184,
+    "scale": 0.12729
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.21133,
+   -0.79704,
+   1.41831
+  ],
+  "quat": [
+   0.88476,
+   0.4408,
+   0.06747,
+   0.13542
+  ],
+  "fovy": 48.608,
+  "azimuth": -1.267,
+  "elevation": 0.3632,
+  "distance": 0.7753
+ },
+ "obj_src": [
+  0.0414,
+  -0.1284,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0491,
+  -0.0452,
+  0.835
+ ],
+ "obj_travel": 0.1195,
+ "obj_final": [
+  -0.04571,
+  -0.04657,
+  0.8351
+ ],
+ "obj_start": [
+  0.04139,
+  -0.12839,
+  0.83494
+ ],
+ "obj_lift": 0.11993,
+ "max_obj_step": 0.02854,
+ "max_track": 0.03543,
+ "finite": true,
+ "state_min": -3.10004,
+ "state_max": 0.29872,
+ "eef_max_step": 0.03128,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00366,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00443,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

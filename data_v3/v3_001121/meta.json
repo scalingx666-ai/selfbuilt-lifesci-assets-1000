@@ -1,0 +1,113 @@
+{
+ "seed": 1121,
+ "asset_id": "electromyograph",
+ "name_en": "electromyograph",
+ "name_zh": "肌电图仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001121",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9e7fc2d6bf6e6f75a7d0ba33c97dc7bc0042cf55a5c680c0f98fb26a113f4413",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2097,
+   -0.1058,
+   0.8
+  ],
+  "main_yaw": -0.1945,
+  "main_scale": 0.12798,
+  "bg": [
+   {
+    "id": "airflow_hood",
+    "x": -0.3754,
+    "y": -0.1631,
+    "z": 0.8,
+    "yaw": 1.192,
+    "scale": 0.11512
+   },
+   {
+    "id": "uv_disinfection_lamp",
+    "x": -0.3046,
+    "y": 0.0581,
+    "z": 0.8,
+    "yaw": -2.0253,
+    "scale": 0.06407
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03524,
+   -0.51344,
+   1.4241
+  ],
+  "quat": [
+   0.92273,
+   0.38384,
+   0.01349,
+   0.03243
+  ],
+  "fovy": 51.905,
+  "azimuth": -1.5005,
+  "elevation": 0.5315,
+  "distance": 0.581
+ },
+ "obj_src": [
+  0.0443,
+  0.0665,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0493,
+  -0.0159,
+  0.835
+ ],
+ "obj_travel": 0.12415,
+ "obj_final": [
+  -0.0575,
+  -0.00458,
+  0.83494
+ ],
+ "obj_start": [
+  0.04428,
+  0.06651,
+  0.83494
+ ],
+ "obj_lift": 0.06394,
+ "max_obj_step": 0.03327,
+ "max_track": 0.24246,
+ "finite": true,
+ "state_min": -2.42618,
+ "state_max": 2.77971,
+ "eef_max_step": 0.02906,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01398,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

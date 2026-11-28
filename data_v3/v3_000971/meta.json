@@ -1,0 +1,113 @@
+{
+ "seed": 971,
+ "asset_id": "ion_exchange_resin",
+ "name_en": "ion_exchange_resin",
+ "name_zh": "离子交换树脂",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "path": "v3_000971",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "016181f5fb281b67f7bd59e50d0211eca05f6415d4a47b976880ed533334cc5a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2608,
+   0.0336,
+   0.8
+  ],
+  "main_yaw": 0.9003,
+  "main_scale": 0.76253,
+  "bg": [
+   {
+    "id": "thermostatic_shaker",
+    "x": -0.2784,
+    "y": -0.207,
+    "z": 0.8,
+    "yaw": -0.7294,
+    "scale": 0.23138
+   },
+   {
+    "id": "raman_spectrometer",
+    "x": -0.1302,
+    "y": -0.1216,
+    "z": 0.8,
+    "yaw": 0.422,
+    "scale": 0.07237
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7111,
+   0.29548,
+   1.40617
+  ],
+  "quat": [
+   0.48863,
+   0.25632,
+   0.38742,
+   0.73854
+  ],
+  "fovy": 43.954,
+  "azimuth": 0.4018,
+  "elevation": 0.3125,
+  "distance": 0.779
+ },
+ "obj_src": [
+  0.1307,
+  -0.0081,
+  0.835
+ ],
+ "obj_dst": [
+  0.0304,
+  -0.0032,
+  0.835
+ ],
+ "obj_travel": 0.10028,
+ "obj_final": [
+  0.03054,
+  -0.00301,
+  0.83493
+ ],
+ "obj_start": [
+  0.1307,
+  -0.0081,
+  0.83493
+ ],
+ "obj_lift": 0.03591,
+ "max_obj_step": 0.02464,
+ "max_track": 0.04388,
+ "finite": true,
+ "state_min": -0.34453,
+ "state_max": 2.68375,
+ "eef_max_step": 0.0254,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00024,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

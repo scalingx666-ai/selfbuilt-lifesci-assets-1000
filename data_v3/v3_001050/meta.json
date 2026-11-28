@@ -1,0 +1,115 @@
+{
+ "seed": 1050,
+ "asset_id": "measuring_microscope",
+ "name_en": "measuring_microscope",
+ "name_zh": "测量显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001050",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a408b3669ad8e8aad2d80bf3b46b4340d902751ca8fd914e8d02dff9e954657a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1708,
+   -0.1742,
+   0.8
+  ],
+  "main_yaw": -1.2698,
+  "main_scale": 0.45022,
+  "bg": [
+   {
+    "id": "urinalysis_analyzer",
+    "x": -0.3416,
+    "y": 0.1615,
+    "z": 0.8,
+    "yaw": -1.7844,
+    "scale": 0.22036
+   },
+   {
+    "id": "radioimmunoassay_analyzer",
+    "x": -0.3952,
+    "y": -0.1294,
+    "z": 0.8,
+    "yaw": -1.2034,
+    "scale": 0.05632
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.26826,
+   -0.61246,
+   1.3454
+  ],
+  "quat": [
+   0.88549,
+   0.42091,
+   0.0845,
+   0.17777
+  ],
+  "fovy": 51.579,
+  "azimuth": -1.1745,
+  "elevation": 0.4085,
+  "distance": 0.6028
+ },
+ "obj_src": [
+  0.1073,
+  -0.1021,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0175,
+  -0.1405,
+  0.835
+ ],
+ "obj_travel": 0.13086,
+ "obj_final": [
+  -0.01791,
+  -0.14015,
+  0.83497
+ ],
+ "obj_start": [
+  0.10729,
+  -0.10209,
+  0.83493
+ ],
+ "obj_lift": 0.1236,
+ "max_obj_step": 0.02882,
+ "max_track": 0.03218,
+ "finite": true,
+ "state_min": -3.09931,
+ "state_max": 1.87778,
+ "eef_max_step": 0.03084,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00054,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00445,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 1057,
+ "asset_id": "video_laryngoscope",
+ "name_en": "video_laryngoscope",
+ "name_zh": "视频喉镜",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001057",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "138ab39945fd3f84206988f7dca16c915f2d99f3017e98e3c4ddc686e5872114",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3114,
+   -0.1372,
+   0.7889
+  ],
+  "main_yaw": -0.066,
+  "main_scale": 1.11354,
+  "bg": [
+   {
+    "id": "small_animal_ventilator",
+    "x": -0.1545,
+    "y": 0.1261,
+    "z": 0.8,
+    "yaw": -2.0846,
+    "scale": 0.06676
+   },
+   {
+    "id": "quadrupole_mass_spectrometer",
+    "x": -0.2824,
+    "y": 0.2398,
+    "z": 0.8,
+    "yaw": -1.9169,
+    "scale": 0.07143
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.42022,
+   0.51448,
+   1.80884
+  ],
+  "quat": [
+   0.27002,
+   0.09429,
+   0.31592,
+   0.90465
+  ],
+  "fovy": 42.433,
+  "azimuth": 0.9907,
+  "elevation": 0.6792,
+  "distance": 0.9383
+ },
+ "obj_src": [
+  0.0942,
+  -0.1111,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0026,
+  -0.139,
+  0.835
+ ],
+ "obj_travel": 0.10409,
+ "obj_final": [
+  -0.00635,
+  -0.138,
+  0.835
+ ],
+ "obj_start": [
+  0.09421,
+  -0.11111,
+  0.83493
+ ],
+ "obj_lift": 0.13791,
+ "max_obj_step": 0.03066,
+ "max_track": 0.04555,
+ "finite": true,
+ "state_min": -2.35887,
+ "state_max": 3.10017,
+ "eef_max_step": 0.03517,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00388,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00532,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

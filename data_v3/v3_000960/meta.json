@@ -1,0 +1,115 @@
+{
+ "seed": 960,
+ "asset_id": "confocal_laser_scanning_microscope",
+ "name_en": "confocal_laser_scanning_microscope",
+ "name_zh": "共聚焦激光扫描显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000960",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7d9fc4020113f90fe515311e006a497d4677a495a76f749f3617590cea893436",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1999,
+   -0.2068,
+   0.8
+  ],
+  "main_yaw": 2.943,
+  "main_scale": 0.46971,
+  "bg": [
+   {
+    "id": "compression_testing_machine",
+    "x": -0.37,
+    "y": 0.1589,
+    "z": 0.8,
+    "yaw": -0.2637,
+    "scale": 0.11355
+   },
+   {
+    "id": "uv_vis_spectrophotometer",
+    "x": -0.2091,
+    "y": 0.1203,
+    "z": 0.8,
+    "yaw": -0.7039,
+    "scale": 0.06731
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.00299,
+   -0.79032,
+   1.46656
+  ],
+  "quat": [
+   0.89437,
+   0.44584,
+   -0.01622,
+   -0.03253
+  ],
+  "fovy": 48.07,
+  "azimuth": -1.6435,
+  "elevation": 0.3626,
+  "distance": 0.811
+ },
+ "obj_src": [
+  0.1163,
+  0.0705,
+  0.835
+ ],
+ "obj_dst": [
+  0.0159,
+  0.02,
+  0.835
+ ],
+ "obj_travel": 0.11049,
+ "obj_final": [
+  0.01793,
+  0.02022,
+  0.83494
+ ],
+ "obj_start": [
+  0.11632,
+  0.0705,
+  0.83493
+ ],
+ "obj_lift": 0.10028,
+ "max_obj_step": 0.0223,
+ "max_track": 0.02956,
+ "finite": true,
+ "state_min": -2.21136,
+ "state_max": 3.09997,
+ "eef_max_step": 0.02421,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00204,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00377,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

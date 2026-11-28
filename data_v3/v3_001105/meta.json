@@ -1,0 +1,115 @@
+{
+ "seed": 1105,
+ "asset_id": "fundus_camera",
+ "name_en": "fundus_camera",
+ "name_zh": "眼底相机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001105",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "82460cddfade6d04d96eed62971489a65bf21dffead1fbbccc4423685e9b98f7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2797,
+   -0.0372,
+   0.8
+  ],
+  "main_yaw": 0.1829,
+  "main_scale": 0.09715,
+  "bg": [
+   {
+    "id": "roughness_tester",
+    "x": -0.3626,
+    "y": -0.1055,
+    "z": 0.8,
+    "yaw": 0.0565,
+    "scale": 0.62222
+   },
+   {
+    "id": "digital_subtraction_angiography",
+    "x": -0.3961,
+    "y": 0.1469,
+    "z": 0.8,
+    "yaw": -2.4623,
+    "scale": 0.08947
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.84827,
+   0.49059,
+   1.77895
+  ],
+  "quat": [
+   0.44133,
+   0.19304,
+   0.35119,
+   0.80289
+  ],
+  "fovy": 40.036,
+  "azimuth": 0.5656,
+  "elevation": 0.4862,
+  "distance": 1.0816
+ },
+ "obj_src": [
+  0.1273,
+  0.0012,
+  0.835
+ ],
+ "obj_dst": [
+  0.0162,
+  -0.0341,
+  0.835
+ ],
+ "obj_travel": 0.11504,
+ "obj_final": [
+  0.01786,
+  -0.03422,
+  0.83495
+ ],
+ "obj_start": [
+  0.12731,
+  0.0012,
+  0.83493
+ ],
+ "obj_lift": 0.09937,
+ "max_obj_step": 0.02153,
+ "max_track": 0.02966,
+ "finite": true,
+ "state_min": -3.09986,
+ "state_max": 2.26099,
+ "eef_max_step": 0.02435,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00166,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00366,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

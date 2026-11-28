@@ -1,0 +1,113 @@
+{
+ "seed": 1046,
+ "asset_id": "vernier_caliper",
+ "name_en": "vernier_caliper",
+ "name_zh": "卡尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_001046",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0641828d6c00574f96074415c584272d3c85902ad1e91ddfec1cb4d5b4c18712",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2425,
+   -0.0132,
+   0.791
+  ],
+  "main_yaw": 1.9685,
+  "main_scale": 0.90299,
+  "bg": [
+   {
+    "id": "hpv_genotyping_system",
+    "x": -0.3563,
+    "y": 0.1693,
+    "z": 0.8,
+    "yaw": -1.0248,
+    "scale": 0.16734
+   },
+   {
+    "id": "chlamydia_naat_system",
+    "x": -0.3222,
+    "y": -0.209,
+    "z": 0.8,
+    "yaw": 1.8839,
+    "scale": 0.18576
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.91751,
+   -0.21195,
+   1.5418
+  ],
+  "quat": [
+   0.68257,
+   0.36168,
+   0.29734,
+   0.56114
+  ],
+  "fovy": 39.104,
+  "azimuth": -0.1947,
+  "elevation": 0.3025,
+  "distance": 0.9536
+ },
+ "obj_src": [
+  0.1215,
+  -0.0524,
+  0.835
+ ],
+ "obj_dst": [
+  0.0036,
+  -0.0779,
+  0.835
+ ],
+ "obj_travel": 0.12036,
+ "obj_final": [
+  0.00392,
+  -0.07811,
+  0.83493
+ ],
+ "obj_start": [
+  0.1215,
+  -0.05241,
+  0.83493
+ ],
+ "obj_lift": 0.06074,
+ "max_obj_step": 0.02068,
+ "max_track": 0.02279,
+ "finite": true,
+ "state_min": -2.31235,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02066,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.00028,
+ "dst_error": 0.00038,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

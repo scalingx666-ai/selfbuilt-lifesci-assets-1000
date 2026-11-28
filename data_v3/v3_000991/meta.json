@@ -1,0 +1,113 @@
+{
+ "seed": 991,
+ "asset_id": "free_fatty_acid_analyzer",
+ "name_en": "free_fatty_acid_analyzer",
+ "name_zh": "游离脂肪酸分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000991",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1927a3c9a525a32cd0eccc2b2e92371d508e4dd63fe9f68e11f592568ca5a65c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2584,
+   0.183,
+   0.8
+  ],
+  "main_yaw": 1.7517,
+  "main_scale": 0.30593,
+  "bg": [
+   {
+    "id": "ultrafiltration_unit",
+    "x": -0.3399,
+    "y": -0.1472,
+    "z": 0.8,
+    "yaw": 1.1448,
+    "scale": 0.2133
+   },
+   {
+    "id": "microwave_leakage_detector",
+    "x": -0.274,
+    "y": 0.0024,
+    "z": 0.8,
+    "yaw": 0.7319,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.53465,
+   -0.26948,
+   1.5668
+  ],
+  "quat": [
+   0.80675,
+   0.31315,
+   -0.18132,
+   -0.46712
+  ],
+  "fovy": 46.373,
+  "azimuth": -2.6205,
+  "elevation": 0.5919,
+  "distance": 0.7439
+ },
+ "obj_src": [
+  0.0748,
+  -0.0218,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0283,
+  -0.0097,
+  0.835
+ ],
+ "obj_travel": 0.10374,
+ "obj_final": [
+  -0.02825,
+  -0.00981,
+  0.83493
+ ],
+ "obj_start": [
+  0.07479,
+  -0.02181,
+  0.83493
+ ],
+ "obj_lift": 0.06407,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02091,
+ "finite": true,
+ "state_min": -2.31334,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00012,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

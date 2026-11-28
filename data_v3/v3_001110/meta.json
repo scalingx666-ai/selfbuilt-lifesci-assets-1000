@@ -1,0 +1,115 @@
+{
+ "seed": 1110,
+ "asset_id": "patient_monitor",
+ "name_en": "patient_monitor",
+ "name_zh": "多参数监护仪",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001110",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d246cd5055ce665dc230bc3ca3e82ac26f3c5ed5d037b8128de02de4845f13f2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2708,
+   -0.2075,
+   0.8
+  ],
+  "main_yaw": 0.3656,
+  "main_scale": 0.348,
+  "bg": [
+   {
+    "id": "gas_regulator",
+    "x": -0.2127,
+    "y": 0.0693,
+    "z": 0.8,
+    "yaw": -2.1296,
+    "scale": 0.62222
+   },
+   {
+    "id": "cardiac_pacemaker",
+    "x": -0.2649,
+    "y": 0.2238,
+    "z": 0.7939,
+    "yaw": 1.996,
+    "scale": 0.61015
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.14261,
+   -0.7085,
+   1.39561
+  ],
+  "quat": [
+   0.88849,
+   0.44516,
+   -0.04991,
+   -0.09961
+  ],
+  "fovy": 52.168,
+  "azimuth": -1.7941,
+  "elevation": 0.3577,
+  "distance": 0.7304
+ },
+ "obj_src": [
+  0.0548,
+  0.013,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0484,
+  0.0511,
+  0.835
+ ],
+ "obj_travel": 0.10725,
+ "obj_final": [
+  -0.04571,
+  0.0504,
+  0.83493
+ ],
+ "obj_start": [
+  0.05481,
+  0.013,
+  0.83493
+ ],
+ "obj_lift": 0.12265,
+ "max_obj_step": 0.02859,
+ "max_track": 0.03288,
+ "finite": true,
+ "state_min": -1.75819,
+ "state_max": 3.10004,
+ "eef_max_step": 0.03136,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00278,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00312,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 1085,
+ "asset_id": "hydrogen_peroxide_disinfector",
+ "name_en": "hydrogen_peroxide_disinfector",
+ "name_zh": "过氧化氢消毒机",
+ "archetype": "sterilizer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001085",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "681413f28ee25e2b69aaa33c6786a0be4ab4b5ec291553d8f0c507e28e59b156",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3495,
+   -0.0339,
+   0.8
+  ],
+  "main_yaw": 0.8445,
+  "main_scale": 0.28114,
+  "bg": [
+   {
+    "id": "data_logger",
+    "x": -0.2186,
+    "y": -0.2142,
+    "z": 0.793,
+    "yaw": -0.7437,
+    "scale": 0.70108
+   },
+   {
+    "id": "ocular_biometer",
+    "x": -0.172,
+    "y": 0.1504,
+    "z": 0.8,
+    "yaw": 1.9783,
+    "scale": 0.2164
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.31617,
+   -0.64844,
+   1.70311
+  ],
+  "quat": [
+   0.91301,
+   0.34261,
+   0.07779,
+   0.2073
+  ],
+  "fovy": 46.109,
+  "azimuth": -1.1243,
+  "elevation": 0.6205,
+  "distance": 0.8872
+ },
+ "obj_src": [
+  0.0826,
+  0.0343,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0152,
+  -0.0093,
+  0.835
+ ],
+ "obj_travel": 0.1063,
+ "obj_final": [
+  -0.0164,
+  -0.0044,
+  0.83502
+ ],
+ "obj_start": [
+  0.08261,
+  0.03429,
+  0.83493
+ ],
+ "obj_lift": 0.12327,
+ "max_obj_step": 0.02861,
+ "max_track": 0.03215,
+ "finite": true,
+ "state_min": -0.76625,
+ "state_max": 3.09984,
+ "eef_max_step": 0.03082,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00504,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0045,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

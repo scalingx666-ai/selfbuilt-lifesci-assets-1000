@@ -1,0 +1,116 @@
+{
+ "seed": 1114,
+ "asset_id": "automated_biobank_access_system",
+ "name_en": "automated_biobank_access_system",
+ "name_zh": "冷冻样本库自动化存取系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001114",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a1ffb52813c4f89e21634ffd4ae3670bc9ba05be62b0f9ee83d92d63914025c7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2747,
+   0.118,
+   0.8
+  ],
+  "main_yaw": 1.8509,
+  "main_scale": 0.10221,
+  "bg": [
+   {
+    "id": "uv_vis_spectrophotometer",
+    "x": -0.3131,
+    "y": -0.0576,
+    "z": 0.8,
+    "yaw": -1.8828,
+    "scale": 0.06731
+   },
+   {
+    "id": "rf_therapy_controller",
+    "x": -0.2612,
+    "y": -0.1738,
+    "z": 0.8,
+    "yaw": -2.3261,
+    "scale": 0.19803
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.31732,
+   -0.67408,
+   1.43509
+  ],
+  "quat": [
+   0.85948,
+   0.46433,
+   -0.10161,
+   -0.18809
+  ],
+  "fovy": 47.273,
+  "azimuth": -2.0017,
+  "elevation": 0.2831,
+  "distance": 0.8582
+ },
+ "obj_src": [
+  0.0931,
+  0.0449,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0109,
+  0.1223,
+  0.835
+ ],
+ "obj_travel": 0.1251,
+ "obj_final": [
+  -0.00665,
+  0.12038,
+  0.83493
+ ],
+ "obj_start": [
+  0.09311,
+  0.0449,
+  0.83493
+ ],
+ "obj_lift": 0.12083,
+ "max_obj_step": 0.0261,
+ "max_track": 0.03383,
+ "finite": true,
+ "state_min": -2.21218,
+ "state_max": 2.56889,
+ "eef_max_step": 0.03083,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00466,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00277,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 980,
+ "asset_id": "slide_printer",
+ "name_en": "slide_printer",
+ "name_zh": "玻片打印机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000980",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "15a6ff15dc868ca718c69541a38d79dd3e548de6c5319b3fde7b190cf5529843",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2913,
+   0.0883,
+   0.8
+  ],
+  "main_yaw": 1.0458,
+  "main_scale": 0.34075,
+  "bg": [
+   {
+    "id": "inkjet_coder",
+    "x": -0.1554,
+    "y": -0.2322,
+    "z": 0.8,
+    "yaw": 1.086,
+    "scale": 0.23599
+   },
+   {
+    "id": "protein_digestion_system",
+    "x": -0.3706,
+    "y": -0.1984,
+    "z": 0.8,
+    "yaw": 1.7605,
+    "scale": 0.18874
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.35231,
+   0.66038,
+   1.84531
+  ],
+  "quat": [
+   -0.22868,
+   -0.08017,
+   0.32097,
+   0.91556
+  ],
+  "fovy": 42.256,
+  "azimuth": 2.0603,
+  "elevation": 0.6761,
+  "distance": 1.001
+ },
+ "obj_src": [
+  0.0899,
+  -0.0938,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0394,
+  -0.0636,
+  0.835
+ ],
+ "obj_travel": 0.13433,
+ "obj_final": [
+  -0.04132,
+  -0.06501,
+  0.83499
+ ],
+ "obj_start": [
+  0.08989,
+  -0.0938,
+  0.83493
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02322,
+ "max_track": 0.02746,
+ "finite": true,
+ "state_min": -2.82668,
+ "state_max": 3.09926,
+ "eef_max_step": 0.02573,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00238,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00386,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

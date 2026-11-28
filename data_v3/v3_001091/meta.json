@@ -1,0 +1,113 @@
+{
+ "seed": 1091,
+ "asset_id": "tissue_culture_processor",
+ "name_en": "tissue_culture_processor",
+ "name_zh": "组织培养处理器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001091",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9b9d2d16af45aff9d7f0a34eff50a82dca06b38523ec6dbd2ce059fe6e5dcb14",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2671,
+   -0.1787,
+   0.8
+  ],
+  "main_yaw": -2.1721,
+  "main_scale": 0.3534,
+  "bg": [
+   {
+    "id": "pipette",
+    "x": -0.2156,
+    "y": 0.027,
+    "z": 0.7932,
+    "yaw": -1.8614,
+    "scale": 0.68336
+   },
+   {
+    "id": "traction_table",
+    "x": -0.2303,
+    "y": 0.2311,
+    "z": 0.8,
+    "yaw": -2.7183,
+    "scale": 0.06705
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.59469,
+   0.22818,
+   1.29289
+  ],
+  "quat": [
+   0.44884,
+   0.25671,
+   0.42495,
+   0.74301
+  ],
+  "fovy": 51.749,
+  "azimuth": 0.484,
+  "elevation": 0.2253,
+  "distance": 0.686
+ },
+ "obj_src": [
+  0.0833,
+  -0.0847,
+  0.835
+ ],
+ "obj_dst": [
+  -0.02,
+  -0.0684,
+  0.835
+ ],
+ "obj_travel": 0.10713,
+ "obj_final": [
+  -0.0228,
+  -0.06994,
+  0.83493
+ ],
+ "obj_start": [
+  0.08331,
+  -0.0847,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02071,
+ "max_track": 0.09762,
+ "finite": true,
+ "state_min": -2.16598,
+ "state_max": 1.17967,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0032,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 972,
+ "asset_id": "curtain_wall_tester",
+ "name_en": "curtain_wall_tester",
+ "name_zh": "玻璃幕墙检测设备",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000972",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4eb80b9912ade524c55881ef3dd842a3e559863256a7f0bb16f21df244500a4c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2286,
+   0.1339,
+   0.8
+  ],
+  "main_yaw": 1.7213,
+  "main_scale": 0.12181,
+  "bg": [
+   {
+    "id": "single_cell_suspension_prep_system",
+    "x": -0.3728,
+    "y": -0.2331,
+    "z": 0.8,
+    "yaw": 0.3851,
+    "scale": 0.22708
+   },
+   {
+    "id": "circular_dichroism_spectrometer",
+    "x": -0.3337,
+    "y": 0.0137,
+    "z": 0.8,
+    "yaw": 0.3438,
+    "scale": 0.07357
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.15335,
+   -0.5478,
+   1.44891
+  ],
+  "quat": [
+   0.91005,
+   0.38128,
+   -0.06283,
+   -0.14995
+  ],
+  "fovy": 55.676,
+  "azimuth": -1.8974,
+  "elevation": 0.5251,
+  "distance": 0.6506
+ },
+ "obj_src": [
+  0.0766,
+  -0.1212,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0389,
+  -0.0997,
+  0.835
+ ],
+ "obj_travel": 0.11617,
+ "obj_final": [
+  -0.03688,
+  -0.09632,
+  0.83503
+ ],
+ "obj_start": [
+  0.0766,
+  -0.12121,
+  0.83493
+ ],
+ "obj_lift": 0.11904,
+ "max_obj_step": 0.02784,
+ "max_track": 0.03309,
+ "finite": true,
+ "state_min": -2.20249,
+ "state_max": 3.09978,
+ "eef_max_step": 0.03102,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00394,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

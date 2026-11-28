@@ -1,0 +1,116 @@
+{
+ "seed": 1129,
+ "asset_id": "nucleic_acid_magnet_rack",
+ "name_en": "nucleic_acid_magnet_rack",
+ "name_zh": "核酸提取磁珠架",
+ "archetype": "rack",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001129",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d39faddcfa71be081f2ada048a462f9329338986ad2660deae1de5cdc29dacf5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2713,
+   0.1475,
+   0.8
+  ],
+  "main_yaw": 1.48,
+  "main_scale": 0.40308,
+  "bg": [
+   {
+    "id": "constant_temperature_incubator",
+    "x": -0.1629,
+    "y": -0.1821,
+    "z": 0.8,
+    "yaw": 2.7611,
+    "scale": 0.14646
+   },
+   {
+    "id": "disinfection_cabinet",
+    "x": -0.3508,
+    "y": -0.0577,
+    "z": 0.8,
+    "yaw": -0.3772,
+    "scale": 0.103
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.2312,
+   0.80594,
+   1.49244
+  ],
+  "quat": [
+   0.11721,
+   0.05748,
+   0.43653,
+   0.89017
+  ],
+  "fovy": 48.549,
+  "azimuth": 1.3089,
+  "elevation": 0.3785,
+  "distance": 0.8461
+ },
+ "obj_src": [
+  0.1048,
+  0.0489,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0228,
+  -0.0069,
+  0.835
+ ],
+ "obj_travel": 0.13331,
+ "obj_final": [
+  -0.01711,
+  -0.00508,
+  0.83493
+ ],
+ "obj_start": [
+  0.10479,
+  0.04889,
+  0.83493
+ ],
+ "obj_lift": 0.14397,
+ "max_obj_step": 0.03282,
+ "max_track": 0.03697,
+ "finite": true,
+ "state_min": -2.06851,
+ "state_max": 1.24469,
+ "eef_max_step": 0.0364,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00598,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00283,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

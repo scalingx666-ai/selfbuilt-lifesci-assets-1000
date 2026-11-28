@@ -1,0 +1,116 @@
+{
+ "seed": 1034,
+ "asset_id": "fluorescence_spectrometer",
+ "name_en": "fluorescence_spectrometer",
+ "name_zh": "荧光光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001034",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "01cfa89417a78661ce67905d4f3e0e6969d0d0271ad24cd1dac98beacc2ac661",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3637,
+   0.1767,
+   0.8
+  ],
+  "main_yaw": -2.1293,
+  "main_scale": 0.10604,
+  "bg": [
+   {
+    "id": "osmolarity_measuring_instrument",
+    "x": -0.3577,
+    "y": 0.006,
+    "z": 0.8,
+    "yaw": -2.5903,
+    "scale": 0.18758
+   },
+   {
+    "id": "automated_dispensing_machine",
+    "x": -0.1351,
+    "y": -0.2108,
+    "z": 0.8,
+    "yaw": -1.1359,
+    "scale": 0.06656
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.52028,
+   0.85505,
+   1.78844
+  ],
+  "quat": [
+   0.26876,
+   0.1162,
+   0.37946,
+   0.87765
+  ],
+  "fovy": 43.536,
+  "azimuth": 0.9765,
+  "elevation": 0.4968,
+  "distance": 1.0808
+ },
+ "obj_src": [
+  0.0612,
+  0.0174,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0446,
+  0.0867,
+  0.835
+ ],
+ "obj_travel": 0.12382,
+ "obj_final": [
+  -0.04196,
+  0.08587,
+  0.83494
+ ],
+ "obj_start": [
+  0.06121,
+  0.0174,
+  0.83493
+ ],
+ "obj_lift": 0.10284,
+ "max_obj_step": 0.02376,
+ "max_track": 0.02885,
+ "finite": true,
+ "state_min": -2.14298,
+ "state_max": 0.3197,
+ "eef_max_step": 0.02678,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00277,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00325,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

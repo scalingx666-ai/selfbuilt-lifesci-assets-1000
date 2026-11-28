@@ -1,0 +1,115 @@
+{
+ "seed": 1130,
+ "asset_id": "noise_monitor",
+ "name_en": "noise_monitor",
+ "name_zh": "噪声监测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001130",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a9c1c46a2bdef8ad67516eb4749cbb58f0efedcb1f1f7660f1563e2e273a51af",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2503,
+   0.0825,
+   0.8
+  ],
+  "main_yaw": -0.6357,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "inkjet_coder",
+    "x": -0.3961,
+    "y": 0.1454,
+    "z": 0.8,
+    "yaw": 2.6872,
+    "scale": 0.23123
+   },
+   {
+    "id": "total_colony_counter",
+    "x": -0.395,
+    "y": -0.1369,
+    "z": 0.8,
+    "yaw": 0.6539,
+    "scale": 0.20803
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.98868,
+   -0.3623,
+   1.65302
+  ],
+  "quat": [
+   0.73066,
+   0.35947,
+   0.25624,
+   0.52082
+  ],
+  "fovy": 41.452,
+  "azimuth": -0.3323,
+  "elevation": 0.3754,
+  "distance": 1.0577
+ },
+ "obj_src": [
+  0.1409,
+  -0.1238,
+  0.835
+ ],
+ "obj_dst": [
+  0.0432,
+  -0.1056,
+  0.835
+ ],
+ "obj_travel": 0.09936,
+ "obj_final": [
+  0.04237,
+  -0.11111,
+  0.83497
+ ],
+ "obj_start": [
+  0.14091,
+  -0.1238,
+  0.83493
+ ],
+ "obj_lift": 0.09848,
+ "max_obj_step": 0.0222,
+ "max_track": 0.02696,
+ "finite": true,
+ "state_min": -2.70644,
+ "state_max": 3.10073,
+ "eef_max_step": 0.02428,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00558,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00442,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

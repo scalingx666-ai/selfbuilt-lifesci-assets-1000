@@ -1,0 +1,116 @@
+{
+ "seed": 1074,
+ "asset_id": "electric_sprayer",
+ "name_en": "electric_sprayer",
+ "name_zh": "电动喷雾器",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001074",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "344f5e97e3f18f255dcaa4eb74d6f4d2653da0abe49ff82a085af4ece05caf02",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1726,
+   0.1407,
+   0.8
+  ],
+  "main_yaw": -0.9061,
+  "main_scale": 0.09177,
+  "bg": [
+   {
+    "id": "ultrafiltration_unit",
+    "x": -0.3316,
+    "y": 0.0275,
+    "z": 0.8,
+    "yaw": -1.3216,
+    "scale": 0.18843
+   },
+   {
+    "id": "automated_pcr_prep_workstation",
+    "x": -0.2632,
+    "y": -0.1317,
+    "z": 0.8,
+    "yaw": -0.9647,
+    "scale": 0.18553
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.43038,
+   0.46529,
+   1.40984
+  ],
+  "quat": [
+   -0.36681,
+   -0.17468,
+   0.39286,
+   0.82498
+  ],
+  "fovy": 51.472,
+  "azimuth": 2.4076,
+  "elevation": 0.4068,
+  "distance": 0.6905
+ },
+ "obj_src": [
+  0.0673,
+  0.0142,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0329,
+  0.0377,
+  0.835
+ ],
+ "obj_travel": 0.10022,
+ "obj_final": [
+  -0.03033,
+  0.03688,
+  0.83493
+ ],
+ "obj_start": [
+  0.06729,
+  0.0142,
+  0.83493
+ ],
+ "obj_lift": 0.10284,
+ "max_obj_step": 0.02375,
+ "max_track": 0.02875,
+ "finite": true,
+ "state_min": -1.79797,
+ "state_max": 2.64552,
+ "eef_max_step": 0.02644,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00269,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00373,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

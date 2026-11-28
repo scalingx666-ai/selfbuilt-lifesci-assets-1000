@@ -1,0 +1,113 @@
+{
+ "seed": 988,
+ "asset_id": "lever_compaction_device",
+ "name_en": "lever_compaction_device",
+ "name_zh": "杠杆压实仪",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000988",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ebc875469803857932e1975d1ab6eb984635f5ff90199420b12706433b36a46b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2556,
+   0.0013,
+   0.8
+  ],
+  "main_yaw": 2.4208,
+  "main_scale": 0.19742,
+  "bg": [
+   {
+    "id": "automatic_colony_counting_system",
+    "x": -0.3291,
+    "y": 0.2273,
+    "z": 0.8,
+    "yaw": -2.3748,
+    "scale": 0.0815
+   },
+   {
+    "id": "pathogen_quant_reader",
+    "x": -0.2444,
+    "y": -0.2287,
+    "z": 0.8,
+    "yaw": -2.9959,
+    "scale": 0.16136
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.8306,
+   0.16134,
+   1.45592
+  ],
+  "quat": [
+   0.57817,
+   0.31188,
+   -0.35794,
+   -0.66357
+  ],
+  "fovy": 42.74,
+  "azimuth": 3.0043,
+  "elevation": 0.2846,
+  "distance": 0.8893
+ },
+ "obj_src": [
+  0.062,
+  0.0922,
+  0.835
+ ],
+ "obj_dst": [
+  -0.047,
+  0.0845,
+  0.835
+ ],
+ "obj_travel": 0.10574,
+ "obj_final": [
+  -0.04349,
+  0.08515,
+  0.83493
+ ],
+ "obj_start": [
+  0.06201,
+  0.09218,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03067,
+ "max_track": 0.04378,
+ "finite": true,
+ "state_min": -0.35052,
+ "state_max": 1.38289,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00357,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 990,
+ "asset_id": "metal_block_heater",
+ "name_en": "metal_block_heater",
+ "name_zh": "恒温金属浴",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000990",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1ecd808fe9dcc6fbc286cc070cca090141f17dad11483e779692b26282a8efdd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3765,
+   -0.0039,
+   0.8
+  ],
+  "main_yaw": -0.1342,
+  "main_scale": 0.2921,
+  "bg": [
+   {
+    "id": "cell_counting_viability_analyzer",
+    "x": -0.1955,
+    "y": -0.1846,
+    "z": 0.8,
+    "yaw": -1.4086,
+    "scale": 0.20564
+   },
+   {
+    "id": "cryo_electron_microscope",
+    "x": -0.2288,
+    "y": 0.1185,
+    "z": 0.8,
+    "yaw": 2.8603,
+    "scale": 0.07316
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.59123,
+   -0.73773,
+   1.80802
+  ],
+  "quat": [
+   0.87085,
+   0.36136,
+   0.12771,
+   0.30778
+  ],
+  "fovy": 41.002,
+  "azimuth": -0.8913,
+  "elevation": 0.5337,
+  "distance": 1.1038
+ },
+ "obj_src": [
+  0.0799,
+  0.0005,
+  0.835
+ ],
+ "obj_dst": [
+  -0.027,
+  0.0548,
+  0.835
+ ],
+ "obj_travel": 0.11904,
+ "obj_final": [
+  -0.02779,
+  0.05126,
+  0.83496
+ ],
+ "obj_start": [
+  0.07989,
+  0.00051,
+  0.83493
+ ],
+ "obj_lift": 0.10164,
+ "max_obj_step": 0.02373,
+ "max_track": 0.02721,
+ "finite": true,
+ "state_min": 0.00789,
+ "state_max": 3.101,
+ "eef_max_step": 0.02572,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00363,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00478,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

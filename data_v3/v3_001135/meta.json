@@ -1,0 +1,115 @@
+{
+ "seed": 1135,
+ "asset_id": "co2_inhalation_cabinet",
+ "name_en": "co2_inhalation_cabinet",
+ "name_zh": "CO2 吸入柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001135",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3da3c0920500e03c583b3fddf0f4cca589b40cf550b2d922e81d126ddd6c1621",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2861,
+   0.0341,
+   0.8
+  ],
+  "main_yaw": 0.3011,
+  "main_scale": 0.19587,
+  "bg": [
+   {
+    "id": "rotary_evaporator",
+    "x": -0.2058,
+    "y": -0.1751,
+    "z": 0.8,
+    "yaw": -0.3585,
+    "scale": 0.18518
+   },
+   {
+    "id": "rinsing_machine",
+    "x": -0.313,
+    "y": 0.1939,
+    "z": 0.8,
+    "yaw": -1.8833,
+    "scale": 0.12854
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.55422,
+   0.80754,
+   1.54576
+  ],
+  "quat": [
+   0.26293,
+   0.1378,
+   0.44328,
+   0.8458
+  ],
+  "fovy": 40.231,
+  "azimuth": 0.968,
+  "elevation": 0.3134,
+  "distance": 0.9886
+ },
+ "obj_src": [
+  0.0976,
+  0.0042,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0273,
+  0.0591,
+  0.835
+ ],
+ "obj_travel": 0.13441,
+ "obj_final": [
+  -0.0249,
+  0.05951,
+  0.83499
+ ],
+ "obj_start": [
+  0.09761,
+  0.00421,
+  0.83493
+ ],
+ "obj_lift": 0.09729,
+ "max_obj_step": 0.0213,
+ "max_track": 0.0315,
+ "finite": true,
+ "state_min": -2.34176,
+ "state_max": 3.09997,
+ "eef_max_step": 0.02535,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00243,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00259,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

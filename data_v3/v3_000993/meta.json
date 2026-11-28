@@ -1,0 +1,113 @@
+{
+ "seed": 993,
+ "asset_id": "mortar_mixer",
+ "name_en": "mortar_mixer",
+ "name_zh": "砂浆搅拌机",
+ "archetype": "pump",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000993",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "39f9fa9de8432cd9655a5d9d6a1ca2cc452d11ad0210c1ac0c28be81d551d8aa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3481,
+   0.176,
+   0.8
+  ],
+  "main_yaw": -1.5678,
+  "main_scale": 0.44775,
+  "bg": [
+   {
+    "id": "dexa_bone_densitometer",
+    "x": -0.3984,
+    "y": -0.1939,
+    "z": 0.8,
+    "yaw": 2.6043,
+    "scale": 0.06101
+   },
+   {
+    "id": "hematology_analyzer",
+    "x": -0.2845,
+    "y": -0.0555,
+    "z": 0.8,
+    "yaw": 0.0671,
+    "scale": 0.08682
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.31879,
+   0.90856,
+   1.51992
+  ],
+  "quat": [
+   -0.15826,
+   -0.08188,
+   0.45215,
+   0.87396
+  ],
+  "fovy": 48.79,
+  "azimuth": 1.9291,
+  "elevation": 0.3262,
+  "distance": 0.9428
+ },
+ "obj_src": [
+  0.0591,
+  0.0163,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0335,
+  0.0966,
+  0.835
+ ],
+ "obj_travel": 0.1219,
+ "obj_final": [
+  -0.03228,
+  0.09699,
+  0.83498
+ ],
+ "obj_start": [
+  0.05909,
+  0.0163,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.03442,
+ "finite": true,
+ "state_min": -0.35066,
+ "state_max": 1.08626,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00128,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

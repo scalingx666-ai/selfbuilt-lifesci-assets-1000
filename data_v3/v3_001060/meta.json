@@ -1,0 +1,115 @@
+{
+ "seed": 1060,
+ "asset_id": "blood_culture_incubator",
+ "name_en": "blood_culture_incubator",
+ "name_zh": "血培养瓶培养仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001060",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c139379a668f5181ae4dba119ad452146636acd68b4bee4ecf1e05e2bfcd1854",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1857,
+   -0.0235,
+   0.8
+  ],
+  "main_yaw": -2.5961,
+  "main_scale": 0.09946,
+  "bg": [
+   {
+    "id": "mycoplasma_naat_system",
+    "x": -0.2464,
+    "y": 0.1628,
+    "z": 0.8,
+    "yaw": 1.2482,
+    "scale": 0.17012
+   },
+   {
+    "id": "mycoplasma_pcr_system",
+    "x": -0.3295,
+    "y": -0.1672,
+    "z": 0.8,
+    "yaw": 0.4356,
+    "scale": 0.24592
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33662,
+   0.42146,
+   1.48797
+  ],
+  "quat": [
+   0.30961,
+   0.108,
+   0.31117,
+   0.89199
+  ],
+  "fovy": 55.052,
+  "azimuth": 0.9026,
+  "elevation": 0.6801,
+  "distance": 0.6058
+ },
+ "obj_src": [
+  0.0781,
+  0.1134,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0132,
+  0.0845,
+  0.835
+ ],
+ "obj_travel": 0.09529,
+ "obj_final": [
+  -0.01286,
+  0.08501,
+  0.83498
+ ],
+ "obj_start": [
+  0.07811,
+  0.11339,
+  0.83493
+ ],
+ "obj_lift": 0.12402,
+ "max_obj_step": 0.02923,
+ "max_track": 0.0324,
+ "finite": true,
+ "state_min": -0.87986,
+ "state_max": 3.09959,
+ "eef_max_step": 0.03046,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00061,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00466,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

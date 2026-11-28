@@ -1,0 +1,113 @@
+{
+ "seed": 958,
+ "asset_id": "temperature_logger",
+ "name_en": "temperature_logger",
+ "name_zh": "温度监测仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000958",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3d3a811a7ac43a21c7f97645572a555eded857cc0ac9a70e0f5e2a1a3b78f7db",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2733,
+   -0.1551,
+   0.7886
+  ],
+  "main_yaw": 1.5738,
+  "main_scale": 1.13784,
+  "bg": [
+   {
+    "id": "sweetener_preservative_detector",
+    "x": -0.168,
+    "y": 0.2231,
+    "z": 0.8,
+    "yaw": 2.5368,
+    "scale": 0.21754
+   },
+   {
+    "id": "acidity_meter",
+    "x": -0.3739,
+    "y": 0.0865,
+    "z": 0.7925,
+    "yaw": 1.8803,
+    "scale": 0.74546
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25645,
+   0.44966,
+   1.63171
+  ],
+  "quat": [
+   -0.23358,
+   -0.08517,
+   0.33181,
+   0.90999
+  ],
+  "fovy": 50.802,
+  "azimuth": 2.0733,
+  "elevation": 0.6443,
+  "distance": 0.778
+ },
+ "obj_src": [
+  0.1384,
+  -0.1153,
+  0.835
+ ],
+ "obj_dst": [
+  0.0075,
+  -0.1115,
+  0.835
+ ],
+ "obj_travel": 0.13043,
+ "obj_final": [
+  0.00802,
+  -0.11149,
+  0.83493
+ ],
+ "obj_start": [
+  0.1384,
+  -0.11529,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.01046,
+ "finite": true,
+ "state_min": -0.33241,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00052,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

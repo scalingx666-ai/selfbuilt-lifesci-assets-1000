@@ -1,0 +1,115 @@
+{
+ "seed": 1000,
+ "asset_id": "servo_fatigue_testing_machine",
+ "name_en": "servo_fatigue_testing_machine",
+ "name_zh": "电液伺服疲劳试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001000",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "df89cedde2b75d5d2618a67d8518f21c04c18d5145ca3f685e89d8b22d8e852f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2811,
+   -0.1246,
+   0.8
+  ],
+  "main_yaw": 0.6525,
+  "main_scale": 0.14686,
+  "bg": [
+   {
+    "id": "automated_sample_storage_system",
+    "x": -0.1965,
+    "y": 0.0248,
+    "z": 0.8,
+    "yaw": -1.3726,
+    "scale": 0.06386
+   },
+   {
+    "id": "water_sampler",
+    "x": -0.1368,
+    "y": -0.1661,
+    "z": 0.8,
+    "yaw": 2.5058,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.27879,
+   -0.56746,
+   1.66406
+  ],
+  "quat": [
+   0.92562,
+   0.30701,
+   0.06967,
+   0.21004
+  ],
+  "fovy": 50.648,
+  "azimuth": -1.1245,
+  "elevation": 0.7195,
+  "distance": 0.7622
+ },
+ "obj_src": [
+  0.0988,
+  -0.0137,
+  0.835
+ ],
+ "obj_dst": [
+  0.0078,
+  -0.0513,
+  0.835
+ ],
+ "obj_travel": 0.09685,
+ "obj_final": [
+  0.00951,
+  -0.0512,
+  0.83497
+ ],
+ "obj_start": [
+  0.09881,
+  -0.01371,
+  0.83493
+ ],
+ "obj_lift": 0.09596,
+ "max_obj_step": 0.02107,
+ "max_track": 0.03082,
+ "finite": true,
+ "state_min": -2.3336,
+ "state_max": 3.10074,
+ "eef_max_step": 0.02454,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00171,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00354,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

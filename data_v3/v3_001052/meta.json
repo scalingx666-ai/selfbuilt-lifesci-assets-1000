@@ -1,0 +1,114 @@
+{
+ "seed": 1052,
+ "asset_id": "focused_ultrasound_therapy_system",
+ "name_en": "focused_ultrasound_therapy_system",
+ "name_zh": "超声聚焦刀",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001052",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a732f132282d0b576bcc8ebae8abe8effb4f7f3b83cc0a7024928c745141293f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2926,
+   0.182,
+   0.8
+  ],
+  "main_yaw": -0.1149,
+  "main_scale": 0.11022,
+  "bg": [
+   {
+    "id": "impact_echo_device",
+    "x": -0.3997,
+    "y": -0.1532,
+    "z": 0.8,
+    "yaw": 0.0656,
+    "scale": 0.18481
+   },
+   {
+    "id": "sieve",
+    "x": -0.249,
+    "y": 0.0114,
+    "z": 0.8,
+    "yaw": -2.3028,
+    "scale": 0.21716
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.75928,
+   0.01705,
+   1.7162
+  ],
+  "quat": [
+   0.6511,
+   0.26048,
+   -0.2648,
+   -0.66189
+  ],
+  "fovy": 50.165,
+  "azimuth": 3.1252,
+  "elevation": 0.5658,
+  "distance": 0.9267
+ },
+ "obj_src": [
+  0.0972,
+  -0.1053,
+  0.835
+ ],
+ "obj_dst": [
+  -0.013,
+  -0.0648,
+  0.835
+ ],
+ "obj_travel": 0.11606,
+ "obj_final": [
+  -0.01235,
+  -0.06694,
+  0.83497
+ ],
+ "obj_start": [
+  0.09719,
+  -0.10531,
+  0.83493
+ ],
+ "obj_lift": 0.09624,
+ "max_obj_step": 0.02137,
+ "max_track": 0.03251,
+ "finite": true,
+ "state_min": -3.09998,
+ "state_max": 0.49831,
+ "eef_max_step": 0.02439,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00224,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

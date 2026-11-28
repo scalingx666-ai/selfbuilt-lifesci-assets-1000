@@ -1,0 +1,116 @@
+{
+ "seed": 1079,
+ "asset_id": "fluidized_bed_dryer_2",
+ "name_en": "fluidized_bed_dryer_2",
+ "name_zh": "气流干燥机",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001079",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "80cfdc4ab64ac39c6f8a38f2b56048d671d2bf4ae65d1794410e7b9b39a537d2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2877,
+   0.1242,
+   0.8
+  ],
+  "main_yaw": -1.736,
+  "main_scale": 0.35375,
+  "bg": [
+   {
+    "id": "dry_chemistry_analyzer",
+    "x": -0.326,
+    "y": -0.2071,
+    "z": 0.8,
+    "yaw": 2.4697,
+    "scale": 0.07777
+   },
+   {
+    "id": "heavy_metal_detector",
+    "x": -0.1915,
+    "y": -0.2293,
+    "z": 0.8,
+    "yaw": -3.0895,
+    "scale": 0.20086
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.70756,
+   0.54316,
+   1.80151
+  ],
+  "quat": [
+   0.39777,
+   0.1566,
+   0.33117,
+   0.84118
+  ],
+  "fovy": 41.019,
+  "azimuth": 0.6874,
+  "elevation": 0.5797,
+  "distance": 1.0212
+ },
+ "obj_src": [
+  0.1447,
+  -0.0792,
+  0.835
+ ],
+ "obj_dst": [
+  0.0319,
+  -0.057,
+  0.835
+ ],
+ "obj_travel": 0.10993,
+ "obj_final": [
+  0.03715,
+  -0.05634,
+  0.83493
+ ],
+ "obj_start": [
+  0.14467,
+  -0.07922,
+  0.83494
+ ],
+ "obj_lift": 0.10341,
+ "max_obj_step": 0.02213,
+ "max_track": 0.03081,
+ "finite": true,
+ "state_min": -3.09971,
+ "state_max": 2.43293,
+ "eef_max_step": 0.02446,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00529,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00315,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

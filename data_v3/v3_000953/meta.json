@@ -1,0 +1,113 @@
+{
+ "seed": 953,
+ "asset_id": "orbital_shaker",
+ "name_en": "orbital_shaker",
+ "name_zh": "振荡器",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000953",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d420ee2d6e32180a2b85a9be257b38e5aaf51a07c975836f9d220add9a3a87df",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2381,
+   0.0651,
+   0.8
+  ],
+  "main_yaw": -0.9148,
+  "main_scale": 0.29259,
+  "bg": [
+   {
+    "id": "ventilator",
+    "x": -0.1672,
+    "y": -0.1651,
+    "z": 0.8,
+    "yaw": -0.0848,
+    "scale": 0.06039
+   },
+   {
+    "id": "constant_humidity_chamber",
+    "x": -0.3644,
+    "y": -0.0968,
+    "z": 0.8,
+    "yaw": 1.3685,
+    "scale": 0.16589
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60957,
+   0.01654,
+   1.52663
+  ],
+  "quat": [
+   0.65112,
+   0.24098,
+   0.2498,
+   0.67496
+  ],
+  "fovy": 52.298,
+  "azimuth": 0.036,
+  "elevation": 0.632,
+  "distance": 0.7065
+ },
+ "obj_src": [
+  0.1181,
+  -0.0526,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0204,
+  -0.0283,
+  0.835
+ ],
+ "obj_travel": 0.13987,
+ "obj_final": [
+  -0.01963,
+  -0.02827,
+  0.83493
+ ],
+ "obj_start": [
+  0.11811,
+  -0.0526,
+  0.83493
+ ],
+ "obj_lift": 0.14046,
+ "max_obj_step": 0.03077,
+ "max_track": 0.011,
+ "finite": true,
+ "state_min": -0.35083,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03123,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00077,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 986,
+ "asset_id": "pathology_specimen_cabinet",
+ "name_en": "pathology_specimen_cabinet",
+ "name_zh": "病理标本柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_scara",
+ "path": "v3_000986",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7fdcf6c52aed401d4b934410bb8a6f9493a177b14a90404da8b1b169134fbf6c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2631,
+   -0.2055,
+   0.8
+  ],
+  "main_yaw": -2.1017,
+  "main_scale": 0.15143,
+  "bg": [
+   {
+    "id": "falling_weight_deflectometer",
+    "x": -0.2174,
+    "y": 0.1952,
+    "z": 0.8,
+    "yaw": 0.7497,
+    "scale": 0.03
+   },
+   {
+    "id": "drop_test_machine",
+    "x": -0.2816,
+    "y": 0.0386,
+    "z": 0.8,
+    "yaw": -1.9526,
+    "scale": 0.09845
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56342,
+   -0.2101,
+   1.62173
+  ],
+  "quat": [
+   0.73153,
+   0.26812,
+   0.21573,
+   0.58859
+  ],
+  "fovy": 47.899,
+  "azimuth": -0.2157,
+  "elevation": 0.64,
+  "distance": 0.7342
+ },
+ "obj_src": [
+  0.0468,
+  -0.0879,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0461,
+  -0.0428,
+  0.835
+ ],
+ "obj_travel": 0.1033,
+ "obj_final": [
+  -0.04653,
+  -0.04365,
+  0.83493
+ ],
+ "obj_start": [
+  0.04681,
+  -0.08791,
+  0.83493
+ ],
+ "obj_lift": 0.06391,
+ "max_obj_step": 0.02084,
+ "max_track": 0.03049,
+ "finite": true,
+ "state_min": -2.53425,
+ "state_max": 2.76633,
+ "eef_max_step": 0.02082,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00095,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

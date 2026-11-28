@@ -1,0 +1,116 @@
+{
+ "seed": 1084,
+ "asset_id": "indirect_calorimetry_system",
+ "name_en": "indirect_calorimetry_system",
+ "name_zh": "间接能量测定仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001084",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "dfd8efdd2b1d34d08586d76c8195ed8487a05c618c1396678cc5f5b59638c4f0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.235,
+   -0.1949,
+   0.8
+  ],
+  "main_yaw": -2.8121,
+  "main_scale": 0.09231,
+  "bg": [
+   {
+    "id": "aging_test_chamber",
+    "x": -0.3591,
+    "y": -0.0372,
+    "z": 0.8,
+    "yaw": -2.908,
+    "scale": 0.13809
+   },
+   {
+    "id": "laser_distance_meter",
+    "x": -0.1839,
+    "y": 0.0461,
+    "z": 0.7903,
+    "yaw": 2.9042,
+    "scale": 0.96628
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.61727,
+   0.44366,
+   1.39933
+  ],
+  "quat": [
+   0.3723,
+   0.19985,
+   0.42866,
+   0.79856
+  ],
+  "fovy": 48.542,
+  "azimuth": 0.6983,
+  "elevation": 0.2895,
+  "distance": 0.7936
+ },
+ "obj_src": [
+  0.0879,
+  -0.0162,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0141,
+  -0.0116,
+  0.835
+ ],
+ "obj_travel": 0.1008,
+ "obj_final": [
+  -0.0127,
+  -0.00963,
+  0.83493
+ ],
+ "obj_start": [
+  0.08789,
+  -0.0162,
+  0.83493
+ ],
+ "obj_lift": 0.09977,
+ "max_obj_step": 0.0236,
+ "max_track": 0.02818,
+ "finite": true,
+ "state_min": -2.00072,
+ "state_max": 1.0747,
+ "eef_max_step": 0.02571,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00242,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00407,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

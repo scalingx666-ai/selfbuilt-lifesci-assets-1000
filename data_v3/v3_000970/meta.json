@@ -1,0 +1,115 @@
+{
+ "seed": 970,
+ "asset_id": "pathology_image_analysis_workstation",
+ "name_en": "pathology_image_analysis_workstation",
+ "name_zh": "病理图像分析工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000970",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f9d23f7cf908c870a3c69a55c0da1b92d038585e2164a29aae1458c51fb86603",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.372,
+   -0.0733,
+   0.8
+  ],
+  "main_yaw": 1.1196,
+  "main_scale": 0.36377,
+  "bg": [
+   {
+    "id": "coating_thickness_gauge",
+    "x": -0.3241,
+    "y": 0.1678,
+    "z": 0.8,
+    "yaw": 0.506,
+    "scale": 0.62222
+   },
+   {
+    "id": "urinalysis_analyzer",
+    "x": -0.1623,
+    "y": 0.1446,
+    "z": 0.8,
+    "yaw": -1.3856,
+    "scale": 0.19825
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.11517,
+   0.81037,
+   2.08145
+  ],
+  "quat": [
+   0.05442,
+   0.01737,
+   0.30356,
+   0.9511
+  ],
+  "fovy": 40.259,
+  "azimuth": 1.4565,
+  "elevation": 0.7487,
+  "distance": 1.1561
+ },
+ "obj_src": [
+  0.1389,
+  -0.0308,
+  0.835
+ ],
+ "obj_dst": [
+  0.0074,
+  -0.0698,
+  0.835
+ ],
+ "obj_travel": 0.13502,
+ "obj_final": [
+  0.00958,
+  -0.06961,
+  0.83494
+ ],
+ "obj_start": [
+  0.1389,
+  -0.03078,
+  0.83493
+ ],
+ "obj_lift": 0.09857,
+ "max_obj_step": 0.02123,
+ "max_track": 0.03061,
+ "finite": true,
+ "state_min": -3.09996,
+ "state_max": 2.31225,
+ "eef_max_step": 0.02515,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00219,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00297,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

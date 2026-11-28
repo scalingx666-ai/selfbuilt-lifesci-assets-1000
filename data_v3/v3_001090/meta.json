@@ -1,0 +1,115 @@
+{
+ "seed": 1090,
+ "asset_id": "rotational_viscometer",
+ "name_en": "rotational_viscometer",
+ "name_zh": "旋转粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001090",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bf040c9da0cfc4adb188e2174359d35a7bab00c263571e5f289308c2aabcc7a7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.31,
+   0.078,
+   0.8
+  ],
+  "main_yaw": -2.0651,
+  "main_scale": 0.42415,
+  "bg": [
+   {
+    "id": "image_acquisition_workstation",
+    "x": -0.1838,
+    "y": -0.1659,
+    "z": 0.8,
+    "yaw": 2.448,
+    "scale": 0.20644
+   },
+   {
+    "id": "agarose_gel_electrophoresis_tank",
+    "x": -0.3433,
+    "y": -0.2181,
+    "z": 0.8,
+    "yaw": -2.1332,
+    "scale": 0.19851
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.3495,
+   -0.68067,
+   1.56755
+  ],
+  "quat": [
+   0.88141,
+   0.41815,
+   -0.09416,
+   -0.19847
+  ],
+  "fovy": 41.722,
+  "azimuth": -2.0138,
+  "elevation": 0.4103,
+  "distance": 0.9252
+ },
+ "obj_src": [
+  0.0829,
+  0.0864,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0164,
+  0.1449,
+  0.835
+ ],
+ "obj_travel": 0.11524,
+ "obj_final": [
+  -0.0175,
+  0.14294,
+  0.83496
+ ],
+ "obj_start": [
+  0.08291,
+  0.0864,
+  0.83493
+ ],
+ "obj_lift": 0.14297,
+ "max_obj_step": 0.0333,
+ "max_track": 0.03634,
+ "finite": true,
+ "state_min": -3.1001,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03538,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00225,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00446,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

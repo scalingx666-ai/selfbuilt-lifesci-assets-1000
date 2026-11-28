@@ -1,0 +1,114 @@
+{
+ "seed": 1087,
+ "asset_id": "optical_microscope",
+ "name_en": "optical_microscope",
+ "name_zh": "光学显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001087",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a1633737eb9a550fc21e500cfed4095c53d0e56ca502bc872f577fb3585eb09b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2908,
+   -0.1901,
+   0.8
+  ],
+  "main_yaw": -2.7068,
+  "main_scale": 0.39906,
+  "bg": [
+   {
+    "id": "animal_room_environment_monitor",
+    "x": -0.2873,
+    "y": 0.1155,
+    "z": 0.8,
+    "yaw": -0.5291,
+    "scale": 0.09095
+   },
+   {
+    "id": "dust_monitor",
+    "x": -0.2813,
+    "y": -0.036,
+    "z": 0.8,
+    "yaw": 2.1785,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.20611,
+   0.50732,
+   1.69271
+  ],
+  "quat": [
+   0.15564,
+   0.05315,
+   0.31875,
+   0.93346
+  ],
+  "fovy": 53.33,
+  "azimuth": 1.2404,
+  "elevation": 0.6969,
+  "distance": 0.8042
+ },
+ "obj_src": [
+  0.0552,
+  -0.0437,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0403,
+  -0.0203,
+  0.835
+ ],
+ "obj_travel": 0.10056,
+ "obj_final": [
+  -0.04306,
+  -0.02237,
+  0.83497
+ ],
+ "obj_start": [
+  0.05521,
+  -0.04371,
+  0.83493
+ ],
+ "obj_lift": 0.13997,
+ "max_obj_step": 0.03181,
+ "max_track": 0.03862,
+ "finite": true,
+ "state_min": -3.09958,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03551,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00345,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00293,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 1026,
+ "asset_id": "pharma_purified_water_system",
+ "name_en": "pharma_purified_water_system",
+ "name_zh": "纯化水注射用水系统",
+ "archetype": "water_system",
+ "robot_kind": "arm_scara",
+ "path": "v3_001026",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b4842d831e1ee903b6ea1fca72cbfc55fe6b140da80070c9ffeed70a166fc08b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3391,
+   -0.1951,
+   0.8
+  ],
+  "main_yaw": 0.5976,
+  "main_scale": 0.15797,
+  "bg": [
+   {
+    "id": "mosquito_lure_lamp",
+    "x": -0.3534,
+    "y": 0.0931,
+    "z": 0.8,
+    "yaw": -0.4169,
+    "scale": 0.09076
+   },
+   {
+    "id": "elemental_analyzer",
+    "x": -0.2817,
+    "y": 0.2099,
+    "z": 0.8,
+    "yaw": 1.6613,
+    "scale": 0.07251
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.49937,
+   -0.48928,
+   1.45686
+  ],
+  "quat": [
+   0.80864,
+   0.38974,
+   0.19134,
+   0.39699
+  ],
+  "fovy": 54.795,
+  "azimuth": -0.658,
+  "elevation": 0.3952,
+  "distance": 0.7219
+ },
+ "obj_src": [
+  0.0615,
+  -0.0511,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0484,
+  -0.0811,
+  0.835
+ ],
+ "obj_travel": 0.11459,
+ "obj_final": [
+  -0.0491,
+  -0.08105,
+  0.83493
+ ],
+ "obj_start": [
+  0.0615,
+  -0.05109,
+  0.83493
+ ],
+ "obj_lift": 0.06391,
+ "max_obj_step": 0.02084,
+ "max_track": 0.04945,
+ "finite": true,
+ "state_min": -2.18257,
+ "state_max": 0.21445,
+ "eef_max_step": 0.02083,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00071,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

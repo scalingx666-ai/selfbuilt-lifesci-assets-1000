@@ -1,0 +1,114 @@
+{
+ "seed": 1032,
+ "asset_id": "ultrapure_water_system",
+ "name_en": "ultrapure_water_system",
+ "name_zh": "纯水/超纯水制备与分配系统",
+ "archetype": "water_system",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001032",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c27d4efa5c98a62431a239cdc36f778a277cd5656f7d065512d4587191c21d96",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1707,
+   0.0896,
+   0.8
+  ],
+  "main_yaw": -1.667,
+  "main_scale": 0.13273,
+  "bg": [
+   {
+    "id": "vacuum_pump",
+    "x": -0.333,
+    "y": 0.117,
+    "z": 0.8,
+    "yaw": -2.9269,
+    "scale": 0.23141
+   },
+   {
+    "id": "hardness_tester",
+    "x": -0.2745,
+    "y": -0.2177,
+    "z": 0.8,
+    "yaw": 0.0097,
+    "scale": 0.21044
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.44012,
+   0.42899,
+   1.31083
+  ],
+  "quat": [
+   -0.39524,
+   -0.20658,
+   0.41459,
+   0.79324
+  ],
+  "fovy": 55.104,
+  "azimuth": 2.4953,
+  "elevation": 0.3161,
+  "distance": 0.6292
+ },
+ "obj_src": [
+  0.0615,
+  0.1163,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0415,
+  0.0483,
+  0.835
+ ],
+ "obj_travel": 0.12288,
+ "obj_final": [
+  -0.04232,
+  0.05057,
+  0.83493
+ ],
+ "obj_start": [
+  0.06151,
+  0.11629,
+  0.83493
+ ],
+ "obj_lift": 0.10126,
+ "max_obj_step": 0.02435,
+ "max_track": 0.02626,
+ "finite": true,
+ "state_min": -3.09972,
+ "state_max": 3.06409,
+ "eef_max_step": 0.02539,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00241,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00526,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

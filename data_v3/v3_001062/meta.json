@@ -1,0 +1,114 @@
+{
+ "seed": 1062,
+ "asset_id": "fire_coating_thickness_gauge",
+ "name_en": "fire_coating_thickness_gauge",
+ "name_zh": "防火涂层厚度仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001062",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ab2eb83ec9fc348694ca39c66317aa103bd73d984b68b0524b118e04a8a1bdac",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2195,
+   -0.0608,
+   0.8
+  ],
+  "main_yaw": -2.0463,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "mycoplasma_naat_system",
+    "x": -0.3733,
+    "y": 0.1274,
+    "z": 0.8,
+    "yaw": 3.0995,
+    "scale": 0.16606
+   },
+   {
+    "id": "total_organic_carbon_analyzer",
+    "x": -0.3989,
+    "y": -0.1303,
+    "z": 0.8,
+    "yaw": -1.2135,
+    "scale": 0.16925
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74146,
+   0.33855,
+   1.61852
+  ],
+  "quat": [
+   -0.49217,
+   -0.22495,
+   0.34956,
+   0.76483
+  ],
+  "fovy": 40.944,
+  "azimuth": 2.7144,
+  "elevation": 0.4456,
+  "distance": 0.9264
+ },
+ "obj_src": [
+  0.0463,
+  0.0443,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0492,
+  -0.0043,
+  0.835
+ ],
+ "obj_travel": 0.10521,
+ "obj_final": [
+  -0.04575,
+  -0.00664,
+  0.83507
+ ],
+ "obj_start": [
+  0.04631,
+  0.04429,
+  0.83493
+ ],
+ "obj_lift": 0.1178,
+ "max_obj_step": 0.02722,
+ "max_track": 0.03409,
+ "finite": true,
+ "state_min": -3.09989,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03084,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00417,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

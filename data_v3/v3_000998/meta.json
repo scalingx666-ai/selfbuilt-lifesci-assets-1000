@@ -1,0 +1,113 @@
+{
+ "seed": 998,
+ "asset_id": "portable_gas_detector",
+ "name_en": "portable_gas_detector",
+ "name_zh": "便携式气体检测仪",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000998",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "104fd5d5371ee1b9c19a7a25cc2d5cc951afb7bc2e3ed1b6a8008bc7eb62e998",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.262,
+   -0.1025,
+   0.7877
+  ],
+  "main_yaw": -1.1397,
+  "main_scale": 1.22742,
+  "bg": [
+   {
+    "id": "grossing_station",
+    "x": -0.192,
+    "y": 0.1537,
+    "z": 0.8,
+    "yaw": -1.6717,
+    "scale": 0.1052
+   },
+   {
+    "id": "torque_wrench",
+    "x": -0.3787,
+    "y": 0.1279,
+    "z": 0.7923,
+    "yaw": -0.4649,
+    "scale": 0.76696
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81604,
+   0.40242,
+   1.49625
+  ],
+  "quat": [
+   0.46025,
+   0.23588,
+   0.39036,
+   0.76168
+  ],
+  "fovy": 45.18,
+  "azimuth": 0.4837,
+  "elevation": 0.3355,
+  "distance": 0.9276
+ },
+ "obj_src": [
+  0.1194,
+  0.0596,
+  0.835
+ ],
+ "obj_dst": [
+  0.0053,
+  0.0233,
+  0.835
+ ],
+ "obj_travel": 0.1196,
+ "obj_final": [
+  0.00542,
+  0.02337,
+  0.83493
+ ],
+ "obj_start": [
+  0.11941,
+  0.05958,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00909,
+ "finite": true,
+ "state_min": -0.33332,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

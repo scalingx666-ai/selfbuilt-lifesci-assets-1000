@@ -1,0 +1,114 @@
+{
+ "seed": 1042,
+ "asset_id": "sterility_testing_system",
+ "name_en": "sterility_testing_system",
+ "name_zh": "无菌检查设备",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001042",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a43fb83c0b2f703558a6c48b3288e0f98520aa8cbdfdb08f3898eee555fcdbc5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.259,
+   0.1038,
+   0.8
+  ],
+  "main_yaw": -0.8029,
+  "main_scale": 0.10531,
+  "bg": [
+   {
+    "id": "liquid_nitrogen_monitoring_system",
+    "x": -0.2373,
+    "y": -0.1132,
+    "z": 0.8,
+    "yaw": 0.2185,
+    "scale": 0.08144
+   },
+   {
+    "id": "antigen_retrieval_oven",
+    "x": -0.3429,
+    "y": -0.0296,
+    "z": 0.8,
+    "yaw": 1.7284,
+    "scale": 0.14877
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.36892,
+   0.60381,
+   1.41912
+  ],
+  "quat": [
+   0.21597,
+   0.11134,
+   0.4445,
+   0.8622
+  ],
+  "fovy": 53.217,
+  "azimuth": 1.0799,
+  "elevation": 0.3297,
+  "distance": 0.7779
+ },
+ "obj_src": [
+  0.0686,
+  -0.1052,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0218,
+  -0.1415,
+  0.835
+ ],
+ "obj_travel": 0.09756,
+ "obj_final": [
+  -0.02274,
+  -0.13952,
+  0.83498
+ ],
+ "obj_start": [
+  0.06859,
+  -0.1052,
+  0.83493
+ ],
+ "obj_lift": 0.14298,
+ "max_obj_step": 0.03355,
+ "max_track": 0.03378,
+ "finite": true,
+ "state_min": -3.09958,
+ "state_max": 1.77725,
+ "eef_max_step": 0.03488,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00219,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

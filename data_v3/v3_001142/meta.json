@@ -1,0 +1,114 @@
+{
+ "seed": 1142,
+ "asset_id": "dental_xray_machine",
+ "name_en": "dental_xray_machine",
+ "name_zh": "牙科 X 线机",
+ "archetype": "imager",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001142",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fd2204e4574090490e5e4dfa1c30f68cb0f1506d344ccb7098cd015032182f08",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.321,
+   0.0299,
+   0.8
+  ],
+  "main_yaw": -1.9315,
+  "main_scale": 0.19048,
+  "bg": [
+   {
+    "id": "sampling_sponge",
+    "x": -0.3846,
+    "y": -0.1562,
+    "z": 0.8,
+    "yaw": 2.8741,
+    "scale": 0.54692
+   },
+   {
+    "id": "endotracheal_intubator",
+    "x": -0.1586,
+    "y": -0.1807,
+    "z": 0.8,
+    "yaw": -2.626,
+    "scale": 0.20821
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.38198,
+   -0.69812,
+   1.43737
+  ],
+  "quat": [
+   0.85982,
+   0.44267,
+   0.11648,
+   0.22624
+  ],
+  "fovy": 53.387,
+  "azimuth": -1.0562,
+  "elevation": 0.331,
+  "distance": 0.8035
+ },
+ "obj_src": [
+  0.0884,
+  -0.1015,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0355,
+  -0.0887,
+  0.835
+ ],
+ "obj_travel": 0.12646,
+ "obj_final": [
+  -0.03768,
+  -0.09185,
+  0.83498
+ ],
+ "obj_start": [
+  0.08841,
+  -0.10151,
+  0.83493
+ ],
+ "obj_lift": 0.13939,
+ "max_obj_step": 0.03117,
+ "max_track": 0.04457,
+ "finite": true,
+ "state_min": -3.10003,
+ "state_max": 0.4996,
+ "eef_max_step": 0.03587,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00383,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

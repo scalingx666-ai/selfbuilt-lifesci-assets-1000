@@ -1,0 +1,115 @@
+{
+ "seed": 1040,
+ "asset_id": "remote_monitoring_alarm_system",
+ "name_en": "remote_monitoring_alarm_system",
+ "name_zh": "远程监控报警系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001040",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3dcd9d636114940fffa71dfe1209a5e8b42416396937915ea0bb911560dd5dd8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2306,
+   0.0766,
+   0.8
+  ],
+  "main_yaw": 1.7704,
+  "main_scale": 0.10113,
+  "bg": [
+   {
+    "id": "radon_detector",
+    "x": -0.2412,
+    "y": -0.0494,
+    "z": 0.8,
+    "yaw": 1.4788,
+    "scale": 0.62222
+   },
+   {
+    "id": "pathology_slide_scanner",
+    "x": -0.3828,
+    "y": -0.2214,
+    "z": 0.8,
+    "yaw": 0.0515,
+    "scale": 0.07727
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66563,
+   0.0313,
+   1.38674
+  ],
+  "quat": [
+   0.60745,
+   0.30057,
+   0.3261,
+   0.65903
+  ],
+  "fovy": 51.133,
+  "azimuth": 0.0814,
+  "elevation": 0.3699,
+  "distance": 0.6911
+ },
+ "obj_src": [
+  0.0708,
+  -0.0843,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0468,
+  -0.0909,
+  0.835
+ ],
+ "obj_travel": 0.12149,
+ "obj_final": [
+  -0.05064,
+  -0.08815,
+  0.83511
+ ],
+ "obj_start": [
+  0.07079,
+  -0.08429,
+  0.83493
+ ],
+ "obj_lift": 0.12203,
+ "max_obj_step": 0.02926,
+ "max_track": 0.0316,
+ "finite": true,
+ "state_min": -3.10066,
+ "state_max": 1.75238,
+ "eef_max_step": 0.03109,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00472,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00505,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

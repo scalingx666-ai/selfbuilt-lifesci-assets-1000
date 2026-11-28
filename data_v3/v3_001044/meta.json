@@ -1,0 +1,116 @@
+{
+ "seed": 1044,
+ "asset_id": "antiglobulin_test_system",
+ "name_en": "antiglobulin_test_system",
+ "name_zh": "抗人球蛋白检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001044",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f3f9337ea2b23cb2e86fb6e07b3d0e2f52141486d24f51a53ca5c6f9b88a80b5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3733,
+   0.1783,
+   0.8
+  ],
+  "main_yaw": 2.2523,
+  "main_scale": 0.28592,
+  "bg": [
+   {
+    "id": "co2_sensor",
+    "x": -0.2799,
+    "y": -0.0116,
+    "z": 0.7917,
+    "yaw": -1.0319,
+    "scale": 0.8286
+   },
+   {
+    "id": "pacs_imaging_workstation",
+    "x": -0.1409,
+    "y": -0.1962,
+    "z": 0.8,
+    "yaw": -1.0118,
+    "scale": 0.19922
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69515,
+   -0.48898,
+   1.47843
+  ],
+  "quat": [
+   0.79819,
+   0.41468,
+   0.20145,
+   0.38776
+  ],
+  "fovy": 52.43,
+  "azimuth": -0.6663,
+  "elevation": 0.3221,
+  "distance": 0.9184
+ },
+ "obj_src": [
+  0.1288,
+  0.0207,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0142,
+  0.0294,
+  0.835
+ ],
+ "obj_travel": 0.13943,
+ "obj_final": [
+  -0.01035,
+  0.02923,
+  0.83494
+ ],
+ "obj_start": [
+  0.12881,
+  0.0207,
+  0.83493
+ ],
+ "obj_lift": 0.10105,
+ "max_obj_step": 0.0222,
+ "max_track": 0.03103,
+ "finite": true,
+ "state_min": -3.09969,
+ "state_max": 2.49008,
+ "eef_max_step": 0.02559,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00385,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00324,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

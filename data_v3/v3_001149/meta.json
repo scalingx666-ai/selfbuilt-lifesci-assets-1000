@@ -1,0 +1,116 @@
+{
+ "seed": 1149,
+ "asset_id": "library_prep_workstation",
+ "name_en": "library_prep_workstation",
+ "name_zh": "文库构建工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001149",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c681ff9fb75d94f05b6ea30cc016838f244702c230e20682ad7407eab6027dbf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2652,
+   -0.0704,
+   0.8
+  ],
+  "main_yaw": 0.1778,
+  "main_scale": 0.32153,
+  "bg": [
+   {
+    "id": "gel_documentation_system",
+    "x": -0.297,
+    "y": 0.1885,
+    "z": 0.8,
+    "yaw": -1.286,
+    "scale": 0.09036
+   },
+   {
+    "id": "cold_chain_logger",
+    "x": -0.1453,
+    "y": 0.2264,
+    "z": 0.7925,
+    "yaw": 0.7066,
+    "scale": 0.75047
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.6705,
+   -0.17792,
+   1.51815
+  ],
+  "quat": [
+   0.69974,
+   0.30169,
+   -0.25638,
+   -0.59466
+  ],
+  "fovy": 46.941,
+  "azimuth": -2.9796,
+  "elevation": 0.4994,
+  "distance": 0.7933
+ },
+ "obj_src": [
+  0.0811,
+  -0.052,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0488,
+  -0.1366,
+  0.835
+ ],
+ "obj_travel": 0.15204,
+ "obj_final": [
+  -0.04619,
+  -0.13514,
+  0.83493
+ ],
+ "obj_start": [
+  0.0811,
+  -0.05199,
+  0.83493
+ ],
+ "obj_lift": 0.10244,
+ "max_obj_step": 0.02336,
+ "max_track": 0.02908,
+ "finite": true,
+ "state_min": -2.07463,
+ "state_max": 1.87378,
+ "eef_max_step": 0.02687,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00299,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00339,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

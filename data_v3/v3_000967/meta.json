@@ -1,0 +1,114 @@
+{
+ "seed": 967,
+ "asset_id": "anesthesia_machine",
+ "name_en": "anesthesia_machine",
+ "name_zh": "麻醉机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000967",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4622392c543f577dd2371959daebe2ac757bd412c73ff36ef1e96c4a62dc5932",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.349,
+   0.0115,
+   0.8
+  ],
+  "main_yaw": -1.6585,
+  "main_scale": 0.12589,
+  "bg": [
+   {
+    "id": "confocal_raman_microscope",
+    "x": -0.3999,
+    "y": 0.2073,
+    "z": 0.8,
+    "yaw": -0.2061,
+    "scale": 0.26376
+   },
+   {
+    "id": "chromatography_system",
+    "x": -0.1576,
+    "y": 0.1376,
+    "z": 0.8,
+    "yaw": 2.1361,
+    "scale": 0.07204
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.73764,
+   -0.37299,
+   1.49178
+  ],
+  "quat": [
+   0.74971,
+   0.38688,
+   -0.24621,
+   -0.47712
+  ],
+  "fovy": 48.692,
+  "azimuth": -2.7043,
+  "elevation": 0.3287,
+  "distance": 0.8892
+ },
+ "obj_src": [
+  0.133,
+  -0.0331,
+  0.835
+ ],
+ "obj_dst": [
+  0.0152,
+  -0.0593,
+  0.835
+ ],
+ "obj_travel": 0.12126,
+ "obj_final": [
+  0.01516,
+  -0.06168,
+  0.83494
+ ],
+ "obj_start": [
+  0.133,
+  -0.0331,
+  0.83493
+ ],
+ "obj_lift": 0.12017,
+ "max_obj_step": 0.02597,
+ "max_track": 0.0322,
+ "finite": true,
+ "state_min": -2.88819,
+ "state_max": 3.09965,
+ "eef_max_step": 0.02934,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00238,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00516,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

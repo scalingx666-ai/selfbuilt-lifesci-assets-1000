@@ -1,0 +1,113 @@
+{
+ "seed": 968,
+ "asset_id": "cleanroom_validation_system",
+ "name_en": "cleanroom_validation_system",
+ "name_zh": "洁净室验证仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000968",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b3f84288203cd8cc2ba19cf5ef3832c1e0cc4acfd8004525f22a597370152de8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.283,
+   -0.0119,
+   0.8
+  ],
+  "main_yaw": 2.1263,
+  "main_scale": 0.1048,
+  "bg": [
+   {
+    "id": "thermal_pain_test_instrument",
+    "x": -0.3261,
+    "y": 0.2094,
+    "z": 0.8,
+    "yaw": 0.2163,
+    "scale": 0.18065
+   },
+   {
+    "id": "ftir_spectrometer",
+    "x": -0.3359,
+    "y": -0.1712,
+    "z": 0.8,
+    "yaw": 1.5718,
+    "scale": 0.07286
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17647,
+   -0.59163,
+   1.46104
+  ],
+  "quat": [
+   0.90304,
+   0.41747,
+   0.04246,
+   0.09185
+  ],
+  "fovy": 55.186,
+  "azimuth": -1.3681,
+  "elevation": 0.4348,
+  "distance": 0.7339
+ },
+ "obj_src": [
+  0.1376,
+  0.118,
+  0.835
+ ],
+ "obj_dst": [
+  0.0152,
+  0.1353,
+  0.835
+ ],
+ "obj_travel": 0.12344,
+ "obj_final": [
+  0.01538,
+  0.13529,
+  0.83493
+ ],
+ "obj_start": [
+  0.13761,
+  0.11799,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03068,
+ "max_track": 0.0098,
+ "finite": true,
+ "state_min": -0.32408,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00018,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

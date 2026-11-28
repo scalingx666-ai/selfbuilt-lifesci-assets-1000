@@ -1,0 +1,113 @@
+{
+ "seed": 1011,
+ "asset_id": "rotary_vane_pump",
+ "name_en": "rotary_vane_pump",
+ "name_zh": "旋片式真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_scara",
+ "path": "v3_001011",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "738cb977ad2647d346eab961098856216188c21a37b6e6ad6ce08824efec7562",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3354,
+   -0.1755,
+   0.8
+  ],
+  "main_yaw": 0.3979,
+  "main_scale": 0.51639,
+  "bg": [
+   {
+    "id": "blood_smear_preparer",
+    "x": -0.1347,
+    "y": 0.2337,
+    "z": 0.8,
+    "yaw": -0.5084,
+    "scale": 0.19975
+   },
+   {
+    "id": "automated_nucleic_acid_extraction_workstation",
+    "x": -0.3994,
+    "y": 0.1664,
+    "z": 0.8,
+    "yaw": 1.0757,
+    "scale": 0.08052
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01718,
+   0.568,
+   1.68204
+  ],
+  "quat": [
+   0.02289,
+   0.00834,
+   0.3422,
+   0.93931
+  ],
+  "fovy": 49.755,
+  "azimuth": 1.5221,
+  "elevation": 0.645,
+  "distance": 0.8151
+ },
+ "obj_src": [
+  0.0815,
+  -0.0718,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0193,
+  -0.0831,
+  0.835
+ ],
+ "obj_travel": 0.10358,
+ "obj_final": [
+  -0.02156,
+  -0.08215,
+  0.83493
+ ],
+ "obj_start": [
+  0.08149,
+  -0.07181,
+  0.83493
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.0208,
+ "max_track": 0.11889,
+ "finite": true,
+ "state_min": -2.382,
+ "state_max": 1.63959,
+ "eef_max_step": 0.02076,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00245,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

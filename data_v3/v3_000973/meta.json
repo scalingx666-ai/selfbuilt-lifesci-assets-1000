@@ -1,0 +1,113 @@
+{
+ "seed": 973,
+ "asset_id": "rinsing_machine",
+ "name_en": "rinsing_machine",
+ "name_zh": "漂洗机",
+ "archetype": "washer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000973",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b44734a52dc371a3679b00bb497084ebdb02cb8bec711176405864e9d23f28a5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2638,
+   0.0877,
+   0.8
+  ],
+  "main_yaw": -2.6348,
+  "main_scale": 0.20971,
+  "bg": [
+   {
+    "id": "single_cell_sequencing_platform",
+    "x": -0.2077,
+    "y": -0.2279,
+    "z": 0.8,
+    "yaw": 1.5579,
+    "scale": 0.06708
+   },
+   {
+    "id": "electronic_pipette",
+    "x": -0.3823,
+    "y": -0.1952,
+    "z": 0.7932,
+    "yaw": -2.8657,
+    "scale": 0.68126
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57316,
+   -0.11722,
+   1.52607
+  ],
+  "quat": [
+   0.69836,
+   0.27842,
+   -0.24418,
+   -0.61249
+  ],
+  "fovy": 54.339,
+  "azimuth": -3.0108,
+  "elevation": 0.5689,
+  "distance": 0.7101
+ },
+ "obj_src": [
+  0.0782,
+  -0.1261,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0344,
+  -0.1183,
+  0.835
+ ],
+ "obj_travel": 0.10789,
+ "obj_final": [
+  -0.02944,
+  -0.11851,
+  0.83493
+ ],
+ "obj_start": [
+  0.07818,
+  -0.1261,
+  0.83493
+ ],
+ "obj_lift": 0.12008,
+ "max_obj_step": 0.02635,
+ "max_track": 0.02708,
+ "finite": true,
+ "state_min": -0.85738,
+ "state_max": 0.13899,
+ "eef_max_step": 0.02674,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00496,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

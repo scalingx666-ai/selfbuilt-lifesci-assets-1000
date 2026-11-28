@@ -1,0 +1,115 @@
+{
+ "seed": 965,
+ "asset_id": "nucleic_acid_quantifier",
+ "name_en": "nucleic_acid_quantifier",
+ "name_zh": "核酸定量仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000965",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b850f60c0972ca1238425c957ae04dbbf49d5ce88ee60a6938272714f63728ed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2839,
+   -0.0637,
+   0.8
+  ],
+  "main_yaw": -2.2419,
+  "main_scale": 0.25076,
+  "bg": [
+   {
+    "id": "differential_refractive_index_detector",
+    "x": -0.1601,
+    "y": 0.1467,
+    "z": 0.8,
+    "yaw": 2.9544,
+    "scale": 0.07407
+   },
+   {
+    "id": "sterilization_validation_thermo",
+    "x": -0.3806,
+    "y": 0.1896,
+    "z": 0.8,
+    "yaw": -1.6062,
+    "scale": 0.23958
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.12307,
+   0.6801,
+   1.3602
+  ],
+  "quat": [
+   0.06785,
+   0.03607,
+   0.46802,
+   0.88037
+  ],
+  "fovy": 46.27,
+  "azimuth": 1.417,
+  "elevation": 0.2992,
+  "distance": 0.7712
+ },
+ "obj_src": [
+  0.0603,
+  -0.0806,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0358,
+  -0.0174,
+  0.835
+ ],
+ "obj_travel": 0.11544,
+ "obj_final": [
+  -0.03549,
+  -0.01616,
+  0.83496
+ ],
+ "obj_start": [
+  0.06029,
+  -0.08059,
+  0.83493
+ ],
+ "obj_lift": 0.09879,
+ "max_obj_step": 0.02283,
+ "max_track": 0.0318,
+ "finite": true,
+ "state_min": -2.30138,
+ "state_max": 3.09973,
+ "eef_max_step": 0.02544,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00128,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00436,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

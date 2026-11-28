@@ -1,0 +1,115 @@
+{
+ "seed": 1045,
+ "asset_id": "exercise_fatigue_meter",
+ "name_en": "exercise_fatigue_meter",
+ "name_zh": "疲劳性运动测定仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001045",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c521ef3b8cc907a902a9ad94d0261520bdaaf950d0e9dba0ed4f1362d907bbd9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2289,
+   0.0249,
+   0.8
+  ],
+  "main_yaw": -1.2417,
+  "main_scale": 0.32283,
+  "bg": [
+   {
+    "id": "xray_shield_door",
+    "x": -0.3707,
+    "y": -0.1966,
+    "z": 0.8,
+    "yaw": -0.9435,
+    "scale": 0.07003
+   },
+   {
+    "id": "non_invasive_ventilator",
+    "x": -0.2023,
+    "y": -0.2313,
+    "z": 0.8,
+    "yaw": -0.9366,
+    "scale": 0.06025
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72604,
+   -0.11853,
+   1.87086
+  ],
+  "quat": [
+   0.73152,
+   0.26246,
+   -0.21251,
+   -0.59232
+  ],
+  "fovy": 38.562,
+  "azimuth": -2.9321,
+  "elevation": 0.6575,
+  "distance": 1.0153
+ },
+ "obj_src": [
+  0.1469,
+  0.0594,
+  0.835
+ ],
+ "obj_dst": [
+  0.0223,
+  0.1141,
+  0.835
+ ],
+ "obj_travel": 0.13679,
+ "obj_final": [
+  0.02146,
+  0.11398,
+  0.83499
+ ],
+ "obj_start": [
+  0.14689,
+  0.05939,
+  0.83493
+ ],
+ "obj_lift": 0.12034,
+ "max_obj_step": 0.02594,
+ "max_track": 0.03254,
+ "finite": true,
+ "state_min": -0.33087,
+ "state_max": 3.09938,
+ "eef_max_step": 0.02994,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00085,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00447,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

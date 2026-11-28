@@ -1,0 +1,115 @@
+{
+ "seed": 1100,
+ "asset_id": "endoscope_cleaning_disinfector",
+ "name_en": "endoscope_cleaning_disinfector",
+ "name_zh": "内窥镜清洗消毒机",
+ "archetype": "washer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001100",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e4781fc6615b05fa9c932a60cbc8575b5fa7a98b6353ecf0e37bda33f3549bcc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2269,
+   -0.2078,
+   0.8
+  ],
+  "main_yaw": -1.7395,
+  "main_scale": 0.13484,
+  "bg": [
+   {
+    "id": "inverted_biological_microscope",
+    "x": -0.2654,
+    "y": 0.0943,
+    "z": 0.8,
+    "yaw": 0.9621,
+    "scale": 0.31261
+   },
+   {
+    "id": "microaerophilic_incubator",
+    "x": -0.3853,
+    "y": 0.0392,
+    "z": 0.8,
+    "yaw": -0.6105,
+    "scale": 0.13606
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56383,
+   -0.31704,
+   1.35941
+  ],
+  "quat": [
+   0.7337,
+   0.3827,
+   -0.25965,
+   -0.4978
+  ],
+  "fovy": 55.322,
+  "azimuth": -2.7631,
+  "elevation": 0.3181,
+  "distance": 0.7007
+ },
+ "obj_src": [
+  0.1263,
+  -0.0257,
+  0.835
+ ],
+ "obj_dst": [
+  0.019,
+  -0.0859,
+  0.835
+ ],
+ "obj_travel": 0.12165,
+ "obj_final": [
+  0.02027,
+  -0.08532,
+  0.83496
+ ],
+ "obj_start": [
+  0.12631,
+  -0.0257,
+  0.83493
+ ],
+ "obj_lift": 0.14299,
+ "max_obj_step": 0.03256,
+ "max_track": 0.03756,
+ "finite": true,
+ "state_min": -2.89212,
+ "state_max": 3.09923,
+ "eef_max_step": 0.03473,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00426,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

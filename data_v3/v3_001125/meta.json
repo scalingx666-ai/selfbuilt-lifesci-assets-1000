@@ -1,0 +1,115 @@
+{
+ "seed": 1125,
+ "asset_id": "aerosol_monitor",
+ "name_en": "aerosol_monitor",
+ "name_zh": "气溶胶监测仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001125",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "50a6c27d431f5ffab41d9125ab308b7c3fa9803f42e4a3310b2d49790ba00052",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2537,
+   0.1599,
+   0.8
+  ],
+  "main_yaw": -1.6112,
+  "main_scale": 0.11195,
+  "bg": [
+   {
+    "id": "lever_indicator",
+    "x": -0.225,
+    "y": -0.0359,
+    "z": 0.7944,
+    "yaw": -1.7013,
+    "scale": 0.55837
+   },
+   {
+    "id": "anaerobic_incubator",
+    "x": -0.3148,
+    "y": -0.1875,
+    "z": 0.8,
+    "yaw": 0.1049,
+    "scale": 0.13279
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64882,
+   0.49479,
+   1.74071
+  ],
+  "quat": [
+   -0.44506,
+   -0.17818,
+   0.32618,
+   0.81473
+  ],
+  "fovy": 42.837,
+  "azimuth": 2.5707,
+  "elevation": 0.5652,
+  "distance": 0.955
+ },
+ "obj_src": [
+  0.1051,
+  0.0473,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0324,
+  -0.0188,
+  0.835
+ ],
+ "obj_travel": 0.15303,
+ "obj_final": [
+  -0.03196,
+  -0.02078,
+  0.83495
+ ],
+ "obj_start": [
+  0.1051,
+  0.0473,
+  0.83493
+ ],
+ "obj_lift": 0.1217,
+ "max_obj_step": 0.02747,
+ "max_track": 0.03216,
+ "finite": true,
+ "state_min": -3.08487,
+ "state_max": 3.09982,
+ "eef_max_step": 0.03067,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00202,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00443,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

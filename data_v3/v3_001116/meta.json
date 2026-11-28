@@ -1,0 +1,113 @@
+{
+ "seed": 1116,
+ "asset_id": "capsule_machine",
+ "name_en": "capsule_machine",
+ "name_zh": "胶囊生产机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001116",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b7fc4f6140a84b1284b6ac03da3a11e5fd489137326dec1c72b2dd063d24f54b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2676,
+   0.1838,
+   0.8
+  ],
+  "main_yaw": 0.5705,
+  "main_scale": 0.08892,
+  "bg": [
+   {
+    "id": "ocular_biometer",
+    "x": -0.1972,
+    "y": -0.1213,
+    "z": 0.8,
+    "yaw": -0.2217,
+    "scale": 0.26761
+   },
+   {
+    "id": "ultrasonic_surgical_scalpel",
+    "x": -0.3535,
+    "y": 0.0407,
+    "z": 0.792,
+    "yaw": -0.6362,
+    "scale": 0.80147
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.26003,
+   0.97348,
+   1.48205
+  ],
+  "quat": [
+   -0.13267,
+   -0.07437,
+   0.4833,
+   0.86214
+  ],
+  "fovy": 40.998,
+  "azimuth": 1.8762,
+  "elevation": 0.2457,
+  "distance": 0.9369
+ },
+ "obj_src": [
+  0.1107,
+  0.112,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0054,
+  0.1314,
+  0.835
+ ],
+ "obj_travel": 0.11992,
+ "obj_final": [
+  -0.00764,
+  0.13132,
+  0.83494
+ ],
+ "obj_start": [
+  0.11072,
+  0.11203,
+  0.83494
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.02092,
+ "max_track": 0.09592,
+ "finite": true,
+ "state_min": -0.88925,
+ "state_max": 2.36108,
+ "eef_max_step": 0.02091,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00224,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 981,
+ "asset_id": "quadrupole_mass_spectrometer",
+ "name_en": "quadrupole_mass_spectrometer",
+ "name_zh": "四极杆质谱",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000981",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d39b8452c7473a366462ae8e90b0c0edce47016ee8ec3c16248d10fadad02757",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2675,
+   -0.1163,
+   0.8
+  ],
+  "main_yaw": 0.4834,
+  "main_scale": 0.10714,
+  "bg": [
+   {
+    "id": "specimen_prep_workstation",
+    "x": -0.3102,
+    "y": 0.0722,
+    "z": 0.8,
+    "yaw": 2.7332,
+    "scale": 0.21822
+   },
+   {
+    "id": "orbital_shaker",
+    "x": -0.3249,
+    "y": 0.229,
+    "z": 0.8,
+    "yaw": -0.7161,
+    "scale": 0.18941
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.19577,
+   -0.69456,
+   1.48396
+  ],
+  "quat": [
+   0.88673,
+   0.44479,
+   0.05647,
+   0.11258
+  ],
+  "fovy": 50.814,
+  "azimuth": -1.3182,
+  "elevation": 0.3566,
+  "distance": 0.7978
+ },
+ "obj_src": [
+  0.0914,
+  0.0858,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0031,
+  0.1478,
+  0.835
+ ],
+ "obj_travel": 0.11303,
+ "obj_final": [
+  -0.00309,
+  0.14785,
+  0.83493
+ ],
+ "obj_start": [
+  0.0914,
+  0.08581,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.02072,
+ "max_track": 0.04366,
+ "finite": true,
+ "state_min": -0.02083,
+ "state_max": 1.98954,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 5e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

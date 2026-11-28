@@ -1,0 +1,114 @@
+{
+ "seed": 952,
+ "asset_id": "spray_dryer",
+ "name_en": "spray_dryer",
+ "name_zh": "喷雾干燥机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000952",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0bb400c53830ff0b05b4421cc1b206f9e3400335585fb8dbcd12d9fbc41c1b48",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2589,
+   -0.1992,
+   0.8
+  ],
+  "main_yaw": -1.1231,
+  "main_scale": 0.12362,
+  "bg": [
+   {
+    "id": "backpack_sprayer",
+    "x": -0.3635,
+    "y": 0.0168,
+    "z": 0.8,
+    "yaw": 0.3152,
+    "scale": 0.0704
+   },
+   {
+    "id": "arthroscopy_system",
+    "x": -0.1937,
+    "y": -0.0273,
+    "z": 0.8,
+    "yaw": -3.1284,
+    "scale": 0.08531
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47773,
+   0.87305,
+   1.60958
+  ],
+  "quat": [
+   0.19094,
+   0.10013,
+   0.45351,
+   0.86478
+  ],
+  "fovy": 39.559,
+  "azimuth": 1.1362,
+  "elevation": 0.3128,
+  "distance": 1.0865
+ },
+ "obj_src": [
+  0.1224,
+  -0.0788,
+  0.835
+ ],
+ "obj_dst": [
+  0.0063,
+  -0.0239,
+  0.835
+ ],
+ "obj_travel": 0.12641,
+ "obj_final": [
+  0.0075,
+  -0.02606,
+  0.83501
+ ],
+ "obj_start": [
+  0.12239,
+  -0.0788,
+  0.83493
+ ],
+ "obj_lift": 0.11087,
+ "max_obj_step": 0.02407,
+ "max_track": 0.03495,
+ "finite": true,
+ "state_min": -3.10008,
+ "state_max": 0.60347,
+ "eef_max_step": 0.02918,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00247,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00406,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

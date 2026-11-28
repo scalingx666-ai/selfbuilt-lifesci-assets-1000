@@ -1,0 +1,113 @@
+{
+ "seed": 1061,
+ "asset_id": "sample_concentrator_centrifuge",
+ "name_en": "sample_concentrator_centrifuge",
+ "name_zh": "样品浓缩离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_scara",
+ "path": "v3_001061",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0bdbdb689fffeb08504ba69ac62d29b2ac857d703db174e5700c3ae5ed2f0bf2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3175,
+   -0.1054,
+   0.8
+  ],
+  "main_yaw": 0.3118,
+  "main_scale": 0.45904,
+  "bg": [
+   {
+    "id": "muffle_furnace",
+    "x": -0.1979,
+    "y": 0.1435,
+    "z": 0.8,
+    "yaw": -2.7722,
+    "scale": 0.18971
+   },
+   {
+    "id": "antigen_retrieval_oven",
+    "x": -0.1365,
+    "y": -0.199,
+    "z": 0.8,
+    "yaw": 2.3669,
+    "scale": 0.17676
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.19655,
+   -0.53934,
+   1.68756
+  ],
+  "quat": [
+   0.92994,
+   0.30875,
+   0.06293,
+   0.18955
+  ],
+  "fovy": 49.365,
+  "azimuth": -1.1687,
+  "elevation": 0.7188,
+  "distance": 0.7549
+ },
+ "obj_src": [
+  0.0465,
+  0.0334,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0473,
+  0.006,
+  0.835
+ ],
+ "obj_travel": 0.09766,
+ "obj_final": [
+  -0.04731,
+  0.00623,
+  0.83493
+ ],
+ "obj_start": [
+  0.0465,
+  0.03339,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.0214,
+ "finite": true,
+ "state_min": -0.02084,
+ "state_max": 2.5111,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00023,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

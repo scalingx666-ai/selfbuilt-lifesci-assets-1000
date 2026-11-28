@@ -1,0 +1,113 @@
+{
+ "seed": 1146,
+ "asset_id": "volumetric_flask",
+ "name_en": "volumetric_flask",
+ "name_zh": "容量瓶",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "path": "v3_001146",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "982789ea1eed059c87a961a7515e6fe362b8c7536e8d652322d8794173e248b3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3504,
+   0.1814,
+   0.8
+  ],
+  "main_yaw": 1.0203,
+  "main_scale": 0.79746,
+  "bg": [
+   {
+    "id": "cold_chain_logger",
+    "x": -0.1472,
+    "y": -0.2183,
+    "z": 0.7927,
+    "yaw": 2.9247,
+    "scale": 0.7314
+   },
+   {
+    "id": "electromyograph",
+    "x": -0.2047,
+    "y": -0.0198,
+    "z": 0.8,
+    "yaw": -0.0734,
+    "scale": 0.08532
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25314,
+   -0.49798,
+   1.67542
+  ],
+  "quat": [
+   0.92748,
+   0.31897,
+   -0.06343,
+   -0.18444
+  ],
+  "fovy": 51.417,
+  "azimuth": -1.9634,
+  "elevation": 0.6913,
+  "distance": 0.7904
+ },
+ "obj_src": [
+  0.0866,
+  0.0321,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0319,
+  0.0449,
+  0.835
+ ],
+ "obj_travel": 0.11923,
+ "obj_final": [
+  -0.03195,
+  0.04482,
+  0.83493
+ ],
+ "obj_start": [
+  0.0866,
+  0.03209,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02641,
+ "finite": true,
+ "state_min": -0.337,
+ "state_max": 2.35853,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 9e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

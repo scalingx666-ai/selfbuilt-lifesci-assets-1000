@@ -1,0 +1,116 @@
+{
+ "seed": 999,
+ "asset_id": "gamma_camera",
+ "name_en": "gamma_camera",
+ "name_zh": "γ 相机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000999",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5b4e435129dda4f36462634aad9ac8155d4d1a83295f67f726150724b378d393",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2301,
+   0.1051,
+   0.8
+  ],
+  "main_yaw": -2.0593,
+  "main_scale": 0.10462,
+  "bg": [
+   {
+    "id": "culture_dish",
+    "x": -0.3889,
+    "y": -0.1502,
+    "z": 0.8,
+    "yaw": -1.327,
+    "scale": 0.57504
+   },
+   {
+    "id": "cytotoxicity_analyzer",
+    "x": -0.1451,
+    "y": -0.1743,
+    "z": 0.8,
+    "yaw": 1.5845,
+    "scale": 0.2013
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.27898,
+   0.46713,
+   1.62667
+  ],
+  "quat": [
+   -0.28777,
+   -0.09382,
+   0.29543,
+   0.90615
+  ],
+  "fovy": 47.426,
+  "azimuth": 2.1858,
+  "elevation": 0.7327,
+  "distance": 0.7181
+ },
+ "obj_src": [
+  0.0774,
+  0.0331,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0312,
+  -0.0261,
+  0.835
+ ],
+ "obj_travel": 0.1195,
+ "obj_final": [
+  -0.02658,
+  -0.02577,
+  0.83493
+ ],
+ "obj_start": [
+  0.07741,
+  0.0331,
+  0.83493
+ ],
+ "obj_lift": 0.12269,
+ "max_obj_step": 0.0279,
+ "max_track": 0.03398,
+ "finite": true,
+ "state_min": -2.12143,
+ "state_max": 1.62896,
+ "eef_max_step": 0.03136,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00463,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00284,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

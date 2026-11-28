@@ -1,0 +1,116 @@
+{
+ "seed": 1139,
+ "asset_id": "virus_amplification_system",
+ "name_en": "virus_amplification_system",
+ "name_zh": "病毒扩增培养装置",
+ "archetype": "bioreactor",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001139",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b2b2c6b979d300a1c96e7dda52d6e1403f1492de675a6796ec7e14df50888f3a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1786,
+   -0.1482,
+   0.8
+  ],
+  "main_yaw": -1.9201,
+  "main_scale": 0.1393,
+  "bg": [
+   {
+    "id": "anaerobic_gas_generator",
+    "x": -0.3717,
+    "y": -0.1671,
+    "z": 0.8,
+    "yaw": -2.5368,
+    "scale": 0.21538
+   },
+   {
+    "id": "water_storage_tank",
+    "x": -0.2028,
+    "y": -0.028,
+    "z": 0.8,
+    "yaw": -1.2517,
+    "scale": 0.11295
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.38022,
+   -0.55697,
+   1.45267
+  ],
+  "quat": [
+   0.84246,
+   0.39317,
+   -0.15577,
+   -0.33378
+  ],
+  "fovy": 45.617,
+  "azimuth": -2.3252,
+  "elevation": 0.4259,
+  "distance": 0.7307
+ },
+ "obj_src": [
+  0.1478,
+  -0.0506,
+  0.835
+ ],
+ "obj_dst": [
+  0.033,
+  -0.0732,
+  0.835
+ ],
+ "obj_travel": 0.11349,
+ "obj_final": [
+  0.03638,
+  -0.07221,
+  0.83493
+ ],
+ "obj_start": [
+  0.14779,
+  -0.05058,
+  0.83494
+ ],
+ "obj_lift": 0.09725,
+ "max_obj_step": 0.02127,
+ "max_track": 0.02815,
+ "finite": true,
+ "state_min": -2.08369,
+ "state_max": 1.57445,
+ "eef_max_step": 0.0243,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00352,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00346,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

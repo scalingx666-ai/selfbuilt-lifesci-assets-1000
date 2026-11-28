@@ -1,0 +1,113 @@
+{
+ "seed": 1031,
+ "asset_id": "ozone_therapy_unit",
+ "name_en": "ozone_therapy_unit",
+ "name_zh": "臭氧治疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001031",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "91c1165a9a8bfa1d0c4e70f2cdc3073d5cc6744fbd7ecd70694880375a6ef18e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2309,
+   -0.1872,
+   0.8
+  ],
+  "main_yaw": -1.8946,
+  "main_scale": 0.39141,
+  "bg": [
+   {
+    "id": "oct_scanner",
+    "x": -0.296,
+    "y": 0.2289,
+    "z": 0.8,
+    "yaw": -3.1077,
+    "scale": 0.07071
+   },
+   {
+    "id": "radioimmunoassay_analyzer",
+    "x": -0.2076,
+    "y": 0.1514,
+    "z": 0.8,
+    "yaw": 2.2959,
+    "scale": 0.05632
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.618,
+   0.08465,
+   1.554
+  ],
+  "quat": [
+   0.55758,
+   0.2361,
+   -0.31031,
+   -0.73285
+  ],
+  "fovy": 45.291,
+  "azimuth": 2.8716,
+  "elevation": 0.5156,
+  "distance": 0.7628
+ },
+ "obj_src": [
+  0.1191,
+  -0.1213,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0169,
+  -0.0609,
+  0.835
+ ],
+ "obj_travel": 0.14978,
+ "obj_final": [
+  -0.01819,
+  -0.06143,
+  0.83493
+ ],
+ "obj_start": [
+  0.11911,
+  -0.1213,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02972,
+ "finite": true,
+ "state_min": -2.35183,
+ "state_max": 1.72436,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

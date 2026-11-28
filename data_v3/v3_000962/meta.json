@@ -1,0 +1,114 @@
+{
+ "seed": 962,
+ "asset_id": "stereotactic_radiotherapy_system",
+ "name_en": "stereotactic_radiotherapy_system",
+ "name_zh": "三维立体定向放疗系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000962",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b7568637dcbba6c7dd32291da00f161df6aeb02a556969aeea2eda2a2636bde4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3338,
+   -0.0507,
+   0.8
+  ],
+  "main_yaw": -1.1552,
+  "main_scale": 0.09957,
+  "bg": [
+   {
+    "id": "autoclave",
+    "x": -0.2848,
+    "y": 0.172,
+    "z": 0.8,
+    "yaw": -2.6301,
+    "scale": 0.21715
+   },
+   {
+    "id": "thickness_gauge",
+    "x": -0.324,
+    "y": -0.2205,
+    "z": 0.7936,
+    "yaw": -0.7414,
+    "scale": 0.63726
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78969,
+   0.44391,
+   1.55119
+  ],
+  "quat": [
+   0.45732,
+   0.23123,
+   0.38747,
+   0.76633
+  ],
+  "fovy": 48.245,
+  "azimuth": 0.4947,
+  "elevation": 0.3488,
+  "distance": 0.9486
+ },
+ "obj_src": [
+  0.0817,
+  0.0912,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0274,
+  0.0571,
+  0.835
+ ],
+ "obj_travel": 0.1179,
+ "obj_final": [
+  -0.03065,
+  0.05548,
+  0.83496
+ ],
+ "obj_start": [
+  0.08171,
+  0.09119,
+  0.83493
+ ],
+ "obj_lift": 0.13943,
+ "max_obj_step": 0.03133,
+ "max_track": 0.04428,
+ "finite": true,
+ "state_min": -3.09992,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03524,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00363,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

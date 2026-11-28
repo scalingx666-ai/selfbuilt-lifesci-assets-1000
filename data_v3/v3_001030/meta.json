@@ -1,0 +1,115 @@
+{
+ "seed": 1030,
+ "asset_id": "asphalt_softening_point_apparatus",
+ "name_en": "asphalt_softening_point_apparatus",
+ "name_zh": "沥青软化点仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001030",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "424ce67733c64cc54fb87e8acf739ae84b7a8abbd1525416e7ba058ad11d5bb2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2341,
+   -0.0859,
+   0.8
+  ],
+  "main_yaw": 3.0839,
+  "main_scale": 0.26756,
+  "bg": [
+   {
+    "id": "microbial_limit_test_system",
+    "x": -0.2556,
+    "y": 0.115,
+    "z": 0.8,
+    "yaw": -2.2413,
+    "scale": 0.05903
+   },
+   {
+    "id": "gas_cylinder_rack",
+    "x": -0.3406,
+    "y": 0.2386,
+    "z": 0.8,
+    "yaw": 2.0828,
+    "scale": 0.24991
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.78719,
+   -0.17778,
+   1.53764
+  ],
+  "quat": [
+   0.72218,
+   0.32613,
+   0.25106,
+   0.55593
+  ],
+  "fovy": 46.104,
+  "azimuth": -0.2587,
+  "elevation": 0.4567,
+  "distance": 0.8484
+ },
+ "obj_src": [
+  0.1162,
+  0.065,
+  0.835
+ ],
+ "obj_dst": [
+  0.0224,
+  0.1256,
+  0.835
+ ],
+ "obj_travel": 0.1099,
+ "obj_final": [
+  0.02358,
+  0.12414,
+  0.83496
+ ],
+ "obj_start": [
+  0.11621,
+  0.06499,
+  0.83493
+ ],
+ "obj_lift": 0.1213,
+ "max_obj_step": 0.02761,
+ "max_track": 0.03237,
+ "finite": true,
+ "state_min": -2.33663,
+ "state_max": 3.09979,
+ "eef_max_step": 0.03055,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00188,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00319,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

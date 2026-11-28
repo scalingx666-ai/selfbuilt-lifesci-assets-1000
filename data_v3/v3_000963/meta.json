@@ -1,0 +1,113 @@
+{
+ "seed": 963,
+ "asset_id": "engler_viscometer",
+ "name_en": "engler_viscometer",
+ "name_zh": "恩氏粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000963",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3120f1829e31d366ab93f95512b934a13e58ae73a16bc1a798eb1aeda7f31e97",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1918,
+   -0.197,
+   0.8
+  ],
+  "main_yaw": -0.5641,
+  "main_scale": 0.28191,
+  "bg": [
+   {
+    "id": "spray_dryer",
+    "x": -0.2368,
+    "y": 0.0505,
+    "z": 0.8,
+    "yaw": -0.8564,
+    "scale": 0.08241
+   },
+   {
+    "id": "mcf_turbidimeter",
+    "x": -0.3677,
+    "y": 0.0179,
+    "z": 0.8,
+    "yaw": -2.76,
+    "scale": 0.18038
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01493,
+   0.60078,
+   1.42453
+  ],
+  "quat": [
+   -0.01027,
+   -0.00475,
+   0.41976,
+   0.90756
+  ],
+  "fovy": 46.643,
+  "azimuth": 1.5934,
+  "elevation": 0.4344,
+  "distance": 0.7289
+ },
+ "obj_src": [
+  0.0541,
+  0.0016,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0427,
+  -0.0455,
+  0.835
+ ],
+ "obj_travel": 0.10553,
+ "obj_final": [
+  -0.04063,
+  -0.04494,
+  0.83493
+ ],
+ "obj_start": [
+  0.05408,
+  0.0016,
+  0.83494
+ ],
+ "obj_lift": 0.09998,
+ "max_obj_step": 0.02203,
+ "max_track": 0.04111,
+ "finite": true,
+ "state_min": -0.35044,
+ "state_max": 1.29542,
+ "eef_max_step": 0.02236,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00214,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 1115,
+ "asset_id": "proctor_compaction_apparatus",
+ "name_en": "proctor_compaction_apparatus",
+ "name_zh": "击实仪",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001115",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "daf97c19a31d78b587e5049124dcf02a8102f73780f19e05e3fe81333550a6dd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3082,
+   -0.2062,
+   0.8
+  ],
+  "main_yaw": 0.95,
+  "main_scale": 0.12527,
+  "bg": [
+   {
+    "id": "concrete_curing_chamber",
+    "x": -0.3556,
+    "y": 0.1093,
+    "z": 0.8,
+    "yaw": 1.7047,
+    "scale": 0.25256
+   },
+   {
+    "id": "asphalt_mixing_plant",
+    "x": -0.1611,
+    "y": -0.2211,
+    "z": 0.8,
+    "yaw": 1.3416,
+    "scale": 0.0646
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.32923,
+   -0.70594,
+   1.69209
+  ],
+  "quat": [
+   0.90849,
+   0.34994,
+   0.08211,
+   0.21317
+  ],
+  "fovy": 51.344,
+  "azimuth": -1.1099,
+  "elevation": 0.5985,
+  "distance": 0.8727
+ },
+ "obj_src": [
+  0.0698,
+  -0.0049,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0275,
+  -0.0144,
+  0.835
+ ],
+ "obj_travel": 0.09811,
+ "obj_final": [
+  -0.02798,
+  -0.0129,
+  0.83503
+ ],
+ "obj_start": [
+  0.0698,
+  -0.00492,
+  0.83493
+ ],
+ "obj_lift": 0.10049,
+ "max_obj_step": 0.02366,
+ "max_track": 0.02774,
+ "finite": true,
+ "state_min": -0.89486,
+ "state_max": 3.09952,
+ "eef_max_step": 0.02553,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00158,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00357,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
