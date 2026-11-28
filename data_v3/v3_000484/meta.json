@@ -1,0 +1,116 @@
+{
+ "seed": 484,
+ "asset_id": "small_animal_live_imaging_system",
+ "name_en": "small_animal_live_imaging_system",
+ "name_zh": "小动物活体成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000484",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2bef8548e5919682cc19d3a887e444df301a1e137eea912c11e140739dada44e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1962,
+   -0.1145,
+   0.8
+  ],
+  "main_yaw": 2.6138,
+  "main_scale": 0.09204,
+  "bg": [
+   {
+    "id": "invasive_ventilator",
+    "x": -0.3854,
+    "y": -0.032,
+    "z": 0.8,
+    "yaw": 2.7202,
+    "scale": 0.07544
+   },
+   {
+    "id": "embryo_cryo_dewar",
+    "x": -0.2966,
+    "y": 0.1538,
+    "z": 0.8,
+    "yaw": 0.1579,
+    "scale": 0.23794
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.59773,
+   -0.20906,
+   1.63088
+  ],
+  "quat": [
+   0.74563,
+   0.25011,
+   0.19643,
+   0.58558
+  ],
+  "fovy": 47.332,
+  "azimuth": -0.2393,
+  "elevation": 0.7108,
+  "distance": 0.7341
+ },
+ "obj_src": [
+  0.1154,
+  -0.1016,
+  0.835
+ ],
+ "obj_dst": [
+  0.01,
+  -0.043,
+  0.835
+ ],
+ "obj_travel": 0.11569,
+ "obj_final": [
+  0.01549,
+  -0.04323,
+  0.83493
+ ],
+ "obj_start": [
+  0.11539,
+  -0.10159,
+  0.83493
+ ],
+ "obj_lift": 0.10226,
+ "max_obj_step": 0.02192,
+ "max_track": 0.03031,
+ "finite": true,
+ "state_min": -3.02238,
+ "state_max": 2.27375,
+ "eef_max_step": 0.02465,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0055,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00339,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 478,
+ "asset_id": "slide_scanning_digital_pathology_system",
+ "name_en": "slide_scanning_digital_pathology_system",
+ "name_zh": "玻片扫描与数字病理系统",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000478",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "20b5c464a5f1ff5ed7ab5c175fc2e8909280ffd8a23110be3ab83218440775fa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.326,
+   -0.1175,
+   0.8
+  ],
+  "main_yaw": -0.9795,
+  "main_scale": 0.08998,
+  "bg": [
+   {
+    "id": "automated_microbiology_identification_system",
+    "x": -0.1714,
+    "y": -0.1624,
+    "z": 0.8,
+    "yaw": 1.2245,
+    "scale": 0.08802
+   },
+   {
+    "id": "road_roughness_profilometer",
+    "x": -0.3115,
+    "y": 0.066,
+    "z": 0.8,
+    "yaw": -0.2014,
+    "scale": 0.08106
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57395,
+   0.57141,
+   1.63613
+  ],
+  "quat": [
+   0.32559,
+   0.14241,
+   0.37456,
+   0.8564
+  ],
+  "fovy": 50.823,
+  "azimuth": 0.8442,
+  "elevation": 0.4863,
+  "distance": 0.9068
+ },
+ "obj_src": [
+  0.1495,
+  0.0003,
+  0.835
+ ],
+ "obj_dst": [
+  0.042,
+  0.0062,
+  0.835
+ ],
+ "obj_travel": 0.10766,
+ "obj_final": [
+  0.042,
+  0.00618,
+  0.83494
+ ],
+ "obj_start": [
+  0.14949,
+  0.00031,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00859,
+ "finite": true,
+ "state_min": -0.29614,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 2e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

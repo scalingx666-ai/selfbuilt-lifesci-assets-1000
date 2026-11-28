@@ -1,0 +1,115 @@
+{
+ "seed": 530,
+ "asset_id": "centrifuge",
+ "name_en": "centrifuge",
+ "name_zh": "离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000530",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b859d4eef33654a5131c3b4f309cf2d6bccdcb0f55679b689b0406ef6d4b5a8a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3496,
+   -0.0801,
+   0.8
+  ],
+  "main_yaw": -1.3769,
+  "main_scale": 0.57143,
+  "bg": [
+   {
+    "id": "mortar_mixer",
+    "x": -0.2907,
+    "y": 0.1244,
+    "z": 0.8,
+    "yaw": 2.8272,
+    "scale": 0.27334
+   },
+   {
+    "id": "flash_point_tester",
+    "x": -0.1561,
+    "y": 0.2335,
+    "z": 0.8,
+    "yaw": 0.1576,
+    "scale": 0.26304
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64504,
+   -0.04047,
+   1.56102
+  ],
+  "quat": [
+   0.69338,
+   0.28213,
+   0.24989,
+   0.61415
+  ],
+  "fovy": 55.239,
+  "azimuth": -0.1211,
+  "elevation": 0.5511,
+  "distance": 0.7624
+ },
+ "obj_src": [
+  0.0747,
+  0.095,
+  0.835
+ ],
+ "obj_dst": [
+  -0.024,
+  0.0955,
+  0.835
+ ],
+ "obj_travel": 0.0977,
+ "obj_final": [
+  -0.023,
+  0.09525,
+  0.83495
+ ],
+ "obj_start": [
+  0.0747,
+  0.09501,
+  0.83493
+ ],
+ "obj_lift": 0.09921,
+ "max_obj_step": 0.02246,
+ "max_track": 0.03106,
+ "finite": true,
+ "state_min": -2.28376,
+ "state_max": 3.09987,
+ "eef_max_step": 0.02529,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00103,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00361,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

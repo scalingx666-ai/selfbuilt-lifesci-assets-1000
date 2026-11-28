@@ -1,0 +1,113 @@
+{
+ "seed": 608,
+ "asset_id": "sieve",
+ "name_en": "sieve",
+ "name_zh": "筛分机",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000608",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ac472d979756bcf299c49c691a7ade0e9290cb8145b9bbe828626f7ba8d2b7ee",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3302,
+   -0.0334,
+   0.8
+  ],
+  "main_yaw": 1.8785,
+  "main_scale": 0.39699,
+  "bg": [
+   {
+    "id": "electrosurgical_unit",
+    "x": -0.1804,
+    "y": 0.2337,
+    "z": 0.8,
+    "yaw": -2.8171,
+    "scale": 0.19391
+   },
+   {
+    "id": "haze_meter",
+    "x": -0.3413,
+    "y": 0.2053,
+    "z": 0.8,
+    "yaw": 2.3642,
+    "scale": 0.07734
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.49103,
+   0.57889,
+   1.37754
+  ],
+  "quat": [
+   0.31809,
+   0.16582,
+   0.43149,
+   0.82773
+  ],
+  "fovy": 53.3,
+  "azimuth": 0.837,
+  "elevation": 0.3187,
+  "distance": 0.7512
+ },
+ "obj_src": [
+  0.1134,
+  0.1039,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0301,
+  0.1258,
+  0.835
+ ],
+ "obj_travel": 0.14442,
+ "obj_final": [
+  -0.02955,
+  0.12453,
+  0.83495
+ ],
+ "obj_start": [
+  0.11339,
+  0.1039,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.03618,
+ "finite": true,
+ "state_min": -1.13749,
+ "state_max": 0.15378,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00138,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

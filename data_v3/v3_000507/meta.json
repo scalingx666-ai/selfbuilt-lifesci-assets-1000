@@ -1,0 +1,114 @@
+{
+ "seed": 507,
+ "asset_id": "slit_lamp",
+ "name_en": "slit_lamp",
+ "name_zh": "裂隙灯",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000507",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9cfda1b5215e7d5a5df0175eebb95768f6c17aa46a2157be785b581a6cca5a45",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2543,
+   -0.0009,
+   0.8
+  ],
+  "main_yaw": -1.6578,
+  "main_scale": 0.12322,
+  "bg": [
+   {
+    "id": "audit_trail_system",
+    "x": -0.3526,
+    "y": 0.1573,
+    "z": 0.8,
+    "yaw": 0.4294,
+    "scale": 0.18971
+   },
+   {
+    "id": "explosion_proof_cabinet",
+    "x": -0.1456,
+    "y": -0.2382,
+    "z": 0.8,
+    "yaw": 1.5971,
+    "scale": 0.07538
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56399,
+   -0.53852,
+   1.50905
+  ],
+  "quat": [
+   0.82036,
+   0.39163,
+   -0.17952,
+   -0.37604
+  ],
+  "fovy": 45.056,
+  "azimuth": -2.4304,
+  "elevation": 0.4044,
+  "distance": 0.826
+ },
+ "obj_src": [
+  0.0492,
+  -0.1099,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0498,
+  -0.0901,
+  0.835
+ ],
+ "obj_travel": 0.10661,
+ "obj_final": [
+  -0.05631,
+  -0.09457,
+  0.83508
+ ],
+ "obj_start": [
+  0.04919,
+  -0.10988,
+  0.83493
+ ],
+ "obj_lift": 0.14209,
+ "max_obj_step": 0.03382,
+ "max_track": 0.03614,
+ "finite": true,
+ "state_min": -3.09982,
+ "state_max": 0.50768,
+ "eef_max_step": 0.03652,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0079,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00525,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

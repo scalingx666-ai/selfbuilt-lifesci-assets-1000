@@ -1,0 +1,113 @@
+{
+ "seed": 476,
+ "asset_id": "backpack_sprayer",
+ "name_en": "backpack_sprayer",
+ "name_zh": "背负式喷雾器",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000476",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5a5c0e0e47ccf90bf5bd92b0520ecc9961eda0abd9b579de698ca6b8a6963ff6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1726,
+   -0.1389,
+   0.8
+  ],
+  "main_yaw": -0.3954,
+  "main_scale": 0.1056,
+  "bg": [
+   {
+    "id": "von_frey_aesthesiometer",
+    "x": -0.3542,
+    "y": 0.0177,
+    "z": 0.7934,
+    "yaw": 2.1421,
+    "scale": 0.66287
+   },
+   {
+    "id": "ultrasonic_flaw_detector",
+    "x": -0.3796,
+    "y": 0.1953,
+    "z": 0.8,
+    "yaw": -1.8705,
+    "scale": 0.21886
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.35366,
+   0.53368,
+   1.37581
+  ],
+  "quat": [
+   -0.28061,
+   -0.1497,
+   0.44624,
+   0.83649
+  ],
+  "fovy": 50.055,
+  "azimuth": 2.2181,
+  "elevation": 0.2957,
+  "distance": 0.7009
+ },
+ "obj_src": [
+  0.13,
+  0.0748,
+  0.835
+ ],
+ "obj_dst": [
+  0.0302,
+  0.0596,
+  0.835
+ ],
+ "obj_travel": 0.10051,
+ "obj_final": [
+  0.03061,
+  0.05978,
+  0.83494
+ ],
+ "obj_start": [
+  0.12999,
+  0.07479,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02065,
+ "max_track": 0.02702,
+ "finite": true,
+ "state_min": -0.14547,
+ "state_max": 2.48429,
+ "eef_max_step": 0.02063,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00045,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

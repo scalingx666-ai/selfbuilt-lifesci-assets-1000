@@ -1,0 +1,113 @@
+{
+ "seed": 601,
+ "asset_id": "amino_acid_analyzer",
+ "name_en": "amino_acid_analyzer",
+ "name_zh": "氨基酸分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000601",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bb7f76105ff090cbc0e2e0a0aaeb6f017fdfdc83c28b395d1752a69d67e06bed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2394,
+   0.1225,
+   0.8
+  ],
+  "main_yaw": -3.1242,
+  "main_scale": 0.13348,
+  "bg": [
+   {
+    "id": "pcr_thermal_cycler",
+    "x": -0.1893,
+    "y": -0.1081,
+    "z": 0.8,
+    "yaw": 2.4158,
+    "scale": 0.21073
+   },
+   {
+    "id": "aerosol_particle_monitor",
+    "x": -0.354,
+    "y": -0.1678,
+    "z": 0.7931,
+    "yaw": 1.0247,
+    "scale": 0.68678
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.47025,
+   -0.70966,
+   1.57122
+  ],
+  "quat": [
+   0.84942,
+   0.42469,
+   -0.14009,
+   -0.28019
+  ],
+  "fovy": 45.056,
+  "azimuth": -2.208,
+  "elevation": 0.3598,
+  "distance": 0.9187
+ },
+ "obj_src": [
+  0.1442,
+  -0.086,
+  0.835
+ ],
+ "obj_dst": [
+  0.0457,
+  -0.1106,
+  0.835
+ ],
+ "obj_travel": 0.10161,
+ "obj_final": [
+  0.04565,
+  -0.11078,
+  0.83494
+ ],
+ "obj_start": [
+  0.14419,
+  -0.08599,
+  0.83493
+ ],
+ "obj_lift": 0.06406,
+ "max_obj_step": 0.02066,
+ "max_track": 0.02263,
+ "finite": true,
+ "state_min": -2.09257,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02064,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00019,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 495,
+ "asset_id": "waste_sampler",
+ "name_en": "waste_sampler",
+ "name_zh": "垃圾采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000495",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1a3aa912b5a504b52127b998a934ca7f47a31a15459cd56a1a8c7a232ad0862f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.245,
+   0.0362,
+   0.8
+  ],
+  "main_yaw": 2.1639,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "dexa_bone_densitometer",
+    "x": -0.2702,
+    "y": -0.138,
+    "z": 0.8,
+    "yaw": -3.0941,
+    "scale": 0.06101
+   },
+   {
+    "id": "ultracentrifuge",
+    "x": -0.1753,
+    "y": 0.1915,
+    "z": 0.8,
+    "yaw": 1.5912,
+    "scale": 0.40897
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.23345,
+   0.44198,
+   1.50738
+  ],
+  "quat": [
+   -0.24854,
+   -0.08907,
+   0.32541,
+   0.90797
+  ],
+  "fovy": 53.338,
+  "azimuth": 2.1052,
+  "elevation": 0.6583,
+  "distance": 0.6367
+ },
+ "obj_src": [
+  0.0761,
+  0.039,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0389,
+  -0.0057,
+  0.835
+ ],
+ "obj_travel": 0.12467,
+ "obj_final": [
+  -0.04065,
+  -0.0047,
+  0.83498
+ ],
+ "obj_start": [
+  0.0761,
+  0.03901,
+  0.83493
+ ],
+ "obj_lift": 0.12101,
+ "max_obj_step": 0.02746,
+ "max_track": 0.03834,
+ "finite": true,
+ "state_min": -2.33279,
+ "state_max": 3.10042,
+ "eef_max_step": 0.03138,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00202,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00441,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

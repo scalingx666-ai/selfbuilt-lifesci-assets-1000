@@ -1,0 +1,113 @@
+{
+ "seed": 521,
+ "asset_id": "swimming_test_apparatus",
+ "name_en": "swimming_test_apparatus",
+ "name_zh": "游泳装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_scara",
+ "path": "v3_000521",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c9b4510c347542513fe75eca6cf7729701a92113b301b8bc8a51702481537542",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2788,
+   -0.1848,
+   0.8
+  ],
+  "main_yaw": -1.4969,
+  "main_scale": 0.30751,
+  "bg": [
+   {
+    "id": "constant_humidity_chamber",
+    "x": -0.2807,
+    "y": 0.0898,
+    "z": 0.8,
+    "yaw": -0.2837,
+    "scale": 0.18586
+   },
+   {
+    "id": "evoked_potential_analyzer",
+    "x": -0.3913,
+    "y": -0.022,
+    "z": 0.8,
+    "yaw": 2.1606,
+    "scale": 0.08197
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.48848,
+   -0.64026,
+   2.01462
+  ],
+  "quat": [
+   0.90158,
+   0.29657,
+   -0.09842,
+   -0.2992
+  ],
+  "fovy": 41.364,
+  "azimuth": -2.2116,
+  "elevation": 0.7259,
+  "distance": 1.0735
+ },
+ "obj_src": [
+  0.0792,
+  0.1284,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0492,
+  0.0697,
+  0.835
+ ],
+ "obj_travel": 0.14163,
+ "obj_final": [
+  -0.04995,
+  0.07027,
+  0.83493
+ ],
+ "obj_start": [
+  0.07921,
+  0.12839,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.04447,
+ "max_track": 0.20656,
+ "finite": true,
+ "state_min": -3.099,
+ "state_max": 2.94905,
+ "eef_max_step": 0.04325,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00094,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

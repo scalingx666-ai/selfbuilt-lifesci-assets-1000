@@ -1,0 +1,113 @@
+{
+ "seed": 573,
+ "asset_id": "coagulation_analyzer",
+ "name_en": "coagulation_analyzer",
+ "name_zh": "凝血分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000573",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b4e03bf04600d3e9e80c049ed558d16d791f1acc6b5dfb621bc9a9d7f0201416",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2087,
+   -0.1896,
+   0.8
+  ],
+  "main_yaw": 2.8781,
+  "main_scale": 0.25585,
+  "bg": [
+   {
+    "id": "ftir_spectrometer",
+    "x": -0.1565,
+    "y": -0.0356,
+    "z": 0.8,
+    "yaw": -2.2373,
+    "scale": 0.07286
+   },
+   {
+    "id": "cold_chain_transport_box",
+    "x": -0.2865,
+    "y": 0.1678,
+    "z": 0.8,
+    "yaw": -0.5369,
+    "scale": 0.26903
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.41642,
+   -0.4829,
+   1.44957
+  ],
+  "quat": [
+   0.84574,
+   0.38232,
+   -0.15333,
+   -0.33919
+  ],
+  "fovy": 49.067,
+  "azimuth": -2.3336,
+  "elevation": 0.4558,
+  "distance": 0.7436
+ },
+ "obj_src": [
+  0.0918,
+  0.0996,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0035,
+  0.0889,
+  0.835
+ ],
+ "obj_travel": 0.09572,
+ "obj_final": [
+  -0.00329,
+  0.08886,
+  0.83494
+ ],
+ "obj_start": [
+  0.09182,
+  0.0996,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00764,
+ "finite": true,
+ "state_min": -0.34074,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00021,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

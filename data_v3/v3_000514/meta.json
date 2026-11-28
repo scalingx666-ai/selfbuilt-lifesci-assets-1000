@@ -1,0 +1,116 @@
+{
+ "seed": 514,
+ "asset_id": "library_cleanup_system",
+ "name_en": "library_cleanup_system",
+ "name_zh": "核酸建库试剂纯化设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000514",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9798d76160b219cfba3cae2386079d8211e278c4c856b964d90f3aa0c3571c39",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3459,
+   -0.0398,
+   0.8
+  ],
+  "main_yaw": 1.916,
+  "main_scale": 0.33366,
+  "bg": [
+   {
+    "id": "microsurgical_instruments",
+    "x": -0.1969,
+    "y": 0.1269,
+    "z": 0.8,
+    "yaw": 0.9009,
+    "scale": 0.53041
+   },
+   {
+    "id": "medical_linear_accelerator",
+    "x": -0.3637,
+    "y": 0.2029,
+    "z": 0.8,
+    "yaw": 1.8722,
+    "scale": 0.06141
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43361,
+   -0.75386,
+   1.78261
+  ],
+  "quat": [
+   0.89792,
+   0.34691,
+   0.09763,
+   0.2527
+  ],
+  "fovy": 43.849,
+  "azimuth": -1.0221,
+  "elevation": 0.5959,
+  "distance": 1.0104
+ },
+ "obj_src": [
+  0.071,
+  -0.0406,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0352,
+  -0.0484,
+  0.835
+ ],
+ "obj_travel": 0.10567,
+ "obj_final": [
+  -0.03418,
+  -0.05059,
+  0.83493
+ ],
+ "obj_start": [
+  0.07101,
+  -0.0406,
+  0.83493
+ ],
+ "obj_lift": 0.10174,
+ "max_obj_step": 0.0242,
+ "max_track": 0.02711,
+ "finite": true,
+ "state_min": -2.39953,
+ "state_max": 0.2839,
+ "eef_max_step": 0.0259,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00242,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00429,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

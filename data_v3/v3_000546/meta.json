@@ -1,0 +1,113 @@
+{
+ "seed": 546,
+ "asset_id": "chemiluminescence_detector",
+ "name_en": "chemiluminescence_detector",
+ "name_zh": "发光检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000546",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6e4ff5b6a405566a7c1065a46ce9af243b8fda12b0a30123f6c93c76616bc118",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3027,
+   0.0062,
+   0.8
+  ],
+  "main_yaw": 0.0783,
+  "main_scale": 0.30546,
+  "bg": [
+   {
+    "id": "implant_device_tester",
+    "x": -0.2791,
+    "y": 0.2322,
+    "z": 0.8,
+    "yaw": -1.3668,
+    "scale": 0.08464
+   },
+   {
+    "id": "impact_echo_device",
+    "x": -0.325,
+    "y": -0.2201,
+    "z": 0.8,
+    "yaw": -0.9418,
+    "scale": 0.23564
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43902,
+   0.56879,
+   1.33963
+  ],
+  "quat": [
+   0.28379,
+   0.15767,
+   0.45934,
+   0.82681
+  ],
+  "fovy": 52.704,
+  "azimuth": 0.9095,
+  "elevation": 0.2549,
+  "distance": 0.7261
+ },
+ "obj_src": [
+  0.111,
+  0.0638,
+  0.835
+ ],
+ "obj_dst": [
+  0.0067,
+  -0.013,
+  0.835
+ ],
+ "obj_travel": 0.12904,
+ "obj_final": [
+  0.00707,
+  -0.01269,
+  0.83493
+ ],
+ "obj_start": [
+  0.11099,
+  0.0638,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.03492,
+ "finite": true,
+ "state_min": -0.1325,
+ "state_max": 2.4313,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00048,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

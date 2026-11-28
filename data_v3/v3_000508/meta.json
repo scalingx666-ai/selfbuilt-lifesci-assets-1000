@@ -1,0 +1,113 @@
+{
+ "seed": 508,
+ "asset_id": "electrostatic_discharge_tester",
+ "name_en": "electrostatic_discharge_tester",
+ "name_zh": "防静电测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000508",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "686b44ea39a9ef0365319e6416c7a9fb5898f4ab4de5a48edbc408a5390d334b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2684,
+   0.181,
+   0.8
+  ],
+  "main_yaw": -1.1306,
+  "main_scale": 0.34024,
+  "bg": [
+   {
+    "id": "confocal_raman_microscope",
+    "x": -0.376,
+    "y": -0.2001,
+    "z": 0.8,
+    "yaw": -1.352,
+    "scale": 0.26376
+   },
+   {
+    "id": "oct_scanner",
+    "x": -0.1482,
+    "y": -0.1033,
+    "z": 0.8,
+    "yaw": -1.6795,
+    "scale": 0.07071
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.02495,
+   0.66595,
+   1.74217
+  ],
+  "quat": [
+   -0.04406,
+   -0.01486,
+   0.31922,
+   0.94654
+  ],
+  "fovy": 49.589,
+  "azimuth": 1.6638,
+  "elevation": 0.7067,
+  "distance": 0.879
+ },
+ "obj_src": [
+  0.1189,
+  -0.1225,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0019,
+  -0.0573,
+  0.835
+ ],
+ "obj_travel": 0.13693,
+ "obj_final": [
+  -0.00158,
+  -0.05742,
+  0.83493
+ ],
+ "obj_start": [
+  0.1189,
+  -0.12248,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00964,
+ "finite": true,
+ "state_min": -0.34103,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00034,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

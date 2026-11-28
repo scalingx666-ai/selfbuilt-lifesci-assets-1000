@@ -1,0 +1,116 @@
+{
+ "seed": 479,
+ "asset_id": "sequencer_analyzer",
+ "name_en": "sequencer_analyzer",
+ "name_zh": "序列分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000479",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f187514330792d5a0a249d2e9adb13972f655c27233740741f80d1243bad3109",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3215,
+   0.1945,
+   0.8
+  ],
+  "main_yaw": 0.4761,
+  "main_scale": 0.12431,
+  "bg": [
+   {
+    "id": "uv_vis_spectrophotometer",
+    "x": -0.2978,
+    "y": -0.1049,
+    "z": 0.8,
+    "yaw": -2.2716,
+    "scale": 0.06731
+   },
+   {
+    "id": "fluorescence_microscope",
+    "x": -0.2927,
+    "y": -0.2055,
+    "z": 0.8,
+    "yaw": 1.8935,
+    "scale": 0.26561
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57637,
+   1.09025,
+   1.66606
+  ],
+  "quat": [
+   -0.23402,
+   -0.12756,
+   0.46131,
+   0.84626
+  ],
+  "fovy": 40.206,
+  "azimuth": 2.1104,
+  "elevation": 0.2741,
+  "distance": 1.2424
+ },
+ "obj_src": [
+  0.1374,
+  0.0221,
+  0.835
+ ],
+ "obj_dst": [
+  0.0365,
+  0.0464,
+  0.835
+ ],
+ "obj_travel": 0.10092,
+ "obj_final": [
+  0.03964,
+  0.04709,
+  0.83493
+ ],
+ "obj_start": [
+  0.13742,
+  0.02209,
+  0.83493
+ ],
+ "obj_lift": 0.09723,
+ "max_obj_step": 0.02069,
+ "max_track": 0.03091,
+ "finite": true,
+ "state_min": -2.5468,
+ "state_max": 2.65374,
+ "eef_max_step": 0.02423,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00321,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00331,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

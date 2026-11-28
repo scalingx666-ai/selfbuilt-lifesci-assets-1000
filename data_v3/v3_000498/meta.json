@@ -1,0 +1,113 @@
+{
+ "seed": 498,
+ "asset_id": "magnetic_separation_plate",
+ "name_en": "magnetic_separation_plate",
+ "name_zh": "磁力板",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000498",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "976d15679cbf483f3e2795715e88ee79bd282d00e8fb6e53035212e1ef2cc397",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3799,
+   0.0321,
+   0.8
+  ],
+  "main_yaw": 2.6568,
+  "main_scale": 0.42754,
+  "bg": [
+   {
+    "id": "solid_phase_extraction_system",
+    "x": -0.1861,
+    "y": 0.1614,
+    "z": 0.8,
+    "yaw": -1.7353,
+    "scale": 0.16383
+   },
+   {
+    "id": "electrophoresis_power_supply",
+    "x": -0.2177,
+    "y": -0.0964,
+    "z": 0.8,
+    "yaw": 0.5831,
+    "scale": 0.15483
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.19299,
+   0.69976,
+   1.65165
+  ],
+  "quat": [
+   -0.12814,
+   -0.05146,
+   0.36912,
+   0.91907
+  ],
+  "fovy": 54.2,
+  "azimuth": 1.8479,
+  "elevation": 0.5625,
+  "distance": 0.8711
+ },
+ "obj_src": [
+  0.1177,
+  0.0093,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0035,
+  -0.0776,
+  0.835
+ ],
+ "obj_travel": 0.14901,
+ "obj_final": [
+  -0.00341,
+  -0.07751,
+  0.83493
+ ],
+ "obj_start": [
+  0.1177,
+  0.00929,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00967,
+ "finite": true,
+ "state_min": -0.34266,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00012,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

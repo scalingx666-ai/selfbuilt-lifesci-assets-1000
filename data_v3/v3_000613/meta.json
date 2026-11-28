@@ -1,0 +1,113 @@
+{
+ "seed": 613,
+ "asset_id": "joint_range_motion_measure",
+ "name_en": "joint_range_motion_measure",
+ "name_zh": "关节活动度测量仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000613",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "dd067afcd865ef20ad8588a5c4c45a7c897e3d9c1243bbde0982789234e32abd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1946,
+   -0.1943,
+   0.8
+  ],
+  "main_yaw": 0.8568,
+  "main_scale": 0.31432,
+  "bg": [
+   {
+    "id": "dexa_bone_densitometer",
+    "x": -0.344,
+    "y": 0.0555,
+    "z": 0.8,
+    "yaw": -2.2894,
+    "scale": 0.06101
+   },
+   {
+    "id": "reagent_cabinet",
+    "x": -0.1729,
+    "y": 0.1802,
+    "z": 0.8,
+    "yaw": 2.5908,
+    "scale": 0.13252
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45413,
+   0.5883,
+   1.29638
+  ],
+  "quat": [
+   0.26167,
+   0.14819,
+   0.46999,
+   0.82987
+  ],
+  "fovy": 54.466,
+  "azimuth": 0.9599,
+  "elevation": 0.2353,
+  "distance": 0.7333
+ },
+ "obj_src": [
+  0.0954,
+  0.105,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0203,
+  0.1061,
+  0.835
+ ],
+ "obj_travel": 0.11483,
+ "obj_final": [
+  -0.01941,
+  0.1061,
+  0.83493
+ ],
+ "obj_start": [
+  0.09541,
+  0.105,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00917,
+ "finite": true,
+ "state_min": -0.35065,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00089,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

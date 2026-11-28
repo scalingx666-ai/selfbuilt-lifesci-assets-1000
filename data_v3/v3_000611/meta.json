@@ -1,0 +1,113 @@
+{
+ "seed": 611,
+ "asset_id": "ultracentrifuge",
+ "name_en": "ultracentrifuge",
+ "name_zh": "超速离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_scara",
+ "path": "v3_000611",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ae948201ed81cfd397e3ee7fb99d5ced48b2e5ab7b1ecdb5ed403ce7118278e4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3126,
+   -0.1891,
+   0.8
+  ],
+  "main_yaw": 1.9252,
+  "main_scale": 0.61346,
+  "bg": [
+   {
+    "id": "eeg_monitor",
+    "x": -0.2969,
+    "y": -0.0147,
+    "z": 0.8,
+    "yaw": -2.6568,
+    "scale": 0.06119
+   },
+   {
+    "id": "micro_ct_scanner",
+    "x": -0.2133,
+    "y": 0.2152,
+    "z": 0.8,
+    "yaw": -2.2025,
+    "scale": 0.0957
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60878,
+   0.20736,
+   1.71795
+  ],
+  "quat": [
+   0.53825,
+   0.19184,
+   0.27552,
+   0.77303
+  ],
+  "fovy": 55.854,
+  "azimuth": 0.3543,
+  "elevation": 0.6628,
+  "distance": 0.8201
+ },
+ "obj_src": [
+  0.1062,
+  0.0457,
+  0.835
+ ],
+ "obj_dst": [
+  0.0013,
+  0.0756,
+  0.835
+ ],
+ "obj_travel": 0.10936,
+ "obj_final": [
+  0.00103,
+  0.0757,
+  0.83493
+ ],
+ "obj_start": [
+  0.10619,
+  0.0457,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02636,
+ "finite": true,
+ "state_min": -1.1288,
+ "state_max": 2.61545,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00029,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

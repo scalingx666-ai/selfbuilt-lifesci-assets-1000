@@ -1,0 +1,114 @@
+{
+ "seed": 597,
+ "asset_id": "ocular_biometer",
+ "name_en": "ocular_biometer",
+ "name_zh": "眼科超声生物测量仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000597",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b0d375c7b4a5062cc9cffd989debeaa2d618cd9ecf0f63547fc92f3ab5626613",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2929,
+   0.0027,
+   0.8
+  ],
+  "main_yaw": 0.5149,
+  "main_scale": 0.42288,
+  "bg": [
+   {
+    "id": "medical_linear_accelerator",
+    "x": -0.2113,
+    "y": 0.2104,
+    "z": 0.8,
+    "yaw": -2.3169,
+    "scale": 0.06141
+   },
+   {
+    "id": "cold_chain_logger",
+    "x": -0.3668,
+    "y": 0.2347,
+    "z": 0.7936,
+    "yaw": 0.3896,
+    "scale": 0.64433
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.43959,
+   -0.46744,
+   1.54753
+  ],
+  "quat": [
+   0.86795,
+   0.36128,
+   -0.13096,
+   -0.31463
+  ],
+  "fovy": 45.208,
+  "azimuth": -2.2663,
+  "elevation": 0.531,
+  "distance": 0.7951
+ },
+ "obj_src": [
+  0.0412,
+  0.0979,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0494,
+  0.1277,
+  0.835
+ ],
+ "obj_travel": 0.09692,
+ "obj_final": [
+  -0.05155,
+  0.12597,
+  0.83495
+ ],
+ "obj_start": [
+  0.04121,
+  0.09789,
+  0.83493
+ ],
+ "obj_lift": 0.1221,
+ "max_obj_step": 0.02972,
+ "max_track": 0.03,
+ "finite": true,
+ "state_min": 0.00825,
+ "state_max": 3.09957,
+ "eef_max_step": 0.03061,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00276,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00503,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

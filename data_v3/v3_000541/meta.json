@@ -1,0 +1,113 @@
+{
+ "seed": 541,
+ "asset_id": "tcid50_micromanipulator",
+ "name_en": "tcid50_micromanipulator",
+ "name_zh": "TCID50 显微操作装置",
+ "archetype": "microscope",
+ "robot_kind": "arm_scara",
+ "path": "v3_000541",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ed4443f73c2bcc0c267ed75bc67272f9d4492b73df7b797be84e109e043f5020",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.322,
+   0.0246,
+   0.8
+  ],
+  "main_yaw": -0.7225,
+  "main_scale": 0.38029,
+  "bg": [
+   {
+    "id": "portable_food_safety_test_kit",
+    "x": -0.3348,
+    "y": -0.1818,
+    "z": 0.8,
+    "yaw": -0.0434,
+    "scale": 0.26397
+   },
+   {
+    "id": "portable_spirometer",
+    "x": -0.2226,
+    "y": 0.1856,
+    "z": 0.7906,
+    "yaw": 0.0039,
+    "scale": 0.93908
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.14325,
+   0.72969,
+   1.89648
+  ],
+  "quat": [
+   -0.07756,
+   -0.02741,
+   0.3321,
+   0.93965
+  ],
+  "fovy": 41.554,
+  "azimuth": 1.7355,
+  "elevation": 0.6696,
+  "distance": 0.9995
+ },
+ "obj_src": [
+  0.0815,
+  -0.0872,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0335,
+  -0.111,
+  0.835
+ ],
+ "obj_travel": 0.11754,
+ "obj_final": [
+  -0.03357,
+  -0.11125,
+  0.83493
+ ],
+ "obj_start": [
+  0.08148,
+  -0.0872,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02071,
+ "max_track": 0.03217,
+ "finite": true,
+ "state_min": -2.28737,
+ "state_max": 2.32702,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00026,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

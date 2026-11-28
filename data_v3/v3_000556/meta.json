@@ -1,0 +1,113 @@
+{
+ "seed": 556,
+ "asset_id": "freezer_minus20",
+ "name_en": "freezer_minus20",
+ "name_zh": "-20℃ 冷冻冰箱",
+ "archetype": "freezer",
+ "robot_kind": "arm_scara",
+ "path": "v3_000556",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b2bac49b97c56b328d8bbb1db04f075b7460c83429e8b6a6a0e1e287972deae4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3578,
+   -0.1929,
+   0.8
+  ],
+  "main_yaw": -2.3168,
+  "main_scale": 0.14081,
+  "bg": [
+   {
+    "id": "cation_exchange_capacity_titration_unit",
+    "x": -0.3129,
+    "y": 0.0428,
+    "z": 0.8,
+    "yaw": -0.6462,
+    "scale": 0.21887
+   },
+   {
+    "id": "spray_dryer",
+    "x": -0.3399,
+    "y": 0.1847,
+    "z": 0.8,
+    "yaw": -2.8783,
+    "scale": 0.08241
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.41642,
+   -0.85312,
+   1.71627
+  ],
+  "quat": [
+   0.88355,
+   0.4087,
+   0.09602,
+   0.20757
+  ],
+  "fovy": 49.77,
+  "azimuth": -1.1093,
+  "elevation": 0.4343,
+  "distance": 1.025
+ },
+ "obj_src": [
+  0.1331,
+  0.0843,
+  0.835
+ ],
+ "obj_dst": [
+  0.0192,
+  0.0264,
+  0.835
+ ],
+ "obj_travel": 0.12727,
+ "obj_final": [
+  0.01907,
+  0.02781,
+  0.83493
+ ],
+ "obj_start": [
+  0.13311,
+  0.0843,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02055,
+ "max_track": 0.2094,
+ "finite": true,
+ "state_min": -2.39968,
+ "state_max": 2.40616,
+ "eef_max_step": 0.02324,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00142,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

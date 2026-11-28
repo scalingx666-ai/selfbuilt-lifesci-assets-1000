@@ -1,0 +1,114 @@
+{
+ "seed": 562,
+ "asset_id": "fluorescent_protein_quantifier",
+ "name_en": "fluorescent_protein_quantifier",
+ "name_zh": "荧光蛋白定量仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000562",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "98c6e74fa56d74ac53955ee8c532b51a3805e3108edc650cbb565ac8ef29df1b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3006,
+   0.0519,
+   0.8
+  ],
+  "main_yaw": 3.0403,
+  "main_scale": 0.31895,
+  "bg": [
+   {
+    "id": "barcode_printer",
+    "x": -0.33,
+    "y": -0.1964,
+    "z": 0.8,
+    "yaw": -2.739,
+    "scale": 0.20141
+   },
+   {
+    "id": "spatial_transcriptomics_slicer",
+    "x": -0.148,
+    "y": -0.2133,
+    "z": 0.8,
+    "yaw": -0.4321,
+    "scale": 0.23405
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03927,
+   -0.5947,
+   1.52646
+  ],
+  "quat": [
+   0.92258,
+   0.38459,
+   0.01181,
+   0.02834
+  ],
+  "fovy": 49.016,
+  "azimuth": -1.5094,
+  "elevation": 0.5296,
+  "distance": 0.7673
+ },
+ "obj_src": [
+  0.0429,
+  0.0946,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0478,
+  0.1139,
+  0.835
+ ],
+ "obj_travel": 0.0948,
+ "obj_final": [
+  -0.05022,
+  0.11231,
+  0.83497
+ ],
+ "obj_start": [
+  0.04291,
+  0.09461,
+  0.83493
+ ],
+ "obj_lift": 0.14407,
+ "max_obj_step": 0.0349,
+ "max_track": 0.03452,
+ "finite": true,
+ "state_min": 0.00823,
+ "state_max": 3.09955,
+ "eef_max_step": 0.03522,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0029,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

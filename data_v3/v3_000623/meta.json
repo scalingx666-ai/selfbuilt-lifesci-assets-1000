@@ -1,0 +1,113 @@
+{
+ "seed": 623,
+ "asset_id": "guardrail_testing_system",
+ "name_en": "guardrail_testing_system",
+ "name_zh": "防护栏检测设备",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000623",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c321849d2a0efb36dd41388922b9ab7ffa9d64eb113a7193431e9c87a7803382",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1738,
+   0.1435,
+   0.8
+  ],
+  "main_yaw": 2.3735,
+  "main_scale": 0.11396,
+  "bg": [
+   {
+    "id": "defibrillator",
+    "x": -0.3816,
+    "y": -0.0805,
+    "z": 0.8,
+    "yaw": -2.0155,
+    "scale": 0.06086
+   },
+   {
+    "id": "slide_printer",
+    "x": -0.3414,
+    "y": 0.0568,
+    "z": 0.8,
+    "yaw": -2.8696,
+    "scale": 0.2001
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.43768,
+   -0.36873,
+   1.5916
+  ],
+  "quat": [
+   0.84553,
+   0.34054,
+   -0.15363,
+   -0.38145
+  ],
+  "fovy": 40.934,
+  "azimuth": -2.4184,
+  "elevation": 0.56,
+  "distance": 0.7905
+ },
+ "obj_src": [
+  0.1208,
+  0.1194,
+  0.835
+ ],
+ "obj_dst": [
+  0.0107,
+  0.0351,
+  0.835
+ ],
+ "obj_travel": 0.13841,
+ "obj_final": [
+  0.01097,
+  0.03516,
+  0.83493
+ ],
+ "obj_start": [
+  0.1208,
+  0.11939,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.0088,
+ "finite": true,
+ "state_min": -0.32763,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00028,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

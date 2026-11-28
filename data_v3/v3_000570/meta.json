@@ -1,0 +1,115 @@
+{
+ "seed": 570,
+ "asset_id": "grout_penetration_apparatus",
+ "name_en": "grout_penetration_apparatus",
+ "name_zh": "灌浆材料贯入仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000570",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "858d51dd7cc9a297c62f359cb91e8205c6c176dbd3623c7ce3107cb91f49c62c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2999,
+   -0.1579,
+   0.8
+  ],
+  "main_yaw": -3.0363,
+  "main_scale": 0.42055,
+  "bg": [
+   {
+    "id": "ion_trap_mass_spectrometer",
+    "x": -0.3241,
+    "y": 0.0471,
+    "z": 0.8,
+    "yaw": -3.0368,
+    "scale": 0.05854
+   },
+   {
+    "id": "pcr_thermal_cycler",
+    "x": -0.3401,
+    "y": 0.1858,
+    "z": 0.8,
+    "yaw": -2.9797,
+    "scale": 0.2194
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.90024,
+   0.22271,
+   1.71421
+  ],
+  "quat": [
+   0.56673,
+   0.25786,
+   -0.32407,
+   -0.71225
+  ],
+  "fovy": 45.291,
+  "azimuth": 2.915,
+  "elevation": 0.4498,
+  "distance": 1.0707
+ },
+ "obj_src": [
+  0.1241,
+  0.1284,
+  0.835
+ ],
+ "obj_dst": [
+  0.0332,
+  0.0445,
+  0.835
+ ],
+ "obj_travel": 0.12288,
+ "obj_final": [
+  0.03215,
+  0.04686,
+  0.83503
+ ],
+ "obj_start": [
+  0.12409,
+  0.12838,
+  0.83494
+ ],
+ "obj_lift": 0.10094,
+ "max_obj_step": 0.02327,
+ "max_track": 0.02695,
+ "finite": true,
+ "state_min": -3.09944,
+ "state_max": 2.62428,
+ "eef_max_step": 0.0242,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00258,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00344,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

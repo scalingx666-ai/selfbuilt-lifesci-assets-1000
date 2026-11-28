@@ -1,0 +1,113 @@
+{
+ "seed": 598,
+ "asset_id": "biosafety_cabinet",
+ "name_en": "biosafety_cabinet",
+ "name_zh": "生物安全柜",
+ "archetype": "fume_hood",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000598",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "588262bb4787ca44dadb73133816d390f38ab20c1fe9e143402399772159347b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.323,
+   -0.1749,
+   0.8
+  ],
+  "main_yaw": 2.9916,
+  "main_scale": 0.16793,
+  "bg": [
+   {
+    "id": "electronic_pipette",
+    "x": -0.3575,
+    "y": 0.1628,
+    "z": 0.7931,
+    "yaw": -1.5453,
+    "scale": 0.69202
+   },
+   {
+    "id": "microbial_maldi_tof_ms",
+    "x": -0.1639,
+    "y": 0.0976,
+    "z": 0.8,
+    "yaw": 2.3512,
+    "scale": 0.07015
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.89431,
+   0.08485,
+   1.42371
+  ],
+  "quat": [
+   0.59407,
+   0.33297,
+   0.35802,
+   0.63877
+  ],
+  "fovy": 49.663,
+  "azimuth": 0.0725,
+  "elevation": 0.2459,
+  "distance": 0.9143
+ },
+ "obj_src": [
+  0.0966,
+  0.1237,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0343,
+  0.1337,
+  0.835
+ ],
+ "obj_travel": 0.13083,
+ "obj_final": [
+  -0.03376,
+  0.13499,
+  0.83494
+ ],
+ "obj_start": [
+  0.09659,
+  0.12369,
+  0.83493
+ ],
+ "obj_lift": 0.14013,
+ "max_obj_step": 0.0307,
+ "max_track": 0.0414,
+ "finite": true,
+ "state_min": -0.34944,
+ "state_max": 1.30901,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00139,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

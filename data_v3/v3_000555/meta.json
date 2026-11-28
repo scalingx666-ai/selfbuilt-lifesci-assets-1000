@@ -1,0 +1,115 @@
+{
+ "seed": 555,
+ "asset_id": "fan_filter_unit",
+ "name_en": "fan_filter_unit",
+ "name_zh": "FFU 风机滤网单元",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000555",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9ba540b205cdb6d46f72d788a9a3930b29a748a9a3f5a3d3e01d81592619db90",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3745,
+   0.0926,
+   0.8
+  ],
+  "main_yaw": -3.0636,
+  "main_scale": 0.11473,
+  "bg": [
+   {
+    "id": "vacuum_pump",
+    "x": -0.3983,
+    "y": -0.1735,
+    "z": 0.8,
+    "yaw": 0.5023,
+    "scale": 0.27441
+   },
+   {
+    "id": "metal_block_heater",
+    "x": -0.2196,
+    "y": -0.2128,
+    "z": 0.8,
+    "yaw": 1.5667,
+    "scale": 0.17086
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.79676,
+   -0.14697,
+   1.51558
+  ],
+  "quat": [
+   0.71209,
+   0.35331,
+   0.26966,
+   0.54349
+  ],
+  "fovy": 52.937,
+  "azimuth": -0.267,
+  "elevation": 0.3672,
+  "distance": 0.8907
+ },
+ "obj_src": [
+  0.0723,
+  0.0948,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0182,
+  0.0682,
+  0.835
+ ],
+ "obj_travel": 0.09439,
+ "obj_final": [
+  -0.01797,
+  0.06718,
+  0.83497
+ ],
+ "obj_start": [
+  0.07229,
+  0.09481,
+  0.83493
+ ],
+ "obj_lift": 0.14349,
+ "max_obj_step": 0.03387,
+ "max_track": 0.0365,
+ "finite": true,
+ "state_min": -0.29732,
+ "state_max": 3.09932,
+ "eef_max_step": 0.03518,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00104,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00458,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

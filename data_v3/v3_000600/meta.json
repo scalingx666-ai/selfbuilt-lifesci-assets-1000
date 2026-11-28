@@ -1,0 +1,115 @@
+{
+ "seed": 600,
+ "asset_id": "solid_phase_extraction_system",
+ "name_en": "solid_phase_extraction_system",
+ "name_zh": "固相萃取工作站",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000600",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c18b8ee9112ae1d36ea7714e967ec374e245b066d15201f13c48c12a03444770",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2087,
+   0.1603,
+   0.8
+  ],
+  "main_yaw": -3.1077,
+  "main_scale": 0.26615,
+  "bg": [
+   {
+    "id": "digital_slide_scanner",
+    "x": -0.3329,
+    "y": -0.2036,
+    "z": 0.8,
+    "yaw": -0.7362,
+    "scale": 0.0574
+   },
+   {
+    "id": "hysteroscopy_system",
+    "x": -0.3957,
+    "y": -0.068,
+    "z": 0.8,
+    "yaw": -2.4582,
+    "scale": 0.0665
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.29906,
+   -0.51331,
+   1.61143
+  ],
+  "quat": [
+   0.91779,
+   0.32957,
+   0.07484,
+   0.20841
+  ],
+  "fovy": 46.541,
+  "azimuth": -1.1242,
+  "elevation": 0.6568,
+  "distance": 0.777
+ },
+ "obj_src": [
+  0.0717,
+  0.0494,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0299,
+  -0.0287,
+  0.835
+ ],
+ "obj_travel": 0.12813,
+ "obj_final": [
+  -0.03012,
+  -0.02838,
+  0.83498
+ ],
+ "obj_start": [
+  0.07169,
+  0.04941,
+  0.83493
+ ],
+ "obj_lift": 0.12417,
+ "max_obj_step": 0.02938,
+ "max_track": 0.03238,
+ "finite": true,
+ "state_min": -0.67887,
+ "state_max": 3.09932,
+ "eef_max_step": 0.0307,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00039,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00455,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

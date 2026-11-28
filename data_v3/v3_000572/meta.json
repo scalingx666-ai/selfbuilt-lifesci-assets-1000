@@ -1,0 +1,114 @@
+{
+ "seed": 572,
+ "asset_id": "liquid_handler",
+ "name_en": "liquid_handler",
+ "name_zh": "液体处理器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000572",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "820c210f8204f81d8f3341b70a1a0c86696fa3f9de8351d65079200e4b4582ac",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1929,
+   0.2019,
+   0.8
+  ],
+  "main_yaw": -1.6505,
+  "main_scale": 0.2935,
+  "bg": [
+   {
+    "id": "hysteroscopy_system",
+    "x": -0.1655,
+    "y": -0.2239,
+    "z": 0.8,
+    "yaw": -1.4142,
+    "scale": 0.0665
+   },
+   {
+    "id": "anesthesia_monitor",
+    "x": -0.2803,
+    "y": -0.0602,
+    "z": 0.8,
+    "yaw": 1.9073,
+    "scale": 0.26234
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33433,
+   -0.73886,
+   1.54685
+  ],
+  "quat": [
+   0.89582,
+   0.40926,
+   0.07199,
+   0.15757
+  ],
+  "fovy": 47.861,
+  "azimuth": -1.2226,
+  "elevation": 0.446,
+  "distance": 0.8675
+ },
+ "obj_src": [
+  0.1272,
+  -0.0965,
+  0.835
+ ],
+ "obj_dst": [
+  0.0347,
+  -0.1494,
+  0.835
+ ],
+ "obj_travel": 0.10906,
+ "obj_final": [
+  0.0315,
+  -0.14879,
+  0.83494
+ ],
+ "obj_start": [
+  0.12719,
+  -0.09648,
+  0.83493
+ ],
+ "obj_lift": 0.09999,
+ "max_obj_step": 0.02297,
+ "max_track": 0.02566,
+ "finite": true,
+ "state_min": -3.09984,
+ "state_max": 1.92812,
+ "eef_max_step": 0.025,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00326,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 510,
+ "asset_id": "affinity_chromatography_system",
+ "name_en": "affinity_chromatography_system",
+ "name_zh": "亲和层析系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000510",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2fc45866d32dab98adb322508ff4babb3cc39f8cd2c74bf027cb2a792e74a830",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3366,
+   -0.0356,
+   0.8
+  ],
+  "main_yaw": -0.3244,
+  "main_scale": 0.11063,
+  "bg": [
+   {
+    "id": "micro_balance",
+    "x": -0.3851,
+    "y": 0.2189,
+    "z": 0.8,
+    "yaw": -0.4223,
+    "scale": 0.36316
+   },
+   {
+    "id": "airtight_door",
+    "x": -0.1934,
+    "y": -0.2356,
+    "z": 0.8,
+    "yaw": -2.1132,
+    "scale": 0.06748
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.07826,
+   1.04986,
+   1.51182
+  ],
+  "quat": [
+   0.02426,
+   0.0137,
+   0.49147,
+   0.87045
+  ],
+  "fovy": 46.208,
+  "azimuth": 1.5151,
+  "elevation": 0.2384,
+  "distance": 1.0523
+ },
+ "obj_src": [
+  0.1206,
+  0.0695,
+  0.835
+ ],
+ "obj_dst": [
+  0.0012,
+  0.0663,
+  0.835
+ ],
+ "obj_travel": 0.11746,
+ "obj_final": [
+  0.00316,
+  0.06675,
+  0.83494
+ ],
+ "obj_start": [
+  0.1206,
+  0.06951,
+  0.83493
+ ],
+ "obj_lift": 0.09966,
+ "max_obj_step": 0.02193,
+ "max_track": 0.02927,
+ "finite": true,
+ "state_min": -3.09992,
+ "state_max": 2.07052,
+ "eef_max_step": 0.02488,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00201,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00305,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

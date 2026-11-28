@@ -1,0 +1,113 @@
+{
+ "seed": 513,
+ "asset_id": "molecular_diagnostic_analyzer",
+ "name_en": "molecular_diagnostic_analyzer",
+ "name_zh": "分子诊断仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000513",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fe6d672239d5025ed4f42233359a3dfe476ce39d537e24ee7ab3ce700fae7c45",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2685,
+   -0.0399,
+   0.8
+  ],
+  "main_yaw": -1.4732,
+  "main_scale": 0.35999,
+  "bg": [
+   {
+    "id": "fluorescence_microplate_reader",
+    "x": -0.21,
+    "y": 0.165,
+    "z": 0.8,
+    "yaw": 0.9775,
+    "scale": 0.23073
+   },
+   {
+    "id": "electronic_pipette",
+    "x": -0.3997,
+    "y": 0.1203,
+    "z": 0.793,
+    "yaw": 1.0279,
+    "scale": 0.7026
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64695,
+   -0.02155,
+   1.6757
+  ],
+  "quat": [
+   0.69479,
+   0.23217,
+   0.21574,
+   0.64561
+  ],
+  "fovy": 51.6,
+  "azimuth": -0.0733,
+  "elevation": 0.7138,
+  "distance": 0.8003
+ },
+ "obj_src": [
+  0.1256,
+  0.0917,
+  0.835
+ ],
+ "obj_dst": [
+  0.0175,
+  0.0393,
+  0.835
+ ],
+ "obj_travel": 0.11994,
+ "obj_final": [
+  0.01768,
+  0.03939,
+  0.83493
+ ],
+ "obj_start": [
+  0.12561,
+  0.09169,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00864,
+ "finite": true,
+ "state_min": -0.32068,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0002,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

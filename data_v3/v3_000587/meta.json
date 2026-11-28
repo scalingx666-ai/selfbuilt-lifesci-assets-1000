@@ -1,0 +1,114 @@
+{
+ "seed": 587,
+ "asset_id": "microwave_leakage_detector",
+ "name_en": "microwave_leakage_detector",
+ "name_zh": "微波泄漏检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000587",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f6da28a5d2430b3ddeec03e4136e873b1116b5a914ee5c0c5a502301e2952460",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2116,
+   -0.0696,
+   0.8
+  ],
+  "main_yaw": -3.0631,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "laboratory_automation_line",
+    "x": -0.1657,
+    "y": -0.1704,
+    "z": 0.8,
+    "yaw": 0.4747,
+    "scale": 0.05813
+   },
+   {
+    "id": "endurance_testing_machine",
+    "x": -0.26,
+    "y": 0.1213,
+    "z": 0.8,
+    "yaw": -2.0201,
+    "scale": 0.08657
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.40381,
+   0.43898,
+   1.31607
+  ],
+  "quat": [
+   0.30517,
+   0.15632,
+   0.42828,
+   0.83607
+  ],
+  "fovy": 51.619,
+  "azimuth": 0.8708,
+  "elevation": 0.336,
+  "distance": 0.6195
+ },
+ "obj_src": [
+  0.0651,
+  0.056,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0452,
+  -0.0182,
+  0.835
+ ],
+ "obj_travel": 0.13745,
+ "obj_final": [
+  -0.04898,
+  -0.02064,
+  0.83494
+ ],
+ "obj_start": [
+  0.06511,
+  0.05602,
+  0.83494
+ ],
+ "obj_lift": 0.14066,
+ "max_obj_step": 0.03219,
+ "max_track": 0.04543,
+ "finite": true,
+ "state_min": -3.09973,
+ "state_max": 0.04976,
+ "eef_max_step": 0.03569,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0045,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

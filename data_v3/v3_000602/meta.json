@@ -1,0 +1,114 @@
+{
+ "seed": 602,
+ "asset_id": "defibrillator",
+ "name_en": "defibrillator",
+ "name_zh": "除颤仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000602",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "04d4af9186b262b0d09f5141383555fc671bba816840ea58d427ba325690067f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2071,
+   0.0179,
+   0.8
+  ],
+  "main_yaw": 2.4338,
+  "main_scale": 0.09129,
+  "bg": [
+   {
+    "id": "ultrasonic_flaw_detector",
+    "x": -0.265,
+    "y": -0.1773,
+    "z": 0.8,
+    "yaw": 0.6352,
+    "scale": 0.23559
+   },
+   {
+    "id": "fume_hood",
+    "x": -0.3658,
+    "y": 0.0954,
+    "z": 0.8,
+    "yaw": 0.759,
+    "scale": 0.07684
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.58727,
+   0.44294,
+   1.45263
+  ],
+  "quat": [
+   -0.42049,
+   -0.21109,
+   0.39588,
+   0.78861
+  ],
+  "fovy": 42.586,
+  "azimuth": 2.5505,
+  "elevation": 0.3558,
+  "distance": 0.7985
+ },
+ "obj_src": [
+  0.0847,
+  0.0282,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0407,
+  0.0322,
+  0.835
+ ],
+ "obj_travel": 0.12354,
+ "obj_final": [
+  -0.03882,
+  0.02961,
+  0.83496
+ ],
+ "obj_start": [
+  0.08471,
+  0.0282,
+  0.83493
+ ],
+ "obj_lift": 0.11346,
+ "max_obj_step": 0.02403,
+ "max_track": 0.03497,
+ "finite": true,
+ "state_min": -3.10017,
+ "state_max": 0.02866,
+ "eef_max_step": 0.032,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0032,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00376,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

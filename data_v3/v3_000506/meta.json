@@ -1,0 +1,113 @@
+{
+ "seed": 506,
+ "asset_id": "uv_aging_chamber",
+ "name_en": "uv_aging_chamber",
+ "name_zh": "紫外老化箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_scara",
+ "path": "v3_000506",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d57ad9e9caa0f68426484455817c45204d2621700c0fa71be1822b93b01ec74e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2835,
+   -0.0738,
+   0.8
+  ],
+  "main_yaw": -0.7074,
+  "main_scale": 0.33166,
+  "bg": [
+   {
+    "id": "microbial_maldi_tof_ms",
+    "x": -0.258,
+    "y": 0.2302,
+    "z": 0.8,
+    "yaw": -0.4596,
+    "scale": 0.07015
+   },
+   {
+    "id": "nitrogen_blowdown_evaporator",
+    "x": -0.1755,
+    "y": 0.0924,
+    "z": 0.8,
+    "yaw": -1.4945,
+    "scale": 0.15351
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47497,
+   -0.3255,
+   1.58258
+  ],
+  "quat": [
+   0.81186,
+   0.30177,
+   0.17414,
+   0.4685
+  ],
+  "fovy": 49.28,
+  "azimuth": -0.524,
+  "elevation": 0.6284,
+  "distance": 0.6998
+ },
+ "obj_src": [
+  0.0534,
+  -0.0767,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0457,
+  -0.0184,
+  0.835
+ ],
+ "obj_travel": 0.11506,
+ "obj_final": [
+  -0.04578,
+  -0.01837,
+  0.83493
+ ],
+ "obj_start": [
+  0.0534,
+  -0.0767,
+  0.83493
+ ],
+ "obj_lift": 0.06391,
+ "max_obj_step": 0.02081,
+ "max_track": 0.05439,
+ "finite": true,
+ "state_min": -2.3523,
+ "state_max": 0.09846,
+ "eef_max_step": 0.02079,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 8e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

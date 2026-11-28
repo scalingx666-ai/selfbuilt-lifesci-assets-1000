@@ -1,0 +1,116 @@
+{
+ "seed": 494,
+ "asset_id": "molecular_diagnostics_prep_area",
+ "name_en": "molecular_diagnostics_prep_area",
+ "name_zh": "分子诊断前处理区",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000494",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1e65bc7e0028ae53e5a9c7c63b2200a7c96ed631ad196b6386353e6d28a89f22",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.318,
+   0.1656,
+   0.8
+  ],
+  "main_yaw": -0.5323,
+  "main_scale": 0.15043,
+  "bg": [
+   {
+    "id": "differential_refractive_index_detector",
+    "x": -0.3685,
+    "y": -0.0168,
+    "z": 0.8,
+    "yaw": -1.3439,
+    "scale": 0.07407
+   },
+   {
+    "id": "ultrafiltration_unit",
+    "x": -0.3818,
+    "y": -0.2369,
+    "z": 0.8,
+    "yaw": -2.3371,
+    "scale": 0.2101
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.25471,
+   -0.60675,
+   1.39187
+  ],
+  "quat": [
+   0.87727,
+   0.44986,
+   0.07639,
+   0.14896
+  ],
+  "fovy": 55.792,
+  "azimuth": -1.2344,
+  "elevation": 0.3349,
+  "distance": 0.7357
+ },
+ "obj_src": [
+  0.1118,
+  0.0553,
+  0.835
+ ],
+ "obj_dst": [
+  0.0076,
+  -0.0336,
+  0.835
+ ],
+ "obj_travel": 0.13357,
+ "obj_final": [
+  0.0116,
+  -0.03303,
+  0.83493
+ ],
+ "obj_start": [
+  0.1118,
+  0.05529,
+  0.83493
+ ],
+ "obj_lift": 0.10061,
+ "max_obj_step": 0.02219,
+ "max_track": 0.02999,
+ "finite": true,
+ "state_min": -2.23625,
+ "state_max": 1.56776,
+ "eef_max_step": 0.02537,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00404,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00341,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

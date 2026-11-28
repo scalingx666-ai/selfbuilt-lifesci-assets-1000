@@ -1,0 +1,113 @@
+{
+ "seed": 563,
+ "asset_id": "tims_ms",
+ "name_en": "tims_ms",
+ "name_zh": "飞行时间二次离子质谱",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000563",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5abb799d97c06eadff906063de0cb779fa25e7f126c54c9cead468459d45efc9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2033,
+   0.084,
+   0.8
+  ],
+  "main_yaw": 2.5466,
+  "main_scale": 0.10812,
+  "bg": [
+   {
+    "id": "brinell_viscometer",
+    "x": -0.2939,
+    "y": -0.1411,
+    "z": 0.8,
+    "yaw": -2.7216,
+    "scale": 0.18883
+   },
+   {
+    "id": "anaerobic_gas_generator",
+    "x": -0.3811,
+    "y": -0.0012,
+    "z": 0.8,
+    "yaw": 3.0494,
+    "scale": 0.20723
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.49225,
+   -0.42295,
+   1.59271
+  ],
+  "quat": [
+   0.8354,
+   0.35419,
+   -0.16406,
+   -0.38695
+  ],
+  "fovy": 46.084,
+  "azimuth": -2.4383,
+  "elevation": 0.5145,
+  "distance": 0.8285
+ },
+ "obj_src": [
+  0.1241,
+  0.0242,
+  0.835
+ ],
+ "obj_dst": [
+  0.0108,
+  0.0658,
+  0.835
+ ],
+ "obj_travel": 0.12055,
+ "obj_final": [
+  0.01098,
+  0.06584,
+  0.83493
+ ],
+ "obj_start": [
+  0.12411,
+  0.02419,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00904,
+ "finite": true,
+ "state_min": -0.32776,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00018,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 520,
+ "asset_id": "electrolyte_analyzer",
+ "name_en": "electrolyte_analyzer",
+ "name_zh": "电解质分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000520",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b71b0a892eef76fd3230c075178136983cb08b67766d1e3d599df681d31cc419",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.35,
+   -0.0871,
+   0.8
+  ],
+  "main_yaw": -0.6528,
+  "main_scale": 0.3113,
+  "bg": [
+   {
+    "id": "medical_gas_terminal",
+    "x": -0.1486,
+    "y": 0.042,
+    "z": 0.8,
+    "yaw": -2.0154,
+    "scale": 0.08498
+   },
+   {
+    "id": "suction_unit",
+    "x": -0.2226,
+    "y": 0.1434,
+    "z": 0.8,
+    "yaw": -2.8765,
+    "scale": 0.2621
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.55711,
+   0.60242,
+   1.45837
+  ],
+  "quat": [
+   0.29848,
+   0.15877,
+   0.44197,
+   0.83088
+  ],
+  "fovy": 46.476,
+  "azimuth": 0.881,
+  "elevation": 0.2986,
+  "distance": 0.9087
+ },
+ "obj_src": [
+  0.1,
+  -0.1095,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0321,
+  -0.1082,
+  0.835
+ ],
+ "obj_travel": 0.13188,
+ "obj_final": [
+  -0.03187,
+  -0.10996,
+  0.83495
+ ],
+ "obj_start": [
+  0.10001,
+  -0.10952,
+  0.83493
+ ],
+ "obj_lift": 0.11854,
+ "max_obj_step": 0.02715,
+ "max_track": 0.03642,
+ "finite": true,
+ "state_min": -3.09991,
+ "state_max": 0.59149,
+ "eef_max_step": 0.03148,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00178,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00474,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

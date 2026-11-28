@@ -1,0 +1,114 @@
+{
+ "seed": 592,
+ "asset_id": "air_sampler",
+ "name_en": "air_sampler",
+ "name_zh": "空气采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000592",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3b5820bdc5aebff9acad02a06e06fa4d48c86bf578c790ebc6ccd6b6832d52f0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3222,
+   0.0336,
+   0.8
+  ],
+  "main_yaw": -2.7629,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "fatigue_testing_machine",
+    "x": -0.3226,
+    "y": 0.1216,
+    "z": 0.8,
+    "yaw": -2.1991,
+    "scale": 0.07538
+   },
+   {
+    "id": "cation_exchange_capacity_titration_unit",
+    "x": -0.1707,
+    "y": 0.223,
+    "z": 0.8,
+    "yaw": -0.6351,
+    "scale": 0.19285
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.74961,
+   0.02277,
+   1.49654
+  ],
+  "quat": [
+   0.65513,
+   0.31623,
+   0.29827,
+   0.61793
+  ],
+  "fovy": 49.191,
+  "azimuth": -0.0584,
+  "elevation": 0.3938,
+  "distance": 0.8199
+ },
+ "obj_src": [
+  0.0461,
+  0.1091,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0488,
+  0.1415,
+  0.835
+ ],
+ "obj_travel": 0.10903,
+ "obj_final": [
+  -0.0562,
+  0.14682,
+  0.83517
+ ],
+ "obj_start": [
+  0.04611,
+  0.10911,
+  0.83493
+ ],
+ "obj_lift": 0.14332,
+ "max_obj_step": 0.03392,
+ "max_track": 0.03597,
+ "finite": true,
+ "state_min": -2.13656,
+ "state_max": 3.09968,
+ "eef_max_step": 0.03693,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00911,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00393,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

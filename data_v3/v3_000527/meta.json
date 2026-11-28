@@ -1,0 +1,114 @@
+{
+ "seed": 527,
+ "asset_id": "vibration_monitor",
+ "name_en": "vibration_monitor",
+ "name_zh": "振动监测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000527",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6cc6fb41cfa839d49f1ddfb800a5225dbd273621467c66e13dfc22ee02330f79",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3104,
+   0.0115,
+   0.8
+  ],
+  "main_yaw": -0.17,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "vacuum_lyophilizer",
+    "x": -0.1748,
+    "y": -0.0603,
+    "z": 0.8,
+    "yaw": 2.7056,
+    "scale": 0.14405
+   },
+   {
+    "id": "measuring_microscope",
+    "x": -0.3035,
+    "y": -0.1433,
+    "z": 0.8,
+    "yaw": 0.6063,
+    "scale": 0.30015
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64085,
+   0.06641,
+   1.43384
+  ],
+  "quat": [
+   0.58781,
+   0.27534,
+   0.32268,
+   0.68887
+  ],
+  "fovy": 53.544,
+  "azimuth": 0.158,
+  "elevation": 0.4224,
+  "distance": 0.709
+ },
+ "obj_src": [
+  0.0659,
+  -0.08,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0467,
+  -0.1091,
+  0.835
+ ],
+ "obj_travel": 0.11498,
+ "obj_final": [
+  -0.04488,
+  -0.11077,
+  0.83504
+ ],
+ "obj_start": [
+  0.06591,
+  -0.08001,
+  0.83493
+ ],
+ "obj_lift": 0.11848,
+ "max_obj_step": 0.02729,
+ "max_track": 0.03399,
+ "finite": true,
+ "state_min": -3.09989,
+ "state_max": 0.46135,
+ "eef_max_step": 0.03122,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00247,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

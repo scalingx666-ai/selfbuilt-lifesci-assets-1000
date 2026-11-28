@@ -1,0 +1,116 @@
+{
+ "seed": 524,
+ "asset_id": "decontamination_room",
+ "name_en": "decontamination_room",
+ "name_zh": "洗消间",
+ "archetype": "room_shell",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000524",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fa493f68ef6c7391eb46e49af5a7cbe17c2065aeb45d0b2f4e60b3a1ca24b560",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3001,
+   -0.1052,
+   0.8
+  ],
+  "main_yaw": 0.0406,
+  "main_scale": 0.06815,
+  "bg": [
+   {
+    "id": "backpack_sprayer",
+    "x": -0.2983,
+    "y": 0.2126,
+    "z": 0.8,
+    "yaw": -1.0719,
+    "scale": 0.0704
+   },
+   {
+    "id": "traffic_sign_inspection_system",
+    "x": -0.2524,
+    "y": 0.0837,
+    "z": 0.8,
+    "yaw": 2.7686,
+    "scale": 0.13831
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43407,
+   -0.42129,
+   1.66066
+  ],
+  "quat": [
+   0.87855,
+   0.2889,
+   0.11882,
+   0.36135
+  ],
+  "fovy": 51.602,
+  "azimuth": -0.7904,
+  "elevation": 0.7262,
+  "distance": 0.7617
+ },
+ "obj_src": [
+  0.1251,
+  0.0347,
+  0.835
+ ],
+ "obj_dst": [
+  0.0084,
+  -0.0133,
+  0.835
+ ],
+ "obj_travel": 0.12516,
+ "obj_final": [
+  0.0076,
+  -0.00839,
+  0.83493
+ ],
+ "obj_start": [
+  0.1251,
+  0.03471,
+  0.83493
+ ],
+ "obj_lift": 0.11736,
+ "max_obj_step": 0.02561,
+ "max_track": 0.03599,
+ "finite": true,
+ "state_min": -3.02221,
+ "state_max": 2.47045,
+ "eef_max_step": 0.03022,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00497,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00354,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 593,
+ "asset_id": "electric_incubator",
+ "name_en": "electric_incubator",
+ "name_zh": "电热恒温培养箱",
+ "archetype": "incubator",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000593",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2bdfa27a7b0746e3c3fb8687c6f6afda87ef5d662adec6dd8869ce4fc8a789fb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3749,
+   -0.0985,
+   0.8
+  ],
+  "main_yaw": -0.044,
+  "main_scale": 0.21793,
+  "bg": [
+   {
+    "id": "micrometer",
+    "x": -0.2118,
+    "y": 0.1211,
+    "z": 0.7929,
+    "yaw": -1.0486,
+    "scale": 0.70935
+   },
+   {
+    "id": "nutrition_pump",
+    "x": -0.1638,
+    "y": -0.1946,
+    "z": 0.8,
+    "yaw": 3.0725,
+    "scale": 0.23206
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.7871,
+   0.06773,
+   2.01593
+  ],
+  "quat": [
+   0.60828,
+   0.19396,
+   -0.23382,
+   -0.73328
+  ],
+  "fovy": 43.237,
+  "azimuth": 2.9558,
+  "elevation": 0.7494,
+  "distance": 1.087
+ },
+ "obj_src": [
+  0.085,
+  -0.108,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0302,
+  -0.1106,
+  0.835
+ ],
+ "obj_travel": 0.11183,
+ "obj_final": [
+  -0.0268,
+  -0.11076,
+  0.83493
+ ],
+ "obj_start": [
+  0.085,
+  -0.10799,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.03071,
+ "max_track": 0.02299,
+ "finite": true,
+ "state_min": -0.72812,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03117,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00341,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

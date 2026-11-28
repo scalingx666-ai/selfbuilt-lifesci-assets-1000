@@ -1,0 +1,114 @@
+{
+ "seed": 497,
+ "asset_id": "settle_plate",
+ "name_en": "settle_plate",
+ "name_zh": "沉降碟",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000497",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "24411f982f6ed7ef2467e1b8ebe207ee85242219b0405067b81de40a50aa0c01",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2687,
+   -0.0847,
+   0.8
+  ],
+  "main_yaw": 1.3296,
+  "main_scale": 1.04168,
+  "bg": [
+   {
+    "id": "pure_water_machine",
+    "x": -0.2415,
+    "y": 0.2311,
+    "z": 0.8,
+    "yaw": 1.1466,
+    "scale": 0.10162
+   },
+   {
+    "id": "reference_glassware_set",
+    "x": -0.371,
+    "y": 0.1603,
+    "z": 0.8,
+    "yaw": -1.8115,
+    "scale": 0.50962
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76959,
+   0.07999,
+   1.35817
+  ],
+  "quat": [
+   0.56497,
+   0.30135,
+   0.36149,
+   0.67773
+  ],
+  "fovy": 48.065,
+  "azimuth": 0.181,
+  "elevation": 0.2959,
+  "distance": 0.7665
+ },
+ "obj_src": [
+  0.1364,
+  -0.0307,
+  0.835
+ ],
+ "obj_dst": [
+  0.0257,
+  -0.0919,
+  0.835
+ ],
+ "obj_travel": 0.12877,
+ "obj_final": [
+  0.02242,
+  -0.09064,
+  0.83493
+ ],
+ "obj_start": [
+  0.1364,
+  -0.03071,
+  0.83493
+ ],
+ "obj_lift": 0.1431,
+ "max_obj_step": 0.03065,
+ "max_track": 0.04002,
+ "finite": true,
+ "state_min": -3.09965,
+ "state_max": 2.16268,
+ "eef_max_step": 0.03449,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00351,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00511,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

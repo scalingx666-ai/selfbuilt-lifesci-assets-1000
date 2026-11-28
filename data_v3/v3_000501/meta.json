@@ -1,0 +1,113 @@
+{
+ "seed": 501,
+ "asset_id": "window_airtightness_tester",
+ "name_en": "window_airtightness_tester",
+ "name_zh": "门窗气密性检测装置",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "path": "v3_000501",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a2792a739e5cba76c6ed63241de994539e6a4797d4bede5439debabcebc7f69f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.292,
+   0.0249,
+   0.8
+  ],
+  "main_yaw": 0.8769,
+  "main_scale": 0.14442,
+  "bg": [
+   {
+    "id": "defibrillator",
+    "x": -0.1762,
+    "y": -0.167,
+    "z": 0.8,
+    "yaw": -2.6811,
+    "scale": 0.06086
+   },
+   {
+    "id": "pure_water_machine",
+    "x": -0.1628,
+    "y": 0.1031,
+    "z": 0.8,
+    "yaw": 1.7637,
+    "scale": 0.10162
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66487,
+   -0.37935,
+   1.4496
+  ],
+  "quat": [
+   0.75083,
+   0.39478,
+   0.24644,
+   0.4687
+  ],
+  "fovy": 48.002,
+  "azimuth": -0.4547,
+  "elevation": 0.3102,
+  "distance": 0.7987
+ },
+ "obj_src": [
+  0.0485,
+  -0.0969,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0454,
+  -0.1092,
+  0.835
+ ],
+ "obj_travel": 0.0951,
+ "obj_final": [
+  -0.04576,
+  -0.10959,
+  0.83494
+ ],
+ "obj_start": [
+  0.04849,
+  -0.09689,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.02073,
+ "max_track": 0.07922,
+ "finite": true,
+ "state_min": -2.96446,
+ "state_max": 1.97014,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00053,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

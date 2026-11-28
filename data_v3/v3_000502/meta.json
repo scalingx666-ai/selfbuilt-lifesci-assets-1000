@@ -1,0 +1,114 @@
+{
+ "seed": 502,
+ "asset_id": "pure_water_machine",
+ "name_en": "pure_water_machine",
+ "name_zh": "纯水机",
+ "archetype": "water_system",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000502",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f573aa281853eb73a687ee2adae45d4051489d63596192c699b884b846ef009f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2089,
+   -0.0143,
+   0.8
+  ],
+  "main_yaw": -0.7667,
+  "main_scale": 0.15243,
+  "bg": [
+   {
+    "id": "turbidimeter",
+    "x": -0.3613,
+    "y": -0.2029,
+    "z": 0.8,
+    "yaw": -0.6994,
+    "scale": 0.17466
+   },
+   {
+    "id": "magnetic_bead_separation_system",
+    "x": -0.1545,
+    "y": 0.176,
+    "z": 0.8,
+    "yaw": -3.0913,
+    "scale": 0.23271
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.238,
+   -0.82624,
+   1.44781
+  ],
+  "quat": [
+   0.87602,
+   0.47023,
+   0.05067,
+   0.09439
+  ],
+  "fovy": 40.189,
+  "azimuth": -1.3561,
+  "elevation": 0.2895,
+  "distance": 0.8699
+ },
+ "obj_src": [
+  0.1411,
+  -0.0111,
+  0.835
+ ],
+ "obj_dst": [
+  0.0094,
+  -0.0209,
+  0.835
+ ],
+ "obj_travel": 0.13473,
+ "obj_final": [
+  0.00659,
+  -0.01884,
+  0.83494
+ ],
+ "obj_start": [
+  0.1411,
+  -0.01112,
+  0.83494
+ ],
+ "obj_lift": 0.14362,
+ "max_obj_step": 0.03031,
+ "max_track": 0.04106,
+ "finite": true,
+ "state_min": -3.09966,
+ "state_max": 2.19678,
+ "eef_max_step": 0.03455,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00348,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

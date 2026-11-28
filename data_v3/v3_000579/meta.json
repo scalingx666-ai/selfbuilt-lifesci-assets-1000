@@ -1,0 +1,116 @@
+{
+ "seed": 579,
+ "asset_id": "cryo_electron_microscope",
+ "name_en": "cryo_electron_microscope",
+ "name_zh": "冷冻电镜",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000579",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e17d214076c6af8a4a9fd858afe77a5a94557ddaae78a54506067fc52be70f8a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3524,
+   -0.0411,
+   0.8
+  ],
+  "main_yaw": 2.7788,
+  "main_scale": 0.10975,
+  "bg": [
+   {
+    "id": "continuous_density_gradient_centrifuge",
+    "x": -0.2228,
+    "y": 0.1283,
+    "z": 0.8,
+    "yaw": 1.1038,
+    "scale": 0.28944
+   },
+   {
+    "id": "urine_culture_quantitative_analyzer",
+    "x": -0.2303,
+    "y": -0.2257,
+    "z": 0.8,
+    "yaw": 2.4684,
+    "scale": 0.22628
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.96502,
+   0.01072,
+   1.6374
+  ],
+  "quat": [
+   0.61068,
+   0.30035,
+   -0.32338,
+   -0.65749
+  ],
+  "fovy": 44.383,
+  "azimuth": 3.0678,
+  "elevation": 0.3757,
+  "distance": 1.0355
+ },
+ "obj_src": [
+  0.0685,
+  -0.0973,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0335,
+  -0.0856,
+  0.835
+ ],
+ "obj_travel": 0.09877,
+ "obj_final": [
+  -0.02941,
+  -0.08423,
+  0.83493
+ ],
+ "obj_start": [
+  0.0685,
+  -0.09728,
+  0.83493
+ ],
+ "obj_lift": 0.12368,
+ "max_obj_step": 0.02847,
+ "max_track": 0.03334,
+ "finite": true,
+ "state_min": -2.64631,
+ "state_max": 2.13218,
+ "eef_max_step": 0.03143,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00432,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00259,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

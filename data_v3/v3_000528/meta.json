@@ -1,0 +1,113 @@
+{
+ "seed": 528,
+ "asset_id": "pet_ct_scanner",
+ "name_en": "pet_ct_scanner",
+ "name_zh": "PET/CT",
+ "archetype": "imager",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000528",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ab3e015f869f710a9cfdee9418c0119266fc05137681e39bb57800ad0e9925bb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2551,
+   -0.1375,
+   0.8
+  ],
+  "main_yaw": -1.4782,
+  "main_scale": 0.15862,
+  "bg": [
+   {
+    "id": "fire_extinguisher",
+    "x": -0.3081,
+    "y": 0.0155,
+    "z": 0.8,
+    "yaw": -3.1173,
+    "scale": 0.10448
+   },
+   {
+    "id": "joint_range_motion_measure",
+    "x": -0.2133,
+    "y": 0.1467,
+    "z": 0.8,
+    "yaw": -2.0544,
+    "scale": 0.15121
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.74265,
+   -0.76991,
+   1.55025
+  ],
+  "quat": [
+   0.81179,
+   0.44208,
+   0.18246,
+   0.33506
+  ],
+  "fovy": 39.458,
+  "azimuth": -0.7879,
+  "elevation": 0.275,
+  "distance": 1.0542
+ },
+ "obj_src": [
+  0.08,
+  -0.0719,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0166,
+  0.0065,
+  0.835
+ ],
+ "obj_travel": 0.12398,
+ "obj_final": [
+  -0.0159,
+  0.00668,
+  0.83493
+ ],
+ "obj_start": [
+  0.07999,
+  -0.07191,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00771,
+ "finite": true,
+ "state_min": -0.35074,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00072,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

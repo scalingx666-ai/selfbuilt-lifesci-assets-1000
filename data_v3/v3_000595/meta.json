@@ -1,0 +1,115 @@
+{
+ "seed": 595,
+ "asset_id": "cage_change_machine",
+ "name_en": "cage_change_machine",
+ "name_zh": "换笼机",
+ "archetype": "cart",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000595",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "77366dc1e7265e86efe4cac212283823558b7b3c91c65a0a7ef2152120eab8f7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3354,
+   0.2084,
+   0.8
+  ],
+  "main_yaw": -0.7572,
+  "main_scale": 0.23707,
+  "bg": [
+   {
+    "id": "ultrasonic_surgical_scalpel",
+    "x": -0.3725,
+    "y": -0.0725,
+    "z": 0.7915,
+    "yaw": 2.1002,
+    "scale": 0.84884
+   },
+   {
+    "id": "torque_wrench",
+    "x": -0.1657,
+    "y": -0.1477,
+    "z": 0.7923,
+    "yaw": 0.2687,
+    "scale": 0.76696
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.5898,
+   0.63883,
+   1.61761
+  ],
+  "quat": [
+   0.33401,
+   0.15259,
+   0.38651,
+   0.84603
+  ],
+  "fovy": 55.14,
+  "azimuth": 0.8188,
+  "elevation": 0.4459,
+  "distance": 0.9249
+ },
+ "obj_src": [
+  0.124,
+  -0.0595,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0094,
+  0.0158,
+  0.835
+ ],
+ "obj_travel": 0.15207,
+ "obj_final": [
+  -0.00926,
+  0.01374,
+  0.83501
+ ],
+ "obj_start": [
+  0.124,
+  -0.05951,
+  0.83493
+ ],
+ "obj_lift": 0.11963,
+ "max_obj_step": 0.02608,
+ "max_track": 0.03287,
+ "finite": true,
+ "state_min": -2.54755,
+ "state_max": 3.09958,
+ "eef_max_step": 0.03034,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00206,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.004,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

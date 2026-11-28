@@ -1,0 +1,113 @@
+{
+ "seed": 548,
+ "asset_id": "rotary_evaporator",
+ "name_en": "rotary_evaporator",
+ "name_zh": "旋转蒸发仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000548",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "58770a7d02690ac1efafc30379f0b6993e21b9dce6fc8d5ca77e700be9e1a7ec",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2369,
+   0.0092,
+   0.8
+  ],
+  "main_yaw": 0.5799,
+  "main_scale": 0.26277,
+  "bg": [
+   {
+    "id": "gas_regulator",
+    "x": -0.2079,
+    "y": -0.1424,
+    "z": 0.8,
+    "yaw": 0.3165,
+    "scale": 0.62222
+   },
+   {
+    "id": "small_animal_ventilator",
+    "x": -0.3483,
+    "y": 0.1456,
+    "z": 0.8,
+    "yaw": 1.0585,
+    "scale": 0.06676
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.58051,
+   -0.25244,
+   1.47127
+  ],
+  "quat": [
+   0.75325,
+   0.30823,
+   0.22005,
+   0.53776
+  ],
+  "fovy": 49.755,
+  "azimuth": -0.3308,
+  "elevation": 0.5461,
+  "distance": 0.7004
+ },
+ "obj_src": [
+  0.0427,
+  -0.1104,
+  0.835
+ ],
+ "obj_dst": [
+  -0.048,
+  -0.131,
+  0.835
+ ],
+ "obj_travel": 0.08944,
+ "obj_final": [
+  -0.0445,
+  -0.13024,
+  0.83494
+ ],
+ "obj_start": [
+  0.04271,
+  -0.11041,
+  0.83493
+ ],
+ "obj_lift": 0.09997,
+ "max_obj_step": 0.02206,
+ "max_track": 0.04544,
+ "finite": true,
+ "state_min": -0.35041,
+ "state_max": 1.42861,
+ "eef_max_step": 0.0224,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00358,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

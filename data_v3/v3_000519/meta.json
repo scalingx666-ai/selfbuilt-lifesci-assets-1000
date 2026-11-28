@@ -1,0 +1,116 @@
+{
+ "seed": 519,
+ "asset_id": "electronic_balance",
+ "name_en": "electronic_balance",
+ "name_zh": "电子天平",
+ "archetype": "balance",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000519",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "776e51fcfff809cc480ec57e02a4b8eeececbbbe60326695e126d470160af26e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3356,
+   -0.1833,
+   0.8
+  ],
+  "main_yaw": -2.8903,
+  "main_scale": 1.09019,
+  "bg": [
+   {
+    "id": "erythrocyte_sedimentation_analyzer",
+    "x": -0.1919,
+    "y": 0.2166,
+    "z": 0.8,
+    "yaw": 0.2542,
+    "scale": 0.17702
+   },
+   {
+    "id": "total_station",
+    "x": -0.3779,
+    "y": 0.1208,
+    "z": 0.8,
+    "yaw": -0.2347,
+    "scale": 0.14531
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.81202,
+   -0.04185,
+   1.41244
+  ],
+  "quat": [
+   0.61633,
+   0.33505,
+   -0.34037,
+   -0.62612
+  ],
+  "fovy": 49.659,
+  "azimuth": 3.1258,
+  "elevation": 0.2768,
+  "distance": 0.8724
+ },
+ "obj_src": [
+  0.1365,
+  -0.0038,
+  0.835
+ ],
+ "obj_dst": [
+  0.0075,
+  -0.01,
+  0.835
+ ],
+ "obj_travel": 0.12791,
+ "obj_final": [
+  0.00863,
+  -0.00681,
+  0.83493
+ ],
+ "obj_start": [
+  0.13651,
+  -0.00379,
+  0.83493
+ ],
+ "obj_lift": 0.13967,
+ "max_obj_step": 0.03061,
+ "max_track": 0.04305,
+ "finite": true,
+ "state_min": -2.59814,
+ "state_max": 2.82015,
+ "eef_max_step": 0.03549,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00339,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00276,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 578,
+ "asset_id": "autoclave",
+ "name_en": "autoclave",
+ "name_zh": "高压蒸汽灭菌器",
+ "archetype": "sterilizer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000578",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "92b5f5ea17534787b2f4600467a6c10f824863a636cc0e9d055d6995507aac37",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3305,
+   0.0647,
+   0.8
+  ],
+  "main_yaw": -1.8169,
+  "main_scale": 0.31024,
+  "bg": [
+   {
+    "id": "soil_moisture_meter",
+    "x": -0.3929,
+    "y": -0.1605,
+    "z": 0.7928,
+    "yaw": 1.7204,
+    "scale": 0.7234
+   },
+   {
+    "id": "gas_cylinder_rack",
+    "x": -0.1459,
+    "y": 0.1978,
+    "z": 0.8,
+    "yaw": -2.5825,
+    "scale": 0.2406
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.58705,
+   0.75696,
+   1.50609
+  ],
+  "quat": [
+   -0.28039,
+   -0.15666,
+   0.46191,
+   0.82673
+  ],
+  "fovy": 41.393,
+  "azimuth": 2.2248,
+  "elevation": 0.2491,
+  "distance": 1.0316
+ },
+ "obj_src": [
+  0.1184,
+  -0.0896,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0033,
+  -0.1213,
+  0.835
+ ],
+ "obj_travel": 0.12552,
+ "obj_final": [
+  -0.00307,
+  -0.12127,
+  0.83493
+ ],
+ "obj_start": [
+  0.11839,
+  -0.08962,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00974,
+ "finite": true,
+ "state_min": -0.34253,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00023,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

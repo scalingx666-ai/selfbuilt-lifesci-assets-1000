@@ -1,0 +1,113 @@
+{
+ "seed": 588,
+ "asset_id": "real_time_pcr_system",
+ "name_en": "real_time_pcr_system",
+ "name_zh": "荧光定量 PCR 仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000588",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b589f502b4798f3be0f3b8d2d46339ff6f5a3e3691fcb2a9660b0ff20cc05f8b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2398,
+   -0.172,
+   0.8
+  ],
+  "main_yaw": 3.1039,
+  "main_scale": 0.35803,
+  "bg": [
+   {
+    "id": "rf_therapy_controller",
+    "x": -0.2355,
+    "y": 0.1394,
+    "z": 0.8,
+    "yaw": -1.9202,
+    "scale": 0.19079
+   },
+   {
+    "id": "illuminance_meter",
+    "x": -0.354,
+    "y": 0.0185,
+    "z": 0.7945,
+    "yaw": -0.1551,
+    "scale": 0.55226
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76083,
+   0.04009,
+   1.82922
+  ],
+  "quat": [
+   0.65125,
+   0.21949,
+   0.23201,
+   0.68838
+  ],
+  "fovy": 42.097,
+  "azimuth": 0.0554,
+  "elevation": 0.7072,
+  "distance": 0.9671
+ },
+ "obj_src": [
+  0.0794,
+  0.1269,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0326,
+  0.0426,
+  0.835
+ ],
+ "obj_travel": 0.14027,
+ "obj_final": [
+  -0.03203,
+  0.04171,
+  0.83494
+ ],
+ "obj_start": [
+  0.07941,
+  0.12689,
+  0.83493
+ ],
+ "obj_lift": 0.14013,
+ "max_obj_step": 0.03069,
+ "max_track": 0.03466,
+ "finite": true,
+ "state_min": -1.08973,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00105,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 622,
+ "asset_id": "solid_waste_sampling_tools",
+ "name_en": "solid_waste_sampling_tools",
+ "name_zh": "固体废物采样工具",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000622",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "98200a618f7b5c139ee17546763c6aeeea21a88e5a328eaf37a7568c26880e12",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3298,
+   0.2001,
+   0.8
+  ],
+  "main_yaw": -2.7895,
+  "main_scale": 0.61091,
+  "bg": [
+   {
+    "id": "infusion_pump",
+    "x": -0.3392,
+    "y": -0.1798,
+    "z": 0.8,
+    "yaw": 1.3592,
+    "scale": 0.1441
+   },
+   {
+    "id": "ms_vacuum_pump",
+    "x": -0.3322,
+    "y": -0.0033,
+    "z": 0.8,
+    "yaw": 1.5773,
+    "scale": 0.22095
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.77425,
+   0.1537,
+   1.82696
+  ],
+  "quat": [
+   0.64548,
+   0.2173,
+   0.23362,
+   0.69395
+  ],
+  "fovy": 47.555,
+  "azimuth": 0.0723,
+  "elevation": 0.708,
+  "distance": 0.972
+ },
+ "obj_src": [
+  0.1445,
+  0.0584,
+  0.835
+ ],
+ "obj_dst": [
+  0.0364,
+  0.1067,
+  0.835
+ ],
+ "obj_travel": 0.12127,
+ "obj_final": [
+  0.03452,
+  0.10952,
+  0.83495
+ ],
+ "obj_start": [
+  0.14449,
+  0.0584,
+  0.83493
+ ],
+ "obj_lift": 0.14226,
+ "max_obj_step": 0.03015,
+ "max_track": 0.04128,
+ "finite": true,
+ "state_min": -3.09967,
+ "state_max": 2.99995,
+ "eef_max_step": 0.034,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00339,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0051,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

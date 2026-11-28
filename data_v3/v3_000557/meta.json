@@ -1,0 +1,114 @@
+{
+ "seed": 557,
+ "asset_id": "analyzer_pure_water_unit",
+ "name_en": "analyzer_pure_water_unit",
+ "name_zh": "生化分析仪纯水机",
+ "archetype": "water_system",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000557",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "92b800b798481f034e15e62ac9cb1b01b653647de96a9e56f628ef81e96046ce",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3651,
+   0.1234,
+   0.8
+  ],
+  "main_yaw": -0.6739,
+  "main_scale": 0.13908,
+  "bg": [
+   {
+    "id": "cold_chain_logger",
+    "x": -0.1824,
+    "y": -0.1189,
+    "z": 0.7931,
+    "yaw": 2.8738,
+    "scale": 0.68611
+   },
+   {
+    "id": "stereotaxic_instrument",
+    "x": -0.2148,
+    "y": 0.1568,
+    "z": 0.8,
+    "yaw": -1.525,
+    "scale": 0.17023
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.46935,
+   0.90579,
+   1.92712
+  ],
+  "quat": [
+   -0.24982,
+   -0.09857,
+   0.35353,
+   0.89604
+  ],
+  "fovy": 43.769,
+  "azimuth": 2.1146,
+  "elevation": 0.5779,
+  "distance": 1.1516
+ },
+ "obj_src": [
+  0.1418,
+  0.0557,
+  0.835
+ ],
+ "obj_dst": [
+  0.0422,
+  0.1428,
+  0.835
+ ],
+ "obj_travel": 0.13241,
+ "obj_final": [
+  0.04059,
+  0.14106,
+  0.83497
+ ],
+ "obj_start": [
+  0.1418,
+  0.05568,
+  0.83494
+ ],
+ "obj_lift": 0.10166,
+ "max_obj_step": 0.02189,
+ "max_track": 0.02779,
+ "finite": true,
+ "state_min": 0.00819,
+ "state_max": 3.09966,
+ "eef_max_step": 0.02462,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00237,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

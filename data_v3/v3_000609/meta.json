@@ -1,0 +1,116 @@
+{
+ "seed": 609,
+ "asset_id": "rotary_culturer",
+ "name_en": "rotary_culturer",
+ "name_zh": "旋转培养仪",
+ "archetype": "incubator",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000609",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7051b94293f1a665328dd5980a140c25efdcead66fbdb74d0618825dec047104",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2566,
+   -0.014,
+   0.8
+  ],
+  "main_yaw": -2.205,
+  "main_scale": 0.21999,
+  "bg": [
+   {
+    "id": "withstand_voltage_tester",
+    "x": -0.3439,
+    "y": 0.2085,
+    "z": 0.8,
+    "yaw": -0.6451,
+    "scale": 0.17251
+   },
+   {
+    "id": "audio_electrotherapy_unit",
+    "x": -0.2494,
+    "y": -0.2369,
+    "z": 0.8,
+    "yaw": -0.3761,
+    "scale": 0.15896
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4628,
+   0.53658,
+   1.43594
+  ],
+  "quat": [
+   0.30281,
+   0.15033,
+   0.41848,
+   0.84296
+  ],
+  "fovy": 47.393,
+  "azimuth": 0.8811,
+  "elevation": 0.3667,
+  "distance": 0.7635
+ },
+ "obj_src": [
+  0.0427,
+  -0.0139,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0491,
+  0.0057,
+  0.835
+ ],
+ "obj_travel": 0.08866,
+ "obj_final": [
+  -0.04366,
+  0.00611,
+  0.83493
+ ],
+ "obj_start": [
+  0.04272,
+  -0.01388,
+  0.83494
+ ],
+ "obj_lift": 0.14576,
+ "max_obj_step": 0.0343,
+ "max_track": 0.03809,
+ "finite": true,
+ "state_min": -2.96036,
+ "state_max": 2.04168,
+ "eef_max_step": 0.03698,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00546,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00216,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

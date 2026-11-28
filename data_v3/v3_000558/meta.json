@@ -1,0 +1,113 @@
+{
+ "seed": 558,
+ "asset_id": "iv_catheter",
+ "name_en": "iv_catheter",
+ "name_zh": "静脉留置针",
+ "archetype": "handheld",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000558",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "66a6e651b842ccbd46b50af109c2823b55e705e9306088384f34095cc440e30e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2588,
+   -0.148,
+   0.7828
+  ],
+  "main_yaw": -2.1153,
+  "main_scale": 1.72485,
+  "bg": [
+   {
+    "id": "spin_column_dna_extractor",
+    "x": -0.3761,
+    "y": 0.2305,
+    "z": 0.8,
+    "yaw": 2.314,
+    "scale": 0.16759
+   },
+   {
+    "id": "radioimmunoassay_analyzer",
+    "x": -0.2362,
+    "y": 0.0667,
+    "z": 0.8,
+    "yaw": 0.8218,
+    "scale": 0.05632
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.76128,
+   -0.33362,
+   1.54306
+  ],
+  "quat": [
+   0.73859,
+   0.3724,
+   -0.253,
+   -0.50179
+  ],
+  "fovy": 45.231,
+  "azimuth": -2.7643,
+  "elevation": 0.3515,
+  "distance": 0.9395
+ },
+ "obj_src": [
+  0.143,
+  0.0243,
+  0.835
+ ],
+ "obj_dst": [
+  0.0508,
+  0.089,
+  0.835
+ ],
+ "obj_travel": 0.11232,
+ "obj_final": [
+  0.05113,
+  0.08893,
+  0.83494
+ ],
+ "obj_start": [
+  0.143,
+  0.0243,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03071,
+ "max_track": 0.00737,
+ "finite": true,
+ "state_min": -0.28618,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03117,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00034,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

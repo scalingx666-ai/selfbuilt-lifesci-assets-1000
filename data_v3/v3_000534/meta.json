@@ -1,0 +1,116 @@
+{
+ "seed": 534,
+ "asset_id": "blister_packaging_machine",
+ "name_en": "blister_packaging_machine",
+ "name_zh": "口服固体剂型包装机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000534",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "665981cdd2313667aae7b80c677e2afa4af434cc595c2cc1f859c15ea5270f19",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3577,
+   0.1927,
+   0.8
+  ],
+  "main_yaw": 2.5529,
+  "main_scale": 0.10623,
+  "bg": [
+   {
+    "id": "mri_scanner",
+    "x": -0.3408,
+    "y": -0.227,
+    "z": 0.8,
+    "yaw": 2.5251,
+    "scale": 0.07624
+   },
+   {
+    "id": "refractometer",
+    "x": -0.2071,
+    "y": 0.0795,
+    "z": 0.8,
+    "yaw": -2.6518,
+    "scale": 0.22769
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.97596,
+   0.15259,
+   1.97265
+  ],
+  "quat": [
+   0.63396,
+   0.24746,
+   -0.26642,
+   -0.68255
+  ],
+  "fovy": 41.697,
+  "azimuth": 3.0678,
+  "elevation": 0.5871,
+  "distance": 1.1921
+ },
+ "obj_src": [
+  0.1111,
+  0.0757,
+  0.835
+ ],
+ "obj_dst": [
+  0.002,
+  0.0683,
+  0.835
+ ],
+ "obj_travel": 0.10461,
+ "obj_final": [
+  0.00686,
+  0.06683,
+  0.83493
+ ],
+ "obj_start": [
+  0.11108,
+  0.07571,
+  0.83493
+ ],
+ "obj_lift": 0.12289,
+ "max_obj_step": 0.02793,
+ "max_track": 0.03328,
+ "finite": true,
+ "state_min": -2.48915,
+ "state_max": 2.53384,
+ "eef_max_step": 0.03083,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00507,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00274,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

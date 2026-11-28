@@ -1,0 +1,113 @@
+{
+ "seed": 581,
+ "asset_id": "rf_therapy_controller",
+ "name_en": "rf_therapy_controller",
+ "name_zh": "射频疗控仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000581",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9bc9fa5c161d8df3b1ff4a9ca01f1d50b411ab6acc6f5bd3c2ad61b2023c046d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2743,
+   0.081,
+   0.8
+  ],
+  "main_yaw": -2.9191,
+  "main_scale": 0.34696,
+  "bg": [
+   {
+    "id": "western_blot_transfer_system",
+    "x": -0.2229,
+    "y": -0.2077,
+    "z": 0.8,
+    "yaw": -2.6543,
+    "scale": 0.18232
+   },
+   {
+    "id": "withstand_voltage_tester",
+    "x": -0.3707,
+    "y": -0.1234,
+    "z": 0.8,
+    "yaw": 2.7377,
+    "scale": 0.18619
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.42252,
+   0.30444,
+   1.51508
+  ],
+  "quat": [
+   -0.40592,
+   -0.15351,
+   0.31867,
+   0.84268
+  ],
+  "fovy": 54.435,
+  "azimuth": 2.4686,
+  "elevation": 0.614,
+  "distance": 0.6649
+ },
+ "obj_src": [
+  0.0919,
+  -0.1006,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0227,
+  -0.1177,
+  0.835
+ ],
+ "obj_travel": 0.11823,
+ "obj_final": [
+  -0.02399,
+  -0.12403,
+  0.83493
+ ],
+ "obj_start": [
+  0.09189,
+  -0.10059,
+  0.83493
+ ],
+ "obj_lift": 0.06393,
+ "max_obj_step": 0.02201,
+ "max_track": 0.17733,
+ "finite": true,
+ "state_min": -2.23332,
+ "state_max": 2.40874,
+ "eef_max_step": 0.02152,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00646,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

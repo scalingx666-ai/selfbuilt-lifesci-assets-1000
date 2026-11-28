@@ -1,0 +1,115 @@
+{
+ "seed": 565,
+ "asset_id": "mri_scanner",
+ "name_en": "mri_scanner",
+ "name_zh": "磁共振成像系统",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000565",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "dc74ad1d3b8d14bbeb9fd39f1bd7f30242defe88051add38bab946dc4ec36240",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2705,
+   0.0128,
+   0.8
+  ],
+  "main_yaw": -1.5384,
+  "main_scale": 0.14545,
+  "bg": [
+   {
+    "id": "clean_bench",
+    "x": -0.3189,
+    "y": 0.2394,
+    "z": 0.8,
+    "yaw": -1.8025,
+    "scale": 0.13186
+   },
+   {
+    "id": "chemiluminescence_detector",
+    "x": -0.136,
+    "y": -0.2118,
+    "z": 0.8,
+    "yaw": -1.5861,
+    "scale": 0.18556
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.83916,
+   0.22422,
+   2.0112
+  ],
+  "quat": [
+   0.55777,
+   0.18565,
+   0.25548,
+   0.76756
+  ],
+  "fovy": 39.005,
+  "azimuth": 0.314,
+  "elevation": 0.7168,
+  "distance": 1.1084
+ },
+ "obj_src": [
+  0.1319,
+  -0.1296,
+  0.835
+ ],
+ "obj_dst": [
+  0.0161,
+  -0.0471,
+  0.835
+ ],
+ "obj_travel": 0.13869,
+ "obj_final": [
+  0.02006,
+  -0.04758,
+  0.83498
+ ],
+ "obj_start": [
+  0.1319,
+  -0.12961,
+  0.83493
+ ],
+ "obj_lift": 0.14272,
+ "max_obj_step": 0.0335,
+ "max_track": 0.03639,
+ "finite": true,
+ "state_min": -2.89244,
+ "state_max": 3.09939,
+ "eef_max_step": 0.03429,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00399,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00476,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

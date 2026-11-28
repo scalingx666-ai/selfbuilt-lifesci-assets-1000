@@ -1,0 +1,115 @@
+{
+ "seed": 485,
+ "asset_id": "laser_plummet",
+ "name_en": "laser_plummet",
+ "name_zh": "激光垂准仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000485",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "27d9406fb70bb58650e6b7a41a225f6c695d978511cd0aac22282d2a9dcfa1fd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.26,
+   0.0363,
+   0.8
+  ],
+  "main_yaw": -0.7254,
+  "main_scale": 0.1841,
+  "bg": [
+   {
+    "id": "nucleic_acid_quantifier",
+    "x": -0.1885,
+    "y": -0.149,
+    "z": 0.8,
+    "yaw": -2.2968,
+    "scale": 0.1659
+   },
+   {
+    "id": "ent_endoscope",
+    "x": -0.2928,
+    "y": -0.2239,
+    "z": 0.8,
+    "yaw": -0.5948,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60385,
+   0.32572,
+   1.77813
+  ],
+  "quat": [
+   -0.46819,
+   -0.1673,
+   0.29196,
+   0.81705
+  ],
+  "fovy": 42.192,
+  "azimuth": 2.6115,
+  "elevation": 0.6607,
+  "distance": 0.9164
+ },
+ "obj_src": [
+  0.0676,
+  -0.1107,
+  0.835
+ ],
+ "obj_dst": [
+  -0.026,
+  -0.1171,
+  0.835
+ ],
+ "obj_travel": 0.09234,
+ "obj_final": [
+  -0.02449,
+  -0.11764,
+  0.83497
+ ],
+ "obj_start": [
+  0.06759,
+  -0.11068,
+  0.83493
+ ],
+ "obj_lift": 0.10166,
+ "max_obj_step": 0.0244,
+ "max_track": 0.028,
+ "finite": true,
+ "state_min": -3.09992,
+ "state_max": 1.43339,
+ "eef_max_step": 0.02609,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00161,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00365,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

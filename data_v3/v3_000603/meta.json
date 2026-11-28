@@ -1,0 +1,113 @@
+{
+ "seed": 603,
+ "asset_id": "ultra_low_volume_sprayer",
+ "name_en": "ultra_low_volume_sprayer",
+ "name_zh": "超低容量喷雾机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000603",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "651ec03f94b20490a50be58042530300abbbde68efe509ba08b21f8fb981c069",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3422,
+   -0.0442,
+   0.8
+  ],
+  "main_yaw": -0.7509,
+  "main_scale": 0.0872,
+  "bg": [
+   {
+    "id": "vacuum_concentrator",
+    "x": -0.2092,
+    "y": 0.0148,
+    "z": 0.8,
+    "yaw": -1.4534,
+    "scale": 0.13641
+   },
+   {
+    "id": "airlock_buffer_room",
+    "x": -0.2786,
+    "y": 0.1484,
+    "z": 0.8,
+    "yaw": -1.0671,
+    "scale": 0.03
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.57069,
+   0.29932,
+   1.47226
+  ],
+  "quat": [
+   0.47508,
+   0.21225,
+   0.34834,
+   0.77969
+  ],
+  "fovy": 55.668,
+  "azimuth": 0.4763,
+  "elevation": 0.4667,
+  "distance": 0.7216
+ },
+ "obj_src": [
+  0.0658,
+  -0.0005,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0316,
+  0.0601,
+  0.835
+ ],
+ "obj_travel": 0.11277,
+ "obj_final": [
+  -0.0294,
+  0.0599,
+  0.83493
+ ],
+ "obj_start": [
+  0.0658,
+  -0.00054,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.02712,
+ "finite": true,
+ "state_min": -0.85421,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00221,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

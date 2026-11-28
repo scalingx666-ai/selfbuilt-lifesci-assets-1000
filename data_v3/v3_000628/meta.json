@@ -1,0 +1,113 @@
+{
+ "seed": 628,
+ "asset_id": "adhesion_pull_off_tester",
+ "name_en": "adhesion_pull_off_tester",
+ "name_zh": "粘结强度拉拔仪",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000628",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e7e5f68accbc391995c0f6d9ae0788f6068b57662722ee4d17fad99c01fa2aab",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3506,
+   -0.0645,
+   0.8
+  ],
+  "main_yaw": 0.4013,
+  "main_scale": 0.14008,
+  "bg": [
+   {
+    "id": "biosafety_cabinet",
+    "x": -0.2703,
+    "y": 0.1154,
+    "z": 0.8,
+    "yaw": -1.5948,
+    "scale": 0.09885
+   },
+   {
+    "id": "portable_gas_detector",
+    "x": -0.2206,
+    "y": -0.2178,
+    "z": 0.7941,
+    "yaw": -2.4569,
+    "scale": 0.58594
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.28766,
+   0.71657,
+   1.84578
+  ],
+  "quat": [
+   -0.16841,
+   -0.06257,
+   0.34262,
+   0.92214
+  ],
+  "fovy": 46.819,
+  "azimuth": 1.9321,
+  "elevation": 0.6287,
+  "distance": 1.0135
+ },
+ "obj_src": [
+  0.0892,
+  -0.1074,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0303,
+  -0.0289,
+  0.835
+ ],
+ "obj_travel": 0.14323,
+ "obj_final": [
+  -0.03043,
+  -0.02862,
+  0.83493
+ ],
+ "obj_start": [
+  0.0892,
+  -0.10738,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.03069,
+ "max_track": 0.0283,
+ "finite": true,
+ "state_min": -0.35069,
+ "state_max": 0.88996,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00031,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

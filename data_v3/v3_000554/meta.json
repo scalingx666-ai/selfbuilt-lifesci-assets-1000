@@ -1,0 +1,116 @@
+{
+ "seed": 554,
+ "asset_id": "multi_function_air_quality_meter",
+ "name_en": "multi_function_air_quality_meter",
+ "name_zh": "多功能空气质量检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000554",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d134120eab386894041bff0b807743ed67b60eae708c496364eaf3fb3c7556e2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3645,
+   0.1533,
+   0.8
+  ],
+  "main_yaw": -0.4474,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "coagulation_analyzer",
+    "x": -0.2467,
+    "y": 0.1961,
+    "z": 0.8,
+    "yaw": 0.5458,
+    "scale": 0.1511
+   },
+   {
+    "id": "anesthesia_monitor",
+    "x": -0.2687,
+    "y": -0.0788,
+    "z": 0.8,
+    "yaw": -1.3827,
+    "scale": 0.27372
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.73305,
+   -0.19842,
+   1.66407
+  ],
+  "quat": [
+   0.76865,
+   0.32084,
+   0.21317,
+   0.51069
+  ],
+  "fovy": 49.575,
+  "azimuth": -0.3979,
+  "elevation": 0.5285,
+  "distance": 0.9003
+ },
+ "obj_src": [
+  0.1202,
+  0.1063,
+  0.835
+ ],
+ "obj_dst": [
+  0.0095,
+  0.141,
+  0.835
+ ],
+ "obj_travel": 0.11244,
+ "obj_final": [
+  0.01294,
+  0.14009,
+  0.83493
+ ],
+ "obj_start": [
+  0.12019,
+  0.10631,
+  0.83493
+ ],
+ "obj_lift": 0.10093,
+ "max_obj_step": 0.02253,
+ "max_track": 0.03,
+ "finite": true,
+ "state_min": -2.29173,
+ "state_max": 0.02863,
+ "eef_max_step": 0.02603,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00356,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00395,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

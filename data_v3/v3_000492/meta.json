@@ -1,0 +1,114 @@
+{
+ "seed": 492,
+ "asset_id": "brinell_viscometer",
+ "name_en": "brinell_viscometer",
+ "name_zh": "布氏粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000492",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f238021757182ff0136c6189f735f76dec5ed602b50dbbdb2a94d4f0d0bbedfd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2626,
+   -0.0432,
+   0.8
+  ],
+  "main_yaw": 1.6253,
+  "main_scale": 0.37237,
+  "bg": [
+   {
+    "id": "digital_pcr_system",
+    "x": -0.2125,
+    "y": 0.1958,
+    "z": 0.8,
+    "yaw": 1.9019,
+    "scale": 0.21112
+   },
+   {
+    "id": "disinfection_cabinet",
+    "x": -0.3558,
+    "y": 0.1482,
+    "z": 0.8,
+    "yaw": 2.2857,
+    "scale": 0.103
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.28475,
+   0.48701,
+   1.49101
+  ],
+  "quat": [
+   0.24095,
+   0.08697,
+   0.32819,
+   0.90921
+  ],
+  "fovy": 55.997,
+  "azimuth": 1.0527,
+  "elevation": 0.6525,
+  "distance": 0.6447
+ },
+ "obj_src": [
+  0.1107,
+  0.0953,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0239,
+  0.1295,
+  0.835
+ ],
+ "obj_travel": 0.13386,
+ "obj_final": [
+  -0.01865,
+  0.12975,
+  0.83501
+ ],
+ "obj_start": [
+  0.1107,
+  0.09529,
+  0.83494
+ ],
+ "obj_lift": 0.11546,
+ "max_obj_step": 0.02451,
+ "max_track": 0.03488,
+ "finite": true,
+ "state_min": -2.39945,
+ "state_max": 3.10017,
+ "eef_max_step": 0.03089,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00526,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00534,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

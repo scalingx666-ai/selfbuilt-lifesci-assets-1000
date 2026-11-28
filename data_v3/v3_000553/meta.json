@@ -1,0 +1,113 @@
+{
+ "seed": 553,
+ "asset_id": "magnetic_bead_separation_system",
+ "name_en": "magnetic_bead_separation_system",
+ "name_zh": "磁珠分离系统",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000553",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "94bc51a13487c5b2419dd17f350ddb5e5e40ffd74c1ed0bc4082a99c9cbe65c5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2471,
+   0.2094,
+   0.8
+  ],
+  "main_yaw": 1.203,
+  "main_scale": 0.35768,
+  "bg": [
+   {
+    "id": "concrete_mixer",
+    "x": -0.2252,
+    "y": -0.0818,
+    "z": 0.8,
+    "yaw": -1.5072,
+    "scale": 0.31265
+   },
+   {
+    "id": "grip_strength_meter",
+    "x": -0.3607,
+    "y": -0.2255,
+    "z": 0.8,
+    "yaw": 1.3809,
+    "scale": 0.15855
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.23262,
+   -0.88256,
+   1.49842
+  ],
+  "quat": [
+   0.87734,
+   0.46792,
+   0.05009,
+   0.09392
+  ],
+  "fovy": 45.262,
+  "azimuth": -1.3575,
+  "elevation": 0.296,
+  "distance": 0.9708
+ },
+ "obj_src": [
+  0.1024,
+  -0.0713,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0111,
+  -0.0381,
+  0.835
+ ],
+ "obj_travel": 0.11807,
+ "obj_final": [
+  -0.01091,
+  -0.0381,
+  0.83493
+ ],
+ "obj_start": [
+  0.10239,
+  -0.07132,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.03071,
+ "max_track": 0.00909,
+ "finite": true,
+ "state_min": -0.34971,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03117,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00019,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

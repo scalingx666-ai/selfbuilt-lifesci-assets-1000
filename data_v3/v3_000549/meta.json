@@ -1,0 +1,116 @@
+{
+ "seed": 549,
+ "asset_id": "suction_unit",
+ "name_en": "suction_unit",
+ "name_zh": "吸引器",
+ "archetype": "pump",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000549",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "dda6637d7620b21efe064ae0c5b3bf18788dc09e39bd94bdc61ca6438f243379",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3468,
+   -0.0882,
+   0.8
+  ],
+  "main_yaw": 0.3327,
+  "main_scale": 0.37402,
+  "bg": [
+   {
+    "id": "centrifuge_aliquoter",
+    "x": -0.2036,
+    "y": 0.2246,
+    "z": 0.8,
+    "yaw": -1.7615,
+    "scale": 0.098
+   },
+   {
+    "id": "gmo_detector",
+    "x": -0.1414,
+    "y": -0.2226,
+    "z": 0.8,
+    "yaw": -0.8836,
+    "scale": 0.23093
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.15724,
+   0.60095,
+   1.4112
+  ],
+  "quat": [
+   0.1128,
+   0.0552,
+   0.43607,
+   0.89111
+  ],
+  "fovy": 55.355,
+  "azimuth": 1.319,
+  "elevation": 0.3806,
+  "distance": 0.731
+ },
+ "obj_src": [
+  0.0453,
+  -0.054,
+  0.835
+ ],
+ "obj_dst": [
+  -0.046,
+  -0.1274,
+  0.835
+ ],
+ "obj_travel": 0.1148,
+ "obj_final": [
+  -0.04447,
+  -0.12557,
+  0.83494
+ ],
+ "obj_start": [
+  0.04529,
+  -0.05399,
+  0.83493
+ ],
+ "obj_lift": 0.10391,
+ "max_obj_step": 0.02487,
+ "max_track": 0.03071,
+ "finite": true,
+ "state_min": -2.68173,
+ "state_max": 0.61077,
+ "eef_max_step": 0.02749,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00239,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00392,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

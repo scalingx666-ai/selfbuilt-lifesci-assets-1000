@@ -1,0 +1,113 @@
+{
+ "seed": 618,
+ "asset_id": "medical_low_temperature_freezer",
+ "name_en": "medical_low_temperature_freezer",
+ "name_zh": "医用高低温冰箱",
+ "archetype": "freezer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000618",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "156067f58419ac021fadcc328c1d3307db7900b4f1ea933568c6a9ae00dec47b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3264,
+   0.0293,
+   0.8
+  ],
+  "main_yaw": 0.7542,
+  "main_scale": 0.15755,
+  "bg": [
+   {
+    "id": "particulate_matter_sampler",
+    "x": -0.2031,
+    "y": 0.1208,
+    "z": 0.8,
+    "yaw": 2.6211,
+    "scale": 0.08284
+   },
+   {
+    "id": "millimeter_wave_therapy_unit",
+    "x": -0.1467,
+    "y": -0.195,
+    "z": 0.8,
+    "yaw": 1.5911,
+    "scale": 0.18973
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81482,
+   0.12835,
+   1.41627
+  ],
+  "quat": [
+   0.57561,
+   0.31499,
+   0.36225,
+   0.66199
+  ],
+  "fovy": 51.603,
+  "azimuth": 0.1394,
+  "elevation": 0.2702,
+  "distance": 0.845
+ },
+ "obj_src": [
+  0.0772,
+  0.0033,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0174,
+  0.0283,
+  0.835
+ ],
+ "obj_travel": 0.0975,
+ "obj_final": [
+  -0.01701,
+  0.02836,
+  0.83494
+ ],
+ "obj_start": [
+  0.07722,
+  0.00329,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00756,
+ "finite": true,
+ "state_min": -0.35069,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0004,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

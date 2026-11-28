@@ -1,0 +1,114 @@
+{
+ "seed": 552,
+ "asset_id": "interferon_gamma_release_assay_analyzer",
+ "name_en": "interferon_gamma_release_assay_analyzer",
+ "name_zh": "γ-干扰素释放试验检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000552",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e91240411b2e03045fbcaf144cf3d6764b08fd4f19dbf1afbedce514a30c4af6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2727,
+   0.0837,
+   0.8
+  ],
+  "main_yaw": -1.5649,
+  "main_scale": 0.29779,
+  "bg": [
+   {
+    "id": "hemocytometer",
+    "x": -0.3414,
+    "y": -0.2051,
+    "z": 0.7936,
+    "yaw": -0.1937,
+    "scale": 0.63561
+   },
+   {
+    "id": "straight_edge",
+    "x": -0.1792,
+    "y": -0.2108,
+    "z": 0.7911,
+    "yaw": -2.8372,
+    "scale": 0.89375
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.65087,
+   0.04035,
+   1.79483
+  ],
+  "quat": [
+   0.67128,
+   0.21397,
+   -0.21552,
+   -0.67613
+  ],
+  "fovy": 39.106,
+  "azimuth": 3.1344,
+  "elevation": 0.7497,
+  "distance": 0.904
+ },
+ "obj_src": [
+  0.0604,
+  0.0104,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0446,
+  0.0482,
+  0.835
+ ],
+ "obj_travel": 0.11487,
+ "obj_final": [
+  -0.04706,
+  0.05103,
+  0.83499
+ ],
+ "obj_start": [
+  0.06038,
+  0.0104,
+  0.83493
+ ],
+ "obj_lift": 0.13881,
+ "max_obj_step": 0.03099,
+ "max_track": 0.04465,
+ "finite": true,
+ "state_min": -2.33728,
+ "state_max": 3.10014,
+ "eef_max_step": 0.03576,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00375,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00533,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

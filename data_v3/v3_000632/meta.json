@@ -1,0 +1,114 @@
+{
+ "seed": 632,
+ "asset_id": "micromanipulator",
+ "name_en": "micromanipulator",
+ "name_zh": "显微操作仪",
+ "archetype": "microscope",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000632",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "079d5ed53994752d499f9cf136882d13b42134fc1cd390b0e6a093cef342ce05",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2833,
+   -0.016,
+   0.8
+  ],
+  "main_yaw": 0.337,
+  "main_scale": 0.52444,
+  "bg": [
+   {
+    "id": "refractometer_eye",
+    "x": -0.2454,
+    "y": 0.2056,
+    "z": 0.8,
+    "yaw": -2.2804,
+    "scale": 0.24448
+   },
+   {
+    "id": "diaphragm_vacuum_pump",
+    "x": -0.3046,
+    "y": -0.2352,
+    "z": 0.8,
+    "yaw": -1.6205,
+    "scale": 0.33884
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.88539,
+   0.19942,
+   1.61191
+  ],
+  "quat": [
+   0.5516,
+   0.27667,
+   -0.35279,
+   -0.70337
+  ],
+  "fovy": 42.837,
+  "azimuth": 2.9009,
+  "elevation": 0.3566,
+  "distance": 1.0254
+ },
+ "obj_src": [
+  0.1476,
+  -0.0324,
+  0.835
+ ],
+ "obj_dst": [
+  0.0269,
+  -0.0483,
+  0.835
+ ],
+ "obj_travel": 0.1242,
+ "obj_final": [
+  0.02419,
+  -0.04634,
+  0.83495
+ ],
+ "obj_start": [
+  0.1476,
+  -0.0324,
+  0.83493
+ ],
+ "obj_lift": 0.14273,
+ "max_obj_step": 0.02997,
+ "max_track": 0.04199,
+ "finite": true,
+ "state_min": -3.09967,
+ "state_max": 2.22697,
+ "eef_max_step": 0.03404,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00335,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
