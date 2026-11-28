@@ -1,0 +1,116 @@
+{
+ "seed": 2789,
+ "asset_id": "formaldehyde_disinfection_cabinet",
+ "name_en": "formaldehyde_disinfection_cabinet",
+ "name_zh": "甲醛熏蒸消毒柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002789",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "650fdfb2f62fd946dd96ab694335702c6d6b5cfa05d97cbc59685bfdc30d8894",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.237,
+   -0.0052,
+   0.8
+  ],
+  "main_yaw": 1.9449,
+  "main_scale": 0.21198,
+  "bg": [
+   {
+    "id": "isothermal_amplifier",
+    "x": -0.131,
+    "y": 0.1709,
+    "z": 0.8,
+    "yaw": 1.6233,
+    "scale": 0.18169
+   },
+   {
+    "id": "tissue_processor",
+    "x": -0.3901,
+    "y": -0.1089,
+    "z": 0.8,
+    "yaw": -2.1198,
+    "scale": 0.06992
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.00992,
+   -0.74561,
+   1.50096
+  ],
+  "quat": [
+   0.90857,
+   0.41724,
+   -0.00851,
+   -0.01854
+  ],
+  "fovy": 47.547,
+  "azimuth": -1.6116,
+  "elevation": 0.4411,
+  "distance": 0.7799
+ },
+ "obj_src": [
+  0.0531,
+  -0.0958,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0407,
+  -0.0983,
+  0.835
+ ],
+ "obj_travel": 0.08987,
+ "obj_final": [
+  -0.03678,
+  -0.09571,
+  0.83493
+ ],
+ "obj_start": [
+  0.0531,
+  -0.09581,
+  0.83493
+ ],
+ "obj_lift": 0.1466,
+ "max_obj_step": 0.03514,
+ "max_track": 0.03761,
+ "finite": true,
+ "state_min": -3.00132,
+ "state_max": 1.86101,
+ "eef_max_step": 0.03689,
+ "contact_frames": 60,
+ "max_link_penetration": 0.00025,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0047,
+ "bench_contact_frames": 2,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00305,
+ "max_penetration": 0.00025,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 1909,
+ "asset_id": "endotracheal_intubator",
+ "name_en": "endotracheal_intubator",
+ "name_zh": "气管插管机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001909",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2ed9e87fead2df541a81d8af2cd613ffde464502bc37c836e52423316193d0c3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2136,
+   0.1572,
+   0.8
+  ],
+  "main_yaw": 0.4722,
+  "main_scale": 0.30195,
+  "bg": [
+   {
+    "id": "cold_chain_logger",
+    "x": -0.3093,
+    "y": -0.1079,
+    "z": 0.7921,
+    "yaw": -1.679,
+    "scale": 0.79395
+   },
+   {
+    "id": "compression_testing_machine",
+    "x": -0.3948,
+    "y": 0.0491,
+    "z": 0.8,
+    "yaw": 0.8961,
+    "scale": 0.11355
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.24987,
+   0.75842,
+   1.71922
+  ],
+  "quat": [
+   -0.17649,
+   -0.07224,
+   0.37185,
+   0.90849
+  ],
+  "fovy": 40.013,
+  "azimuth": 1.9546,
+  "elevation": 0.5459,
+  "distance": 0.9787
+ },
+ "obj_src": [
+  0.1347,
+  -0.1243,
+  0.835
+ ],
+ "obj_dst": [
+  0.0321,
+  -0.1427,
+  0.835
+ ],
+ "obj_travel": 0.10222,
+ "obj_final": [
+  0.03442,
+  -0.14401,
+  0.83493
+ ],
+ "obj_start": [
+  0.13472,
+  -0.1243,
+  0.83493
+ ],
+ "obj_lift": 0.10237,
+ "max_obj_step": 0.02444,
+ "max_track": 0.02738,
+ "finite": true,
+ "state_min": -2.39964,
+ "state_max": 1.04798,
+ "eef_max_step": 0.02581,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00266,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00423,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

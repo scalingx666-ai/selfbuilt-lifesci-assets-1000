@@ -1,0 +1,116 @@
+{
+ "seed": 2019,
+ "asset_id": "barcode_printer",
+ "name_en": "barcode_printer",
+ "name_zh": "条码打印机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002019",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "19fcbe82eed0fb207721c59ab9baa3a7aa256a3e055bd3c2955fad838135d17e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3085,
+   0.1969,
+   0.8
+  ],
+  "main_yaw": -0.3631,
+  "main_scale": 0.3231,
+  "bg": [
+   {
+    "id": "c_arm_xray_system",
+    "x": -0.2109,
+    "y": 0.0254,
+    "z": 0.8,
+    "yaw": -0.7139,
+    "scale": 0.09415
+   },
+   {
+    "id": "molecular_interaction_reader",
+    "x": -0.1788,
+    "y": -0.1778,
+    "z": 0.8,
+    "yaw": -1.4933,
+    "scale": 0.27559
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.6809,
+   0.24002,
+   1.7837
+  ],
+  "quat": [
+   0.54896,
+   0.19579,
+   -0.27298,
+   -0.76537
+  ],
+  "fovy": 49.247,
+  "azimuth": 2.8152,
+  "elevation": 0.6623,
+  "distance": 0.9454
+ },
+ "obj_src": [
+  0.1088,
+  -0.044,
+  0.835
+ ],
+ "obj_dst": [
+  0.0008,
+  -0.1137,
+  0.835
+ ],
+ "obj_travel": 0.124,
+ "obj_final": [
+  0.00452,
+  -0.11111,
+  0.83494
+ ],
+ "obj_start": [
+  0.10878,
+  -0.044,
+  0.83493
+ ],
+ "obj_lift": 0.09975,
+ "max_obj_step": 0.02186,
+ "max_track": 0.03025,
+ "finite": true,
+ "state_min": -3.0914,
+ "state_max": 2.27818,
+ "eef_max_step": 0.02511,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00453,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00365,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

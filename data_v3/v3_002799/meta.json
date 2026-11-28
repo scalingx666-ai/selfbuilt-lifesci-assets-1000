@@ -1,0 +1,116 @@
+{
+ "seed": 2799,
+ "asset_id": "temperature_humidity_data_logger",
+ "name_en": "temperature_humidity_data_logger",
+ "name_zh": "温湿度记录仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002799",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fb18b2612e44d7b7a9dd04c24e1598470efb648e9b1bbb01cda4fa1176a94d4e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2801,
+   -0.0782,
+   0.7872
+  ],
+  "main_yaw": -0.3858,
+  "main_scale": 1.27652,
+  "bg": [
+   {
+    "id": "sediment_thickness_profiler",
+    "x": -0.1818,
+    "y": 0.0993,
+    "z": 0.8,
+    "yaw": -2.1203,
+    "scale": 0.62222
+   },
+   {
+    "id": "defibrillator",
+    "x": -0.1787,
+    "y": 0.1985,
+    "z": 0.8,
+    "yaw": 2.4549,
+    "scale": 0.06086
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30523,
+   -0.68498,
+   1.78937
+  ],
+  "quat": [
+   0.92446,
+   0.31023,
+   0.07052,
+   0.21015
+  ],
+  "fovy": 43.028,
+  "azimuth": -1.1238,
+  "elevation": 0.7105,
+  "distance": 0.8956
+ },
+ "obj_src": [
+  0.0668,
+  -0.0721,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0397,
+  -0.1197,
+  0.835
+ ],
+ "obj_travel": 0.11253,
+ "obj_final": [
+  -0.03582,
+  -0.11831,
+  0.83493
+ ],
+ "obj_start": [
+  0.06678,
+  -0.0721,
+  0.83493
+ ],
+ "obj_lift": 0.12421,
+ "max_obj_step": 0.02911,
+ "max_track": 0.03338,
+ "finite": true,
+ "state_min": -1.86064,
+ "state_max": 0.64254,
+ "eef_max_step": 0.03208,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00412,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00304,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

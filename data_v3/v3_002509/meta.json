@@ -1,0 +1,116 @@
+{
+ "seed": 2509,
+ "asset_id": "pcr_reagent_aliquoter",
+ "name_en": "pcr_reagent_aliquoter",
+ "name_zh": "PCR 试剂分装机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002509",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3f7a5822db22b590c122347de778df65c3fb9d8f0a83fd8b44eacdfa14389e08",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.272,
+   0.1599,
+   0.8
+  ],
+  "main_yaw": 1.7389,
+  "main_scale": 0.28292,
+  "bg": [
+   {
+    "id": "polarimeter",
+    "x": -0.1636,
+    "y": -0.1334,
+    "z": 0.8,
+    "yaw": 2.4185,
+    "scale": 0.18247
+   },
+   {
+    "id": "airlock_buffer_room",
+    "x": -0.3489,
+    "y": -0.159,
+    "z": 0.8,
+    "yaw": -1.8132,
+    "scale": 0.03
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.82339,
+   0.51,
+   1.45275
+  ],
+  "quat": [
+   0.42186,
+   0.23052,
+   0.42047,
+   0.76948
+  ],
+  "fovy": 42.79,
+  "azimuth": 0.5678,
+  "elevation": 0.2716,
+  "distance": 0.9547
+ },
+ "obj_src": [
+  0.1446,
+  -0.0309,
+  0.835
+ ],
+ "obj_dst": [
+  0.0195,
+  -0.0898,
+  0.835
+ ],
+ "obj_travel": 0.13689,
+ "obj_final": [
+  0.02026,
+  -0.08819,
+  0.83493
+ ],
+ "obj_start": [
+  0.14459,
+  -0.03091,
+  0.83493
+ ],
+ "obj_lift": 0.11677,
+ "max_obj_step": 0.02559,
+ "max_track": 0.03416,
+ "finite": true,
+ "state_min": -2.17666,
+ "state_max": 1.89332,
+ "eef_max_step": 0.03043,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00178,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00355,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

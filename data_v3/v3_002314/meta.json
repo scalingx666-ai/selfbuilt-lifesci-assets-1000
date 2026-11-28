@@ -1,0 +1,116 @@
+{
+ "seed": 2314,
+ "asset_id": "liver_function_module",
+ "name_en": "liver_function_module",
+ "name_zh": "肝功能检测模块",
+ "archetype": "analyzer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002314",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2144029f299da37f1093bcb093e41fe68680f5eb74b1672434458cbe7fbc530a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2077,
+   -0.1321,
+   0.8
+  ],
+  "main_yaw": 2.4017,
+  "main_scale": 0.13398,
+  "bg": [
+   {
+    "id": "electrolyte_analyzer",
+    "x": -0.3912,
+    "y": -0.049,
+    "z": 0.8,
+    "yaw": 0.5402,
+    "scale": 0.20504
+   },
+   {
+    "id": "microbial_id_ms_system",
+    "x": -0.3535,
+    "y": 0.1126,
+    "z": 0.8,
+    "yaw": -2.9968,
+    "scale": 0.06267
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.32969,
+   -0.61787,
+   1.52206
+  ],
+  "quat": [
+   0.89914,
+   0.37893,
+   0.08505,
+   0.20182
+  ],
+  "fovy": 51.803,
+  "azimuth": -1.1292,
+  "elevation": 0.5199,
+  "distance": 0.7405
+ },
+ "obj_src": [
+  0.1295,
+  -0.0036,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0017,
+  -0.0322,
+  0.835
+ ],
+ "obj_travel": 0.13629,
+ "obj_final": [
+  -0.00453,
+  -0.0284,
+  0.83493
+ ],
+ "obj_start": [
+  0.12949,
+  -0.0036,
+  0.83493
+ ],
+ "obj_lift": 0.11991,
+ "max_obj_step": 0.02748,
+ "max_track": 0.0318,
+ "finite": true,
+ "state_min": -2.39978,
+ "state_max": 0.50348,
+ "eef_max_step": 0.03026,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00473,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00504,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

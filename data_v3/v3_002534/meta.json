@@ -1,0 +1,116 @@
+{
+ "seed": 2534,
+ "asset_id": "indirect_calorimetry_system",
+ "name_en": "indirect_calorimetry_system",
+ "name_zh": "间接能量测定仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002534",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "15e1266836a0fe0f6ed4aa2564fc6828cf407f5a7ef0dcbf2276dd68cd0f4144",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3777,
+   -0.0236,
+   0.8
+  ],
+  "main_yaw": -0.8134,
+  "main_scale": 0.09231,
+  "bg": [
+   {
+    "id": "ground_resistance_tester",
+    "x": -0.3722,
+    "y": 0.1712,
+    "z": 0.8,
+    "yaw": -0.8042,
+    "scale": 0.18279
+   },
+   {
+    "id": "vacuum_drying_oven",
+    "x": -0.1788,
+    "y": 0.1733,
+    "z": 0.8,
+    "yaw": 1.8567,
+    "scale": 0.18247
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.70431,
+   -0.11255,
+   1.7005
+  ],
+  "quat": [
+   0.72612,
+   0.27251,
+   -0.2218,
+   -0.59101
+  ],
+  "fovy": 55.043,
+  "azimuth": -2.9371,
+  "elevation": 0.6204,
+  "distance": 0.8649
+ },
+ "obj_src": [
+  0.0589,
+  0.0722,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0422,
+  0.1084,
+  0.835
+ ],
+ "obj_travel": 0.10831,
+ "obj_final": [
+  -0.04347,
+  0.10758,
+  0.83493
+ ],
+ "obj_start": [
+  0.05891,
+  0.07222,
+  0.83494
+ ],
+ "obj_lift": 0.12059,
+ "max_obj_step": 0.02792,
+ "max_track": 0.0331,
+ "finite": true,
+ "state_min": -2.03402,
+ "state_max": 2.52113,
+ "eef_max_step": 0.03221,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00151,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00317,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

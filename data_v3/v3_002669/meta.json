@@ -1,0 +1,116 @@
+{
+ "seed": 2669,
+ "asset_id": "molecular_diagnostics_prep_area",
+ "name_en": "molecular_diagnostics_prep_area",
+ "name_zh": "分子诊断前处理区",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002669",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a363fe54f51e5375d6837548b73249c94ba4e0832584ccaf6dfc4593f1e32fcd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.322,
+   -0.0827,
+   0.8
+  ],
+  "main_yaw": 0.5468,
+  "main_scale": 0.13022,
+  "bg": [
+   {
+    "id": "confocal_raman_microscope",
+    "x": -0.2214,
+    "y": 0.062,
+    "z": 0.8,
+    "yaw": 1.7188,
+    "scale": 0.26376
+   },
+   {
+    "id": "curtain_wall_tester",
+    "x": -0.3946,
+    "y": 0.0987,
+    "z": 0.8,
+    "yaw": -0.1989,
+    "scale": 0.08121
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.00513,
+   -0.57629,
+   1.65228
+  ],
+  "quat": [
+   0.95244,
+   0.30465,
+   0.00204,
+   0.00637
+  ],
+  "fovy": 52.018,
+  "azimuth": -1.5574,
+  "elevation": 0.7471,
+  "distance": 0.7445
+ },
+ "obj_src": [
+  0.0568,
+  -0.0117,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0435,
+  -0.0572,
+  0.835
+ ],
+ "obj_travel": 0.1075,
+ "obj_final": [
+  -0.04101,
+  -0.05631,
+  0.83494
+ ],
+ "obj_start": [
+  0.05678,
+  -0.01168,
+  0.83493
+ ],
+ "obj_lift": 0.10288,
+ "max_obj_step": 0.0234,
+ "max_track": 0.02802,
+ "finite": true,
+ "state_min": -2.61065,
+ "state_max": 2.21754,
+ "eef_max_step": 0.02636,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00264,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00355,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

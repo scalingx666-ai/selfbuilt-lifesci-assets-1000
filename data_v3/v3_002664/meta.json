@@ -1,0 +1,116 @@
+{
+ "seed": 2664,
+ "asset_id": "process_nir_spectrometer",
+ "name_en": "process_nir_spectrometer",
+ "name_zh": "在线近红外光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002664",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "35808440b4671e50f4e063750b32e6e700afe0441e0f71609dfa3db0c0ae0d94",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2644,
+   -0.1405,
+   0.8
+  ],
+  "main_yaw": 0.0188,
+  "main_scale": 0.10842,
+  "bg": [
+   {
+    "id": "cleanroom_validation_system",
+    "x": -0.1964,
+    "y": 0.1473,
+    "z": 0.8,
+    "yaw": 0.5459,
+    "scale": 0.06987
+   },
+   {
+    "id": "lead_apron_skirt",
+    "x": -0.1644,
+    "y": -0.0355,
+    "z": 0.8,
+    "yaw": -2.1217,
+    "scale": 0.26027
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4084,
+   0.66958,
+   1.79827
+  ],
+  "quat": [
+   0.24631,
+   0.08955,
+   0.32975,
+   0.90696
+  ],
+  "fovy": 47.018,
+  "azimuth": 1.0404,
+  "elevation": 0.6466,
+  "distance": 0.9483
+ },
+ "obj_src": [
+  0.1022,
+  0.1208,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0356,
+  0.0431,
+  0.835
+ ],
+ "obj_travel": 0.15521,
+ "obj_final": [
+  -0.03235,
+  0.04348,
+  0.83494
+ ],
+ "obj_start": [
+  0.10222,
+  0.12081,
+  0.83494
+ ],
+ "obj_lift": 0.10191,
+ "max_obj_step": 0.02297,
+ "max_track": 0.02934,
+ "finite": true,
+ "state_min": -2.09382,
+ "state_max": 1.87852,
+ "eef_max_step": 0.0263,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00327,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00323,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2784,
+ "asset_id": "rotary_culturer",
+ "name_en": "rotary_culturer",
+ "name_zh": "旋转培养仪",
+ "archetype": "incubator",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002784",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6c1faec3cdb4b944886dbf3dd4c198114afa45040f53fe9f9724f0232c97d473",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2138,
+   0.0955,
+   0.8
+  ],
+  "main_yaw": -0.0779,
+  "main_scale": 0.21999,
+  "bg": [
+   {
+    "id": "reference_glassware_set",
+    "x": -0.3926,
+    "y": 0.1697,
+    "z": 0.8,
+    "yaw": 2.9405,
+    "scale": 0.4463
+   },
+   {
+    "id": "pathology_slide_scanner",
+    "x": -0.3793,
+    "y": -0.2274,
+    "z": 0.8,
+    "yaw": 0.1122,
+    "scale": 0.07727
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.47367,
+   -0.27598,
+   1.3903
+  ],
+  "quat": [
+   0.82224,
+   0.36851,
+   0.17738,
+   0.39579
+  ],
+  "fovy": 55.911,
+  "azimuth": -0.6736,
+  "elevation": 0.4638,
+  "distance": 0.6212
+ },
+ "obj_src": [
+  0.1071,
+  0.0657,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0355,
+  0.1441,
+  0.835
+ ],
+ "obj_travel": 0.16085,
+ "obj_final": [
+  -0.03333,
+  0.14409,
+  0.83493
+ ],
+ "obj_start": [
+  0.10712,
+  0.0657,
+  0.83493
+ ],
+ "obj_lift": 0.10249,
+ "max_obj_step": 0.0231,
+ "max_track": 0.02922,
+ "finite": true,
+ "state_min": -2.56842,
+ "state_max": 2.44368,
+ "eef_max_step": 0.02662,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00217,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00457,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

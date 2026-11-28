@@ -1,0 +1,114 @@
+{
+ "seed": 1687,
+ "asset_id": "stereotactic_radiotherapy_system",
+ "name_en": "stereotactic_radiotherapy_system",
+ "name_zh": "三维立体定向放疗系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001687",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f4e80fff6df063530651b94c4c9f4b6c1c758b6846ce39119acfebf7014ac243",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.239,
+   -0.128,
+   0.8
+  ],
+  "main_yaw": 0.1997,
+  "main_scale": 0.09957,
+  "bg": [
+   {
+    "id": "enteral_nutrition_pump",
+    "x": -0.3356,
+    "y": 0.0927,
+    "z": 0.8,
+    "yaw": -2.5687,
+    "scale": 0.20525
+   },
+   {
+    "id": "dental_cadcam_furnace",
+    "x": -0.2174,
+    "y": 0.1984,
+    "z": 0.8,
+    "yaw": 1.7032,
+    "scale": 0.19044
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.4327,
+   -0.64476,
+   1.42453
+  ],
+  "quat": [
+   0.84254,
+   0.44756,
+   -0.14059,
+   -0.26467
+  ],
+  "fovy": 48.049,
+  "azimuth": -2.1795,
+  "elevation": 0.3,
+  "distance": 0.8203
+ },
+ "obj_src": [
+  0.0466,
+  0.023,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0458,
+  0.0711,
+  0.835
+ ],
+ "obj_travel": 0.10029,
+ "obj_final": [
+  -0.04293,
+  0.06822,
+  0.83506
+ ],
+ "obj_start": [
+  0.04658,
+  0.023,
+  0.83493
+ ],
+ "obj_lift": 0.11744,
+ "max_obj_step": 0.02691,
+ "max_track": 0.0346,
+ "finite": true,
+ "state_min": -3.09987,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03088,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00406,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

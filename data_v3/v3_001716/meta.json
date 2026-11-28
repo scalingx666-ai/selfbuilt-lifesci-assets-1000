@@ -1,0 +1,113 @@
+{
+ "seed": 1716,
+ "asset_id": "free_fatty_acid_analyzer",
+ "name_en": "free_fatty_acid_analyzer",
+ "name_zh": "游离脂肪酸分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001716",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1388111999a67a789081a7b5873b026c10078c5e4740f2a256f12b8d4287f200",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1857,
+   0.1694,
+   0.8
+  ],
+  "main_yaw": -0.3389,
+  "main_scale": 0.27736,
+  "bg": [
+   {
+    "id": "erythrocyte_sedimentation_analyzer",
+    "x": -0.1548,
+    "y": -0.1926,
+    "z": 0.8,
+    "yaw": 2.1116,
+    "scale": 0.2064
+   },
+   {
+    "id": "endotracheal_intubator",
+    "x": -0.3537,
+    "y": -0.2173,
+    "z": 0.8,
+    "yaw": -0.5864,
+    "scale": 0.20712
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52776,
+   -0.34236,
+   1.64469
+  ],
+  "quat": [
+   0.81174,
+   0.3111,
+   -0.17688,
+   -0.46153
+  ],
+  "fovy": 44.043,
+  "azimuth": -2.6048,
+  "elevation": 0.6027,
+  "distance": 0.8234
+ },
+ "obj_src": [
+  0.1495,
+  -0.0999,
+  0.835
+ ],
+ "obj_dst": [
+  0.0417,
+  -0.0514,
+  0.835
+ ],
+ "obj_travel": 0.11793,
+ "obj_final": [
+  0.04155,
+  -0.05242,
+  0.83493
+ ],
+ "obj_start": [
+  0.1495,
+  -0.0999,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02596,
+ "finite": true,
+ "state_min": -2.40503,
+ "state_max": 2.86938,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00103,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

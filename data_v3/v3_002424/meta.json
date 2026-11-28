@@ -1,0 +1,116 @@
+{
+ "seed": 2424,
+ "asset_id": "water_bath",
+ "name_en": "water_bath",
+ "name_zh": "恒温水浴锅",
+ "archetype": "bath",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002424",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c6448bc7e3409a099977dc6d0b0e79e63a4691485bd979b7360ce0cb68d45630",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2934,
+   0.1431,
+   0.8
+  ],
+  "main_yaw": 2.904,
+  "main_scale": 0.37291,
+  "bg": [
+   {
+    "id": "suction_unit",
+    "x": -0.3592,
+    "y": -0.0471,
+    "z": 0.8,
+    "yaw": 2.5775,
+    "scale": 0.22303
+   },
+   {
+    "id": "metallograph",
+    "x": -0.2467,
+    "y": -0.2218,
+    "z": 0.8,
+    "yaw": 2.2662,
+    "scale": 0.25155
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17227,
+   -0.72459,
+   1.69544
+  ],
+  "quat": [
+   0.9246,
+   0.37223,
+   0.03027,
+   0.07518
+  ],
+  "fovy": 43.286,
+  "azimuth": -1.4085,
+  "elevation": 0.5604,
+  "distance": 0.9479
+ },
+ "obj_src": [
+  0.1416,
+  0.0724,
+  0.835
+ ],
+ "obj_dst": [
+  0.022,
+  0.009,
+  0.835
+ ],
+ "obj_travel": 0.13561,
+ "obj_final": [
+  0.02326,
+  0.00615,
+  0.83493
+ ],
+ "obj_start": [
+  0.14159,
+  0.07241,
+  0.83493
+ ],
+ "obj_lift": 0.10056,
+ "max_obj_step": 0.02229,
+ "max_track": 0.02689,
+ "finite": true,
+ "state_min": -2.39901,
+ "state_max": 0.40143,
+ "eef_max_step": 0.02515,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00311,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00317,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

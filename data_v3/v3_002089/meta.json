@@ -1,0 +1,116 @@
+{
+ "seed": 2089,
+ "asset_id": "arthroscopy_system",
+ "name_en": "arthroscopy_system",
+ "name_zh": "关节镜系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002089",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2a0e668d14ab66dc98b6d34af54402ab57653467533f472a3e9d69da66a5eac3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3617,
+   -0.1066,
+   0.8
+  ],
+  "main_yaw": -1.7258,
+  "main_scale": 0.12796,
+  "bg": [
+   {
+    "id": "thickness_gauge",
+    "x": -0.2725,
+    "y": 0.0618,
+    "z": 0.7936,
+    "yaw": -0.6608,
+    "scale": 0.63726
+   },
+   {
+    "id": "airflow_hood",
+    "x": -0.1532,
+    "y": -0.1248,
+    "z": 0.8,
+    "yaw": 0.122,
+    "scale": 0.11422
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61714,
+   0.51375,
+   1.80761
+  ],
+  "quat": [
+   -0.37931,
+   -0.15056,
+   0.33682,
+   0.84853
+  ],
+  "fovy": 44.04,
+  "azimuth": 2.4115,
+  "elevation": 0.5727,
+  "distance": 1.0233
+ },
+ "obj_src": [
+  0.1366,
+  -0.0865,
+  0.835
+ ],
+ "obj_dst": [
+  0.0199,
+  -0.011,
+  0.835
+ ],
+ "obj_travel": 0.13907,
+ "obj_final": [
+  0.02105,
+  -0.00912,
+  0.83493
+ ],
+ "obj_start": [
+  0.1366,
+  -0.08649,
+  0.83493
+ ],
+ "obj_lift": 0.14008,
+ "max_obj_step": 0.03085,
+ "max_track": 0.04303,
+ "finite": true,
+ "state_min": -3.01633,
+ "state_max": 2.53795,
+ "eef_max_step": 0.03522,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00221,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00294,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

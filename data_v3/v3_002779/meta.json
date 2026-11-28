@@ -1,0 +1,116 @@
+{
+ "seed": 2779,
+ "asset_id": "electrophoresis_transfer_box",
+ "name_en": "electrophoresis_transfer_box",
+ "name_zh": "核酸电泳安全帽转移箱",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002779",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d7c4f759f89a2f9ca0fe70724d75c03710e53bdd0ca83b29b4ed9cabf941f93c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2923,
+   -0.1778,
+   0.8
+  ],
+  "main_yaw": 0.5656,
+  "main_scale": 0.30935,
+  "bg": [
+   {
+    "id": "ground_penetrating_radar",
+    "x": -0.3357,
+    "y": 0.1116,
+    "z": 0.8,
+    "yaw": -1.4578,
+    "scale": 0.08532
+   },
+   {
+    "id": "air_change_rate_meter",
+    "x": -0.2688,
+    "y": 0.1944,
+    "z": 0.8,
+    "yaw": 2.4379,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.37048,
+   -0.84562,
+   1.56307
+  ],
+  "quat": [
+   0.8769,
+   0.4312,
+   -0.09373,
+   -0.19062
+  ],
+  "fovy": 42.2,
+  "azimuth": -1.9989,
+  "elevation": 0.3759,
+  "distance": 0.9731
+ },
+ "obj_src": [
+  0.0563,
+  0.0509,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0428,
+  0.0253,
+  0.835
+ ],
+ "obj_travel": 0.09813,
+ "obj_final": [
+  -0.03867,
+  0.02614,
+  0.83493
+ ],
+ "obj_start": [
+  0.05629,
+  0.0509,
+  0.83493
+ ],
+ "obj_lift": 0.12385,
+ "max_obj_step": 0.02865,
+ "max_track": 0.03341,
+ "finite": true,
+ "state_min": -2.08856,
+ "state_max": 0.26071,
+ "eef_max_step": 0.03151,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00422,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00266,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

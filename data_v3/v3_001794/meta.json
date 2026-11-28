@@ -1,0 +1,116 @@
+{
+ "seed": 1794,
+ "asset_id": "airlock_buffer_room",
+ "name_en": "airlock_buffer_room",
+ "name_zh": "缓冲间",
+ "archetype": "room_shell",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001794",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f4b1c64772003418e64e887c67cfab7c0a2e7eaaeb44d2b285cd076015a119d4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3229,
+   0.1204,
+   0.8
+  ],
+  "main_yaw": -1.6214,
+  "main_scale": 0.05,
+  "bg": [
+   {
+    "id": "microbial_id_ms_system",
+    "x": -0.2518,
+    "y": -0.0716,
+    "z": 0.8,
+    "yaw": -0.5432,
+    "scale": 0.06267
+   },
+   {
+    "id": "radiographic_flaw_detector",
+    "x": -0.3536,
+    "y": -0.2073,
+    "z": 0.8,
+    "yaw": 0.89,
+    "scale": 0.06466
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72194,
+   -0.57324,
+   1.58113
+  ],
+  "quat": [
+   0.80666,
+   0.39835,
+   -0.19331,
+   -0.39146
+  ],
+  "fovy": 43.012,
+  "azimuth": -2.4744,
+  "elevation": 0.3718,
+  "distance": 0.983
+ },
+ "obj_src": [
+  0.0517,
+  -0.0539,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0387,
+  -0.0946,
+  0.835
+ ],
+ "obj_travel": 0.09969,
+ "obj_final": [
+  -0.03969,
+  -0.0937,
+  0.83493
+ ],
+ "obj_start": [
+  0.05171,
+  -0.0539,
+  0.83493
+ ],
+ "obj_lift": 0.11985,
+ "max_obj_step": 0.02741,
+ "max_track": 0.03302,
+ "finite": true,
+ "state_min": -2.61217,
+ "state_max": 2.39992,
+ "eef_max_step": 0.03168,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00133,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00319,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 1879,
+ "asset_id": "ultra_low_temperature_freezer",
+ "name_en": "ultra_low_temperature_freezer",
+ "name_zh": "-80℃ 超低温冰箱",
+ "archetype": "freezer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001879",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4dc955121c2950f8bcc50e321b6520e8b743b2df5b998d971494800be88db900",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3771,
+   0.0082,
+   0.8
+  ],
+  "main_yaw": -1.4595,
+  "main_scale": 0.11273,
+  "bg": [
+   {
+    "id": "pcr_clean_bench",
+    "x": -0.28,
+    "y": -0.1745,
+    "z": 0.8,
+    "yaw": 1.3082,
+    "scale": 0.09274
+   },
+   {
+    "id": "laser_distance_meter",
+    "x": -0.1927,
+    "y": 0.1606,
+    "z": 0.7908,
+    "yaw": -3.0652,
+    "scale": 0.91657
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.59311,
+   0.63821,
+   1.67321
+  ],
+  "quat": [
+   0.34843,
+   0.15164,
+   0.36913,
+   0.84814
+  ],
+  "fovy": 52.172,
+  "azimuth": 0.7912,
+  "elevation": 0.4908,
+  "distance": 0.9475
+ },
+ "obj_src": [
+  0.1127,
+  0.0879,
+  0.835
+ ],
+ "obj_dst": [
+  -0.013,
+  0.0339,
+  0.835
+ ],
+ "obj_travel": 0.13591,
+ "obj_final": [
+  -0.01282,
+  0.03582,
+  0.83493
+ ],
+ "obj_start": [
+  0.11271,
+  0.0879,
+  0.83493
+ ],
+ "obj_lift": 0.12228,
+ "max_obj_step": 0.02738,
+ "max_track": 0.03647,
+ "finite": true,
+ "state_min": -3.0997,
+ "state_max": 2.50967,
+ "eef_max_step": 0.03069,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00193,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00346,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2734,
+ "asset_id": "rebound_hammer",
+ "name_en": "rebound_hammer",
+ "name_zh": "回弹仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002734",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d293331f33d5262c0f146f41d732315c1204f1a94887189862c26ef6675d5148",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.263,
+   0.1093,
+   0.786
+  ],
+  "main_yaw": -2.9277,
+  "main_scale": 1.40384,
+  "bg": [
+   {
+    "id": "grip_strength_meter",
+    "x": -0.3807,
+    "y": -0.1922,
+    "z": 0.8,
+    "yaw": 0.299,
+    "scale": 0.17826
+   },
+   {
+    "id": "shock_wave_therapy_unit",
+    "x": -0.3683,
+    "y": -0.0701,
+    "z": 0.8,
+    "yaw": -0.6435,
+    "scale": 0.0587
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60376,
+   0.19635,
+   1.36998
+  ],
+  "quat": [
+   0.52843,
+   0.26514,
+   -0.36169,
+   -0.72086
+  ],
+  "fovy": 51.015,
+  "azimuth": 2.8359,
+  "elevation": 0.3563,
+  "distance": 0.6847
+ },
+ "obj_src": [
+  0.0455,
+  -0.0806,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0497,
+  -0.0364,
+  0.835
+ ],
+ "obj_travel": 0.10108,
+ "obj_final": [
+  -0.04681,
+  -0.03946,
+  0.83493
+ ],
+ "obj_start": [
+  0.04551,
+  -0.0806,
+  0.83493
+ ],
+ "obj_lift": 0.12494,
+ "max_obj_step": 0.03092,
+ "max_track": 0.03384,
+ "finite": true,
+ "state_min": -2.17775,
+ "state_max": 0.64133,
+ "eef_max_step": 0.03146,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00421,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00247,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

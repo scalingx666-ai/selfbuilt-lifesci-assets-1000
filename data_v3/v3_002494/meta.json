@@ -1,0 +1,116 @@
+{
+ "seed": 2494,
+ "asset_id": "antiglobulin_test_system",
+ "name_en": "antiglobulin_test_system",
+ "name_zh": "抗人球蛋白检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002494",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4645842c8227ea561ba7c7aac7baf8874233c742c6cdab8bd104952e5c72b9f0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2923,
+   0.0308,
+   0.8
+  ],
+  "main_yaw": 0.8703,
+  "main_scale": 0.28473,
+  "bg": [
+   {
+    "id": "polarimeter",
+    "x": -0.3948,
+    "y": -0.1947,
+    "z": 0.8,
+    "yaw": 0.4575,
+    "scale": 0.19494
+   },
+   {
+    "id": "uv_disinfection_lamp",
+    "x": -0.3834,
+    "y": 0.204,
+    "z": 0.8,
+    "yaw": 2.7381,
+    "scale": 0.06407
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.23615,
+   -0.54278,
+   1.30792
+  ],
+  "quat": [
+   0.87522,
+   0.4405,
+   0.08985,
+   0.17853
+  ],
+  "fovy": 55.315,
+  "azimuth": -1.1684,
+  "elevation": 0.3533,
+  "distance": 0.6347
+ },
+ "obj_src": [
+  0.0492,
+  -0.0123,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0452,
+  0.0413,
+  0.835
+ ],
+ "obj_travel": 0.1038,
+ "obj_final": [
+  -0.04101,
+  0.03905,
+  0.83494
+ ],
+ "obj_start": [
+  0.04919,
+  -0.01231,
+  0.83494
+ ],
+ "obj_lift": 0.12405,
+ "max_obj_step": 0.02896,
+ "max_track": 0.03356,
+ "finite": true,
+ "state_min": -1.96641,
+ "state_max": 2.6445,
+ "eef_max_step": 0.03197,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00475,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0028,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

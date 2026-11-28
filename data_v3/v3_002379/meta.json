@@ -1,0 +1,116 @@
+{
+ "seed": 2379,
+ "asset_id": "protein_extract_aliquoter",
+ "name_en": "protein_extract_aliquoter",
+ "name_zh": "蛋白提取液分装设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002379",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fd5a74a19ddb0cb74a63b06fca0270f15dab02180f9fc467c8c48964ce0614ed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1709,
+   0.1894,
+   0.8
+  ],
+  "main_yaw": 0.4342,
+  "main_scale": 0.37463,
+  "bg": [
+   {
+    "id": "anesthesia_monitor",
+    "x": -0.2604,
+    "y": -0.2267,
+    "z": 0.8,
+    "yaw": -2.5935,
+    "scale": 0.28285
+   },
+   {
+    "id": "audit_trail_system",
+    "x": -0.2981,
+    "y": -0.064,
+    "z": 0.8,
+    "yaw": 0.1776,
+    "scale": 0.18298
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.09477,
+   -0.40699,
+   1.40438
+  ],
+  "quat": [
+   0.93455,
+   0.3518,
+   0.01884,
+   0.05006
+  ],
+  "fovy": 55.708,
+  "azimuth": -1.4638,
+  "elevation": 0.6178,
+  "distance": 0.5725
+ },
+ "obj_src": [
+  0.0867,
+  0.0227,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0361,
+  0.0061,
+  0.835
+ ],
+ "obj_travel": 0.11901,
+ "obj_final": [
+  -0.03105,
+  0.00551,
+  0.83495
+ ],
+ "obj_start": [
+  0.0867,
+  0.02272,
+  0.83494
+ ],
+ "obj_lift": 0.12235,
+ "max_obj_step": 0.02751,
+ "max_track": 0.03465,
+ "finite": true,
+ "state_min": -2.1402,
+ "state_max": 1.79561,
+ "eef_max_step": 0.03139,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00508,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.003,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

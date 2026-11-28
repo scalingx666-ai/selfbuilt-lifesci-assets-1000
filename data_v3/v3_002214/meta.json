@@ -1,0 +1,116 @@
+{
+ "seed": 2214,
+ "asset_id": "chromatography_data_system",
+ "name_en": "chromatography_data_system",
+ "name_zh": "色谱数据处理系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002214",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fbbf18ec055c2aed76d36f2eb632167b169420935ed48c957324e9c6be91adc5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3469,
+   0.1501,
+   0.8
+  ],
+  "main_yaw": -2.5434,
+  "main_scale": 0.40087,
+  "bg": [
+   {
+    "id": "single_cell_suspension_prep_system",
+    "x": -0.3243,
+    "y": -0.0655,
+    "z": 0.8,
+    "yaw": -0.9799,
+    "scale": 0.17023
+   },
+   {
+    "id": "iv_catheter",
+    "x": -0.2536,
+    "y": -0.2095,
+    "z": 0.7924,
+    "yaw": 0.795,
+    "scale": 0.75808
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.25481,
+   -0.60152,
+   1.73367
+  ],
+  "quat": [
+   0.92661,
+   0.32759,
+   0.06153,
+   0.17405
+  ],
+  "fovy": 50.032,
+  "azimuth": -1.1994,
+  "elevation": 0.6694,
+  "distance": 0.8761
+ },
+ "obj_src": [
+  0.0809,
+  -0.042,
+  0.835
+ ],
+ "obj_dst": [
+  -0.012,
+  0.0198,
+  0.835
+ ],
+ "obj_travel": 0.11147,
+ "obj_final": [
+  -0.01316,
+  0.0178,
+  0.83494
+ ],
+ "obj_start": [
+  0.0809,
+  -0.042,
+  0.83493
+ ],
+ "obj_lift": 0.10208,
+ "max_obj_step": 0.02443,
+ "max_track": 0.0273,
+ "finite": true,
+ "state_min": -2.39969,
+ "state_max": 0.29436,
+ "eef_max_step": 0.02464,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00231,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00593,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 1809,
+ "asset_id": "indirect_calorimetry_system",
+ "name_en": "indirect_calorimetry_system",
+ "name_zh": "间接能量测定仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001809",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "10a6c42db7afd2a97d270cb045230a2265e404c4ebfc80b2035063abc00944fe",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2383,
+   0.052,
+   0.8
+  ],
+  "main_yaw": 1.8143,
+  "main_scale": 0.09231,
+  "bg": [
+   {
+    "id": "radiotherapy_ct",
+    "x": -0.1786,
+    "y": 0.2202,
+    "z": 0.8,
+    "yaw": -0.8071,
+    "scale": 0.12603
+   },
+   {
+    "id": "allergen_specific_ige_analyzer",
+    "x": -0.3779,
+    "y": -0.1504,
+    "z": 0.8,
+    "yaw": -1.7173,
+    "scale": 0.21052
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.3633,
+   0.48575,
+   1.31358
+  ],
+  "quat": [
+   -0.30476,
+   -0.16319,
+   0.44296,
+   0.82721
+  ],
+  "fovy": 53.278,
+  "azimuth": 2.2768,
+  "elevation": 0.2919,
+  "distance": 0.6563
+ },
+ "obj_src": [
+  0.1289,
+  0.0054,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0128,
+  0.0153,
+  0.835
+ ],
+ "obj_travel": 0.13907,
+ "obj_final": [
+  -0.00975,
+  0.016,
+  0.83493
+ ],
+ "obj_start": [
+  0.12891,
+  0.00539,
+  0.83493
+ ],
+ "obj_lift": 0.09766,
+ "max_obj_step": 0.02094,
+ "max_track": 0.03147,
+ "finite": true,
+ "state_min": -2.37331,
+ "state_max": 0.29633,
+ "eef_max_step": 0.02592,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00313,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00291,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

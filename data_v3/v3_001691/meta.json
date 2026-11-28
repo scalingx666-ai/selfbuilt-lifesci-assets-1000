@@ -1,0 +1,113 @@
+{
+ "seed": 1691,
+ "asset_id": "sterile_sampler",
+ "name_en": "sterile_sampler",
+ "name_zh": "无菌采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "path": "v3_001691",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "da0371e7fd2d30844b5c0a8a1debcca4fb81a4701ba7c662db32070c9e79a56b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2841,
+   -0.1768,
+   0.8
+  ],
+  "main_yaw": 1.4937,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "tims_ms",
+    "x": -0.1927,
+    "y": 0.0961,
+    "z": 0.8,
+    "yaw": -0.2463,
+    "scale": 0.06967
+   },
+   {
+    "id": "fluorescence_microplate_reader",
+    "x": -0.3695,
+    "y": 0.1744,
+    "z": 0.8,
+    "yaw": -0.8577,
+    "scale": 0.19231
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68384,
+   -0.41614,
+   1.36938
+  ],
+  "quat": [
+   0.73996,
+   0.42039,
+   0.25938,
+   0.45656
+  ],
+  "fovy": 52.961,
+  "azimuth": -0.4651,
+  "elevation": 0.2321,
+  "distance": 0.764
+ },
+ "obj_src": [
+  0.1313,
+  -0.0819,
+  0.835
+ ],
+ "obj_dst": [
+  0.0152,
+  -0.0719,
+  0.835
+ ],
+ "obj_travel": 0.11606,
+ "obj_final": [
+  0.01567,
+  -0.072,
+  0.83493
+ ],
+ "obj_start": [
+  0.13131,
+  -0.08189,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.0207,
+ "max_track": 0.02978,
+ "finite": true,
+ "state_min": -2.46143,
+ "state_max": 0.17818,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00048,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

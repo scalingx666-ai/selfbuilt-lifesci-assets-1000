@@ -1,0 +1,114 @@
+{
+ "seed": 1672,
+ "asset_id": "mosquito_lure_lamp",
+ "name_en": "mosquito_lure_lamp",
+ "name_zh": "诱蚊灯",
+ "archetype": "lamp",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001672",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2e554babee1db1c1acbc70efa99eddcaa682183acc71adb487df0134f5d039b8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3226,
+   -0.0508,
+   0.8
+  ],
+  "main_yaw": 1.1824,
+  "main_scale": 0.13615,
+  "bg": [
+   {
+    "id": "cone_calorimeter",
+    "x": -0.1876,
+    "y": 0.1203,
+    "z": 0.8,
+    "yaw": 1.4462,
+    "scale": 0.06377
+   },
+   {
+    "id": "solid_waste_sampling_tools",
+    "x": -0.2881,
+    "y": 0.2313,
+    "z": 0.8,
+    "yaw": 1.5406,
+    "scale": 0.45982
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.32018,
+   -0.49567,
+   1.50001
+  ],
+  "quat": [
+   0.89068,
+   0.34923,
+   -0.10625,
+   -0.27099
+  ],
+  "fovy": 55.651,
+  "azimuth": -2.1615,
+  "elevation": 0.5833,
+  "distance": 0.6717
+ },
+ "obj_src": [
+  0.0407,
+  -0.0333,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0499,
+  0.0024,
+  0.835
+ ],
+ "obj_travel": 0.09924,
+ "obj_final": [
+  -0.05265,
+  0.00044,
+  0.83494
+ ],
+ "obj_start": [
+  0.04068,
+  -0.03329,
+  0.83494
+ ],
+ "obj_lift": 0.14432,
+ "max_obj_step": 0.03335,
+ "max_track": 0.03852,
+ "finite": true,
+ "state_min": -3.0997,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03595,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00338,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00455,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

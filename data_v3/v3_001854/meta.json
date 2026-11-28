@@ -1,0 +1,116 @@
+{
+ "seed": 1854,
+ "asset_id": "nucleic_acid_magnet_rack",
+ "name_en": "nucleic_acid_magnet_rack",
+ "name_zh": "核酸提取磁珠架",
+ "archetype": "rack",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001854",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "85eecc399ec269156c28e4121ffb0f0f37061a63b0959b58d842c4af07e11396",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2629,
+   0.1059,
+   0.8
+  ],
+  "main_yaw": 3.0329,
+  "main_scale": 0.45552,
+  "bg": [
+   {
+    "id": "laboratory_automation_line",
+    "x": -0.1558,
+    "y": -0.145,
+    "z": 0.8,
+    "yaw": -2.391,
+    "scale": 0.05813
+   },
+   {
+    "id": "fluid_warmer",
+    "x": -0.3213,
+    "y": -0.1508,
+    "z": 0.8,
+    "yaw": -0.048,
+    "scale": 0.25151
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43448,
+   -0.49319,
+   1.3512
+  ],
+  "quat": [
+   0.84014,
+   0.44267,
+   0.14608,
+   0.27725
+  ],
+  "fovy": 51.841,
+  "azimuth": -0.9333,
+  "elevation": 0.3081,
+  "distance": 0.7076
+ },
+ "obj_src": [
+  0.1064,
+  0.0093,
+  0.835
+ ],
+ "obj_dst": [
+  -0.011,
+  0.0872,
+  0.835
+ ],
+ "obj_travel": 0.13588,
+ "obj_final": [
+  -0.00583,
+  0.08589,
+  0.83494
+ ],
+ "obj_start": [
+  0.10639,
+  0.00929,
+  0.83493
+ ],
+ "obj_lift": 0.12296,
+ "max_obj_step": 0.0262,
+ "max_track": 0.03542,
+ "finite": true,
+ "state_min": -2.30171,
+ "state_max": 0.45627,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00533,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00201,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

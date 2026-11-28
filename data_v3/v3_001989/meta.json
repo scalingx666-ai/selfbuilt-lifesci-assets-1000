@@ -1,0 +1,116 @@
+{
+ "seed": 1989,
+ "asset_id": "grossing_station",
+ "name_en": "grossing_station",
+ "name_zh": "取材台",
+ "archetype": "cart",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001989",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "276d29dedfc0b83c7bb5e008db2e3238955469e722c5e250667b5fdeebf47477",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3571,
+   0.0727,
+   0.8
+  ],
+  "main_yaw": 2.064,
+  "main_scale": 0.13796,
+  "bg": [
+   {
+    "id": "hemocytometer",
+    "x": -0.2601,
+    "y": -0.1984,
+    "z": 0.7936,
+    "yaw": 0.4907,
+    "scale": 0.63561
+   },
+   {
+    "id": "uv_disinfection_unit",
+    "x": -0.1904,
+    "y": 0.2075,
+    "z": 0.8,
+    "yaw": -0.438,
+    "scale": 0.18964
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.77307,
+   -0.3084,
+   1.75528
+  ],
+  "quat": [
+   0.77067,
+   0.30206,
+   0.20475,
+   0.5224
+  ],
+  "fovy": 44.738,
+  "azimuth": -0.3794,
+  "elevation": 0.5836,
+  "distance": 0.9802
+ },
+ "obj_src": [
+  0.1013,
+  -0.0328,
+  0.835
+ ],
+ "obj_dst": [
+  0.0087,
+  -0.0449,
+  0.835
+ ],
+ "obj_travel": 0.08769,
+ "obj_final": [
+  0.01438,
+  -0.04438,
+  0.83494
+ ],
+ "obj_start": [
+  0.10131,
+  -0.0328,
+  0.83493
+ ],
+ "obj_lift": 0.10102,
+ "max_obj_step": 0.02204,
+ "max_track": 0.03019,
+ "finite": true,
+ "state_min": -2.20827,
+ "state_max": 2.91247,
+ "eef_max_step": 0.02452,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00571,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00303,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

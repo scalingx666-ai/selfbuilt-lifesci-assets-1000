@@ -1,0 +1,116 @@
+{
+ "seed": 2014,
+ "asset_id": "gmo_detector",
+ "name_en": "gmo_detector",
+ "name_zh": "转基因检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002014",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ea04f226f231ded0c9a7f7c53f6e0dd79b4956c9cb897870c56c0b012859992d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3242,
+   0.0113,
+   0.8
+  ],
+  "main_yaw": 1.3462,
+  "main_scale": 0.41666,
+  "bg": [
+   {
+    "id": "liquid_handling_workstation",
+    "x": -0.1739,
+    "y": -0.1971,
+    "z": 0.8,
+    "yaw": -1.0507,
+    "scale": 0.28866
+   },
+   {
+    "id": "focused_ultrasound_therapy_system",
+    "x": -0.1509,
+    "y": 0.1605,
+    "z": 0.8,
+    "yaw": 2.0328,
+    "scale": 0.07348
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72365,
+   0.35566,
+   1.76212
+  ],
+  "quat": [
+   0.50832,
+   0.19199,
+   -0.29662,
+   -0.78535
+  ],
+  "fovy": 43.793,
+  "azimuth": 2.7197,
+  "elevation": 0.615,
+  "distance": 0.9665
+ },
+ "obj_src": [
+  0.0514,
+  0.0276,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0412,
+  0.0548,
+  0.835
+ ],
+ "obj_travel": 0.09181,
+ "obj_final": [
+  -0.03591,
+  0.05597,
+  0.83493
+ ],
+ "obj_start": [
+  0.05141,
+  0.02761,
+  0.83493
+ ],
+ "obj_lift": 0.12326,
+ "max_obj_step": 0.02819,
+ "max_track": 0.03346,
+ "finite": true,
+ "state_min": -2.90952,
+ "state_max": 2.29673,
+ "eef_max_step": 0.03132,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00542,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00348,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

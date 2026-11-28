@@ -1,0 +1,116 @@
+{
+ "seed": 2874,
+ "asset_id": "reagent_dispenser",
+ "name_en": "reagent_dispenser",
+ "name_zh": "试剂分装系统",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002874",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6f26ab1ff925f357a610ad4c21a484e4599c3a211d3390e3442cf2b9ca898ff9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.332,
+   0.1237,
+   0.8
+  ],
+  "main_yaw": 1.1926,
+  "main_scale": 0.35874,
+  "bg": [
+   {
+    "id": "audiology_test_system",
+    "x": -0.2236,
+    "y": -0.2271,
+    "z": 0.8,
+    "yaw": 0.4692,
+    "scale": 0.06137
+   },
+   {
+    "id": "simulation_localizer",
+    "x": -0.1574,
+    "y": -0.1125,
+    "z": 0.8,
+    "yaw": -0.1184,
+    "scale": 0.07817
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45822,
+   -0.65745,
+   2.01581
+  ],
+  "quat": [
+   0.9174,
+   0.30432,
+   0.08074,
+   0.2434
+  ],
+  "fovy": 38.059,
+  "azimuth": -1.0521,
+  "elevation": 0.7195,
+  "distance": 1.1294
+ },
+ "obj_src": [
+  0.1384,
+  0.1069,
+  0.835
+ ],
+ "obj_dst": [
+  0.042,
+  0.121,
+  0.835
+ ],
+ "obj_travel": 0.09414,
+ "obj_final": [
+  0.04541,
+  0.12149,
+  0.83493
+ ],
+ "obj_start": [
+  0.13841,
+  0.10691,
+  0.83493
+ ],
+ "obj_lift": 0.10043,
+ "max_obj_step": 0.02237,
+ "max_track": 0.03202,
+ "finite": true,
+ "state_min": -2.46071,
+ "state_max": 0.02863,
+ "eef_max_step": 0.02519,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00345,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00411,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

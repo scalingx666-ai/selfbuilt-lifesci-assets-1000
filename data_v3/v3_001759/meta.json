@@ -1,0 +1,116 @@
+{
+ "seed": 1759,
+ "asset_id": "fluorescence_spectrometer",
+ "name_en": "fluorescence_spectrometer",
+ "name_zh": "荧光光谱仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001759",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "52fd51f6b1d58398eec48335c07a18f89982e36bb775c3996ffb8812ec7a70a1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1752,
+   -0.0811,
+   0.8
+  ],
+  "main_yaw": -0.3585,
+  "main_scale": 0.10604,
+  "bg": [
+   {
+    "id": "fan_filter_unit",
+    "x": -0.2216,
+    "y": -0.2167,
+    "z": 0.8,
+    "yaw": 2.9418,
+    "scale": 0.06329
+   },
+   {
+    "id": "portable_food_safety_test_kit",
+    "x": -0.3796,
+    "y": 0.0252,
+    "z": 0.8,
+    "yaw": 3.057,
+    "scale": 0.28961
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.51648,
+   -0.33098,
+   1.64091
+  ],
+  "quat": [
+   0.83382,
+   0.26811,
+   0.14771,
+   0.4594
+  ],
+  "fovy": 47.588,
+  "azimuth": -0.5636,
+  "elevation": 0.7432,
+  "distance": 0.7266
+ },
+ "obj_src": [
+  0.1379,
+  -0.0262,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0057,
+  -0.1022,
+  0.835
+ ],
+ "obj_travel": 0.16401,
+ "obj_final": [
+  -0.00544,
+  -0.10588,
+  0.83493
+ ],
+ "obj_start": [
+  0.13791,
+  -0.0262,
+  0.83493
+ ],
+ "obj_lift": 0.10257,
+ "max_obj_step": 0.02315,
+ "max_track": 0.03071,
+ "finite": true,
+ "state_min": -2.39942,
+ "state_max": 0.58069,
+ "eef_max_step": 0.02531,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00369,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00553,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

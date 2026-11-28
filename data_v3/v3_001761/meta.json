@@ -1,0 +1,113 @@
+{
+ "seed": 1761,
+ "asset_id": "ultrasound_diagnostic_system",
+ "name_en": "ultrasound_diagnostic_system",
+ "name_zh": "超声诊断仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001761",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "46d93bc74930427588667212652147a60af123bebb365750d6f17d87afb4655c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1959,
+   0.0932,
+   0.8
+  ],
+  "main_yaw": 0.8254,
+  "main_scale": 0.14026,
+  "bg": [
+   {
+    "id": "lead_apron_skirt",
+    "x": -0.2116,
+    "y": -0.2338,
+    "z": 0.8,
+    "yaw": 0.9309,
+    "scale": 0.26027
+   },
+   {
+    "id": "burette",
+    "x": -0.2852,
+    "y": -0.0845,
+    "z": 0.7928,
+    "yaw": -0.7209,
+    "scale": 0.71641
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.45951,
+   0.42218,
+   1.34203
+  ],
+  "quat": [
+   0.32376,
+   0.17373,
+   0.43976,
+   0.81952
+  ],
+  "fovy": 54.543,
+  "azimuth": 0.8183,
+  "elevation": 0.2898,
+  "distance": 0.654
+ },
+ "obj_src": [
+  0.1277,
+  -0.0992,
+  0.835
+ ],
+ "obj_dst": [
+  -0.022,
+  -0.1352,
+  0.835
+ ],
+ "obj_travel": 0.15343,
+ "obj_final": [
+  -0.02137,
+  -0.13558,
+  0.83494
+ ],
+ "obj_start": [
+  0.12768,
+  -0.09919,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02938,
+ "finite": true,
+ "state_min": -2.05417,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00073,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

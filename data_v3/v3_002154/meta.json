@@ -1,0 +1,116 @@
+{
+ "seed": 2154,
+ "asset_id": "co2_sensor",
+ "name_en": "co2_sensor",
+ "name_zh": "二氧化碳传感器",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002154",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "44ddad90d4b8d762cc996f68995295ba88b53dc23e44d3629a2a78b94b2e54fd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2653,
+   -0.1418,
+   0.7876
+  ],
+  "main_yaw": -0.6919,
+  "main_scale": 1.2429,
+  "bg": [
+   {
+    "id": "water_sampler",
+    "x": -0.2876,
+    "y": 0.1023,
+    "z": 0.8,
+    "yaw": -0.9199,
+    "scale": 0.62222
+   },
+   {
+    "id": "focused_ultrasound_therapy_system",
+    "x": -0.2165,
+    "y": 0.2229,
+    "z": 0.8,
+    "yaw": -1.1437,
+    "scale": 0.07348
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.54368,
+   0.50309,
+   1.61632
+  ],
+  "quat": [
+   0.34749,
+   0.14697,
+   0.36075,
+   0.85294
+  ],
+  "fovy": 44.539,
+  "azimuth": 0.7971,
+  "elevation": 0.5167,
+  "distance": 0.8583
+ },
+ "obj_src": [
+  0.0888,
+  -0.0273,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0348,
+  0.0385,
+  0.835
+ ],
+ "obj_travel": 0.13642,
+ "obj_final": [
+  -0.0305,
+  0.03886,
+  0.83493
+ ],
+ "obj_start": [
+  0.08881,
+  -0.02729,
+  0.83493
+ ],
+ "obj_lift": 0.12204,
+ "max_obj_step": 0.02708,
+ "max_track": 0.03538,
+ "finite": true,
+ "state_min": -2.20843,
+ "state_max": 0.63753,
+ "eef_max_step": 0.03131,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00431,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00281,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2334,
+ "asset_id": "diaphragm_vacuum_pump",
+ "name_en": "diaphragm_vacuum_pump",
+ "name_zh": "隔膜真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002334",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f9ed67c009531a38b82e3bfea954f00777d51b1a11bd02559cf12c175ba61ca5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3407,
+   0.1335,
+   0.8
+  ],
+  "main_yaw": 1.7812,
+  "main_scale": 0.54648,
+  "bg": [
+   {
+    "id": "thermal_pain_test_instrument",
+    "x": -0.3398,
+    "y": -0.2053,
+    "z": 0.8,
+    "yaw": -1.8219,
+    "scale": 0.15469
+   },
+   {
+    "id": "sound_insulation_test_system",
+    "x": -0.1416,
+    "y": -0.207,
+    "z": 0.8,
+    "yaw": 0.4245,
+    "scale": 0.11103
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.03723,
+   -0.32876,
+   1.5347
+  ],
+  "quat": [
+   0.70199,
+   0.39244,
+   0.29,
+   0.51875
+  ],
+  "fovy": 41.992,
+  "azimuth": -0.298,
+  "elevation": 0.2485,
+  "distance": 1.0943
+ },
+ "obj_src": [
+  0.1405,
+  -0.0826,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0067,
+  -0.1363,
+  0.835
+ ],
+ "obj_travel": 0.15402,
+ "obj_final": [
+  -0.0038,
+  -0.13646,
+  0.83504
+ ],
+ "obj_start": [
+  0.1405,
+  -0.08261,
+  0.83493
+ ],
+ "obj_lift": 0.10363,
+ "max_obj_step": 0.02236,
+ "max_track": 0.03041,
+ "finite": true,
+ "state_min": -3.06707,
+ "state_max": 2.34039,
+ "eef_max_step": 0.02669,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00291,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00363,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

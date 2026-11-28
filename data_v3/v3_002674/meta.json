@@ -1,0 +1,116 @@
+{
+ "seed": 2674,
+ "asset_id": "immunoturbidimetry_analyzer",
+ "name_en": "immunoturbidimetry_analyzer",
+ "name_zh": "免疫浊度分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002674",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ec8db17970ec9b5ceb544415e9703aa5838a8660ad85f38177bc97679a7b599b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3794,
+   0.0442,
+   0.8
+  ],
+  "main_yaw": 1.041,
+  "main_scale": 0.27334,
+  "bg": [
+   {
+    "id": "turbidimeter",
+    "x": -0.2148,
+    "y": -0.1214,
+    "z": 0.8,
+    "yaw": -0.9082,
+    "scale": 0.23028
+   },
+   {
+    "id": "specimen_weighing_station",
+    "x": -0.1529,
+    "y": 0.1694,
+    "z": 0.8,
+    "yaw": 2.75,
+    "scale": 0.1047
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72682,
+   0.53671,
+   1.49099
+  ],
+  "quat": [
+   -0.39754,
+   -0.20664,
+   0.41232,
+   0.79325
+  ],
+  "fovy": 48.308,
+  "azimuth": 2.4999,
+  "elevation": 0.3216,
+  "distance": 0.9447
+ },
+ "obj_src": [
+  0.0833,
+  -0.0429,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0391,
+  -0.0169,
+  0.835
+ ],
+ "obj_travel": 0.12234,
+ "obj_final": [
+  -0.03632,
+  -0.01723,
+  0.83493
+ ],
+ "obj_start": [
+  0.08331,
+  -0.04289,
+  0.83493
+ ],
+ "obj_lift": 0.10247,
+ "max_obj_step": 0.0234,
+ "max_track": 0.02891,
+ "finite": true,
+ "state_min": -2.09004,
+ "state_max": 1.57843,
+ "eef_max_step": 0.02643,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0028,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00323,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

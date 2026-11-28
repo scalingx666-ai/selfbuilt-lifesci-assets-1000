@@ -1,0 +1,116 @@
+{
+ "seed": 2549,
+ "asset_id": "window_thermal_performance_tester",
+ "name_en": "window_thermal_performance_tester",
+ "name_zh": "门窗保温性能现场检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002549",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2b845576f862c9d5f3fdd107854df9f17947734b4b017ed74fb78d0f453a6b12",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2402,
+   0.0322,
+   0.8
+  ],
+  "main_yaw": 2.2783,
+  "main_scale": 0.35929,
+  "bg": [
+   {
+    "id": "universal_testing_machine",
+    "x": -0.3967,
+    "y": 0.159,
+    "z": 0.8,
+    "yaw": -1.6078,
+    "scale": 0.10654
+   },
+   {
+    "id": "image_acquisition_workstation",
+    "x": -0.1876,
+    "y": -0.1718,
+    "z": 0.8,
+    "yaw": -1.3109,
+    "scale": 0.19186
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56567,
+   -0.12788,
+   1.62512
+  ],
+  "quat": [
+   0.77637,
+   0.25117,
+   0.17794,
+   0.55001
+  ],
+  "fovy": 50.96,
+  "azimuth": -0.3381,
+  "elevation": 0.7385,
+  "distance": 0.7425
+ },
+ "obj_src": [
+  0.1308,
+  0.1184,
+  0.835
+ ],
+ "obj_dst": [
+  0.0002,
+  0.0755,
+  0.835
+ ],
+ "obj_travel": 0.13807,
+ "obj_final": [
+  0.00029,
+  0.07336,
+  0.83494
+ ],
+ "obj_start": [
+  0.1308,
+  0.11841,
+  0.83493
+ ],
+ "obj_lift": 0.10138,
+ "max_obj_step": 0.02375,
+ "max_track": 0.02689,
+ "finite": true,
+ "state_min": -2.39959,
+ "state_max": 3.09209,
+ "eef_max_step": 0.02533,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00214,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00424,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

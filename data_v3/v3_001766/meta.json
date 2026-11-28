@@ -1,0 +1,113 @@
+{
+ "seed": 1766,
+ "asset_id": "universal_testing_machine",
+ "name_en": "universal_testing_machine",
+ "name_zh": "万能试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "path": "v3_001766",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "339c7daaeed22371265b595a7740dde48a5005d1b66989f4eb99a9f19d0093f7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2354,
+   0.0766,
+   0.8
+  ],
+  "main_yaw": -1.4009,
+  "main_scale": 0.15981,
+  "bg": [
+   {
+    "id": "drop_test_machine",
+    "x": -0.389,
+    "y": 0.0328,
+    "z": 0.8,
+    "yaw": -0.6204,
+    "scale": 0.09845
+   },
+   {
+    "id": "immunoturbidimetry_analyzer",
+    "x": -0.241,
+    "y": -0.2315,
+    "z": 0.8,
+    "yaw": -0.1763,
+    "scale": 0.1489
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.40642,
+   -0.24317,
+   1.41119
+  ],
+  "quat": [
+   0.82811,
+   0.35939,
+   -0.17127,
+   -0.39463
+  ],
+  "fovy": 54.814,
+  "azimuth": -2.4602,
+  "elevation": 0.4934,
+  "distance": 0.5888
+ },
+ "obj_src": [
+  0.0497,
+  0.1111,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0438,
+  0.1462,
+  0.835
+ ],
+ "obj_travel": 0.10065,
+ "obj_final": [
+  -0.04452,
+  0.14653,
+  0.83494
+ ],
+ "obj_start": [
+  0.04969,
+  0.11111,
+  0.83493
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.02082,
+ "max_track": 0.05078,
+ "finite": true,
+ "state_min": -0.19871,
+ "state_max": 2.09651,
+ "eef_max_step": 0.02081,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0008,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

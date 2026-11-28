@@ -1,0 +1,116 @@
+{
+ "seed": 2809,
+ "asset_id": "audiology_test_system",
+ "name_en": "audiology_test_system",
+ "name_zh": "听力学检查设备",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002809",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1dc6dfa63758b6a6156e1f7c2c925f83c7be4baca868a61bc319ef200a69ec08",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3711,
+   -0.0001,
+   0.8
+  ],
+  "main_yaw": 2.4806,
+  "main_scale": 0.09206,
+  "bg": [
+   {
+    "id": "magnetic_bead_purifier",
+    "x": -0.2909,
+    "y": -0.1636,
+    "z": 0.8,
+    "yaw": 2.6555,
+    "scale": 0.21186
+   },
+   {
+    "id": "cold_chain_validation_system",
+    "x": -0.1919,
+    "y": 0.1551,
+    "z": 0.8,
+    "yaw": 2.756,
+    "scale": 0.07981
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.80107,
+   -0.17054,
+   1.58282
+  ],
+  "quat": [
+   0.70962,
+   0.33368,
+   0.26406,
+   0.56157
+  ],
+  "fovy": 51.469,
+  "azimuth": -0.2319,
+  "elevation": 0.4188,
+  "distance": 0.909
+ },
+ "obj_src": [
+  0.0794,
+  0.043,
+  0.835
+ ],
+ "obj_dst": [
+  -0.037,
+  0.073,
+  0.835
+ ],
+ "obj_travel": 0.11748,
+ "obj_final": [
+  -0.03463,
+  0.07125,
+  0.83493
+ ],
+ "obj_start": [
+  0.07941,
+  0.043,
+  0.83493
+ ],
+ "obj_lift": 0.10314,
+ "max_obj_step": 0.02418,
+ "max_track": 0.02792,
+ "finite": true,
+ "state_min": -1.80946,
+ "state_max": 0.07427,
+ "eef_max_step": 0.02645,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00295,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00237,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2579,
+ "asset_id": "nucleic_acid_magnet_rack",
+ "name_en": "nucleic_acid_magnet_rack",
+ "name_zh": "核酸提取磁珠架",
+ "archetype": "rack",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002579",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "991ed064164676e4b9d9a045b1d5f2a6e61bfa9ced7163d2359f7b2f39c294ad",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3197,
+   0.151,
+   0.8
+  ],
+  "main_yaw": -3.1193,
+  "main_scale": 0.349,
+  "bg": [
+   {
+    "id": "dehydrator",
+    "x": -0.2508,
+    "y": -0.201,
+    "z": 0.8,
+    "yaw": -2.9126,
+    "scale": 0.06678
+   },
+   {
+    "id": "vitamin_d_analyzer",
+    "x": -0.2137,
+    "y": -0.0436,
+    "z": 0.8,
+    "yaw": -1.2764,
+    "scale": 0.15206
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.15403,
+   -0.75073,
+   1.68084
+  ],
+  "quat": [
+   0.91874,
+   0.37541,
+   -0.04629,
+   -0.11329
+  ],
+  "fovy": 49.223,
+  "azimuth": -1.8162,
+  "elevation": 0.5473,
+  "distance": 0.9223
+ },
+ "obj_src": [
+  0.1414,
+  0.0095,
+  0.835
+ ],
+ "obj_dst": [
+  0.0274,
+  -0.0654,
+  0.835
+ ],
+ "obj_travel": 0.13364,
+ "obj_final": [
+  0.03103,
+  -0.06585,
+  0.83493
+ ],
+ "obj_start": [
+  0.14141,
+  0.00948,
+  0.83493
+ ],
+ "obj_lift": 0.09902,
+ "max_obj_step": 0.02157,
+ "max_track": 0.03081,
+ "finite": true,
+ "state_min": -2.55359,
+ "state_max": 3.04053,
+ "eef_max_step": 0.02467,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00365,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0042,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

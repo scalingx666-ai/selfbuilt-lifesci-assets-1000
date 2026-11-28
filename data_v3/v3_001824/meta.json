@@ -1,0 +1,116 @@
+{
+ "seed": 1824,
+ "asset_id": "window_thermal_performance_tester",
+ "name_en": "window_thermal_performance_tester",
+ "name_zh": "门窗保温性能现场检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001824",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c5fe8a917273dce4782cdf2c5a9811662176a77bdfee5bc8b247ca7371cd6f32",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2755,
+   -0.1693,
+   0.8
+  ],
+  "main_yaw": -0.214,
+  "main_scale": 0.38185,
+  "bg": [
+   {
+    "id": "water_storage_tank",
+    "x": -0.2266,
+    "y": 0.1244,
+    "z": 0.8,
+    "yaw": -0.0,
+    "scale": 0.11295
+   },
+   {
+    "id": "pharma_purified_water_system",
+    "x": -0.3338,
+    "y": 0.0791,
+    "z": 0.8,
+    "yaw": 0.4817,
+    "scale": 0.10532
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.97495,
+   -0.16053,
+   1.55262
+  ],
+  "quat": [
+   0.65966,
+   0.35438,
+   -0.31366,
+   -0.58385
+  ],
+  "fovy": 42.808,
+  "azimuth": -3.0198,
+  "elevation": 0.2887,
+  "distance": 1.0805
+ },
+ "obj_src": [
+  0.1438,
+  -0.0038,
+  0.835
+ ],
+ "obj_dst": [
+  0.0445,
+  -0.0152,
+  0.835
+ ],
+ "obj_travel": 0.10016,
+ "obj_final": [
+  0.04496,
+  -0.01994,
+  0.83493
+ ],
+ "obj_start": [
+  0.14381,
+  -0.00381,
+  0.83493
+ ],
+ "obj_lift": 0.11999,
+ "max_obj_step": 0.02539,
+ "max_track": 0.03612,
+ "finite": true,
+ "state_min": -2.60306,
+ "state_max": 2.58731,
+ "eef_max_step": 0.02934,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00476,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00376,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 1751,
+ "asset_id": "pharma_purified_water_system",
+ "name_en": "pharma_purified_water_system",
+ "name_zh": "纯化水注射用水系统",
+ "archetype": "water_system",
+ "robot_kind": "arm_scara",
+ "path": "v3_001751",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "11c57c0e4b1ac39ab319f72e9f7d437f28e41da782298dbdf61ccffbdad9f229",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2878,
+   0.056,
+   0.8
+  ],
+  "main_yaw": 0.2806,
+  "main_scale": 0.15797,
+  "bg": [
+   {
+    "id": "immunoturbidimetry_analyzer",
+    "x": -0.2415,
+    "y": -0.2276,
+    "z": 0.8,
+    "yaw": -0.9862,
+    "scale": 0.15829
+   },
+   {
+    "id": "smear_centrifuge",
+    "x": -0.1794,
+    "y": 0.225,
+    "z": 0.8,
+    "yaw": 1.2183,
+    "scale": 0.33413
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60001,
+   0.31558,
+   1.43102
+  ],
+  "quat": [
+   0.49808,
+   0.24526,
+   0.36742,
+   0.74617
+  ],
+  "fovy": 49.755,
+  "azimuth": 0.3936,
+  "elevation": 0.3746,
+  "distance": 0.7051
+ },
+ "obj_src": [
+  0.0809,
+  0.1105,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0322,
+  0.0891,
+  0.835
+ ],
+ "obj_travel": 0.11561,
+ "obj_final": [
+  -0.03254,
+  0.08835,
+  0.83493
+ ],
+ "obj_start": [
+  0.08093,
+  0.11048,
+  0.83494
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.02087,
+ "max_track": 0.08733,
+ "finite": true,
+ "state_min": -0.02067,
+ "state_max": 2.19847,
+ "eef_max_step": 0.02085,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00083,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

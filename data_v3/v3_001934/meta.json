@@ -1,0 +1,116 @@
+{
+ "seed": 1934,
+ "asset_id": "small_animal_live_imaging_system",
+ "name_en": "small_animal_live_imaging_system",
+ "name_zh": "小动物活体成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001934",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "752676297b2c25e07612f40e3d1f372b3dccd220eaad5a7e211dce82194391ae",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3458,
+   0.1521,
+   0.8
+  ],
+  "main_yaw": 1.9857,
+  "main_scale": 0.09204,
+  "bg": [
+   {
+    "id": "medical_low_temperature_freezer",
+    "x": -0.1399,
+    "y": -0.1756,
+    "z": 0.8,
+    "yaw": -1.2392,
+    "scale": 0.10504
+   },
+   {
+    "id": "metabolic_cage",
+    "x": -0.2371,
+    "y": -0.0367,
+    "z": 0.8,
+    "yaw": 2.5363,
+    "scale": 0.31993
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.65146,
+   0.28043,
+   1.76879
+  ],
+  "quat": [
+   0.56422,
+   0.1885,
+   0.2547,
+   0.7624
+  ],
+  "fovy": 52.964,
+  "azimuth": 0.2966,
+  "elevation": 0.714,
+  "distance": 0.8696
+ },
+ "obj_src": [
+  0.1266,
+  0.1217,
+  0.835
+ ],
+ "obj_dst": [
+  0.0111,
+  0.0707,
+  0.835
+ ],
+ "obj_travel": 0.12364,
+ "obj_final": [
+  0.0147,
+  0.06907,
+  0.83493
+ ],
+ "obj_start": [
+  0.12659,
+  0.12169,
+  0.83493
+ ],
+ "obj_lift": 0.10082,
+ "max_obj_step": 0.02231,
+ "max_track": 0.03053,
+ "finite": true,
+ "state_min": -2.25488,
+ "state_max": 1.97975,
+ "eef_max_step": 0.02527,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00396,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00341,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

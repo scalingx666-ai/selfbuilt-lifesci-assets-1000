@@ -1,0 +1,116 @@
+{
+ "seed": 2814,
+ "asset_id": "arthroscopy_system",
+ "name_en": "arthroscopy_system",
+ "name_zh": "关节镜系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002814",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "63741daf850d2e43ea2ec3531ffcc7959fea8d0a71afb92b24f7147a72d9386e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1862,
+   0.174,
+   0.8
+  ],
+  "main_yaw": -2.6964,
+  "main_scale": 0.12796,
+  "bg": [
+   {
+    "id": "liver_function_module",
+    "x": -0.3575,
+    "y": 0.231,
+    "z": 0.8,
+    "yaw": 0.6493,
+    "scale": 0.08533
+   },
+   {
+    "id": "protein_ultrasonic_homogenizer",
+    "x": -0.3394,
+    "y": 0.0255,
+    "z": 0.8,
+    "yaw": 0.5235,
+    "scale": 0.16662
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56728,
+   -0.0387,
+   1.4645
+  ],
+  "quat": [
+   0.68764,
+   0.31083,
+   -0.27027,
+   -0.59791
+  ],
+  "fovy": 51.452,
+  "azimuth": -3.0022,
+  "elevation": 0.4559,
+  "distance": 0.7207
+ },
+ "obj_src": [
+  0.1383,
+  0.0198,
+  0.835
+ ],
+ "obj_dst": [
+  0.042,
+  -0.0128,
+  0.835
+ ],
+ "obj_travel": 0.09678,
+ "obj_final": [
+  0.04646,
+  -0.01075,
+  0.83494
+ ],
+ "obj_start": [
+  0.1383,
+  0.01978,
+  0.83493
+ ],
+ "obj_lift": 0.09771,
+ "max_obj_step": 0.0206,
+ "max_track": 0.03108,
+ "finite": true,
+ "state_min": -2.39042,
+ "state_max": 0.68599,
+ "eef_max_step": 0.02407,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00491,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00314,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

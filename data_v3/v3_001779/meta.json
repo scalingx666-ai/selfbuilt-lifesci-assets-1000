@@ -1,0 +1,116 @@
+{
+ "seed": 1779,
+ "asset_id": "single_cell_suspension_prep_system",
+ "name_en": "single_cell_suspension_prep_system",
+ "name_zh": "单细胞悬液制备仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001779",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2ffc999dc460340994482c4a6aa151c2743e11018e884e1ef3177027f89a3ef5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2462,
+   0.2049,
+   0.8
+  ],
+  "main_yaw": 0.7485,
+  "main_scale": 0.37645,
+  "bg": [
+   {
+    "id": "stereotaxic_instrument",
+    "x": -0.1846,
+    "y": -0.1091,
+    "z": 0.8,
+    "yaw": 0.4996,
+    "scale": 0.15183
+   },
+   {
+    "id": "reference_glassware_set",
+    "x": -0.3583,
+    "y": -0.2284,
+    "z": 0.8,
+    "yaw": 1.8377,
+    "scale": 0.52507
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67896,
+   0.02495,
+   1.56301
+  ],
+  "quat": [
+   0.6508,
+   0.25155,
+   0.25828,
+   0.66819
+  ],
+  "fovy": 54.51,
+  "azimuth": 0.0264,
+  "elevation": 0.5955,
+  "distance": 0.7559
+ },
+ "obj_src": [
+  0.1355,
+  -0.0718,
+  0.835
+ ],
+ "obj_dst": [
+  0.0242,
+  -0.0879,
+  0.835
+ ],
+ "obj_travel": 0.11127,
+ "obj_final": [
+  0.02505,
+  -0.08539,
+  0.83494
+ ],
+ "obj_start": [
+  0.13549,
+  -0.07182,
+  0.83493
+ ],
+ "obj_lift": 0.14075,
+ "max_obj_step": 0.0311,
+ "max_track": 0.04291,
+ "finite": true,
+ "state_min": -3.00664,
+ "state_max": 2.52417,
+ "eef_max_step": 0.03523,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00265,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00291,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2064,
+ "asset_id": "formaldehyde_disinfection_cabinet",
+ "name_en": "formaldehyde_disinfection_cabinet",
+ "name_zh": "甲醛熏蒸消毒柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002064",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c8885439deeb7c791995ae256a1ab1898cbb2a7a1a891cc37da1de1fd0d4f5b2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.296,
+   0.0489,
+   0.8
+  ],
+  "main_yaw": 2.371,
+  "main_scale": 0.21198,
+  "bg": [
+   {
+    "id": "hand_wash_sink",
+    "x": -0.1432,
+    "y": 0.0164,
+    "z": 0.8,
+    "yaw": -2.7184,
+    "scale": 0.10448
+   },
+   {
+    "id": "magnetic_separation_plate",
+    "x": -0.2081,
+    "y": -0.1668,
+    "z": 0.8,
+    "yaw": 0.8313,
+    "scale": 0.21461
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67398,
+   0.44787,
+   1.36877
+  ],
+  "quat": [
+   0.39871,
+   0.22634,
+   0.43874,
+   0.77286
+  ],
+  "fovy": 49.068,
+  "azimuth": 0.6182,
+  "elevation": 0.2329,
+  "distance": 0.8157
+ },
+ "obj_src": [
+  0.1096,
+  -0.0781,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0048,
+  -0.0021,
+  0.835
+ ],
+ "obj_travel": 0.13397,
+ "obj_final": [
+  -0.00081,
+  -0.00221,
+  0.83493
+ ],
+ "obj_start": [
+  0.10958,
+  -0.07812,
+  0.83494
+ ],
+ "obj_lift": 0.10086,
+ "max_obj_step": 0.02225,
+ "max_track": 0.03059,
+ "finite": true,
+ "state_min": -2.32708,
+ "state_max": 0.81709,
+ "eef_max_step": 0.02559,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.004,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00398,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

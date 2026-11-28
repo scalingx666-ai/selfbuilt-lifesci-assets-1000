@@ -1,0 +1,113 @@
+{
+ "seed": 1736,
+ "asset_id": "rotary_vane_pump",
+ "name_en": "rotary_vane_pump",
+ "name_zh": "旋片式真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_scara",
+ "path": "v3_001736",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ea52f9057131f69b7ab8a47a7bc3671791ede2302a3787c60fd627f92c671df7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2661,
+   -0.0702,
+   0.8
+  ],
+  "main_yaw": -1.2162,
+  "main_scale": 0.48995,
+  "bg": [
+   {
+    "id": "deflection_measuring_device",
+    "x": -0.346,
+    "y": 0.1718,
+    "z": 0.8,
+    "yaw": 2.7025,
+    "scale": 0.14748
+   },
+   {
+    "id": "electric_sprayer",
+    "x": -0.189,
+    "y": 0.1072,
+    "z": 0.8,
+    "yaw": 0.9932,
+    "scale": 0.06118
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.15648,
+   0.51464,
+   1.53788
+  ],
+  "quat": [
+   -0.1451,
+   -0.05834,
+   0.36845,
+   0.9164
+  ],
+  "fovy": 49.459,
+  "azimuth": 1.8849,
+  "elevation": 0.5615,
+  "distance": 0.7172
+ },
+ "obj_src": [
+  0.1422,
+  -0.0869,
+  0.835
+ ],
+ "obj_dst": [
+  0.0331,
+  -0.0937,
+  0.835
+ ],
+ "obj_travel": 0.10928,
+ "obj_final": [
+  0.03317,
+  -0.09414,
+  0.83493
+ ],
+ "obj_start": [
+  0.14221,
+  -0.08691,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02071,
+ "max_track": 0.1546,
+ "finite": true,
+ "state_min": -2.09352,
+ "state_max": 1.37139,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00045,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

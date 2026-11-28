@@ -1,0 +1,116 @@
+{
+ "seed": 2609,
+ "asset_id": "explosion_proof_cabinet",
+ "name_en": "explosion_proof_cabinet",
+ "name_zh": "防爆柜",
+ "archetype": "cabinet",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002609",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "de323280ffcecb5745be1aec39192f97ec0df250918c038e61f9a515bfd5b715",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1946,
+   0.2051,
+   0.8
+  ],
+  "main_yaw": -2.7727,
+  "main_scale": 0.11307,
+  "bg": [
+   {
+    "id": "torque_balance",
+    "x": -0.1335,
+    "y": -0.2176,
+    "z": 0.8,
+    "yaw": -1.0258,
+    "scale": 0.56386
+   },
+   {
+    "id": "fluorescence_spectrometer",
+    "x": -0.3747,
+    "y": 0.0543,
+    "z": 0.8,
+    "yaw": 2.469,
+    "scale": 0.07069
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.31017,
+   0.60852,
+   1.53175
+  ],
+  "quat": [
+   0.23527,
+   0.08813,
+   0.33955,
+   0.90641
+  ],
+  "fovy": 52.231,
+  "azimuth": 1.0629,
+  "elevation": 0.6219,
+  "distance": 0.6828
+ },
+ "obj_src": [
+  0.0851,
+  0.1191,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0294,
+  0.1479,
+  0.835
+ ],
+ "obj_travel": 0.11528,
+ "obj_final": [
+  -0.02706,
+  0.14576,
+  0.83493
+ ],
+ "obj_start": [
+  0.0851,
+  0.11912,
+  0.83493
+ ],
+ "obj_lift": 0.10214,
+ "max_obj_step": 0.02336,
+ "max_track": 0.0303,
+ "finite": true,
+ "state_min": -2.14874,
+ "state_max": 2.39259,
+ "eef_max_step": 0.02668,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00317,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00332,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

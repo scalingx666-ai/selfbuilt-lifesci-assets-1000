@@ -1,0 +1,116 @@
+{
+ "seed": 1869,
+ "asset_id": "biacore_spr_analyzer",
+ "name_en": "biacore_spr_analyzer",
+ "name_zh": "Biacore 分子相互作用分析仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001869",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "41c9da6d8244d7099077d73d0d49c902c52b7a1f595ff88d4c04ae5ba61dc77b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2549,
+   -0.0786,
+   0.8
+  ],
+  "main_yaw": 2.8186,
+  "main_scale": 0.11274,
+  "bg": [
+   {
+    "id": "capsule_filling_machine",
+    "x": -0.2434,
+    "y": 0.1457,
+    "z": 0.8,
+    "yaw": -0.5701,
+    "scale": 0.19891
+   },
+   {
+    "id": "total_station",
+    "x": -0.3787,
+    "y": -0.238,
+    "z": 0.8,
+    "yaw": 1.161,
+    "scale": 0.14531
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.5018,
+   -0.51888,
+   1.53777
+  ],
+  "quat": [
+   0.84649,
+   0.36112,
+   0.15351,
+   0.35985
+  ],
+  "fovy": 47.935,
+  "azimuth": -0.7669,
+  "elevation": 0.5089,
+  "distance": 0.7677
+ },
+ "obj_src": [
+  0.0725,
+  -0.0684,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0415,
+  -0.0368,
+  0.835
+ ],
+ "obj_travel": 0.11513,
+ "obj_final": [
+  -0.03823,
+  -0.03696,
+  0.83493
+ ],
+ "obj_start": [
+  0.07252,
+  -0.06839,
+  0.83493
+ ],
+ "obj_lift": 0.10041,
+ "max_obj_step": 0.02207,
+ "max_track": 0.02823,
+ "finite": true,
+ "state_min": -2.83138,
+ "state_max": 2.399,
+ "eef_max_step": 0.02579,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00327,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00402,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

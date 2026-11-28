@@ -1,0 +1,116 @@
+{
+ "seed": 2459,
+ "asset_id": "radiographic_flaw_detector",
+ "name_en": "radiographic_flaw_detector",
+ "name_zh": "射线探伤机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002459",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b5d82fbc547c0c90f019c450e21bb7670ae9c893f484f1077d280daa57e13d15",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3445,
+   0.0765,
+   0.8
+  ],
+  "main_yaw": -1.4763,
+  "main_scale": 0.09699,
+  "bg": [
+   {
+    "id": "colony_counter",
+    "x": -0.188,
+    "y": 0.2252,
+    "z": 0.8,
+    "yaw": -2.1854,
+    "scale": 0.19906
+   },
+   {
+    "id": "orbital_shaker",
+    "x": -0.2274,
+    "y": -0.2228,
+    "z": 0.8,
+    "yaw": 2.2468,
+    "scale": 0.17109
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.45577,
+   0.77171,
+   1.69301
+  ],
+  "quat": [
+   -0.24797,
+   -0.1133,
+   0.39986,
+   0.87509
+  ],
+  "fovy": 44.318,
+  "azimuth": 2.123,
+  "elevation": 0.4458,
+  "distance": 1.0216
+ },
+ "obj_src": [
+  0.1261,
+  -0.1288,
+  0.835
+ ],
+ "obj_dst": [
+  0.0295,
+  -0.0438,
+  0.835
+ ],
+ "obj_travel": 0.12978,
+ "obj_final": [
+  0.02951,
+  -0.04213,
+  0.83494
+ ],
+ "obj_start": [
+  0.1261,
+  -0.12881,
+  0.83493
+ ],
+ "obj_lift": 0.10213,
+ "max_obj_step": 0.02467,
+ "max_track": 0.0274,
+ "finite": true,
+ "state_min": -2.39957,
+ "state_max": 0.66543,
+ "eef_max_step": 0.02493,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00167,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00448,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

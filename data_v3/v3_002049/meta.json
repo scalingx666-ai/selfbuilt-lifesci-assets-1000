@@ -1,0 +1,116 @@
+{
+ "seed": 2049,
+ "asset_id": "immune_cell_selection_magnet",
+ "name_en": "immune_cell_selection_magnet",
+ "name_zh": "免疫细胞分选磁架",
+ "archetype": "rack",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002049",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "58e17eef052f3c4d984d6707e1e84be3c436db12babf78b4376a2ff70d87f4a7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2995,
+   -0.202,
+   0.8
+  ],
+  "main_yaw": -0.3879,
+  "main_scale": 0.38884,
+  "bg": [
+   {
+    "id": "pet_mr_scanner",
+    "x": -0.2489,
+    "y": 0.229,
+    "z": 0.8,
+    "yaw": -0.5793,
+    "scale": 0.12473
+   },
+   {
+    "id": "arthroscopy_system",
+    "x": -0.1928,
+    "y": 0.0043,
+    "z": 0.8,
+    "yaw": -2.5469,
+    "scale": 0.08531
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.48447,
+   0.24562,
+   1.59936
+  ],
+  "quat": [
+   -0.46817,
+   -0.15999,
+   0.28102,
+   0.82234
+  ],
+  "fovy": 54.234,
+  "azimuth": 2.6059,
+  "elevation": 0.6963,
+  "distance": 0.7442
+ },
+ "obj_src": [
+  0.073,
+  -0.0056,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0476,
+  -0.023,
+  0.835
+ ],
+ "obj_travel": 0.11882,
+ "obj_final": [
+  -0.04466,
+  -0.02222,
+  0.83494
+ ],
+ "obj_start": [
+  0.07299,
+  -0.0056,
+  0.83493
+ ],
+ "obj_lift": 0.10234,
+ "max_obj_step": 0.02326,
+ "max_track": 0.02907,
+ "finite": true,
+ "state_min": -2.66246,
+ "state_max": 2.19072,
+ "eef_max_step": 0.02657,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00304,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00353,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

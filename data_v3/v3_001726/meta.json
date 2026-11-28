@@ -1,0 +1,113 @@
+{
+ "seed": 1726,
+ "asset_id": "culture_flask",
+ "name_en": "culture_flask",
+ "name_zh": "培养瓶",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "path": "v3_001726",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c330609f4d3023a4865334f2a4b557070661a5e858709a9c5f99c45badaaf2c8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2874,
+   0.0793,
+   0.8
+  ],
+  "main_yaw": -2.5284,
+  "main_scale": 1.50557,
+  "bg": [
+   {
+    "id": "smoke_sampler",
+    "x": -0.3767,
+    "y": -0.2107,
+    "z": 0.8,
+    "yaw": 1.7969,
+    "scale": 0.62222
+   },
+   {
+    "id": "reference_glassware_set",
+    "x": -0.2053,
+    "y": -0.2162,
+    "z": 0.8,
+    "yaw": -1.3136,
+    "scale": 0.57717
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.283,
+   -0.40653,
+   1.53921
+  ],
+  "quat": [
+   0.90962,
+   0.31408,
+   -0.08875,
+   -0.25703
+  ],
+  "fovy": 48.621,
+  "azimuth": -2.1216,
+  "elevation": 0.6882,
+  "distance": 0.653
+ },
+ "obj_src": [
+  0.0445,
+  -0.0325,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0483,
+  0.0461,
+  0.835
+ ],
+ "obj_travel": 0.12217,
+ "obj_final": [
+  -0.04897,
+  0.04615,
+  0.83493
+ ],
+ "obj_start": [
+  0.04451,
+  -0.03251,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02955,
+ "finite": true,
+ "state_min": -2.69436,
+ "state_max": 0.92739,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00067,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

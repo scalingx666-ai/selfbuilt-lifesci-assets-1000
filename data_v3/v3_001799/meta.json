@@ -1,0 +1,116 @@
+{
+ "seed": 1799,
+ "asset_id": "electric_sprayer",
+ "name_en": "electric_sprayer",
+ "name_zh": "电动喷雾器",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001799",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "84cba2dd92e984d8fff6689e6bc48b5ed49173121eaf640eca0f0487b19ca3c0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2324,
+   -0.1971,
+   0.8
+  ],
+  "main_yaw": -0.2436,
+  "main_scale": 0.09177,
+  "bg": [
+   {
+    "id": "ultracentrifuge",
+    "x": -0.3749,
+    "y": 0.199,
+    "z": 0.8,
+    "yaw": 2.3842,
+    "scale": 0.40897
+   },
+   {
+    "id": "membrane_filtration_system",
+    "x": -0.1494,
+    "y": 0.1859,
+    "z": 0.8,
+    "yaw": -1.3859,
+    "scale": 0.15517
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60965,
+   0.27458,
+   1.77024
+  ],
+  "quat": [
+   0.5057,
+   0.16622,
+   0.26434,
+   0.80422
+  ],
+  "fovy": 45.466,
+  "azimuth": 0.4481,
+  "elevation": 0.7265,
+  "distance": 0.8629
+ },
+ "obj_src": [
+  0.0807,
+  0.1296,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0351,
+  0.088,
+  0.835
+ ],
+ "obj_travel": 0.11965,
+ "obj_final": [
+  -0.03099,
+  0.08669,
+  0.83493
+ ],
+ "obj_start": [
+  0.0807,
+  0.12961,
+  0.83493
+ ],
+ "obj_lift": 0.12517,
+ "max_obj_step": 0.0297,
+ "max_track": 0.03257,
+ "finite": true,
+ "state_min": -1.37882,
+ "state_max": 3.03942,
+ "eef_max_step": 0.03182,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00432,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00406,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

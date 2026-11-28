@@ -1,0 +1,114 @@
+{
+ "seed": 1677,
+ "asset_id": "spray_dryer",
+ "name_en": "spray_dryer",
+ "name_zh": "喷雾干燥机",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001677",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "05b9f9253d41e509a65889a2231e24c7bb1a883028a5b988c5faa961be5315e4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2794,
+   0.1487,
+   0.8
+  ],
+  "main_yaw": 1.9561,
+  "main_scale": 0.12362,
+  "bg": [
+   {
+    "id": "deflection_measuring_device",
+    "x": -0.3992,
+    "y": -0.1164,
+    "z": 0.8,
+    "yaw": 2.5505,
+    "scale": 0.12744
+   },
+   {
+    "id": "orbital_shaker",
+    "x": -0.2478,
+    "y": -0.0174,
+    "z": 0.8,
+    "yaw": -1.4387,
+    "scale": 0.20044
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.54601,
+   -0.52966,
+   1.41449
+  ],
+  "quat": [
+   0.82174,
+   0.44529,
+   0.16943,
+   0.31267
+  ],
+  "fovy": 45.911,
+  "azimuth": -0.8436,
+  "elevation": 0.28,
+  "distance": 0.8293
+ },
+ "obj_src": [
+  0.069,
+  0.0563,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0249,
+  0.0347,
+  0.835
+ ],
+ "obj_travel": 0.09985,
+ "obj_final": [
+  -0.02893,
+  0.03682,
+  0.8351
+ ],
+ "obj_start": [
+  0.06899,
+  0.05632,
+  0.83493
+ ],
+ "obj_lift": 0.11747,
+ "max_obj_step": 0.02564,
+ "max_track": 0.03536,
+ "finite": true,
+ "state_min": -2.3675,
+ "state_max": 3.10009,
+ "eef_max_step": 0.03026,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00456,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00359,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

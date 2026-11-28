@@ -1,0 +1,113 @@
+{
+ "seed": 1741,
+ "asset_id": "impact_test_table",
+ "name_en": "impact_test_table",
+ "name_zh": "冲击试验台",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_scara",
+ "path": "v3_001741",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "560633b2dfbae358667554dd62b39e2d246d44ccc7ffc46bd8dc2f5e3fd6cc53",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2338,
+   0.1934,
+   0.8
+  ],
+  "main_yaw": -2.9722,
+  "main_scale": 0.15719,
+  "bg": [
+   {
+    "id": "ocular_biometer",
+    "x": -0.3747,
+    "y": -0.1985,
+    "z": 0.8,
+    "yaw": 1.7038,
+    "scale": 0.23364
+   },
+   {
+    "id": "electrolyte_analyzer",
+    "x": -0.1722,
+    "y": -0.0992,
+    "z": 0.8,
+    "yaw": -0.0944,
+    "scale": 0.1913
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.5487,
+   -0.41859,
+   1.56875
+  ],
+  "quat": [
+   0.82998,
+   0.3769,
+   0.17002,
+   0.3744
+  ],
+  "fovy": 40.247,
+  "azimuth": -0.7233,
+  "elevation": 0.4516,
+  "distance": 0.817
+ },
+ "obj_src": [
+  0.0509,
+  0.078,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0416,
+  0.0003,
+  0.835
+ ],
+ "obj_travel": 0.12086,
+ "obj_final": [
+  -0.0416,
+  0.00022,
+  0.83493
+ ],
+ "obj_start": [
+  0.05091,
+  0.078,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02072,
+ "max_track": 0.02636,
+ "finite": true,
+ "state_min": -0.16196,
+ "state_max": 2.38297,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 8e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

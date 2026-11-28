@@ -1,0 +1,113 @@
+{
+ "seed": 1676,
+ "asset_id": "impact_echo_device",
+ "name_en": "impact_echo_device",
+ "name_zh": "冲击回波仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001676",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d3327eba86de05cef1e3d4530767c856a2d3c4af74b11fa216d4df2fb5692542",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2443,
+   0.044,
+   0.8
+  ],
+  "main_yaw": -1.2419,
+  "main_scale": 0.34482,
+  "bg": [
+   {
+    "id": "tcid50_micromanipulator",
+    "x": -0.3822,
+    "y": -0.2347,
+    "z": 0.8,
+    "yaw": 2.6272,
+    "scale": 0.25353
+   },
+   {
+    "id": "guardrail_testing_system",
+    "x": -0.197,
+    "y": -0.125,
+    "z": 0.8,
+    "yaw": 0.4816,
+    "scale": 0.07598
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.33306,
+   -0.3732,
+   1.28907
+  ],
+  "quat": [
+   0.83988,
+   0.43475,
+   0.14938,
+   0.28858
+  ],
+  "fovy": 54.441,
+  "azimuth": -0.9089,
+  "elevation": 0.3257,
+  "distance": 0.579
+ },
+ "obj_src": [
+  0.0628,
+  0.0656,
+  0.835
+ ],
+ "obj_dst": [
+  -0.05,
+  0.1285,
+  0.835
+ ],
+ "obj_travel": 0.12963,
+ "obj_final": [
+  -0.05052,
+  0.12856,
+  0.83493
+ ],
+ "obj_start": [
+  0.0628,
+  0.06561,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02073,
+ "max_track": 0.03007,
+ "finite": true,
+ "state_min": -0.02084,
+ "state_max": 2.13684,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00053,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

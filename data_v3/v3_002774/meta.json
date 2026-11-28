@@ -1,0 +1,116 @@
+{
+ "seed": 2774,
+ "asset_id": "immune_cell_selection_magnet",
+ "name_en": "immune_cell_selection_magnet",
+ "name_zh": "免疫细胞分选磁架",
+ "archetype": "rack",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002774",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1e407f6ea138e3eb55b9c93ea9799232976b597806ce8f7b3291b333874aff35",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3244,
+   -0.1385,
+   0.8
+  ],
+  "main_yaw": 0.1343,
+  "main_scale": 0.38773,
+  "bg": [
+   {
+    "id": "gradient_diffusion_disk",
+    "x": -0.1548,
+    "y": 0.1928,
+    "z": 0.8,
+    "yaw": 2.3522,
+    "scale": 0.48035
+   },
+   {
+    "id": "nuclear_density_gauge",
+    "x": -0.3131,
+    "y": 0.1176,
+    "z": 0.7906,
+    "yaw": 1.4312,
+    "scale": 0.94213
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.79169,
+   0.03992,
+   1.9394
+  ],
+  "quat": [
+   0.65324,
+   0.21282,
+   -0.22509,
+   -0.69088
+  ],
+  "fovy": 38.097,
+  "azimuth": 3.0856,
+  "elevation": 0.7332,
+  "distance": 1.0575
+ },
+ "obj_src": [
+  0.043,
+  0.0179,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0473,
+  0.0939,
+  0.835
+ ],
+ "obj_travel": 0.11417,
+ "obj_final": [
+  -0.04389,
+  0.09195,
+  0.83493
+ ],
+ "obj_start": [
+  0.04301,
+  0.0179,
+  0.83493
+ ],
+ "obj_lift": 0.12452,
+ "max_obj_step": 0.02935,
+ "max_track": 0.0333,
+ "finite": true,
+ "state_min": -1.80799,
+ "state_max": 2.71771,
+ "eef_max_step": 0.0319,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00393,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00295,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

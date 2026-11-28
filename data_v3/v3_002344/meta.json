@@ -1,0 +1,116 @@
+{
+ "seed": 2344,
+ "asset_id": "microbe_sampling_transport_case",
+ "name_en": "microbe_sampling_transport_case",
+ "name_zh": "微生物采样运输箱",
+ "archetype": "cooler_box",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002344",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "94e0d05b958b13183bc7106aebd5ea414953f951cb3eb486fde111a9759f1ec8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3675,
+   0.041,
+   0.8
+  ],
+  "main_yaw": 1.7793,
+  "main_scale": 0.75659,
+  "bg": [
+   {
+    "id": "fume_hood",
+    "x": -0.2931,
+    "y": -0.2333,
+    "z": 0.8,
+    "yaw": 0.566,
+    "scale": 0.07684
+   },
+   {
+    "id": "continuous_density_gradient_centrifuge",
+    "x": -0.1326,
+    "y": -0.2157,
+    "z": 0.8,
+    "yaw": 0.9814,
+    "scale": 0.30807
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.9899,
+   -0.31667,
+   1.62884
+  ],
+  "quat": [
+   0.71855,
+   0.37184,
+   0.27012,
+   0.52198
+  ],
+  "fovy": 43.156,
+  "azimuth": -0.3143,
+  "elevation": 0.326,
+  "distance": 1.0949
+ },
+ "obj_src": [
+  0.112,
+  -0.0637,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0307,
+  0.0065,
+  0.835
+ ],
+ "obj_travel": 0.15582,
+ "obj_final": [
+  -0.02705,
+  0.00662,
+  0.83495
+ ],
+ "obj_start": [
+  0.112,
+  -0.06371,
+  0.83493
+ ],
+ "obj_lift": 0.10146,
+ "max_obj_step": 0.02294,
+ "max_track": 0.03047,
+ "finite": true,
+ "state_min": -3.09956,
+ "state_max": 2.3033,
+ "eef_max_step": 0.02585,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00365,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00432,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2844,
+ "asset_id": "pathology_image_analysis_software",
+ "name_en": "pathology_image_analysis_software",
+ "name_zh": "病理图像分析软件",
+ "archetype": "monitor",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002844",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7ab46926b79209d6ab258e47bfd20b8061cd11ba377cba39df1540166a0c20a6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2824,
+   -0.0222,
+   0.8
+  ],
+  "main_yaw": -1.8136,
+  "main_scale": 0.40569,
+  "bg": [
+   {
+    "id": "nerve_conduction_tester",
+    "x": -0.1398,
+    "y": 0.1728,
+    "z": 0.8,
+    "yaw": -2.2568,
+    "scale": 0.07569
+   },
+   {
+    "id": "automated_microbiology_detection_system",
+    "x": -0.3631,
+    "y": -0.2123,
+    "z": 0.8,
+    "yaw": 1.9418,
+    "scale": 0.07099
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.70039,
+   -0.10685,
+   1.35672
+  ],
+  "quat": [
+   0.681,
+   0.36246,
+   0.29896,
+   0.56169
+  ],
+  "fovy": 53.256,
+  "azimuth": -0.1914,
+  "elevation": 0.298,
+  "distance": 0.7321
+ },
+ "obj_src": [
+  0.065,
+  0.099,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0292,
+  0.073,
+  0.835
+ ],
+ "obj_travel": 0.09285,
+ "obj_final": [
+  -0.02436,
+  0.07384,
+  0.83493
+ ],
+ "obj_start": [
+  0.06501,
+  0.099,
+  0.83493
+ ],
+ "obj_lift": 0.12469,
+ "max_obj_step": 0.02982,
+ "max_track": 0.03437,
+ "finite": true,
+ "state_min": -2.4625,
+ "state_max": 0.02863,
+ "eef_max_step": 0.03194,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00491,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00353,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

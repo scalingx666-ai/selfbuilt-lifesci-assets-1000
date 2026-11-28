@@ -1,0 +1,116 @@
+{
+ "seed": 2134,
+ "asset_id": "reagent_refrigerator",
+ "name_en": "reagent_refrigerator",
+ "name_zh": "试剂冷藏柜",
+ "archetype": "freezer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002134",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "80be6825a6038e62e52e2e1029cafe31a1d063d8d2148c042e1cf060ba546189",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3481,
+   -0.0275,
+   0.8
+  ],
+  "main_yaw": -2.3972,
+  "main_scale": 0.12026,
+  "bg": [
+   {
+    "id": "lyophilizing_concentrator",
+    "x": -0.2286,
+    "y": 0.2252,
+    "z": 0.8,
+    "yaw": 2.2491,
+    "scale": 0.18032
+   },
+   {
+    "id": "isothermal_amplifier",
+    "x": -0.1952,
+    "y": 0.0411,
+    "z": 0.8,
+    "yaw": 2.4861,
+    "scale": 0.17405
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.425,
+   -0.86836,
+   1.69177
+  ],
+  "quat": [
+   0.88473,
+   0.40199,
+   -0.09759,
+   -0.21478
+  ],
+  "fovy": 44.594,
+  "azimuth": -2.0471,
+  "elevation": 0.4511,
+  "distance": 1.0138
+ },
+ "obj_src": [
+  0.0635,
+  -0.1249,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0421,
+  -0.0553,
+  0.835
+ ],
+ "obj_travel": 0.12257,
+ "obj_final": [
+  -0.03815,
+  -0.05637,
+  0.83495
+ ],
+ "obj_start": [
+  0.06349,
+  -0.12489,
+  0.83493
+ ],
+ "obj_lift": 0.12444,
+ "max_obj_step": 0.02921,
+ "max_track": 0.0333,
+ "finite": true,
+ "state_min": -2.01756,
+ "state_max": 1.80144,
+ "eef_max_step": 0.03153,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0041,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00256,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

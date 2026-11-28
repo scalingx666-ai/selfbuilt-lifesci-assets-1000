@@ -1,0 +1,114 @@
+{
+ "seed": 1702,
+ "asset_id": "roughness_tester",
+ "name_en": "roughness_tester",
+ "name_zh": "粗糙度仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001702",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "db4a9ce197e968ab881ae5fbb9c087296dd661f82621bc887ac25381d028dbc9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3589,
+   -0.1378,
+   0.8
+  ],
+  "main_yaw": -2.8821,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "feeler_gauge",
+    "x": -0.1824,
+    "y": -0.1204,
+    "z": 0.7929,
+    "yaw": -1.5475,
+    "scale": 0.70973
+   },
+   {
+    "id": "microplate_reader",
+    "x": -0.2895,
+    "y": 0.0715,
+    "z": 0.8,
+    "yaw": -2.9185,
+    "scale": 0.15403
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.9154,
+   -0.2283,
+   1.66897
+  ],
+  "quat": [
+   0.71343,
+   0.33186,
+   0.2603,
+   0.55958
+  ],
+  "fovy": 46.177,
+  "azimuth": -0.2405,
+  "elevation": 0.429,
+  "distance": 1.0104
+ },
+ "obj_src": [
+  0.14,
+  0.1011,
+  0.835
+ ],
+ "obj_dst": [
+  0.0108,
+  0.0448,
+  0.835
+ ],
+ "obj_travel": 0.14151,
+ "obj_final": [
+  0.00888,
+  0.04787,
+  0.83493
+ ],
+ "obj_start": [
+  0.14,
+  0.10109,
+  0.83493
+ ],
+ "obj_lift": 0.09945,
+ "max_obj_step": 0.02289,
+ "max_track": 0.02562,
+ "finite": true,
+ "state_min": -3.09985,
+ "state_max": 2.84422,
+ "eef_max_step": 0.02468,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00362,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

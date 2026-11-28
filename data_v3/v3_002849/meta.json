@@ -1,0 +1,116 @@
+{
+ "seed": 2849,
+ "asset_id": "evaporative_light_scattering_detector",
+ "name_en": "evaporative_light_scattering_detector",
+ "name_zh": "蒸发光散射检测器",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002849",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d556197227338d4e05890adefa1997ea104e6edbf9277620ed355f13a0da7b9d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2452,
+   -0.0862,
+   0.8
+  ],
+  "main_yaw": 0.4647,
+  "main_scale": 0.13741,
+  "bg": [
+   {
+    "id": "tcid50_micromanipulator",
+    "x": -0.2684,
+    "y": 0.0778,
+    "z": 0.8,
+    "yaw": -1.0202,
+    "scale": 0.25353
+   },
+   {
+    "id": "reagent_cabinet",
+    "x": -0.3681,
+    "y": -0.2047,
+    "z": 0.8,
+    "yaw": -2.8766,
+    "scale": 0.12053
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.14977,
+   -0.78477,
+   1.54069
+  ],
+  "quat": [
+   0.89985,
+   0.41462,
+   -0.0567,
+   -0.12305
+  ],
+  "fovy": 46.548,
+  "azimuth": -1.8426,
+  "elevation": 0.438,
+  "distance": 0.8341
+ },
+ "obj_src": [
+  0.1406,
+  -0.1259,
+  0.835
+ ],
+ "obj_dst": [
+  0.0167,
+  -0.0537,
+  0.835
+ ],
+ "obj_travel": 0.1462,
+ "obj_final": [
+  0.01493,
+  -0.05117,
+  0.83494
+ ],
+ "obj_start": [
+  0.14059,
+  -0.1259,
+  0.83493
+ ],
+ "obj_lift": 0.12293,
+ "max_obj_step": 0.02939,
+ "max_track": 0.03172,
+ "finite": true,
+ "state_min": -2.39992,
+ "state_max": 0.63206,
+ "eef_max_step": 0.03007,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00309,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00395,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

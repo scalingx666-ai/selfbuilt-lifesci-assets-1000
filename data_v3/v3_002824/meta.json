@@ -1,0 +1,116 @@
+{
+ "seed": 2824,
+ "asset_id": "mortar_segregation_measuring_device",
+ "name_en": "mortar_segregation_measuring_device",
+ "name_zh": "砂浆分层度仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002824",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "622671f72ba31281f1ec43272c9a8ec8e05624f06668f401764061a76c5ceafc",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2595,
+   0.1927,
+   0.8
+  ],
+  "main_yaw": -2.1566,
+  "main_scale": 0.36928,
+  "bg": [
+   {
+    "id": "window_airtightness_tester",
+    "x": -0.2181,
+    "y": -0.0942,
+    "z": 0.8,
+    "yaw": -1.3512,
+    "scale": 0.09628
+   },
+   {
+    "id": "traction_table",
+    "x": -0.3962,
+    "y": -0.225,
+    "z": 0.8,
+    "yaw": -2.8404,
+    "scale": 0.07305
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.70791,
+   0.27426,
+   1.34681
+  ],
+  "quat": [
+   -0.49866,
+   -0.28587,
+   0.40698,
+   0.70992
+  ],
+  "fovy": 55.613,
+  "azimuth": 2.7955,
+  "elevation": 0.2229,
+  "distance": 0.8244
+ },
+ "obj_src": [
+  0.14,
+  -0.1257,
+  0.835
+ ],
+ "obj_dst": [
+  0.0131,
+  -0.1059,
+  0.835
+ ],
+ "obj_travel": 0.12396,
+ "obj_final": [
+  0.01771,
+  -0.10539,
+  0.83493
+ ],
+ "obj_start": [
+  0.14,
+  -0.12571,
+  0.83493
+ ],
+ "obj_lift": 0.12347,
+ "max_obj_step": 0.0285,
+ "max_track": 0.03375,
+ "finite": true,
+ "state_min": -1.97427,
+ "state_max": 1.78273,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00464,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00285,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

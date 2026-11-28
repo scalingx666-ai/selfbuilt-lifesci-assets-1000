@@ -1,0 +1,116 @@
+{
+ "seed": 2794,
+ "asset_id": "torque_wrench",
+ "name_en": "torque_wrench",
+ "name_zh": "扭矩扳手",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002794",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0132c3ba7e7d0aa0ed266706fbe7e5456c2b3dcd6fad98a4fb1fa1833c128ce9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2444,
+   0.0017,
+   0.7885
+  ],
+  "main_yaw": 0.5574,
+  "main_scale": 1.15043,
+  "bg": [
+   {
+    "id": "heavy_metal_detector",
+    "x": -0.3761,
+    "y": -0.1897,
+    "z": 0.8,
+    "yaw": 2.8387,
+    "scale": 0.19465
+   },
+   {
+    "id": "media_dispenser",
+    "x": -0.1557,
+    "y": -0.1883,
+    "z": 0.8,
+    "yaw": 2.5512,
+    "scale": 0.18144
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30471,
+   -0.6755,
+   1.37099
+  ],
+  "quat": [
+   0.86017,
+   0.4828,
+   0.08046,
+   0.14335
+  ],
+  "fovy": 48.536,
+  "azimuth": -1.2405,
+  "elevation": 0.2445,
+  "distance": 0.8088
+ },
+ "obj_src": [
+  0.1379,
+  0.1195,
+  0.835
+ ],
+ "obj_dst": [
+  0.0073,
+  0.1124,
+  0.835
+ ],
+ "obj_travel": 0.13198,
+ "obj_final": [
+  0.00637,
+  0.10878,
+  0.83493
+ ],
+ "obj_start": [
+  0.13792,
+  0.11949,
+  0.83493
+ ],
+ "obj_lift": 0.11789,
+ "max_obj_step": 0.02571,
+ "max_track": 0.03568,
+ "finite": true,
+ "state_min": -2.39989,
+ "state_max": 3.01719,
+ "eef_max_step": 0.03049,
+ "contact_frames": 61,
+ "max_link_penetration": 5e-05,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00374,
+ "bench_contact_frames": 1,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0032,
+ "max_penetration": 5e-05,
+ "max_solid_overlap": 0.0
+}

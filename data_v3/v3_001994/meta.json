@@ -1,0 +1,116 @@
+{
+ "seed": 1994,
+ "asset_id": "dental_treatment_chair",
+ "name_en": "dental_treatment_chair",
+ "name_zh": "牙科综合治疗台",
+ "archetype": "bed",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001994",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7b70c67d207cc109eaf13788a0a339889c447ca68dfeaa9cdd3d4d77aa00ee7a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3715,
+   -0.172,
+   0.8
+  ],
+  "main_yaw": 2.7273,
+  "main_scale": 0.21775,
+  "bg": [
+   {
+    "id": "cardiac_pacemaker",
+    "x": -0.1855,
+    "y": 0.2109,
+    "z": 0.7945,
+    "yaw": 1.4084,
+    "scale": 0.54561
+   },
+   {
+    "id": "embryo_transfer_device",
+    "x": -0.3261,
+    "y": 0.217,
+    "z": 0.8,
+    "yaw": 0.4609,
+    "scale": 0.13142
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.22288,
+   -0.76356,
+   1.50815
+  ],
+  "quat": [
+   0.89632,
+   0.41405,
+   0.06653,
+   0.14402
+  ],
+  "fovy": 55.659,
+  "azimuth": -1.2522,
+  "elevation": 0.4356,
+  "distance": 0.7943
+ },
+ "obj_src": [
+  0.1023,
+  -0.0834,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0417,
+  -0.0508,
+  0.835
+ ],
+ "obj_travel": 0.14442,
+ "obj_final": [
+  -0.03859,
+  -0.05168,
+  0.83493
+ ],
+ "obj_start": [
+  0.1023,
+  -0.08338,
+  0.83493
+ ],
+ "obj_lift": 0.10149,
+ "max_obj_step": 0.02227,
+ "max_track": 0.02941,
+ "finite": true,
+ "state_min": -2.75258,
+ "state_max": 2.29854,
+ "eef_max_step": 0.02611,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00323,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00388,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

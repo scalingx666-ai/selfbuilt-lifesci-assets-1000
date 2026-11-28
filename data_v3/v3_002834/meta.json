@@ -1,0 +1,116 @@
+{
+ "seed": 2834,
+ "asset_id": "water_sampler",
+ "name_en": "water_sampler",
+ "name_zh": "水质采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002834",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9d29b7be832c45f33e423697310c389d9470f71f82fe0e9ecccc4ab268e1b2a5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1742,
+   -0.1928,
+   0.8
+  ],
+  "main_yaw": -0.4247,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "mosquito_lure_lamp",
+    "x": -0.2186,
+    "y": 0.2373,
+    "z": 0.8,
+    "yaw": 0.8691,
+    "scale": 0.09076
+   },
+   {
+    "id": "metallograph",
+    "x": -0.139,
+    "y": 0.1835,
+    "z": 0.8,
+    "yaw": 0.7297,
+    "scale": 0.25155
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.23344,
+   -0.62305,
+   1.61804
+  ],
+  "quat": [
+   0.91522,
+   0.32781,
+   -0.07901,
+   -0.2206
+  ],
+  "fovy": 46.345,
+  "azimuth": -2.0438,
+  "elevation": 0.6588,
+  "distance": 0.7515
+ },
+ "obj_src": [
+  0.0643,
+  -0.1087,
+  0.835
+ ],
+ "obj_dst": [
+  -0.041,
+  -0.0833,
+  0.835
+ ],
+ "obj_travel": 0.1095,
+ "obj_final": [
+  -0.04141,
+  -0.08016,
+  0.83493
+ ],
+ "obj_start": [
+  0.0643,
+  -0.10869,
+  0.83493
+ ],
+ "obj_lift": 0.10396,
+ "max_obj_step": 0.02522,
+ "max_track": 0.03033,
+ "finite": true,
+ "state_min": -3.09962,
+ "state_max": 2.6204,
+ "eef_max_step": 0.02637,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00316,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00245,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

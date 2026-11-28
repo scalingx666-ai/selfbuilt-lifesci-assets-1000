@@ -1,0 +1,116 @@
+{
+ "seed": 2364,
+ "asset_id": "metallograph",
+ "name_en": "metallograph",
+ "name_zh": "金相显微仪",
+ "archetype": "microscope",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002364",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7aa675c690eb21d56009d1c88487d57512a32d55678caddfaf84854b00409f27",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2391,
+   0.0809,
+   0.8
+  ],
+  "main_yaw": -2.5721,
+  "main_scale": 0.37732,
+  "bg": [
+   {
+    "id": "intraoral_scanner",
+    "x": -0.2359,
+    "y": -0.1267,
+    "z": 0.7935,
+    "yaw": -0.0505,
+    "scale": 0.65161
+   },
+   {
+    "id": "portable_food_safety_test_kit",
+    "x": -0.329,
+    "y": 0.2386,
+    "z": 0.8,
+    "yaw": -1.8663,
+    "scale": 0.27524
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5677,
+   0.15533,
+   1.3589
+  ],
+  "quat": [
+   0.5658,
+   0.28351,
+   -0.34686,
+   -0.69223
+  ],
+  "fovy": 52.817,
+  "azimuth": 2.9413,
+  "elevation": 0.3576,
+  "distance": 0.6627
+ },
+ "obj_src": [
+  0.1057,
+  0.0368,
+  0.835
+ ],
+ "obj_dst": [
+  -0.004,
+  0.0047,
+  0.835
+ ],
+ "obj_travel": 0.11098,
+ "obj_final": [
+  -0.00037,
+  0.0041,
+  0.83493
+ ],
+ "obj_start": [
+  0.10569,
+  0.03681,
+  0.83493
+ ],
+ "obj_lift": 0.10127,
+ "max_obj_step": 0.02276,
+ "max_track": 0.03058,
+ "finite": true,
+ "state_min": -2.53534,
+ "state_max": 2.93257,
+ "eef_max_step": 0.02542,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00368,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00416,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2539,
+ "asset_id": "brachytherapy_treatment_machine",
+ "name_en": "brachytherapy_treatment_machine",
+ "name_zh": "后装治疗机",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002539",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bed9770b3c1631a6d9acde3ade57c34af830adf7687c3083d124afcde1382ced",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3654,
+   -0.0852,
+   0.8
+  ],
+  "main_yaw": -0.7117,
+  "main_scale": 0.12634,
+  "bg": [
+   {
+    "id": "servo_fatigue_testing_machine",
+    "x": -0.3821,
+    "y": 0.1904,
+    "z": 0.8,
+    "yaw": 0.6589,
+    "scale": 0.09791
+   },
+   {
+    "id": "impact_test_table",
+    "x": -0.2861,
+    "y": -0.2311,
+    "z": 0.8,
+    "yaw": 2.8306,
+    "scale": 0.10479
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.62593,
+   -0.53227,
+   1.95497
+  ],
+  "quat": [
+   0.85996,
+   0.30377,
+   -0.1366,
+   -0.3867
+  ],
+  "fovy": 45.47,
+  "azimuth": -2.416,
+  "elevation": 0.67,
+  "distance": 1.0916
+ },
+ "obj_src": [
+  0.1356,
+  0.1135,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0137,
+  0.0897,
+  0.835
+ ],
+ "obj_travel": 0.1483,
+ "obj_final": [
+  -0.01069,
+  0.0893,
+  0.83493
+ ],
+ "obj_start": [
+  0.13562,
+  0.1135,
+  0.83493
+ ],
+ "obj_lift": 0.09742,
+ "max_obj_step": 0.02058,
+ "max_track": 0.03158,
+ "finite": true,
+ "state_min": -2.39939,
+ "state_max": 2.18236,
+ "eef_max_step": 0.02583,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00303,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00338,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

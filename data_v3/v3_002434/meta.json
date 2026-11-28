@@ -1,0 +1,116 @@
+{
+ "seed": 2434,
+ "asset_id": "portable_ecg",
+ "name_en": "portable_ecg",
+ "name_zh": "便携式心电图机",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002434",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4726b1fefbf8851dddb8fc74a2922466d9c950c210baf737fd7c20fa39c73ff7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3329,
+   -0.0899,
+   0.7836
+  ],
+  "main_yaw": -1.5718,
+  "main_scale": 1.63982,
+  "bg": [
+   {
+    "id": "aliquoting_system",
+    "x": -0.3764,
+    "y": 0.1485,
+    "z": 0.8,
+    "yaw": 0.4759,
+    "scale": 0.15397
+   },
+   {
+    "id": "fluorescence_microplate_reader",
+    "x": -0.178,
+    "y": 0.177,
+    "z": 0.8,
+    "yaw": 1.1204,
+    "scale": 0.24577
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.66162,
+   0.2072,
+   1.52675
+  ],
+  "quat": [
+   0.54937,
+   0.23532,
+   -0.31569,
+   -0.73699
+  ],
+  "fovy": 49.535,
+  "azimuth": 2.8519,
+  "elevation": 0.5052,
+  "distance": 0.7891
+ },
+ "obj_src": [
+  0.0683,
+  0.0457,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0351,
+  0.1034,
+  0.835
+ ],
+ "obj_travel": 0.11565,
+ "obj_final": [
+  -0.03274,
+  0.10198,
+  0.83493
+ ],
+ "obj_start": [
+  0.06829,
+  0.04569,
+  0.83493
+ ],
+ "obj_lift": 0.10259,
+ "max_obj_step": 0.02356,
+ "max_track": 0.02919,
+ "finite": true,
+ "state_min": -1.84097,
+ "state_max": 2.51514,
+ "eef_max_step": 0.02674,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00276,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00305,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

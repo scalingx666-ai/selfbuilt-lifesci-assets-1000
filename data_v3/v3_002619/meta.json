@@ -1,0 +1,116 @@
+{
+ "seed": 2619,
+ "asset_id": "stability_testing_chamber",
+ "name_en": "stability_testing_chamber",
+ "name_zh": "稳定性试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002619",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7b5ed3a5f5b44defcd759789bb4395a14985eaae92259c2f1a498ca706016f4a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2736,
+   0.0295,
+   0.8
+  ],
+  "main_yaw": 1.445,
+  "main_scale": 0.23051,
+  "bg": [
+   {
+    "id": "quadrupole_mass_spectrometer",
+    "x": -0.3451,
+    "y": 0.196,
+    "z": 0.8,
+    "yaw": -0.607,
+    "scale": 0.07143
+   },
+   {
+    "id": "solid_waste_sampling_tools",
+    "x": -0.1672,
+    "y": -0.1358,
+    "z": 0.8,
+    "yaw": -2.3294,
+    "scale": 0.36431
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.32528,
+   0.57017,
+   1.31399
+  ],
+  "quat": [
+   -0.24772,
+   -0.13349,
+   0.4552,
+   0.84475
+  ],
+  "fovy": 55.313,
+  "azimuth": 2.1413,
+  "elevation": 0.2857,
+  "distance": 0.6878
+ },
+ "obj_src": [
+  0.1053,
+  0.003,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0072,
+  0.0085,
+  0.835
+ ],
+ "obj_travel": 0.10967,
+ "obj_final": [
+  -0.00418,
+  0.00915,
+  0.83493
+ ],
+ "obj_start": [
+  0.10531,
+  0.00299,
+  0.83493
+ ],
+ "obj_lift": 0.09845,
+ "max_obj_step": 0.02113,
+ "max_track": 0.02965,
+ "finite": true,
+ "state_min": -2.25086,
+ "state_max": 2.86668,
+ "eef_max_step": 0.02514,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00309,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00405,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

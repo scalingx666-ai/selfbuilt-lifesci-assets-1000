@@ -1,0 +1,113 @@
+{
+ "seed": 1701,
+ "asset_id": "animal_barrier_system",
+ "name_en": "animal_barrier_system",
+ "name_zh": "动物实验屏障系统",
+ "archetype": "room_shell",
+ "robot_kind": "arm_scara",
+ "path": "v3_001701",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b1add8d638b230c36aec71013a7f504a3dba321d5d1194f78cd256fe99481cca",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2379,
+   -0.1436,
+   0.8
+  ],
+  "main_yaw": -1.2212,
+  "main_scale": 0.05595,
+  "bg": [
+   {
+    "id": "specimen_station",
+    "x": -0.3827,
+    "y": 0.2229,
+    "z": 0.8,
+    "yaw": -0.8323,
+    "scale": 0.11021
+   },
+   {
+    "id": "focused_ultrasound_therapy_system",
+    "x": -0.1708,
+    "y": 0.1892,
+    "z": 0.8,
+    "yaw": -2.7403,
+    "scale": 0.07348
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.71062,
+   0.01332,
+   1.66171
+  ],
+  "quat": [
+   0.65062,
+   0.25793,
+   0.26323,
+   0.66399
+  ],
+  "fovy": 43.038,
+  "azimuth": 0.0203,
+  "elevation": 0.5737,
+  "distance": 0.8427
+ },
+ "obj_src": [
+  0.0839,
+  0.0997,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0489,
+  0.0396,
+  0.835
+ ],
+ "obj_travel": 0.14644,
+ "obj_final": [
+  -0.04954,
+  0.03941,
+  0.83493
+ ],
+ "obj_start": [
+  0.08392,
+  0.09969,
+  0.83494
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.02074,
+ "max_track": 0.05932,
+ "finite": true,
+ "state_min": -0.21131,
+ "state_max": 2.29109,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00066,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

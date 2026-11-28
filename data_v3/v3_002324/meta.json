@@ -1,0 +1,116 @@
+{
+ "seed": 2324,
+ "asset_id": "multichannel_pipette",
+ "name_en": "multichannel_pipette",
+ "name_zh": "多通道移液器",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002324",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bf7b092586495e37b2e3701162a2d16ecb6939d2f0fdcc4bb94aa4ec24f8bd72",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3395,
+   -0.1488,
+   0.7864
+  ],
+  "main_yaw": 0.3371,
+  "main_scale": 1.36408,
+  "bg": [
+   {
+    "id": "molecular_diagnostic_analyzer",
+    "x": -0.1926,
+    "y": 0.1035,
+    "z": 0.8,
+    "yaw": 0.7415,
+    "scale": 0.20317
+   },
+   {
+    "id": "magnetic_particle_flaw_detector",
+    "x": -0.3779,
+    "y": 0.222,
+    "z": 0.8,
+    "yaw": -2.4031,
+    "scale": 0.19316
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.25476,
+   -0.61174,
+   1.8162
+  ],
+  "quat": [
+   0.93277,
+   0.29978,
+   -0.06125,
+   -0.19057
+  ],
+  "fovy": 51.602,
+  "azimuth": -1.9739,
+  "elevation": 0.7435,
+  "distance": 0.9004
+ },
+ "obj_src": [
+  0.0901,
+  0.0533,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0298,
+  0.0377,
+  0.835
+ ],
+ "obj_travel": 0.11793,
+ "obj_final": [
+  -0.02688,
+  0.03844,
+  0.83493
+ ],
+ "obj_start": [
+  0.0901,
+  0.05332,
+  0.83493
+ ],
+ "obj_lift": 0.10093,
+ "max_obj_step": 0.02204,
+ "max_track": 0.02925,
+ "finite": true,
+ "state_min": -2.21521,
+ "state_max": 2.88648,
+ "eef_max_step": 0.0257,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00301,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00427,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 2594,
+ "asset_id": "biacore_spr_analyzer",
+ "name_en": "biacore_spr_analyzer",
+ "name_zh": "Biacore 分子相互作用分析仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002594",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7d9010832f635dbdf6fd9a063ddba03074116b8baa30bcc2f6efcb06f5c4d260",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2828,
+   -0.1167,
+   0.8
+  ],
+  "main_yaw": 2.5476,
+  "main_scale": 0.11274,
+  "bg": [
+   {
+    "id": "cold_chain_logger",
+    "x": -0.165,
+    "y": -0.2275,
+    "z": 0.7931,
+    "yaw": -2.9344,
+    "scale": 0.68959
+   },
+   {
+    "id": "interferon_gamma_release_assay_analyzer",
+    "x": -0.3074,
+    "y": 0.0516,
+    "z": 0.8,
+    "yaw": 1.9911,
+    "scale": 0.20714
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.62801,
+   -0.27969,
+   1.32554
+  ],
+  "quat": [
+   0.72615,
+   0.40087,
+   -0.26995,
+   -0.48901
+  ],
+  "fovy": 52.257,
+  "azimuth": -2.7561,
+  "elevation": 0.2613,
+  "distance": 0.7077
+ },
+ "obj_src": [
+  0.0481,
+  0.0177,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0431,
+  -0.0189,
+  0.835
+ ],
+ "obj_travel": 0.09462,
+ "obj_final": [
+  -0.03903,
+  -0.01918,
+  0.83494
+ ],
+ "obj_start": [
+  0.04811,
+  0.0177,
+  0.83493
+ ],
+ "obj_lift": 0.10163,
+ "max_obj_step": 0.02271,
+ "max_track": 0.02791,
+ "finite": true,
+ "state_min": -1.72637,
+ "state_max": 2.99651,
+ "eef_max_step": 0.0258,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00408,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00282,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

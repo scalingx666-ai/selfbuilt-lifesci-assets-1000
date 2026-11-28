@@ -1,0 +1,116 @@
+{
+ "seed": 2284,
+ "asset_id": "sound_level_meter",
+ "name_en": "sound_level_meter",
+ "name_zh": "声级计",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_002284",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f5b1e50ab03764dd55e9aa26dd8593b0dfb5d2d9bf16ce88f368f778e377a944",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3362,
+   -0.055,
+   0.7871
+  ],
+  "main_yaw": -0.3002,
+  "main_scale": 1.29443,
+  "bg": [
+   {
+    "id": "dry_chemistry_analyzer",
+    "x": -0.1927,
+    "y": 0.2316,
+    "z": 0.8,
+    "yaw": 1.3543,
+    "scale": 0.07777
+   },
+   {
+    "id": "evaporative_light_scattering_detector",
+    "x": -0.3295,
+    "y": 0.2056,
+    "z": 0.8,
+    "yaw": -0.5943,
+    "scale": 0.09161
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.14927,
+   0.68325,
+   1.93472
+  ],
+  "quat": [
+   0.08873,
+   0.0287,
+   0.30636,
+   0.94734
+  ],
+  "fovy": 38.969,
+  "azimuth": 1.384,
+  "elevation": 0.7388,
+  "distance": 1.029
+ },
+ "obj_src": [
+  0.1081,
+  -0.0607,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0399,
+  -0.1106,
+  0.835
+ ],
+ "obj_travel": 0.1534,
+ "obj_final": [
+  -0.03736,
+  -0.10943,
+  0.83493
+ ],
+ "obj_start": [
+  0.10809,
+  -0.06069,
+  0.83493
+ ],
+ "obj_lift": 0.10115,
+ "max_obj_step": 0.0222,
+ "max_track": 0.02997,
+ "finite": true,
+ "state_min": -2.25207,
+ "state_max": 1.697,
+ "eef_max_step": 0.02655,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0028,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00399,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 1834,
+ "asset_id": "fat_analyzer_soxhlet",
+ "name_en": "fat_analyzer_soxhlet",
+ "name_zh": "脂肪测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001834",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9b0787bce69d658852d9c127f33a5ca15ae7c357a7063432afdeabc184c870d9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2413,
+   -0.1265,
+   0.8
+  ],
+  "main_yaw": 2.4387,
+  "main_scale": 0.43392,
+  "bg": [
+   {
+    "id": "transmission_electron_microscope",
+    "x": -0.3935,
+    "y": 0.1071,
+    "z": 0.8,
+    "yaw": -0.1922,
+    "scale": 0.08801
+   },
+   {
+    "id": "sound_level_meter",
+    "x": -0.2064,
+    "y": 0.1344,
+    "z": 0.7951,
+    "yaw": -1.9317,
+    "scale": 0.49399
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.01692,
+   -0.79393,
+   1.32808
+  ],
+  "quat": [
+   0.86621,
+   0.49769,
+   -0.02224,
+   -0.03871
+  ],
+  "fovy": 50.701,
+  "azimuth": -1.6601,
+  "elevation": 0.2206,
+  "distance": 0.8069
+ },
+ "obj_src": [
+  0.125,
+  0.0543,
+  0.835
+ ],
+ "obj_dst": [
+  0.0295,
+  0.0586,
+  0.835
+ ],
+ "obj_travel": 0.09009,
+ "obj_final": [
+  0.03497,
+  0.05759,
+  0.83493
+ ],
+ "obj_start": [
+  0.125,
+  0.05429,
+  0.83493
+ ],
+ "obj_lift": 0.10043,
+ "max_obj_step": 0.02192,
+ "max_track": 0.0303,
+ "finite": true,
+ "state_min": -2.29102,
+ "state_max": 2.51395,
+ "eef_max_step": 0.0243,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00556,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00382,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

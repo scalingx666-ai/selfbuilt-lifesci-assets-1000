@@ -1,0 +1,116 @@
+{
+ "seed": 1674,
+ "asset_id": "smear_centrifuge",
+ "name_en": "smear_centrifuge",
+ "name_zh": "涂片离心机",
+ "archetype": "centrifuge",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001674",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e419466ddf04919b2076105a295da9a5ea01cfdc1a27f421f5e71af81893aa0d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2057,
+   -0.1783,
+   0.8
+  ],
+  "main_yaw": 3.0079,
+  "main_scale": 0.42951,
+  "bg": [
+   {
+    "id": "defibrillator",
+    "x": -0.1739,
+    "y": 0.1168,
+    "z": 0.8,
+    "yaw": -0.913,
+    "scale": 0.06086
+   },
+   {
+    "id": "blender",
+    "x": -0.3893,
+    "y": -0.0808,
+    "z": 0.8,
+    "yaw": -0.7267,
+    "scale": 0.07639
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13734,
+   -0.80506,
+   1.53686
+  ],
+  "quat": [
+   0.90458,
+   0.42174,
+   0.02627,
+   0.05635
+  ],
+  "fovy": 41.128,
+  "azimuth": -1.4464,
+  "elevation": 0.4268,
+  "distance": 0.8567
+ },
+ "obj_src": [
+  0.0845,
+  0.0472,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0166,
+  -0.0253,
+  0.835
+ ],
+ "obj_travel": 0.12131,
+ "obj_final": [
+  -0.01331,
+  -0.02458,
+  0.83493
+ ],
+ "obj_start": [
+  0.08449,
+  0.04719,
+  0.83493
+ ],
+ "obj_lift": 0.10052,
+ "max_obj_step": 0.02208,
+ "max_track": 0.02937,
+ "finite": true,
+ "state_min": -1.85868,
+ "state_max": 3.00859,
+ "eef_max_step": 0.02565,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00336,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00344,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
