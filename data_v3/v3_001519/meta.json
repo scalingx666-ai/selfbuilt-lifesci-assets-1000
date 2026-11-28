@@ -1,0 +1,116 @@
+{
+ "seed": 1519,
+ "asset_id": "gas_regulator",
+ "name_en": "gas_regulator",
+ "name_zh": "气体减压器",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001519",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "67429c5c3c5a15bf22d18824046a960f613d8b2da693e7d7647c962e2a2eb32a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3575,
+   -0.0531,
+   0.8
+  ],
+  "main_yaw": -2.0677,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "kjeldahl_nitrogen_analyzer",
+    "x": -0.3202,
+    "y": 0.0889,
+    "z": 0.8,
+    "yaw": -1.5429,
+    "scale": 0.15095
+   },
+   {
+    "id": "temperature_logger",
+    "x": -0.1854,
+    "y": -0.1558,
+    "z": 0.7924,
+    "yaw": -2.6961,
+    "scale": 0.75856
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.52123,
+   -0.96945,
+   1.60763
+  ],
+  "quat": [
+   0.85702,
+   0.45195,
+   0.11546,
+   0.21893
+  ],
+  "fovy": 41.847,
+  "azimuth": -1.0706,
+  "elevation": 0.3072,
+  "distance": 1.0923
+ },
+ "obj_src": [
+  0.1285,
+  -0.0987,
+  0.835
+ ],
+ "obj_dst": [
+  0.0164,
+  -0.0414,
+  0.835
+ ],
+ "obj_travel": 0.1255,
+ "obj_final": [
+  0.01777,
+  -0.03969,
+  0.83494
+ ],
+ "obj_start": [
+  0.12852,
+  -0.0987,
+  0.83494
+ ],
+ "obj_lift": 0.14135,
+ "max_obj_step": 0.03145,
+ "max_track": 0.0427,
+ "finite": true,
+ "state_min": -2.97558,
+ "state_max": 2.46455,
+ "eef_max_step": 0.03523,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00219,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00248,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

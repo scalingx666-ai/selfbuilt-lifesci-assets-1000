@@ -1,0 +1,116 @@
+{
+ "seed": 1549,
+ "asset_id": "beams_ deflectometer",
+ "name_en": "beams_ deflectometer",
+ "name_zh": "贝克曼梁",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001549",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3093b5356ecb68655f1691746392d80a839ee71165f183ee4eee6ae2c9bf9496",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2044,
+   -0.1879,
+   0.8
+  ],
+  "main_yaw": -2.0271,
+  "main_scale": 0.26891,
+  "bg": [
+   {
+    "id": "decontamination_room",
+    "x": -0.2766,
+    "y": 0.0778,
+    "z": 0.8,
+    "yaw": 1.8532,
+    "scale": 0.05207
+   },
+   {
+    "id": "media_plate_pourer",
+    "x": -0.1412,
+    "y": 0.2339,
+    "z": 0.8,
+    "yaw": 2.835,
+    "scale": 0.20783
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.13706,
+   -0.79009,
+   1.44017
+  ],
+  "quat": [
+   0.8796,
+   0.45922,
+   -0.05747,
+   -0.11008
+  ],
+  "fovy": 48.905,
+  "azimuth": -1.8198,
+  "elevation": 0.3172,
+  "distance": 0.842
+ },
+ "obj_src": [
+  0.1246,
+  0.0199,
+  0.835
+ ],
+ "obj_dst": [
+  0.0202,
+  0.082,
+  0.835
+ ],
+ "obj_travel": 0.12045,
+ "obj_final": [
+  0.01853,
+  0.07696,
+  0.83493
+ ],
+ "obj_start": [
+  0.1246,
+  0.01988,
+  0.83493
+ ],
+ "obj_lift": 0.11736,
+ "max_obj_step": 0.02571,
+ "max_track": 0.03597,
+ "finite": true,
+ "state_min": -2.52479,
+ "state_max": 3.03672,
+ "eef_max_step": 0.02999,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00531,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00337,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

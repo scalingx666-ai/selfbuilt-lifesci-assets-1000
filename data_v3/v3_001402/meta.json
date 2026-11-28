@@ -1,0 +1,114 @@
+{
+ "seed": 1402,
+ "asset_id": "bsc_performance_tester",
+ "name_en": "bsc_performance_tester",
+ "name_zh": "生物安全柜检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001402",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0068d36889a25dfe7ce712298c43b6e9667e0246453b61cb0d01d926655f18c4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2158,
+   -0.1058,
+   0.8
+  ],
+  "main_yaw": -0.4358,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "pathology_image_analysis_software",
+    "x": -0.333,
+    "y": -0.2223,
+    "z": 0.8,
+    "yaw": 2.2685,
+    "scale": 0.2706
+   },
+   {
+    "id": "flow_cell_loader",
+    "x": -0.3015,
+    "y": 0.1274,
+    "z": 0.8,
+    "yaw": 2.1623,
+    "scale": 0.19996
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.62998,
+   0.23118,
+   1.63605
+  ],
+  "quat": [
+   0.47605,
+   0.18712,
+   0.31435,
+   0.79971
+  ],
+  "fovy": 41.046,
+  "azimuth": 0.4969,
+  "elevation": 0.5811,
+  "distance": 0.8244
+ },
+ "obj_src": [
+  0.0625,
+  -0.1144,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0496,
+  -0.1348,
+  0.835
+ ],
+ "obj_travel": 0.1177,
+ "obj_final": [
+  -0.05266,
+  -0.13874,
+  0.83496
+ ],
+ "obj_start": [
+  0.0625,
+  -0.11441,
+  0.83493
+ ],
+ "obj_lift": 0.11836,
+ "max_obj_step": 0.02676,
+ "max_track": 0.03497,
+ "finite": true,
+ "state_min": -3.09958,
+ "state_max": 0.32627,
+ "eef_max_step": 0.03269,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00499,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

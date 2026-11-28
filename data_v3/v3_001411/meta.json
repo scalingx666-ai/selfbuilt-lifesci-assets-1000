@@ -1,0 +1,113 @@
+{
+ "seed": 1411,
+ "asset_id": "vebe_consolidometer",
+ "name_en": "vebe_consolidometer",
+ "name_zh": "维勃稠度仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001411",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "379286bccbe707747d871961e993ebfd55080efa26f3c5a45f7ed17da5d81d1a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1999,
+   -0.1683,
+   0.8
+  ],
+  "main_yaw": 0.1736,
+  "main_scale": 0.36742,
+  "bg": [
+   {
+    "id": "marshall_compaction_hammer",
+    "x": -0.3117,
+    "y": 0.1815,
+    "z": 0.8,
+    "yaw": -2.3186,
+    "scale": 0.28875
+   },
+   {
+    "id": "affinity_chromatography_column",
+    "x": -0.3315,
+    "y": 0.0306,
+    "z": 0.8,
+    "yaw": 1.4712,
+    "scale": 0.14161
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.65514,
+   0.28423,
+   1.52199
+  ],
+  "quat": [
+   -0.46611,
+   -0.21984,
+   0.36557,
+   0.77509
+  ],
+  "fovy": 39.191,
+  "azimuth": 2.6536,
+  "elevation": 0.4159,
+  "distance": 0.8294
+ },
+ "obj_src": [
+  0.0727,
+  -0.0142,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0279,
+  -0.1033,
+  0.835
+ ],
+ "obj_travel": 0.13555,
+ "obj_final": [
+  -0.02938,
+  -0.10339,
+  0.83494
+ ],
+ "obj_start": [
+  0.0727,
+  -0.01421,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02073,
+ "max_track": 0.06503,
+ "finite": true,
+ "state_min": -2.22811,
+ "state_max": 1.51068,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00148,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

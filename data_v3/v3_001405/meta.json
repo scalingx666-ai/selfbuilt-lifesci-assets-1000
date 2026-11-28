@@ -1,0 +1,115 @@
+{
+ "seed": 1405,
+ "asset_id": "membrane_filtration_system",
+ "name_en": "membrane_filtration_system",
+ "name_zh": "膜过滤系统",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001405",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "81516fa8906f7bb295b2abc730c8344852fde5affb5e79e4dd6bd8db157c9ecd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2104,
+   -0.1704,
+   0.8
+  ],
+  "main_yaw": 1.6831,
+  "main_scale": 0.2927,
+  "bg": [
+   {
+    "id": "micro_ct_scanner",
+    "x": -0.2414,
+    "y": 0.0996,
+    "z": 0.8,
+    "yaw": -0.005,
+    "scale": 0.0957
+   },
+   {
+    "id": "auto_sampler",
+    "x": -0.3626,
+    "y": 0.1858,
+    "z": 0.8,
+    "yaw": -2.6187,
+    "scale": 0.22523
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.51822,
+   -0.6149,
+   1.42857
+  ],
+  "quat": [
+   0.84561,
+   0.42007,
+   0.14653,
+   0.29497
+  ],
+  "fovy": 48.28,
+  "azimuth": -0.8995,
+  "elevation": 0.366,
+  "distance": 0.7975
+ },
+ "obj_src": [
+  0.1213,
+  0.0037,
+  0.835
+ ],
+ "obj_dst": [
+  0.0094,
+  0.0179,
+  0.835
+ ],
+ "obj_travel": 0.11027,
+ "obj_final": [
+  0.01186,
+  0.01704,
+  0.83494
+ ],
+ "obj_start": [
+  0.12131,
+  0.00371,
+  0.83493
+ ],
+ "obj_lift": 0.09861,
+ "max_obj_step": 0.02162,
+ "max_track": 0.02998,
+ "finite": true,
+ "state_min": -3.10007,
+ "state_max": 0.38248,
+ "eef_max_step": 0.02446,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0026,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00284,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

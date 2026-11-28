@@ -1,0 +1,115 @@
+{
+ "seed": 1390,
+ "asset_id": "ultrasonic_flaw_detector",
+ "name_en": "ultrasonic_flaw_detector",
+ "name_zh": "超声波探伤仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001390",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d4b966f27a5c0958a5eb06361b8a19fbf0374b6179f14a66a1493bd4ea12bd9d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3498,
+   -0.2091,
+   0.8
+  ],
+  "main_yaw": 3.0174,
+  "main_scale": 0.40615,
+  "bg": [
+   {
+    "id": "lyophilizing_concentrator",
+    "x": -0.227,
+    "y": 0.134,
+    "z": 0.8,
+    "yaw": 0.6963,
+    "scale": 0.18032
+   },
+   {
+    "id": "audiology_test_system",
+    "x": -0.1498,
+    "y": -0.2053,
+    "z": 0.8,
+    "yaw": 2.6196,
+    "scale": 0.06137
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.85801,
+   0.52341,
+   1.94187
+  ],
+  "quat": [
+   -0.4302,
+   -0.17795,
+   0.33828,
+   0.81782
+  ],
+  "fovy": 41.226,
+  "azimuth": 2.5393,
+  "elevation": 0.5365,
+  "distance": 1.2303
+ },
+ "obj_src": [
+  0.1153,
+  -0.0161,
+  0.835
+ ],
+ "obj_dst": [
+  -0.012,
+  -0.0789,
+  0.835
+ ],
+ "obj_travel": 0.13958,
+ "obj_final": [
+  -0.0099,
+  -0.0778,
+  0.83495
+ ],
+ "obj_start": [
+  0.1153,
+  -0.01609,
+  0.83493
+ ],
+ "obj_lift": 0.09931,
+ "max_obj_step": 0.02083,
+ "max_track": 0.03322,
+ "finite": true,
+ "state_min": -2.39695,
+ "state_max": 3.1007,
+ "eef_max_step": 0.0252,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00237,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00355,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

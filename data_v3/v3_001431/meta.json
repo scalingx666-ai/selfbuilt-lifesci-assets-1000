@@ -1,0 +1,113 @@
+{
+ "seed": 1431,
+ "asset_id": "scanning_electron_microscope",
+ "name_en": "scanning_electron_microscope",
+ "name_zh": "扫描电镜",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001431",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "13bcdb309043e052804c390ec097c702cec081c327c1f6b00fd23496ab2a72c9",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2717,
+   -0.1674,
+   0.8
+  ],
+  "main_yaw": 1.6053,
+  "main_scale": 0.12207,
+  "bg": [
+   {
+    "id": "inkjet_coder",
+    "x": -0.2435,
+    "y": 0.0652,
+    "z": 0.8,
+    "yaw": -0.6664,
+    "scale": 0.19541
+   },
+   {
+    "id": "guardrail_testing_system",
+    "x": -0.2015,
+    "y": 0.1985,
+    "z": 0.8,
+    "yaw": 2.3414,
+    "scale": 0.07598
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.68754,
+   -0.4075,
+   1.65942
+  ],
+  "quat": [
+   0.79674,
+   0.35717,
+   0.19941,
+   0.44483
+  ],
+  "fovy": 46.723,
+  "azimuth": -0.5524,
+  "elevation": 0.4636,
+  "distance": 0.9197
+ },
+ "obj_src": [
+  0.0551,
+  0.1243,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0495,
+  0.1398,
+  0.835
+ ],
+ "obj_travel": 0.10711,
+ "obj_final": [
+  -0.0508,
+  0.14049,
+  0.83494
+ ],
+ "obj_start": [
+  0.05509,
+  0.12431,
+  0.83493
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.02083,
+ "max_track": 0.07442,
+ "finite": true,
+ "state_min": -0.32186,
+ "state_max": 2.14637,
+ "eef_max_step": 0.02082,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00147,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

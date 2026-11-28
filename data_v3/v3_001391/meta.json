@@ -1,0 +1,113 @@
+{
+ "seed": 1391,
+ "asset_id": "microtome",
+ "name_en": "microtome",
+ "name_zh": "切片机",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001391",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a11ff64e172ccd19fc4f93b7f60f59087a3291027389ad716055b7cd17b30bc2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3036,
+   0.0642,
+   0.8
+  ],
+  "main_yaw": -2.1898,
+  "main_scale": 0.11903,
+  "bg": [
+   {
+    "id": "beams_ deflectometer",
+    "x": -0.273,
+    "y": -0.1805,
+    "z": 0.8,
+    "yaw": 0.073,
+    "scale": 0.16327
+   },
+   {
+    "id": "joint_range_motion_measure",
+    "x": -0.1412,
+    "y": 0.2184,
+    "z": 0.8,
+    "yaw": -1.2992,
+    "scale": 0.17995
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.47837,
+   0.26318,
+   1.61535
+  ],
+  "quat": [
+   0.53084,
+   0.1718,
+   -0.25554,
+   -0.78956
+  ],
+  "fovy": 52.388,
+  "azimuth": 2.7546,
+  "elevation": 0.7382,
+  "distance": 0.6736
+ },
+ "obj_src": [
+  0.0561,
+  0.1076,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0354,
+  0.1288,
+  0.835
+ ],
+ "obj_travel": 0.09407,
+ "obj_final": [
+  -0.03552,
+  0.1289,
+  0.83493
+ ],
+ "obj_start": [
+  0.05611,
+  0.1076,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02285,
+ "finite": true,
+ "state_min": -0.23078,
+ "state_max": 2.04138,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00016,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

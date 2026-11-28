@@ -1,0 +1,114 @@
+{
+ "seed": 1577,
+ "asset_id": "glassware_verification_system",
+ "name_en": "glassware_verification_system",
+ "name_zh": "玻璃容量器具检定装置",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001577",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "58b0e31b8a5e991a9a8af744fd0f5138a9b6d2ee5e26d2fa3eebd7a3afe7bbb5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2274,
+   -0.0424,
+   0.8
+  ],
+  "main_yaw": 0.5093,
+  "main_scale": 0.18558,
+  "bg": [
+   {
+    "id": "electrolyte_analyzer",
+    "x": -0.2654,
+    "y": -0.2033,
+    "z": 0.8,
+    "yaw": 1.7577,
+    "scale": 0.21098
+   },
+   {
+    "id": "cryo_electron_microscope",
+    "x": -0.3252,
+    "y": 0.1934,
+    "z": 0.8,
+    "yaw": -1.231,
+    "scale": 0.07316
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5926,
+   0.00797,
+   1.41223
+  ],
+  "quat": [
+   0.62799,
+   0.30503,
+   -0.3128,
+   -0.644
+  ],
+  "fovy": 53.886,
+  "azimuth": 3.1164,
+  "elevation": 0.3878,
+  "distance": 0.7104
+ },
+ "obj_src": [
+  0.1395,
+  0.0248,
+  0.835
+ ],
+ "obj_dst": [
+  0.0471,
+  -0.0478,
+  0.835
+ ],
+ "obj_travel": 0.1186,
+ "obj_final": [
+  0.04751,
+  -0.05004,
+  0.83494
+ ],
+ "obj_start": [
+  0.13951,
+  0.02479,
+  0.83493
+ ],
+ "obj_lift": 0.10026,
+ "max_obj_step": 0.02153,
+ "max_track": 0.02847,
+ "finite": true,
+ "state_min": -3.09996,
+ "state_max": 3.0997,
+ "eef_max_step": 0.0239,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00227,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00445,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

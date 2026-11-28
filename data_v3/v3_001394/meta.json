@@ -1,0 +1,116 @@
+{
+ "seed": 1394,
+ "asset_id": "pathology_image_analysis_software",
+ "name_en": "pathology_image_analysis_software",
+ "name_zh": "病理图像分析软件",
+ "archetype": "monitor",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001394",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1e8c6ee61a8880c818d56a01e6a418230395b9d2e3645dba86327cf4077e396a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2188,
+   -0.2086,
+   0.8
+  ],
+  "main_yaw": -1.7873,
+  "main_scale": 0.40654,
+  "bg": [
+   {
+    "id": "peel_strength_tester",
+    "x": -0.3745,
+    "y": -0.0447,
+    "z": 0.8,
+    "yaw": 0.2666,
+    "scale": 0.10451
+   },
+   {
+    "id": "sample_concentrator_centrifuge",
+    "x": -0.2459,
+    "y": 0.146,
+    "z": 0.8,
+    "yaw": 1.3881,
+    "scale": 0.30602
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.71603,
+   -0.61309,
+   1.75312
+  ],
+  "quat": [
+   0.83888,
+   0.34861,
+   0.16042,
+   0.38602
+  ],
+  "fovy": 38.678,
+  "azimuth": -0.7083,
+  "elevation": 0.5324,
+  "distance": 1.0115
+ },
+ "obj_src": [
+  0.1352,
+  -0.0296,
+  0.835
+ ],
+ "obj_dst": [
+  0.0001,
+  0.0368,
+  0.835
+ ],
+ "obj_travel": 0.15062,
+ "obj_final": [
+  0.00044,
+  0.03767,
+  0.83493
+ ],
+ "obj_start": [
+  0.13521,
+  -0.0296,
+  0.83493
+ ],
+ "obj_lift": 0.12184,
+ "max_obj_step": 0.02627,
+ "max_track": 0.03675,
+ "finite": true,
+ "state_min": -3.09963,
+ "state_max": 2.58146,
+ "eef_max_step": 0.03054,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00093,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00313,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 1379,
+ "asset_id": "flue_gas_analyzer",
+ "name_en": "flue_gas_analyzer",
+ "name_zh": "烟气参数分析仪",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001379",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e507c0f5e6a84b4158c8bf58ceb7534ce279521018a623192691867c69e12ce3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1856,
+   -0.0311,
+   0.8
+  ],
+  "main_yaw": 1.4879,
+  "main_scale": 0.10072,
+  "bg": [
+   {
+    "id": "step_down_test_apparatus",
+    "x": -0.3608,
+    "y": 0.0889,
+    "z": 0.8,
+    "yaw": 1.7863,
+    "scale": 0.17318
+   },
+   {
+    "id": "microbe_sampling_transport_case",
+    "x": -0.1865,
+    "y": 0.1479,
+    "z": 0.8,
+    "yaw": -0.0336,
+    "scale": 0.25753
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.54043,
+   -0.01396,
+   1.55484
+  ],
+  "quat": [
+   0.72099,
+   0.23253,
+   0.20036,
+   0.62125
+  ],
+  "fovy": 53.851,
+  "azimuth": -0.1483,
+  "elevation": 0.7409,
+  "distance": 0.6438
+ },
+ "obj_src": [
+  0.1468,
+  0.1247,
+  0.835
+ ],
+ "obj_dst": [
+  0.0213,
+  0.1148,
+  0.835
+ ],
+ "obj_travel": 0.12289,
+ "obj_final": [
+  0.02434,
+  0.11438,
+  0.83493
+ ],
+ "obj_start": [
+  0.14679,
+  0.12468,
+  0.83494
+ ],
+ "obj_lift": 0.10118,
+ "max_obj_step": 0.0224,
+ "max_track": 0.02906,
+ "finite": true,
+ "state_min": -2.14535,
+ "state_max": 0.02863,
+ "eef_max_step": 0.02545,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00306,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0037,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

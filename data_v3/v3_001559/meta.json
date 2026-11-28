@@ -1,0 +1,116 @@
+{
+ "seed": 1559,
+ "asset_id": "sound_level_meter",
+ "name_en": "sound_level_meter",
+ "name_zh": "声级计",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001559",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4892adedea12b6625497ee149e50413d1c708f1b977a45c4d6372c85715344fa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3658,
+   -0.1057,
+   0.7877
+  ],
+  "main_yaw": 3.0968,
+  "main_scale": 1.22919,
+  "bg": [
+   {
+    "id": "retroreflectometer",
+    "x": -0.3233,
+    "y": 0.1513,
+    "z": 0.8,
+    "yaw": 2.1303,
+    "scale": 0.07
+   },
+   {
+    "id": "dental_xray_machine",
+    "x": -0.1769,
+    "y": 0.1038,
+    "z": 0.8,
+    "yaw": 0.4644,
+    "scale": 0.12515
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.28067,
+   1.03248,
+   1.7149
+  ],
+  "quat": [
+   -0.11798,
+   -0.05927,
+   0.445,
+   0.88574
+  ],
+  "fovy": 41.819,
+  "azimuth": 1.8356,
+  "elevation": 0.355,
+  "distance": 1.1974
+ },
+ "obj_src": [
+  0.1141,
+  -0.0392,
+  0.835
+ ],
+ "obj_dst": [
+  0.0045,
+  -0.0398,
+  0.835
+ ],
+ "obj_travel": 0.11048,
+ "obj_final": [
+  0.00367,
+  -0.04272,
+  0.83494
+ ],
+ "obj_start": [
+  0.11409,
+  -0.03921,
+  0.83493
+ ],
+ "obj_lift": 0.10121,
+ "max_obj_step": 0.02323,
+ "max_track": 0.02633,
+ "finite": true,
+ "state_min": -2.3997,
+ "state_max": 0.25001,
+ "eef_max_step": 0.02499,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00303,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00517,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

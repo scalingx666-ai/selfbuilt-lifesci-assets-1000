@@ -1,0 +1,114 @@
+{
+ "seed": 1657,
+ "asset_id": "primer_synthesis_system",
+ "name_en": "primer_synthesis_system",
+ "name_zh": "引物合成设备",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001657",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "29fa579d4a315102fb2c7b593206210818c968a703104b8fd190b0d489ffc6e2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.355,
+   0.1517,
+   0.8
+  ],
+  "main_yaw": 0.3304,
+  "main_scale": 0.08471,
+  "bg": [
+   {
+    "id": "xenon_aging_chamber",
+    "x": -0.3608,
+    "y": -0.1463,
+    "z": 0.8,
+    "yaw": -2.0102,
+    "scale": 0.19716
+   },
+   {
+    "id": "wet_granulator",
+    "x": -0.1442,
+    "y": 0.2217,
+    "z": 0.8,
+    "yaw": -2.2353,
+    "scale": 0.06569
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.82418,
+   0.36948,
+   1.78018
+  ],
+  "quat": [
+   -0.49271,
+   -0.2064,
+   0.32663,
+   0.77971
+  ],
+  "fovy": 46.096,
+  "azimuth": 2.6979,
+  "elevation": 0.5253,
+  "distance": 1.0396
+ },
+ "obj_src": [
+  0.0532,
+  -0.1233,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0454,
+  -0.0571,
+  0.835
+ ],
+ "obj_travel": 0.1201,
+ "obj_final": [
+  -0.0486,
+  -0.05958,
+  0.83495
+ ],
+ "obj_start": [
+  0.05319,
+  -0.12331,
+  0.83493
+ ],
+ "obj_lift": 0.11786,
+ "max_obj_step": 0.02727,
+ "max_track": 0.03411,
+ "finite": true,
+ "state_min": -3.10014,
+ "state_max": 0.3341,
+ "eef_max_step": 0.03103,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00405,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

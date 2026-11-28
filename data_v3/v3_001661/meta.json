@@ -1,0 +1,113 @@
+{
+ "seed": 1661,
+ "asset_id": "hand_dryer",
+ "name_en": "hand_dryer",
+ "name_zh": "烘手机",
+ "archetype": "cabinet",
+ "robot_kind": "arm_scara",
+ "path": "v3_001661",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "927fc67678c15715c2fe2ce722357aac7848ebb799a95ef03fcb5e9ca6e326f3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3509,
+   0.1198,
+   0.8
+  ],
+  "main_yaw": 0.968,
+  "main_scale": 0.21291,
+  "bg": [
+   {
+    "id": "chromatography_data_system",
+    "x": -0.3134,
+    "y": -0.1869,
+    "z": 0.8,
+    "yaw": -1.4019,
+    "scale": 0.24903
+   },
+   {
+    "id": "orbital_shaker",
+    "x": -0.168,
+    "y": 0.0976,
+    "z": 0.8,
+    "yaw": 0.0768,
+    "scale": 0.16188
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66349,
+   0.53352,
+   1.9732
+  ],
+  "quat": [
+   0.43076,
+   0.15178,
+   0.29564,
+   0.83905
+  ],
+  "fovy": 39.219,
+  "azimuth": 0.6222,
+  "elevation": 0.6721,
+  "distance": 1.0829
+ },
+ "obj_src": [
+  0.0701,
+  0.0276,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0346,
+  0.0112,
+  0.835
+ ],
+ "obj_travel": 0.1062,
+ "obj_final": [
+  -0.0348,
+  0.01113,
+  0.83494
+ ],
+ "obj_start": [
+  0.07011,
+  0.02761,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02502,
+ "finite": true,
+ "state_min": -0.62014,
+ "state_max": 2.35648,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00021,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

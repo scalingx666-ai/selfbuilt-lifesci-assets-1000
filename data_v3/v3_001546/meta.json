@@ -1,0 +1,113 @@
+{
+ "seed": 1546,
+ "asset_id": "constant_temperature_incubator",
+ "name_en": "constant_temperature_incubator",
+ "name_zh": "恒温培养箱",
+ "archetype": "incubator",
+ "robot_kind": "arm_scara",
+ "path": "v3_001546",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2ea7ae661b8297b711ecfffce57e8f675842fe77a8d3283bf02e42e949ee9ed5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3216,
+   0.1284,
+   0.8
+  ],
+  "main_yaw": -1.5041,
+  "main_scale": 0.27819,
+  "bg": [
+   {
+    "id": "nitrogen_blowdown_evaporator",
+    "x": -0.1611,
+    "y": -0.1189,
+    "z": 0.8,
+    "yaw": -2.0402,
+    "scale": 0.14991
+   },
+   {
+    "id": "genome_sequencer",
+    "x": -0.2782,
+    "y": -0.1746,
+    "z": 0.8,
+    "yaw": 2.2273,
+    "scale": 0.07784
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.83834,
+   -0.21644,
+   1.55631
+  ],
+  "quat": [
+   0.71937,
+   0.35883,
+   -0.26549,
+   -0.53223
+  ],
+  "fovy": 40.545,
+  "azimuth": -2.8448,
+  "elevation": 0.362,
+  "distance": 0.9176
+ },
+ "obj_src": [
+  0.0785,
+  0.0204,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0429,
+  -0.0106,
+  0.835
+ ],
+ "obj_travel": 0.12482,
+ "obj_final": [
+  -0.04252,
+  -0.01015,
+  0.83494
+ ],
+ "obj_start": [
+  0.07851,
+  0.02039,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.02073,
+ "max_track": 0.03287,
+ "finite": true,
+ "state_min": -2.60558,
+ "state_max": 2.38679,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00059,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

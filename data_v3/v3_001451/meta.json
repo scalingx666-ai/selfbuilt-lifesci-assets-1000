@@ -1,0 +1,113 @@
+{
+ "seed": 1451,
+ "asset_id": "elisa_plate_washer",
+ "name_en": "elisa_plate_washer",
+ "name_zh": "酶联免疫吸附试验洗板机",
+ "archetype": "washer",
+ "robot_kind": "arm_scara",
+ "path": "v3_001451",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "be672f0d53610e84d53836d68859f3b0b19b0a3d809350209af1e3ed771b2d23",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2931,
+   0.0063,
+   0.8
+  ],
+  "main_yaw": 1.3295,
+  "main_scale": 0.18769,
+  "bg": [
+   {
+    "id": "sequencer_analyzer",
+    "x": -0.253,
+    "y": -0.1491,
+    "z": 0.8,
+    "yaw": -1.7406,
+    "scale": 0.08287
+   },
+   {
+    "id": "analyzer_pure_water_unit",
+    "x": -0.3609,
+    "y": 0.2331,
+    "z": 0.8,
+    "yaw": -0.8481,
+    "scale": 0.09272
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17819,
+   0.7756,
+   1.43428
+  ],
+  "quat": [
+   0.11134,
+   0.06053,
+   0.47378,
+   0.87148
+  ],
+  "fovy": 42.949,
+  "azimuth": 1.3167,
+  "elevation": 0.2768,
+  "distance": 0.8152
+ },
+ "obj_src": [
+  0.048,
+  -0.0072,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0457,
+  0.0675,
+  0.835
+ ],
+ "obj_travel": 0.11965,
+ "obj_final": [
+  -0.04331,
+  0.07016,
+  0.83493
+ ],
+ "obj_start": [
+  0.04798,
+  -0.00718,
+  0.83494
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.02136,
+ "max_track": 0.13509,
+ "finite": true,
+ "state_min": -3.02867,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02117,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00358,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "seed": 1619,
+ "asset_id": "microbe_sampling_transport_case",
+ "name_en": "microbe_sampling_transport_case",
+ "name_zh": "微生物采样运输箱",
+ "archetype": "cooler_box",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001619",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "270af1ff314494ba3605c8c7371f4826aedc22588605726783541d4a39fc9576",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3392,
+   -0.0644,
+   0.8
+  ],
+  "main_yaw": -2.0409,
+  "main_scale": 0.75659,
+  "bg": [
+   {
+    "id": "molecular_diagnostic_analyzer",
+    "x": -0.1522,
+    "y": 0.2344,
+    "z": 0.8,
+    "yaw": 2.3865,
+    "scale": 0.22984
+   },
+   {
+    "id": "polarimeter",
+    "x": -0.3082,
+    "y": 0.2389,
+    "z": 0.8,
+    "yaw": 1.123,
+    "scale": 0.15495
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.74052,
+   -0.50518,
+   1.98533
+  ],
+  "quat": [
+   0.83916,
+   0.29746,
+   0.15213,
+   0.42918
+  ],
+  "fovy": 41.665,
+  "azimuth": -0.6253,
+  "elevation": 0.6672,
+  "distance": 1.1254
+ },
+ "obj_src": [
+  0.1204,
+  0.0158,
+  0.835
+ ],
+ "obj_dst": [
+  0.0137,
+  0.0807,
+  0.835
+ ],
+ "obj_travel": 0.12097,
+ "obj_final": [
+  0.01799,
+  0.08021,
+  0.83493
+ ],
+ "obj_start": [
+  0.12038,
+  0.0158,
+  0.83494
+ ],
+ "obj_lift": 0.09935,
+ "max_obj_step": 0.02176,
+ "max_track": 0.0306,
+ "finite": true,
+ "state_min": -3.01521,
+ "state_max": 2.41439,
+ "eef_max_step": 0.0249,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00432,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00369,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

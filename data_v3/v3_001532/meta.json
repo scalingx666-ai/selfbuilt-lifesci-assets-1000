@@ -1,0 +1,114 @@
+{
+ "seed": 1532,
+ "asset_id": "dialysis_unit",
+ "name_en": "dialysis_unit",
+ "name_zh": "透析装置",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001532",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e1aa238a5bd05239cfc26f0b8f17e83a6b0c4cc289ae014903ef30414b4121df",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1967,
+   -0.2075,
+   0.8
+  ],
+  "main_yaw": -2.2311,
+  "main_scale": 0.31717,
+  "bg": [
+   {
+    "id": "mammography_system",
+    "x": -0.3373,
+    "y": 0.0865,
+    "z": 0.8,
+    "yaw": -3.1067,
+    "scale": 0.09454
+   },
+   {
+    "id": "steel_tape",
+    "x": -0.3857,
+    "y": -0.119,
+    "z": 0.7931,
+    "yaw": -0.2828,
+    "scale": 0.69238
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52116,
+   0.18695,
+   1.58203
+  ],
+  "quat": [
+   -0.48587,
+   -0.18162,
+   0.29935,
+   0.80083
+  ],
+  "fovy": 43.063,
+  "azimuth": 2.6615,
+  "elevation": 0.6237,
+  "distance": 0.7687
+ },
+ "obj_src": [
+  0.0604,
+  -0.0458,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0346,
+  -0.126,
+  0.835
+ ],
+ "obj_travel": 0.12891,
+ "obj_final": [
+  -0.03781,
+  -0.12931,
+  0.83494
+ ],
+ "obj_start": [
+  0.06039,
+  -0.04579,
+  0.83493
+ ],
+ "obj_lift": 0.14073,
+ "max_obj_step": 0.03217,
+ "max_track": 0.04585,
+ "finite": true,
+ "state_min": -3.09973,
+ "state_max": 0.29276,
+ "eef_max_step": 0.03584,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00461,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

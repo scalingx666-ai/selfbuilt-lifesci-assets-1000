@@ -1,0 +1,113 @@
+{
+ "seed": 1636,
+ "asset_id": "inverted_microscope",
+ "name_en": "inverted_microscope",
+ "name_zh": "倒置显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_scara",
+ "path": "v3_001636",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "de7a965feb9f4209c8aa68a4c6aedf1c5c33226451c3d441d75a042ca82ff54d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2984,
+   0.0398,
+   0.8
+  ],
+  "main_yaw": -0.3988,
+  "main_scale": 0.34774,
+  "bg": [
+   {
+    "id": "gmo_detector",
+    "x": -0.2634,
+    "y": 0.2265,
+    "z": 0.8,
+    "yaw": 0.6706,
+    "scale": 0.19013
+   },
+   {
+    "id": "co2_incubator",
+    "x": -0.2876,
+    "y": -0.2306,
+    "z": 0.8,
+    "yaw": 0.2447,
+    "scale": 0.13241
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.58446,
+   -0.45575,
+   1.59063
+  ],
+  "quat": [
+   0.82916,
+   0.37784,
+   -0.17083,
+   -0.37489
+  ],
+  "fovy": 41.265,
+  "azimuth": -2.42,
+  "elevation": 0.4483,
+  "distance": 0.848
+ },
+ "obj_src": [
+  0.0722,
+  0.1212,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0317,
+  0.0351,
+  0.835
+ ],
+ "obj_travel": 0.13566,
+ "obj_final": [
+  -0.03275,
+  0.0352,
+  0.83493
+ ],
+ "obj_start": [
+  0.07217,
+  0.1212,
+  0.83494
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02072,
+ "max_track": 0.02614,
+ "finite": true,
+ "state_min": -1.2843,
+ "state_max": 2.28677,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00105,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

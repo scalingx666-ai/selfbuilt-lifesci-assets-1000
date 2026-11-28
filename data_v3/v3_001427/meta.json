@@ -1,0 +1,114 @@
+{
+ "seed": 1427,
+ "asset_id": "laser_distance_meter",
+ "name_en": "laser_distance_meter",
+ "name_zh": "激光测距仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001427",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ef51f14c08c29cd854d4961288ec0f0d2ab0d9765b6fb6531a4fff95673231cd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3178,
+   -0.0731,
+   0.7804
+  ],
+  "main_yaw": -1.7535,
+  "main_scale": 1.96243,
+  "bg": [
+   {
+    "id": "electrophoresis_tank",
+    "x": -0.3064,
+    "y": 0.2062,
+    "z": 0.8,
+    "yaw": -2.9261,
+    "scale": 0.17643
+   },
+   {
+    "id": "anaerobic_chamber_incubator",
+    "x": -0.1647,
+    "y": 0.1685,
+    "z": 0.8,
+    "yaw": -3.1015,
+    "scale": 0.12734
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.62637,
+   0.20332,
+   1.75645
+  ],
+  "quat": [
+   0.53638,
+   0.18437,
+   -0.26773,
+   -0.77886
+  ],
+  "fovy": 49.095,
+  "azimuth": 2.777,
+  "elevation": 0.6917,
+  "distance": 0.877
+ },
+ "obj_src": [
+  0.0845,
+  -0.0508,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0482,
+  -0.0634,
+  0.835
+ ],
+ "obj_travel": 0.13529,
+ "obj_final": [
+  -0.05035,
+  -0.0616,
+  0.83495
+ ],
+ "obj_start": [
+  0.0845,
+  -0.0508,
+  0.83493
+ ],
+ "obj_lift": 0.14227,
+ "max_obj_step": 0.03309,
+ "max_track": 0.03362,
+ "finite": true,
+ "state_min": -3.09964,
+ "state_max": 1.81994,
+ "eef_max_step": 0.03526,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00281,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

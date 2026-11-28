@@ -1,0 +1,114 @@
+{
+ "seed": 1597,
+ "asset_id": "portable_mobile_dr",
+ "name_en": "portable_mobile_dr",
+ "name_zh": "高频移动式 DR",
+ "archetype": "imager",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001597",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f143ef333b56018ac7eaa34c2d804851ad9075fbe5bd1ee7e57b2e316d6551c8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2286,
+   0.1541,
+   0.8
+  ],
+  "main_yaw": -1.7549,
+  "main_scale": 0.16722,
+  "bg": [
+   {
+    "id": "electronic_balance",
+    "x": -0.1436,
+    "y": -0.2285,
+    "z": 0.8,
+    "yaw": 2.7479,
+    "scale": 0.50225
+   },
+   {
+    "id": "profilometer",
+    "x": -0.3317,
+    "y": -0.0562,
+    "z": 0.8,
+    "yaw": 2.6861,
+    "scale": 0.23246
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.84507,
+   0.29907,
+   1.53116
+  ],
+  "quat": [
+   0.52504,
+   0.27941,
+   -0.37766,
+   -0.70967
+  ],
+  "fovy": 43.682,
+  "azimuth": 2.8447,
+  "elevation": 0.2982,
+  "distance": 0.9882
+ },
+ "obj_src": [
+  0.1397,
+  -0.0126,
+  0.835
+ ],
+ "obj_dst": [
+  0.0218,
+  -0.046,
+  0.835
+ ],
+ "obj_travel": 0.12279,
+ "obj_final": [
+  0.02095,
+  -0.04389,
+  0.83493
+ ],
+ "obj_start": [
+  0.13969,
+  -0.01261,
+  0.83493
+ ],
+ "obj_lift": 0.10103,
+ "max_obj_step": 0.02159,
+ "max_track": 0.02854,
+ "finite": true,
+ "state_min": -3.09966,
+ "state_max": 2.19116,
+ "eef_max_step": 0.0243,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00228,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

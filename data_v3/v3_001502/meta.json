@@ -1,0 +1,114 @@
+{
+ "seed": 1502,
+ "asset_id": "traction_table",
+ "name_en": "traction_table",
+ "name_zh": "牵引床",
+ "archetype": "bed",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001502",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "31cedb010ba10637b1ad89248611fe2e4e2f5a18850c695b3e4cf5c17eceba44",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3561,
+   0.1358,
+   0.8
+  ],
+  "main_yaw": -3.0716,
+  "main_scale": 0.22098,
+  "bg": [
+   {
+    "id": "small_animal_echocardiography",
+    "x": -0.3707,
+    "y": -0.1635,
+    "z": 0.8,
+    "yaw": 2.3152,
+    "scale": 0.08135
+   },
+   {
+    "id": "gis_data_collection_terminal",
+    "x": -0.2142,
+    "y": -0.1977,
+    "z": 0.7934,
+    "yaw": -0.2633,
+    "scale": 0.6569
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.87528,
+   0.31962,
+   1.59321
+  ],
+  "quat": [
+   0.54547,
+   0.26427,
+   -0.34679,
+   -0.71579
+  ],
+  "fovy": 45.168,
+  "azimuth": 2.8731,
+  "elevation": 0.3902,
+  "distance": 0.9639
+ },
+ "obj_src": [
+  0.0428,
+  0.1116,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0499,
+  0.1177,
+  0.835
+ ],
+ "obj_travel": 0.09652,
+ "obj_final": [
+  -0.0532,
+  0.12143,
+  0.83503
+ ],
+ "obj_start": [
+  0.04282,
+  0.1116,
+  0.83493
+ ],
+ "obj_lift": 0.14146,
+ "max_obj_step": 0.03399,
+ "max_track": 0.03617,
+ "finite": true,
+ "state_min": -2.07746,
+ "state_max": 3.10011,
+ "eef_max_step": 0.03682,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00498,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00305,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

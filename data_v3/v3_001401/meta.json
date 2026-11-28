@@ -1,0 +1,113 @@
+{
+ "seed": 1401,
+ "asset_id": "ultrasonic_surgical_scalpel",
+ "name_en": "ultrasonic_surgical_scalpel",
+ "name_zh": "超声刀",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_001401",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8b6cb85cf7c5c25453cf35531efab01c8250d6d39cbe9a4787cee929b16bc790",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3347,
+   0.1357,
+   0.7872
+  ],
+  "main_yaw": -1.2106,
+  "main_scale": 1.27559,
+  "bg": [
+   {
+    "id": "metallograph",
+    "x": -0.1521,
+    "y": 0.1522,
+    "z": 0.8,
+    "yaw": 0.4344,
+    "scale": 0.25155
+   },
+   {
+    "id": "vitamin_analyzer",
+    "x": -0.196,
+    "y": -0.0996,
+    "z": 0.8,
+    "yaw": -2.7652,
+    "scale": 0.07074
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.19898,
+   -0.63863,
+   1.44687
+  ],
+  "quat": [
+   0.88019,
+   0.45342,
+   0.06425,
+   0.12473
+  ],
+  "fovy": 53.645,
+  "azimuth": -1.2893,
+  "elevation": 0.3304,
+  "distance": 0.7766
+ },
+ "obj_src": [
+  0.123,
+  0.0692,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0238,
+  0.0634,
+  0.835
+ ],
+ "obj_travel": 0.14629,
+ "obj_final": [
+  -0.02319,
+  0.06387,
+  0.83493
+ ],
+ "obj_start": [
+  0.123,
+  0.0692,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02071,
+ "max_track": 0.15618,
+ "finite": true,
+ "state_min": -2.30706,
+ "state_max": 2.4997,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00077,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

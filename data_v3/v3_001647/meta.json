@@ -1,0 +1,114 @@
+{
+ "seed": 1647,
+ "asset_id": "spiral_plating_inoculator",
+ "name_en": "spiral_plating_inoculator",
+ "name_zh": "螺旋接种接种器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001647",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2bf0e442708e9ebd0f1d6065f0f38ba02175749e19c5b3901764d6e4622f8c2a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3275,
+   0.1284,
+   0.8
+  ],
+  "main_yaw": -0.2148,
+  "main_scale": 0.35584,
+  "bg": [
+   {
+    "id": "aliquoting_system",
+    "x": -0.2758,
+    "y": -0.1095,
+    "z": 0.8,
+    "yaw": -2.7849,
+    "scale": 0.18146
+   },
+   {
+    "id": "lead_apron_skirt",
+    "x": -0.1352,
+    "y": -0.1656,
+    "z": 0.8,
+    "yaw": -0.4557,
+    "scale": 0.26027
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.05253,
+   0.8037,
+   1.94722
+  ],
+  "quat": [
+   0.01035,
+   0.00331,
+   0.30481,
+   0.95235
+  ],
+  "fovy": 42.433,
+  "azimuth": 1.5491,
+  "elevation": 0.7466,
+  "distance": 1.0467
+ },
+ "obj_src": [
+  0.1365,
+  -0.0181,
+  0.835
+ ],
+ "obj_dst": [
+  0.0343,
+  -0.0074,
+  0.835
+ ],
+ "obj_travel": 0.1024,
+ "obj_final": [
+  0.03444,
+  -0.00971,
+  0.83494
+ ],
+ "obj_start": [
+  0.13649,
+  -0.01811,
+  0.83493
+ ],
+ "obj_lift": 0.11897,
+ "max_obj_step": 0.02598,
+ "max_track": 0.03229,
+ "finite": true,
+ "state_min": -2.96716,
+ "state_max": 3.09965,
+ "eef_max_step": 0.02878,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00231,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

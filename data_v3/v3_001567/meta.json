@@ -1,0 +1,114 @@
+{
+ "seed": 1567,
+ "asset_id": "electrophoresis_power_supply",
+ "name_en": "electrophoresis_power_supply",
+ "name_zh": "电泳仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001567",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ca28324dde1ec76e9d838d4b45bf9ddfd7f10691465eae526f2999b49cdcffe2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2877,
+   -0.1383,
+   0.8
+  ],
+  "main_yaw": -0.2538,
+  "main_scale": 0.30897,
+  "bg": [
+   {
+    "id": "pet_mr_scanner",
+    "x": -0.3214,
+    "y": 0.1899,
+    "z": 0.8,
+    "yaw": 0.4741,
+    "scale": 0.11863
+   },
+   {
+    "id": "flue_gas_analyzer",
+    "x": -0.3961,
+    "y": 0.0825,
+    "z": 0.8,
+    "yaw": 2.195,
+    "scale": 0.06714
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.46598,
+   0.3101,
+   1.52182
+  ],
+  "quat": [
+   0.36992,
+   0.14145,
+   0.32795,
+   0.85767
+  ],
+  "fovy": 52.909,
+  "azimuth": 0.7564,
+  "elevation": 0.6047,
+  "distance": 0.7186
+ },
+ "obj_src": [
+  0.1224,
+  -0.0898,
+  0.835
+ ],
+ "obj_dst": [
+  0.0092,
+  -0.1258,
+  0.835
+ ],
+ "obj_travel": 0.11646,
+ "obj_final": [
+  0.01068,
+  -0.12271,
+  0.83498
+ ],
+ "obj_start": [
+  0.1224,
+  -0.08981,
+  0.83493
+ ],
+ "obj_lift": 0.13992,
+ "max_obj_step": 0.0307,
+ "max_track": 0.03584,
+ "finite": true,
+ "state_min": -3.09963,
+ "state_max": 2.05861,
+ "eef_max_step": 0.03409,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00343,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00524,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

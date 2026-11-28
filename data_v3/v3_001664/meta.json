@@ -1,0 +1,116 @@
+{
+ "seed": 1664,
+ "asset_id": "anesthesia_mask",
+ "name_en": "anesthesia_mask",
+ "name_zh": "麻醉面罩",
+ "archetype": "soft_gear",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001664",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "939af01b049bb1afee3a96d48379448b758029cf0208d4e141f28e2fef101185",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2415,
+   0.1364,
+   0.8
+  ],
+  "main_yaw": -3.1243,
+  "main_scale": 0.3942,
+  "bg": [
+   {
+    "id": "cation_exchange_capacity_titration_unit",
+    "x": -0.354,
+    "y": -0.0886,
+    "z": 0.8,
+    "yaw": 1.2313,
+    "scale": 0.20965
+   },
+   {
+    "id": "digital_pcr_system",
+    "x": -0.1428,
+    "y": -0.1542,
+    "z": 0.8,
+    "yaw": -0.3661,
+    "scale": 0.16753
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67398,
+   0.41138,
+   1.54535
+  ],
+  "quat": [
+   -0.49119,
+   -0.2329,
+   0.3596,
+   0.7584
+  ],
+  "fovy": 48.023,
+  "azimuth": 2.7203,
+  "elevation": 0.4109,
+  "distance": 0.8678
+ },
+ "obj_src": [
+  0.1295,
+  0.1122,
+  0.835
+ ],
+ "obj_dst": [
+  0.0202,
+  0.1321,
+  0.835
+ ],
+ "obj_travel": 0.10794,
+ "obj_final": [
+  0.02324,
+  0.13118,
+  0.83494
+ ],
+ "obj_start": [
+  0.1295,
+  0.1122,
+  0.83493
+ ],
+ "obj_lift": 0.10055,
+ "max_obj_step": 0.02223,
+ "max_track": 0.02877,
+ "finite": true,
+ "state_min": -2.47844,
+ "state_max": 0.40562,
+ "eef_max_step": 0.0256,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00318,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00355,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

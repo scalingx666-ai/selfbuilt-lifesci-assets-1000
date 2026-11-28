@@ -1,0 +1,115 @@
+{
+ "seed": 1460,
+ "asset_id": "blender",
+ "name_en": "blender",
+ "name_zh": "混合机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001460",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "32b4615a7c51b6f3b3014448a0d5c95507ffced3551c11838f0eb58113d98797",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2625,
+   -0.0472,
+   0.8
+  ],
+  "main_yaw": -1.4995,
+  "main_scale": 0.12508,
+  "bg": [
+   {
+    "id": "microbial_limit_test_system",
+    "x": -0.233,
+    "y": 0.1943,
+    "z": 0.8,
+    "yaw": 3.0123,
+    "scale": 0.05903
+   },
+   {
+    "id": "automated_nucleic_acid_extractor",
+    "x": -0.3937,
+    "y": 0.1057,
+    "z": 0.8,
+    "yaw": 1.5639,
+    "scale": 0.19856
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.07619,
+   -0.81064,
+   1.49543
+  ],
+  "quat": [
+   0.89887,
+   0.43647,
+   0.01709,
+   0.03519
+  ],
+  "fovy": 45.17,
+  "azimuth": -1.4925,
+  "elevation": 0.3881,
+  "distance": 0.8314
+ },
+ "obj_src": [
+  0.066,
+  -0.1179,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0394,
+  -0.0297,
+  0.835
+ ],
+ "obj_travel": 0.13572,
+ "obj_final": [
+  -0.03772,
+  -0.03039,
+  0.83494
+ ],
+ "obj_start": [
+  0.06601,
+  -0.11791,
+  0.83493
+ ],
+ "obj_lift": 0.10102,
+ "max_obj_step": 0.02442,
+ "max_track": 0.02825,
+ "finite": true,
+ "state_min": -1.89384,
+ "state_max": 3.09995,
+ "eef_max_step": 0.02586,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00182,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00378,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

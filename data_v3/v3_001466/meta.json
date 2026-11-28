@@ -1,0 +1,113 @@
+{
+ "seed": 1466,
+ "asset_id": "lead_apron_skirt",
+ "name_en": "lead_apron_skirt",
+ "name_zh": "铅围裙",
+ "archetype": "soft_gear",
+ "robot_kind": "arm_scara",
+ "path": "v3_001466",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f58f14a71b75aed6d0a0077a56b1c9161ea98b37e40c54daafb7685df18f4f89",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1887,
+   0.0503,
+   0.8
+  ],
+  "main_yaw": -0.2375,
+  "main_scale": 0.39041,
+  "bg": [
+   {
+    "id": "auto_sampler_injector",
+    "x": -0.2954,
+    "y": -0.0914,
+    "z": 0.8,
+    "yaw": -0.8342,
+    "scale": 0.19569
+   },
+   {
+    "id": "torque_wrench",
+    "x": -0.1874,
+    "y": 0.1958,
+    "z": 0.7923,
+    "yaw": -2.8089,
+    "scale": 0.76696
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.22995,
+   0.39938,
+   1.48538
+  ],
+  "quat": [
+   -0.24674,
+   -0.09678,
+   0.35211,
+   0.89765
+  ],
+  "fovy": 53.185,
+  "azimuth": 2.1073,
+  "elevation": 0.5829,
+  "distance": 0.6209
+ },
+ "obj_src": [
+  0.1279,
+  -0.1221,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0141,
+  -0.113,
+  0.835
+ ],
+ "obj_travel": 0.14188,
+ "obj_final": [
+  -0.01371,
+  -0.11311,
+  0.83493
+ ],
+ "obj_start": [
+  0.12789,
+  -0.12211,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.0207,
+ "max_track": 0.03322,
+ "finite": true,
+ "state_min": -2.25276,
+ "state_max": 0.08172,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00041,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

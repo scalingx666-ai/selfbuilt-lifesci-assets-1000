@@ -1,0 +1,113 @@
+{
+ "seed": 1556,
+ "asset_id": "humidity_logger",
+ "name_en": "humidity_logger",
+ "name_zh": "湿度监测仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_001556",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0c46e944801117b0393316a96804e56106cde65dbee63e5a2ecbb78fa950b101",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3349,
+   0.0196,
+   0.7837
+  ],
+  "main_yaw": 1.5889,
+  "main_scale": 1.6274,
+  "bg": [
+   {
+    "id": "hemocytometer",
+    "x": -0.1447,
+    "y": -0.1446,
+    "z": 0.7936,
+    "yaw": 1.37,
+    "scale": 0.63561
+   },
+   {
+    "id": "tablet_counting_machine",
+    "x": -0.1476,
+    "y": 0.2079,
+    "z": 0.8,
+    "yaw": 0.9603,
+    "scale": 0.24366
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72307,
+   0.11598,
+   1.65652
+  ],
+  "quat": [
+   0.59246,
+   0.24614,
+   -0.2943,
+   -0.70837
+  ],
+  "fovy": 46.483,
+  "azimuth": 2.9638,
+  "elevation": 0.5326,
+  "distance": 0.8561
+ },
+ "obj_src": [
+  0.1328,
+  -0.0248,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0017,
+  -0.0525,
+  0.835
+ ],
+ "obj_travel": 0.13756,
+ "obj_final": [
+  -0.0019,
+  -0.05276,
+  0.83493
+ ],
+ "obj_start": [
+  0.13279,
+  -0.0248,
+  0.83493
+ ],
+ "obj_lift": 0.04151,
+ "max_obj_step": 0.01776,
+ "max_track": 0.04533,
+ "finite": true,
+ "state_min": -0.02242,
+ "state_max": 2.47834,
+ "eef_max_step": 0.02465,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00033,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

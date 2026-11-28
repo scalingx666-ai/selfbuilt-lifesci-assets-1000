@@ -1,0 +1,113 @@
+{
+ "seed": 1566,
+ "asset_id": "air_change_rate_meter",
+ "name_en": "air_change_rate_meter",
+ "name_zh": "换气次数检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_scara",
+ "path": "v3_001566",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "609e4ef41edf3c8d85a5a44d412728cd8ad10ac584252040305cb2b979c1ef5d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3116,
+   0.0264,
+   0.8
+  ],
+  "main_yaw": 0.0976,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "vacuum_concentrator",
+    "x": -0.3927,
+    "y": 0.1422,
+    "z": 0.8,
+    "yaw": -1.0659,
+    "scale": 0.13641
+   },
+   {
+    "id": "total_organic_carbon_analyzer",
+    "x": -0.1917,
+    "y": -0.075,
+    "z": 0.8,
+    "yaw": 0.8157,
+    "scale": 0.16149
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.19846,
+   0.45381,
+   1.52648
+  ],
+  "quat": [
+   0.21834,
+   0.07878,
+   0.33013,
+   0.91495
+  ],
+  "fovy": 55.315,
+  "azimuth": 1.1023,
+  "elevation": 0.6529,
+  "distance": 0.6269
+ },
+ "obj_src": [
+  0.0409,
+  -0.026,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0499,
+  0.0376,
+  0.835
+ ],
+ "obj_travel": 0.11073,
+ "obj_final": [
+  -0.05005,
+  0.03717,
+  0.83493
+ ],
+ "obj_start": [
+  0.04091,
+  -0.02599,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.02071,
+ "max_track": 0.02675,
+ "finite": true,
+ "state_min": -2.94817,
+ "state_max": 2.74474,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00046,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 1487,
+ "asset_id": "xenon_aging_chamber",
+ "name_en": "xenon_aging_chamber",
+ "name_zh": "氙灯老化试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001487",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7683ec20bd1957d9780d7636c8bce91a018a1f4a6812b0b67edf50bfbb173b6f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3678,
+   0.1276,
+   0.8
+  ],
+  "main_yaw": 1.4341,
+  "main_scale": 0.31927,
+  "bg": [
+   {
+    "id": "total_colony_counter",
+    "x": -0.227,
+    "y": -0.0443,
+    "z": 0.8,
+    "yaw": 0.6615,
+    "scale": 0.18956
+   },
+   {
+    "id": "animal_barrier_system",
+    "x": -0.3798,
+    "y": -0.1269,
+    "z": 0.8,
+    "yaw": 1.9294,
+    "scale": 0.0369
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.01452,
+   -0.58373,
+   1.82252
+  ],
+  "quat": [
+   0.77589,
+   0.3803,
+   -0.22154,
+   -0.45198
+  ],
+  "fovy": 38.332,
+  "azimuth": -2.6257,
+  "elevation": 0.379,
+  "distance": 1.2882
+ },
+ "obj_src": [
+  0.1496,
+  -0.0688,
+  0.835
+ ],
+ "obj_dst": [
+  0.0242,
+  -0.0815,
+  0.835
+ ],
+ "obj_travel": 0.12768,
+ "obj_final": [
+  0.02241,
+  -0.07988,
+  0.83494
+ ],
+ "obj_start": [
+  0.14961,
+  -0.06879,
+  0.83493
+ ],
+ "obj_lift": 0.12082,
+ "max_obj_step": 0.02689,
+ "max_track": 0.03053,
+ "finite": true,
+ "state_min": -3.09963,
+ "state_max": 2.04065,
+ "eef_max_step": 0.02959,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00241,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

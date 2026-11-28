@@ -1,0 +1,114 @@
+{
+ "seed": 1412,
+ "asset_id": "microwave_therapy_unit",
+ "name_en": "microwave_therapy_unit",
+ "name_zh": "微波治疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001412",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f87a79d3a917abcb18a43606f408e25a9efa32d4fc1ca29cd07324f5d4996f4c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3702,
+   0.0618,
+   0.8
+  ],
+  "main_yaw": 0.0372,
+  "main_scale": 0.3073,
+  "bg": [
+   {
+    "id": "metallograph",
+    "x": -0.1489,
+    "y": 0.2199,
+    "z": 0.8,
+    "yaw": -2.1234,
+    "scale": 0.25155
+   },
+   {
+    "id": "rotational_viscometer",
+    "x": -0.3227,
+    "y": -0.1914,
+    "z": 0.8,
+    "yaw": -2.818,
+    "scale": 0.27262
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.03879,
+   0.07413,
+   2.00247
+  ],
+  "quat": [
+   0.61897,
+   0.24376,
+   -0.27358,
+   -0.6947
+  ],
+  "fovy": 38.008,
+  "azimuth": 3.0264,
+  "elevation": 0.5795,
+  "distance": 1.262
+ },
+ "obj_src": [
+  0.1222,
+  -0.0916,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0114,
+  -0.1321,
+  0.835
+ ],
+ "obj_travel": 0.14032,
+ "obj_final": [
+  -0.01272,
+  -0.13014,
+  0.83493
+ ],
+ "obj_start": [
+  0.1222,
+  -0.09162,
+  0.83493
+ ],
+ "obj_lift": 0.12275,
+ "max_obj_step": 0.02679,
+ "max_track": 0.03076,
+ "finite": true,
+ "state_min": -3.09964,
+ "state_max": 2.05099,
+ "eef_max_step": 0.03006,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00237,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 1516,
+ "asset_id": "surgical_lamp",
+ "name_en": "surgical_lamp",
+ "name_zh": "手术灯",
+ "archetype": "lamp",
+ "robot_kind": "arm_scara",
+ "path": "v3_001516",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "96b5971906632a4eb07206328c6b42e736df494a767803d702184108e01d4c3e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1945,
+   0.1666,
+   0.8
+  ],
+  "main_yaw": 0.0097,
+  "main_scale": 0.13427,
+  "bg": [
+   {
+    "id": "humidity_logger",
+    "x": -0.3652,
+    "y": -0.1057,
+    "z": 0.7925,
+    "yaw": 0.8908,
+    "scale": 0.75017
+   },
+   {
+    "id": "slide_sealer_2",
+    "x": -0.3128,
+    "y": 0.084,
+    "z": 0.8,
+    "yaw": -1.808,
+    "scale": 0.20667
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6877,
+   -0.01498,
+   1.66188
+  ],
+  "quat": [
+   0.71463,
+   0.27579,
+   0.23145,
+   0.59973
+  ],
+  "fovy": 39.126,
+  "azimuth": -0.1744,
+  "elevation": 0.5968,
+  "distance": 0.8066
+ },
+ "obj_src": [
+  0.1129,
+  0.0993,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0107,
+  0.1372,
+  0.835
+ ],
+ "obj_travel": 0.12908,
+ "obj_final": [
+  -0.01047,
+  0.13721,
+  0.83494
+ ],
+ "obj_start": [
+  0.11292,
+  0.09929,
+  0.83494
+ ],
+ "obj_lift": 0.06389,
+ "max_obj_step": 0.02075,
+ "max_track": 0.02654,
+ "finite": true,
+ "state_min": -0.08224,
+ "state_max": 2.19886,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00023,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

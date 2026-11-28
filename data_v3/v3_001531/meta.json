@@ -1,0 +1,113 @@
+{
+ "seed": 1531,
+ "asset_id": "stool_culture_analyzer",
+ "name_en": "stool_culture_analyzer",
+ "name_zh": "粪便培养分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001531",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "13deac9706b0fba495029e1b13ca31a8467e76b3f6ace4f94c71039a884b51ae",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.328,
+   0.0801,
+   0.8
+  ],
+  "main_yaw": -1.7722,
+  "main_scale": 0.42358,
+  "bg": [
+   {
+    "id": "paraffin_embedding_station",
+    "x": -0.1327,
+    "y": -0.23,
+    "z": 0.8,
+    "yaw": -2.8172,
+    "scale": 0.06714
+   },
+   {
+    "id": "infusion_pump",
+    "x": -0.397,
+    "y": -0.1719,
+    "z": 0.8,
+    "yaw": -2.2275,
+    "scale": 0.16659
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.13187,
+   -0.69905,
+   1.5455
+  ],
+  "quat": [
+   0.90116,
+   0.4225,
+   0.04115,
+   0.08777
+  ],
+  "fovy": 45.09,
+  "azimuth": -1.3766,
+  "elevation": 0.4216,
+  "distance": 0.8349
+ },
+ "obj_src": [
+  0.0786,
+  0.0886,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0261,
+  0.025,
+  0.835
+ ],
+ "obj_travel": 0.12197,
+ "obj_final": [
+  -0.02571,
+  0.02538,
+  0.83493
+ ],
+ "obj_start": [
+  0.0786,
+  0.08859,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.0207,
+ "max_track": 0.02634,
+ "finite": true,
+ "state_min": -0.02083,
+ "state_max": 2.21947,
+ "eef_max_step": 0.02068,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00054,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

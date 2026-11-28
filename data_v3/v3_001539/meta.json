@@ -1,0 +1,116 @@
+{
+ "seed": 1539,
+ "asset_id": "audio_electrotherapy_unit",
+ "name_en": "audio_electrotherapy_unit",
+ "name_zh": "音频电疗仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001539",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "aaae968ecf6f7f4eb0594f542f1388ffda215b3be1fea3a4dfc783abea99a128",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3023,
+   0.1499,
+   0.8
+  ],
+  "main_yaw": -0.4019,
+  "main_scale": 0.28786,
+  "bg": [
+   {
+    "id": "ultrasonic_flaw_detector",
+    "x": -0.3791,
+    "y": -0.0638,
+    "z": 0.8,
+    "yaw": -2.1121,
+    "scale": 0.21281
+   },
+   {
+    "id": "chemiluminescence_immunoassay_analyzer",
+    "x": -0.2235,
+    "y": -0.0475,
+    "z": 0.8,
+    "yaw": 0.1597,
+    "scale": 0.07172
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.31573,
+   0.62682,
+   1.74696
+  ],
+  "quat": [
+   -0.22619,
+   -0.07879,
+   0.31937,
+   0.91686
+  ],
+  "fovy": 45.754,
+  "azimuth": 2.0545,
+  "elevation": 0.6812,
+  "distance": 0.9037
+ },
+ "obj_src": [
+  0.0733,
+  -0.0855,
+  0.835
+ ],
+ "obj_dst": [
+  -0.028,
+  -0.0856,
+  0.835
+ ],
+ "obj_travel": 0.09707,
+ "obj_final": [
+  -0.02377,
+  -0.0856,
+  0.83493
+ ],
+ "obj_start": [
+  0.0733,
+  -0.08548,
+  0.83494
+ ],
+ "obj_lift": 0.12448,
+ "max_obj_step": 0.0294,
+ "max_track": 0.03414,
+ "finite": true,
+ "state_min": -1.95346,
+ "state_max": 2.10544,
+ "eef_max_step": 0.03175,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00423,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00345,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

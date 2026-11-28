@@ -1,0 +1,116 @@
+{
+ "seed": 1534,
+ "asset_id": "medical_waste_microwave_disinfector",
+ "name_en": "medical_waste_microwave_disinfector",
+ "name_zh": "微波消毒处理装置",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001534",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0641a362b986bdca47d7dbb2f9f2880b538be4d324d7f05684648291581ee1d3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3651,
+   0.0579,
+   0.8
+  ],
+  "main_yaw": 2.4413,
+  "main_scale": 0.11195,
+  "bg": [
+   {
+    "id": "air_microbe_sampler",
+    "x": -0.2486,
+    "y": -0.0207,
+    "z": 0.8,
+    "yaw": 1.3033,
+    "scale": 0.62222
+   },
+   {
+    "id": "digital_slide_scanner",
+    "x": -0.2175,
+    "y": -0.2351,
+    "z": 0.8,
+    "yaw": 1.5499,
+    "scale": 0.0574
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.41683,
+   0.85761,
+   2.19658
+  ],
+  "quat": [
+   0.21421,
+   0.0695,
+   0.30066,
+   0.92676
+  ],
+  "fovy": 39.307,
+  "azimuth": 1.1165,
+  "elevation": 0.7364,
+  "distance": 1.2748
+ },
+ "obj_src": [
+  0.1002,
+  0.0475,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0256,
+  -0.0349,
+  0.835
+ ],
+ "obj_travel": 0.14654,
+ "obj_final": [
+  -0.02093,
+  -0.03497,
+  0.83493
+ ],
+ "obj_start": [
+  0.10021,
+  0.04749,
+  0.83493
+ ],
+ "obj_lift": 0.12228,
+ "max_obj_step": 0.02761,
+ "max_track": 0.03445,
+ "finite": true,
+ "state_min": -2.13028,
+ "state_max": 1.73045,
+ "eef_max_step": 0.03116,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00467,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00298,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

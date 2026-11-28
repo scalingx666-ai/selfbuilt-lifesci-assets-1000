@@ -1,0 +1,113 @@
+{
+ "seed": 1396,
+ "asset_id": "area_dose_monitoring_system",
+ "name_en": "area_dose_monitoring_system",
+ "name_zh": "区域剂量监测系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001396",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f041fe00a7b538142cef9c0da488889a40f7a3a0ae8e7bd20054cdc244dddfdf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2859,
+   -0.1577,
+   0.8
+  ],
+  "main_yaw": 2.6289,
+  "main_scale": 0.11108,
+  "bg": [
+   {
+    "id": "circular_dichroism_spectrometer",
+    "x": -0.2487,
+    "y": 0.0175,
+    "z": 0.8,
+    "yaw": 0.2725,
+    "scale": 0.07357
+   },
+   {
+    "id": "freeze_dryer",
+    "x": -0.1372,
+    "y": -0.1583,
+    "z": 0.8,
+    "yaw": 3.054,
+    "scale": 0.17703
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.49828,
+   -0.17413,
+   1.46072
+  ],
+  "quat": [
+   0.73315,
+   0.30313,
+   0.2326,
+   0.56258
+  ],
+  "fovy": 55.457,
+  "azimuth": -0.2618,
+  "elevation": 0.5369,
+  "distance": 0.6204
+ },
+ "obj_src": [
+  0.0474,
+  -0.0058,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0431,
+  0.0188,
+  0.835
+ ],
+ "obj_travel": 0.09378,
+ "obj_final": [
+  -0.04309,
+  0.0188,
+  0.83493
+ ],
+ "obj_start": [
+  0.04741,
+  -0.0058,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02076,
+ "finite": true,
+ "state_min": -2.46209,
+ "state_max": 0.08894,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 1e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 1492,
+ "asset_id": "rapid_test_reader",
+ "name_en": "rapid_test_reader",
+ "name_zh": "快速检测试剂盒读卡仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001492",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ec9511466a17bead76006ca46d55527fb87a8b4ad7bc8c087c40f4c326086441",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2064,
+   -0.1133,
+   0.7869
+  ],
+  "main_yaw": 0.1047,
+  "main_scale": 1.30849,
+  "bg": [
+   {
+    "id": "nmr_spectrometer",
+    "x": -0.3119,
+    "y": -0.0119,
+    "z": 0.8,
+    "yaw": 2.0632,
+    "scale": 0.05798
+   },
+   {
+    "id": "cold_storage_monitoring_system",
+    "x": -0.2478,
+    "y": 0.0951,
+    "z": 0.8,
+    "yaw": -0.5391,
+    "scale": 0.0753
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.49798,
+   0.52254,
+   1.49051
+  ],
+  "quat": [
+   0.33917,
+   0.15338,
+   0.38243,
+   0.84569
+  ],
+  "fovy": 45.886,
+  "azimuth": 0.808,
+  "elevation": 0.4555,
+  "distance": 0.7581
+ },
+ "obj_src": [
+  0.0658,
+  0.1133,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0491,
+  0.1241,
+  0.835
+ ],
+ "obj_travel": 0.11478,
+ "obj_final": [
+  -0.04827,
+  0.12624,
+  0.83494
+ ],
+ "obj_start": [
+  0.06579,
+  0.1133,
+  0.83493
+ ],
+ "obj_lift": 0.11798,
+ "max_obj_step": 0.02731,
+ "max_track": 0.03416,
+ "finite": true,
+ "state_min": -2.24126,
+ "state_max": 3.09994,
+ "eef_max_step": 0.03084,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00229,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

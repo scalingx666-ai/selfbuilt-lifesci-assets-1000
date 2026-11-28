@@ -1,0 +1,116 @@
+{
+ "seed": 1579,
+ "asset_id": "time_of_flight_mass_spectrometer",
+ "name_en": "time_of_flight_mass_spectrometer",
+ "name_zh": "飞行时间质谱",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001579",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6925b3f1765b0a36fb3ad7524d1fbb17292dfd3e432f4aa8c831f421762ab927",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.276,
+   0.0989,
+   0.8
+  ],
+  "main_yaw": -1.6318,
+  "main_scale": 0.1048,
+  "bg": [
+   {
+    "id": "radioimmunoassay_analyzer",
+    "x": -0.3099,
+    "y": -0.1667,
+    "z": 0.8,
+    "yaw": -2.2739,
+    "scale": 0.05632
+   },
+   {
+    "id": "stability_testing_chamber",
+    "x": -0.3973,
+    "y": -0.0638,
+    "z": 0.8,
+    "yaw": -2.4199,
+    "scale": 0.17825
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67846,
+   0.27695,
+   1.41356
+  ],
+  "quat": [
+   0.50799,
+   0.26368,
+   -0.37778,
+   -0.72781
+  ],
+  "fovy": 51.661,
+  "azimuth": 2.7895,
+  "elevation": 0.3229,
+  "distance": 0.777
+ },
+ "obj_src": [
+  0.0678,
+  0.0175,
+  0.835
+ ],
+ "obj_dst": [
+  -0.039,
+  0.0248,
+  0.835
+ ],
+ "obj_travel": 0.10278,
+ "obj_final": [
+  -0.03471,
+  0.02471,
+  0.83493
+ ],
+ "obj_start": [
+  0.06782,
+  0.01747,
+  0.83494
+ ],
+ "obj_lift": 0.12329,
+ "max_obj_step": 0.02801,
+ "max_track": 0.03294,
+ "finite": true,
+ "state_min": -2.21319,
+ "state_max": 0.13938,
+ "eef_max_step": 0.03145,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00429,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00294,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

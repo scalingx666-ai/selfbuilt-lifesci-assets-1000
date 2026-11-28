@@ -1,0 +1,116 @@
+{
+ "seed": 1624,
+ "asset_id": "water_storage_tank",
+ "name_en": "water_storage_tank",
+ "name_zh": "水储罐",
+ "archetype": "gas_cylinder",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001624",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6427789b3d11aba0597c76ec627cd7dbc8efc783e37dcff1d2c16483e2026b86",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3628,
+   -0.1694,
+   0.8
+  ],
+  "main_yaw": 0.3521,
+  "main_scale": 0.16943,
+  "bg": [
+   {
+    "id": "concrete_curing_chamber",
+    "x": -0.1828,
+    "y": 0.2088,
+    "z": 0.8,
+    "yaw": 2.7366,
+    "scale": 0.21166
+   },
+   {
+    "id": "slide_sealer",
+    "x": -0.2348,
+    "y": -0.1885,
+    "z": 0.8,
+    "yaw": -1.6223,
+    "scale": 0.21567
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.97247,
+   0.44644,
+   1.70776
+  ],
+  "quat": [
+   -0.46205,
+   -0.23413,
+   0.38664,
+   0.76302
+  ],
+  "fovy": 40.494,
+  "azimuth": 2.6598,
+  "elevation": 0.3467,
+  "distance": 1.1783
+ },
+ "obj_src": [
+  0.1175,
+  -0.0338,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0163,
+  -0.0272,
+  0.835
+ ],
+ "obj_travel": 0.12878,
+ "obj_final": [
+  -0.01115,
+  -0.0278,
+  0.83493
+ ],
+ "obj_start": [
+  0.11749,
+  -0.0338,
+  0.83493
+ ],
+ "obj_lift": 0.12166,
+ "max_obj_step": 0.02702,
+ "max_track": 0.03339,
+ "finite": true,
+ "state_min": -2.06934,
+ "state_max": 0.51971,
+ "eef_max_step": 0.03101,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00519,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00308,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

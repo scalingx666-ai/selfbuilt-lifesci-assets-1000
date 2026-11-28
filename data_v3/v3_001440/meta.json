@@ -1,0 +1,115 @@
+{
+ "seed": 1440,
+ "asset_id": "uv_vis_spectrophotometer",
+ "name_en": "uv_vis_spectrophotometer",
+ "name_zh": "紫外-可见分光光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001440",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b5acf7e8dcce79f4d6a6b550e805b1a70c2164f1c305b709afdfb6053ad076f8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.364,
+   0.0696,
+   0.8
+  ],
+  "main_yaw": -1.2229,
+  "main_scale": 0.10096,
+  "bg": [
+   {
+    "id": "swab",
+    "x": -0.1652,
+    "y": 0.2009,
+    "z": 0.8,
+    "yaw": 1.6305,
+    "scale": 0.36388
+   },
+   {
+    "id": "small_animal_echocardiography",
+    "x": -0.3554,
+    "y": -0.1348,
+    "z": 0.8,
+    "yaw": -1.4924,
+    "scale": 0.07246
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85375,
+   0.69173,
+   2.09885
+  ],
+  "quat": [
+   0.41994,
+   0.15647,
+   0.31213,
+   0.8377
+  ],
+  "fovy": 39.608,
+  "azimuth": 0.6414,
+  "elevation": 0.6264,
+  "distance": 1.2859
+ },
+ "obj_src": [
+  0.1368,
+  0.0532,
+  0.835
+ ],
+ "obj_dst": [
+  0.0034,
+  0.1328,
+  0.835
+ ],
+ "obj_travel": 0.15393,
+ "obj_final": [
+  0.00523,
+  0.13308,
+  0.83501
+ ],
+ "obj_start": [
+  0.13682,
+  0.0532,
+  0.83493
+ ],
+ "obj_lift": 0.11884,
+ "max_obj_step": 0.02524,
+ "max_track": 0.03428,
+ "finite": true,
+ "state_min": -1.32799,
+ "state_max": 3.0998,
+ "eef_max_step": 0.03036,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00185,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00367,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

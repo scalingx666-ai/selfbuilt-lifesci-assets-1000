@@ -1,0 +1,114 @@
+{
+ "seed": 1637,
+ "asset_id": "specimen_weighing_station",
+ "name_en": "specimen_weighing_station",
+ "name_zh": "标本称重工作站",
+ "archetype": "cart",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001637",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1e66d74324add65cb8f584118e2e0acd57b6953366479687e1c0e54aa184e4ed",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3227,
+   0.1223,
+   0.8
+  ],
+  "main_yaw": -2.3976,
+  "main_scale": 0.16649,
+  "bg": [
+   {
+    "id": "high_performance_compute_cluster",
+    "x": -0.2904,
+    "y": -0.0648,
+    "z": 0.8,
+    "yaw": 2.5299,
+    "scale": 0.07267
+   },
+   {
+    "id": "ent_endoscope",
+    "x": -0.1654,
+    "y": -0.0549,
+    "z": 0.8,
+    "yaw": -1.7109,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.65756,
+   -0.33743,
+   1.45079
+  ],
+  "quat": [
+   0.77941,
+   0.38847,
+   -0.21926,
+   -0.43992
+  ],
+  "fovy": 45.823,
+  "azimuth": -2.5985,
+  "elevation": 0.3628,
+  "distance": 0.8165
+ },
+ "obj_src": [
+  0.0516,
+  0.0713,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0452,
+  -0.0121,
+  0.835
+ ],
+ "obj_travel": 0.12649,
+ "obj_final": [
+  -0.04544,
+  -0.00984,
+  0.83493
+ ],
+ "obj_start": [
+  0.05161,
+  0.07129,
+  0.83493
+ ],
+ "obj_lift": 0.09886,
+ "max_obj_step": 0.02268,
+ "max_track": 0.03013,
+ "finite": true,
+ "state_min": -2.29294,
+ "state_max": 3.09961,
+ "eef_max_step": 0.0253,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00227,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

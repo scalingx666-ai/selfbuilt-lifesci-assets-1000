@@ -1,0 +1,115 @@
+{
+ "seed": 1445,
+ "asset_id": "drying_oven",
+ "name_en": "drying_oven",
+ "name_zh": "干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001445",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7f2830c9fa20ce3c8528964589c5162ab5c4a5334ff270048134eb6b5c467382",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2933,
+   -0.2083,
+   0.8
+  ],
+  "main_yaw": 3.1385,
+  "main_scale": 0.22699,
+  "bg": [
+   {
+    "id": "lead_apron",
+    "x": -0.2897,
+    "y": 0.1613,
+    "z": 0.8,
+    "yaw": 2.3638,
+    "scale": 0.33573
+   },
+   {
+    "id": "real_time_pcr_system",
+    "x": -0.3793,
+    "y": 0.0046,
+    "z": 0.8,
+    "yaw": -0.0623,
+    "scale": 0.21672
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.6894,
+   -0.42537,
+   1.7687
+  ],
+  "quat": [
+   0.81122,
+   0.31612,
+   -0.17861,
+   -0.45835
+  ],
+  "fovy": 45.878,
+  "azimuth": -2.5994,
+  "elevation": 0.5886,
+  "distance": 0.9923
+ },
+ "obj_src": [
+  0.1009,
+  0.0598,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0375,
+  0.1422,
+  0.835
+ ],
+ "obj_travel": 0.16133,
+ "obj_final": [
+  -0.03803,
+  0.14184,
+  0.83498
+ ],
+ "obj_start": [
+  0.10089,
+  0.05981,
+  0.83493
+ ],
+ "obj_lift": 0.12331,
+ "max_obj_step": 0.02798,
+ "max_track": 0.03207,
+ "finite": true,
+ "state_min": -0.53078,
+ "state_max": 3.09929,
+ "eef_max_step": 0.03096,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00065,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00454,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

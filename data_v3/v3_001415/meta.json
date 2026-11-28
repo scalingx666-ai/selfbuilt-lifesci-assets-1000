@@ -1,0 +1,115 @@
+{
+ "seed": 1415,
+ "asset_id": "stable_isotope_ratio_ms",
+ "name_en": "stable_isotope_ratio_ms",
+ "name_zh": "稳定同位素比质谱",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001415",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "138825e933bccdab27140ca667cc814b2bacee272d0137ab7f5e596f7188ed03",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3218,
+   0.0591,
+   0.8
+  ],
+  "main_yaw": -0.7767,
+  "main_scale": 0.10197,
+  "bg": [
+   {
+    "id": "ihc_autostainer",
+    "x": -0.2729,
+    "y": -0.1859,
+    "z": 0.8,
+    "yaw": -1.0974,
+    "scale": 0.08904
+   },
+   {
+    "id": "moisture_analyzer",
+    "x": -0.269,
+    "y": 0.2378,
+    "z": 0.8,
+    "yaw": 1.8246,
+    "scale": 0.19164
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.06179,
+   0.62523,
+   1.65838
+  ],
+  "quat": [
+   -0.05051,
+   -0.01677,
+   0.31462,
+   0.94773
+  ],
+  "fovy": 54.116,
+  "azimuth": 1.6773,
+  "elevation": 0.7189,
+  "distance": 0.7569
+ },
+ "obj_src": [
+  0.0559,
+  0.0763,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0391,
+  0.0562,
+  0.835
+ ],
+ "obj_travel": 0.10494,
+ "obj_final": [
+  -0.04674,
+  0.05445,
+  0.83519
+ ],
+ "obj_start": [
+  0.0559,
+  0.07631,
+  0.83493
+ ],
+ "obj_lift": 0.11878,
+ "max_obj_step": 0.02736,
+ "max_track": 0.03641,
+ "finite": true,
+ "state_min": -3.09981,
+ "state_max": 0.02865,
+ "eef_max_step": 0.0313,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00783,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00315,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

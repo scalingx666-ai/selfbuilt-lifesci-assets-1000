@@ -1,0 +1,113 @@
+{
+ "seed": 1371,
+ "asset_id": "ultrasonic_homogenizer",
+ "name_en": "ultrasonic_homogenizer",
+ "name_zh": "超声破碎仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001371",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "81df652bdf04cc7d8a78614f9d766a6cee56eb04296f45b6cbe3e84e6f11130e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3596,
+   0.0797,
+   0.8
+  ],
+  "main_yaw": -1.2449,
+  "main_scale": 0.2976,
+  "bg": [
+   {
+    "id": "blood_type_analyzer",
+    "x": -0.2043,
+    "y": -0.0895,
+    "z": 0.8,
+    "yaw": 1.0405,
+    "scale": 0.19146
+   },
+   {
+    "id": "vibration_meter",
+    "x": -0.2036,
+    "y": 0.0744,
+    "z": 0.8,
+    "yaw": 1.9105,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.55837,
+   0.6849,
+   1.95882
+  ],
+  "quat": [
+   0.30462,
+   0.11242,
+   0.32747,
+   0.88732
+  ],
+  "fovy": 40.263,
+  "azimuth": 0.9094,
+  "elevation": 0.6343,
+  "distance": 1.1301
+ },
+ "obj_src": [
+  0.1347,
+  -0.1187,
+  0.835
+ ],
+ "obj_dst": [
+  0.0069,
+  -0.0948,
+  0.835
+ ],
+ "obj_travel": 0.13299,
+ "obj_final": [
+  0.0026,
+  -0.10326,
+  0.83493
+ ],
+ "obj_start": [
+  0.13469,
+  -0.1187,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.04337,
+ "max_track": 0.1459,
+ "finite": true,
+ "state_min": -2.8682,
+ "state_max": 2.23855,
+ "eef_max_step": 0.04335,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00949,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

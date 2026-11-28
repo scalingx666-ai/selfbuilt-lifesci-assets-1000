@@ -1,0 +1,113 @@
+{
+ "seed": 1521,
+ "asset_id": "digital_slide_scanner",
+ "name_en": "digital_slide_scanner",
+ "name_zh": "数字切片扫描仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001521",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9cbaac0d8e89fd948eef4d1284ef2e125598013972fdff313662d1b898a8707a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1879,
+   0.0513,
+   0.8
+  ],
+  "main_yaw": -2.5361,
+  "main_scale": 0.08609,
+  "bg": [
+   {
+    "id": "endotracheal_intubator",
+    "x": -0.2925,
+    "y": -0.2001,
+    "z": 0.8,
+    "yaw": -1.6728,
+    "scale": 0.19469
+   },
+   {
+    "id": "small_animal_blood_pressure_meter",
+    "x": -0.3633,
+    "y": 0.0675,
+    "z": 0.8,
+    "yaw": -0.3635,
+    "scale": 0.25823
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.66838,
+   -0.11963,
+   1.59616
+  ],
+  "quat": [
+   0.70228,
+   0.28957,
+   0.24791,
+   0.60125
+  ],
+  "fovy": 41.145,
+  "azimuth": -0.1547,
+  "elevation": 0.5394,
+  "distance": 0.7757
+ },
+ "obj_src": [
+  0.0617,
+  -0.1033,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0459,
+  -0.0163,
+  0.835
+ ],
+ "obj_travel": 0.13767,
+ "obj_final": [
+  -0.04576,
+  -0.01727,
+  0.83494
+ ],
+ "obj_start": [
+  0.06171,
+  -0.1033,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02634,
+ "finite": true,
+ "state_min": -2.44198,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00098,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

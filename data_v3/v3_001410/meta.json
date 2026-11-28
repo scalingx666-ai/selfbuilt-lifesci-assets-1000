@@ -1,0 +1,115 @@
+{
+ "seed": 1410,
+ "asset_id": "infusion_pump",
+ "name_en": "infusion_pump",
+ "name_zh": "输液泵",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001410",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "245303c628901f1221d6384ea142f8dc44189d2ee9d3e8688386d64b73ec8326",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2429,
+   0.0026,
+   0.8
+  ],
+  "main_yaw": -0.1317,
+  "main_scale": 0.25856,
+  "bg": [
+   {
+    "id": "slide_printer",
+    "x": -0.3754,
+    "y": -0.2305,
+    "z": 0.8,
+    "yaw": 2.3713,
+    "scale": 0.19621
+   },
+   {
+    "id": "digestion_unit",
+    "x": -0.3527,
+    "y": 0.2065,
+    "z": 0.8,
+    "yaw": -0.5812,
+    "scale": 0.18759
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.24747,
+   0.64806,
+   1.78228
+  ],
+  "quat": [
+   -0.17032,
+   -0.06021,
+   0.32784,
+   0.9273
+  ],
+  "fovy": 40.747,
+  "azimuth": 1.9341,
+  "elevation": 0.6693,
+  "distance": 0.9519
+ },
+ "obj_src": [
+  0.0572,
+  -0.1225,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0431,
+  -0.0681,
+  0.835
+ ],
+ "obj_travel": 0.11303,
+ "obj_final": [
+  -0.0437,
+  -0.07156,
+  0.83494
+ ],
+ "obj_start": [
+  0.05721,
+  -0.12249,
+  0.83493
+ ],
+ "obj_lift": 0.123,
+ "max_obj_step": 0.02998,
+ "max_track": 0.03206,
+ "finite": true,
+ "state_min": -2.89883,
+ "state_max": 3.10014,
+ "eef_max_step": 0.03083,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00351,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0051,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

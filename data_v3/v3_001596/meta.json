@@ -1,0 +1,113 @@
+{
+ "seed": 1596,
+ "asset_id": "conductivity_meter",
+ "name_en": "conductivity_meter",
+ "name_zh": "电导率仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_001596",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "93b70fbef59a98da556253825b1760d20eebf3cf5eb28897a7d6758109477298",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2083,
+   0.1159,
+   0.7895
+  ],
+  "main_yaw": 2.9813,
+  "main_scale": 1.05337,
+  "bg": [
+   {
+    "id": "temperature_rise_test_chamber",
+    "x": -0.2057,
+    "y": -0.0944,
+    "z": 0.8,
+    "yaw": 0.8915,
+    "scale": 0.29721
+   },
+   {
+    "id": "thermogravimetric_analyzer",
+    "x": -0.3834,
+    "y": 0.0563,
+    "z": 0.8,
+    "yaw": -0.3385,
+    "scale": 0.07117
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.21429,
+   -0.66419,
+   1.34805
+  ],
+  "quat": [
+   0.86462,
+   0.48206,
+   0.06894,
+   0.12366
+  ],
+  "fovy": 44.817,
+  "azimuth": -1.2867,
+  "elevation": 0.2513,
+  "distance": 0.709
+ },
+ "obj_src": [
+  0.1008,
+  -0.0358,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0203,
+  -0.1,
+  0.835
+ ],
+ "obj_travel": 0.13734,
+ "obj_final": [
+  -0.02072,
+  -0.09979,
+  0.83493
+ ],
+ "obj_start": [
+  0.1008,
+  -0.03581,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.02074,
+ "max_track": 0.09102,
+ "finite": true,
+ "state_min": -2.23337,
+ "state_max": 1.27283,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00047,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

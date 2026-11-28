@@ -1,0 +1,114 @@
+{
+ "seed": 1662,
+ "asset_id": "vacuum_oven",
+ "name_en": "vacuum_oven",
+ "name_zh": "真空干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001662",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "71e11feeae595ee1ac59dab9070fe3e92c50bdb63971d6a24af923589d243fa4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2804,
+   0.1765,
+   0.8
+  ],
+  "main_yaw": -0.9284,
+  "main_scale": 0.33558,
+  "bg": [
+   {
+    "id": "scanning_electron_microscope",
+    "x": -0.334,
+    "y": -0.0652,
+    "z": 0.8,
+    "yaw": -2.1181,
+    "scale": 0.08138
+   },
+   {
+    "id": "stereotactic_radiotherapy_system",
+    "x": -0.335,
+    "y": -0.2353,
+    "z": 0.8,
+    "yaw": 2.0472,
+    "scale": 0.06638
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.84578,
+   -0.20369,
+   1.68471
+  ],
+  "quat": [
+   0.7407,
+   0.32807,
+   0.23743,
+   0.53606
+  ],
+  "fovy": 40.856,
+  "azimuth": -0.3179,
+  "elevation": 0.4747,
+  "distance": 0.9978
+ },
+ "obj_src": [
+  0.0412,
+  0.0432,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0498,
+  0.0748,
+  0.835
+ ],
+ "obj_travel": 0.09759,
+ "obj_final": [
+  -0.05026,
+  0.07723,
+  0.83493
+ ],
+ "obj_start": [
+  0.0412,
+  0.04321,
+  0.83493
+ ],
+ "obj_lift": 0.10149,
+ "max_obj_step": 0.02456,
+ "max_track": 0.02638,
+ "finite": true,
+ "state_min": -3.09968,
+ "state_max": 2.97821,
+ "eef_max_step": 0.02562,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00247,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00526,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

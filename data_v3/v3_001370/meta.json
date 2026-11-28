@@ -1,0 +1,115 @@
+{
+ "seed": 1370,
+ "asset_id": "sterilization_validation_thermo",
+ "name_en": "sterilization_validation_thermo",
+ "name_zh": "湿热灭菌验证仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001370",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a554f6e2b0a5d85738935e38e1548f8e778945dbdd7d88a28ccfe1a372e7c460",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3046,
+   -0.1388,
+   0.8
+  ],
+  "main_yaw": 0.6148,
+  "main_scale": 0.33674,
+  "bg": [
+   {
+    "id": "cold_storage_monitoring_system",
+    "x": -0.1501,
+    "y": 0.225,
+    "z": 0.8,
+    "yaw": 0.3846,
+    "scale": 0.09042
+   },
+   {
+    "id": "magnetic_bead_separation_system",
+    "x": -0.3262,
+    "y": 0.1861,
+    "z": 0.8,
+    "yaw": -1.3564,
+    "scale": 0.24287
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.17119,
+   -0.76286,
+   1.85694
+  ],
+  "quat": [
+   0.94054,
+   0.32354,
+   0.03367,
+   0.09789
+  ],
+  "fovy": 41.768,
+  "azimuth": -1.3634,
+  "elevation": 0.6912,
+  "distance": 1.0047
+ },
+ "obj_src": [
+  0.0888,
+  0.118,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0371,
+  0.0453,
+  0.835
+ ],
+ "obj_travel": 0.14701,
+ "obj_final": [
+  -0.03957,
+  0.04632,
+  0.83494
+ ],
+ "obj_start": [
+  0.08877,
+  0.11802,
+  0.83493
+ ],
+ "obj_lift": 0.14407,
+ "max_obj_step": 0.03412,
+ "max_track": 0.04142,
+ "finite": true,
+ "state_min": -2.18541,
+ "state_max": 3.10009,
+ "eef_max_step": 0.03656,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00267,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00402,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

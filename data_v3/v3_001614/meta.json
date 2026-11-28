@@ -1,0 +1,116 @@
+{
+ "seed": 1614,
+ "asset_id": "salt_spray_chamber",
+ "name_en": "salt_spray_chamber",
+ "name_zh": "盐雾试验箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001614",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d95f54e9d72f356bd94a7b75f4762f002adbc7402611bb4a0b4285b07a0386c6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3303,
+   0.0748,
+   0.8
+  ],
+  "main_yaw": -1.6121,
+  "main_scale": 0.37247,
+  "bg": [
+   {
+    "id": "softgel_capsule_machine",
+    "x": -0.1839,
+    "y": -0.209,
+    "z": 0.8,
+    "yaw": 0.7549,
+    "scale": 0.08191
+   },
+   {
+    "id": "temp_humidity_chamber",
+    "x": -0.3824,
+    "y": -0.2172,
+    "z": 0.8,
+    "yaw": -1.3587,
+    "scale": 0.27664
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.93821,
+   0.16493,
+   1.85833
+  ],
+  "quat": [
+   0.62596,
+   0.24958,
+   0.27364,
+   0.6863
+  ],
+  "fovy": 40.154,
+  "azimuth": 0.0919,
+  "elevation": 0.5688,
+  "distance": 1.0841
+ },
+ "obj_src": [
+  0.119,
+  0.1156,
+  0.835
+ ],
+ "obj_dst": [
+  0.026,
+  0.1136,
+  0.835
+ ],
+ "obj_travel": 0.09276,
+ "obj_final": [
+  0.02626,
+  0.11511,
+  0.83493
+ ],
+ "obj_start": [
+  0.11902,
+  0.1156,
+  0.83493
+ ],
+ "obj_lift": 0.1211,
+ "max_obj_step": 0.02665,
+ "max_track": 0.03532,
+ "finite": true,
+ "state_min": -2.19983,
+ "state_max": 0.02863,
+ "eef_max_step": 0.03018,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00153,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00212,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

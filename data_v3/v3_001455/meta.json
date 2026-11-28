@@ -1,0 +1,115 @@
+{
+ "seed": 1455,
+ "asset_id": "gis_data_collection_terminal",
+ "name_en": "gis_data_collection_terminal",
+ "name_zh": "地理信息采集终端",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001455",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8937025344e7d186fe59453e525bbd68f0107f9d6ac364c87526c3902a2fdea4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3359,
+   -0.0225,
+   0.7903
+  ],
+  "main_yaw": -0.0674,
+  "main_scale": 0.96722,
+  "bg": [
+   {
+    "id": "gas_cylinder_rack",
+    "x": -0.1818,
+    "y": -0.2205,
+    "z": 0.8,
+    "yaw": 0.243,
+    "scale": 0.30642
+   },
+   {
+    "id": "retroreflectometer",
+    "x": -0.2545,
+    "y": 0.1421,
+    "z": 0.8,
+    "yaw": -2.5396,
+    "scale": 0.07
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.56605,
+   0.33886,
+   1.51715
+  ],
+  "quat": [
+   -0.46923,
+   -0.1945,
+   0.32984,
+   0.79573
+  ],
+  "fovy": 55.811,
+  "azimuth": 2.6364,
+  "elevation": 0.5347,
+  "distance": 0.7542
+ },
+ "obj_src": [
+  0.0723,
+  0.0839,
+  0.835
+ ],
+ "obj_dst": [
+  -0.029,
+  0.0611,
+  0.835
+ ],
+ "obj_travel": 0.10385,
+ "obj_final": [
+  -0.02843,
+  0.05861,
+  0.83494
+ ],
+ "obj_start": [
+  0.0723,
+  0.08389,
+  0.83493
+ ],
+ "obj_lift": 0.10181,
+ "max_obj_step": 0.02442,
+ "max_track": 0.02838,
+ "finite": true,
+ "state_min": 0.00808,
+ "state_max": 3.10013,
+ "eef_max_step": 0.02575,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00255,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0042,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

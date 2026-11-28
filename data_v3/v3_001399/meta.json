@@ -1,0 +1,116 @@
+{
+ "seed": 1399,
+ "asset_id": "evaporative_light_scattering_detector",
+ "name_en": "evaporative_light_scattering_detector",
+ "name_zh": "蒸发光散射检测器",
+ "archetype": "optical",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001399",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f751eceeb5de2faccd8008a6bab35d3bd69a4fba9758de11aeed34756016381c",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3337,
+   0.0472,
+   0.8
+  ],
+  "main_yaw": -3.0641,
+  "main_scale": 0.13741,
+  "bg": [
+   {
+    "id": "survey_winch",
+    "x": -0.1725,
+    "y": 0.0496,
+    "z": 0.8,
+    "yaw": -1.3644,
+    "scale": 0.06057
+   },
+   {
+    "id": "anemometer",
+    "x": -0.2175,
+    "y": -0.0801,
+    "z": 0.7908,
+    "yaw": 1.4629,
+    "scale": 0.91654
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.93586,
+   0.21538,
+   1.64663
+  ],
+  "quat": [
+   0.5741,
+   0.27727,
+   0.33505,
+   0.69373
+  ],
+  "fovy": 42.436,
+  "azimuth": 0.1882,
+  "elevation": 0.3933,
+  "distance": 1.0251
+ },
+ "obj_src": [
+  0.076,
+  0.0965,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0196,
+  0.0091,
+  0.835
+ ],
+ "obj_travel": 0.12859,
+ "obj_final": [
+  -0.02025,
+  0.01124,
+  0.83493
+ ],
+ "obj_start": [
+  0.076,
+  0.09651,
+  0.83493
+ ],
+ "obj_lift": 0.09987,
+ "max_obj_step": 0.0243,
+ "max_track": 0.02777,
+ "finite": true,
+ "state_min": -2.39968,
+ "state_max": 0.52073,
+ "eef_max_step": 0.02543,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00224,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00543,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

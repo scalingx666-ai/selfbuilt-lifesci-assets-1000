@@ -1,0 +1,114 @@
+{
+ "seed": 1407,
+ "asset_id": "medical_waste_incinerator",
+ "name_en": "medical_waste_incinerator",
+ "name_zh": "焚烧炉",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001407",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "47d910ca3f2cb08bd408bc701651e61a466bad40db65cd7014dbd1e5e787e7a1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.368,
+   0.0054,
+   0.8
+  ],
+  "main_yaw": 2.0838,
+  "main_scale": 0.30725,
+  "bg": [
+   {
+    "id": "liquid_nitrogen_monitoring_system",
+    "x": -0.3253,
+    "y": -0.2162,
+    "z": 0.8,
+    "yaw": -1.4163,
+    "scale": 0.08144
+   },
+   {
+    "id": "thermogravimetric_analyzer",
+    "x": -0.1793,
+    "y": 0.0244,
+    "z": 0.8,
+    "yaw": -2.0912,
+    "scale": 0.07117
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.76613,
+   -0.02645,
+   1.94448
+  ],
+  "quat": [
+   0.66501,
+   0.2133,
+   0.2186,
+   0.68152
+  ],
+  "fovy": 45.768,
+  "azimuth": 0.0245,
+  "elevation": 0.745,
+  "distance": 1.0365
+ },
+ "obj_src": [
+  0.1031,
+  -0.1256,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0173,
+  -0.0601,
+  0.835
+ ],
+ "obj_travel": 0.13583,
+ "obj_final": [
+  -0.01719,
+  -0.06247,
+  0.83495
+ ],
+ "obj_start": [
+  0.10309,
+  -0.12559,
+  0.83493
+ ],
+ "obj_lift": 0.09647,
+ "max_obj_step": 0.02157,
+ "max_track": 0.03223,
+ "finite": true,
+ "state_min": -3.09988,
+ "state_max": 0.56765,
+ "eef_max_step": 0.02448,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00237,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

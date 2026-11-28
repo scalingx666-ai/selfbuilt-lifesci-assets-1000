@@ -1,0 +1,116 @@
+{
+ "seed": 1459,
+ "asset_id": "three_meter_straight_edge",
+ "name_en": "three_meter_straight_edge",
+ "name_zh": "3m 直尺",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001459",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f3f85b5fade3041376842980e2b17fb6f373ca0d85e1373767e249886d4a33a0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3784,
+   -0.1482,
+   0.7804
+  ],
+  "main_yaw": -3.0411,
+  "main_scale": 1.95763,
+  "bg": [
+   {
+    "id": "hpv_genotyping_system",
+    "x": -0.1617,
+    "y": 0.2291,
+    "z": 0.8,
+    "yaw": 0.0767,
+    "scale": 0.19652
+   },
+   {
+    "id": "fire_point_tester",
+    "x": -0.1546,
+    "y": -0.2256,
+    "z": 0.8,
+    "yaw": -1.8498,
+    "scale": 0.1825
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.78954,
+   -0.28424,
+   1.82981
+  ],
+  "quat": [
+   0.75783,
+   0.28158,
+   -0.20499,
+   -0.55171
+  ],
+  "fovy": 43.711,
+  "azimuth": -2.8294,
+  "elevation": 0.6287,
+  "distance": 1.0253
+ },
+ "obj_src": [
+  0.0862,
+  -0.0037,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0093,
+  0.0411,
+  0.835
+ ],
+ "obj_travel": 0.10215,
+ "obj_final": [
+  -0.00638,
+  0.0395,
+  0.83494
+ ],
+ "obj_start": [
+  0.08618,
+  -0.00372,
+  0.83494
+ ],
+ "obj_lift": 0.10129,
+ "max_obj_step": 0.0226,
+ "max_track": 0.03004,
+ "finite": true,
+ "state_min": -2.22242,
+ "state_max": 1.99435,
+ "eef_max_step": 0.02573,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00333,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00324,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

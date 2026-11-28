@@ -1,0 +1,113 @@
+{
+ "seed": 1506,
+ "asset_id": "greenhouse_gas_analyzer",
+ "name_en": "greenhouse_gas_analyzer",
+ "name_zh": "温室气体分析仪",
+ "archetype": "optical",
+ "robot_kind": "arm_scara",
+ "path": "v3_001506",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b8d1dd0f6d8c707f2f6614a80a1e597c3bf0100ef3ba9b293fbae3f473b37db3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2572,
+   -0.046,
+   0.8
+  ],
+  "main_yaw": 2.7019,
+  "main_scale": 0.14527,
+  "bg": [
+   {
+    "id": "noise_monitor",
+    "x": -0.3921,
+    "y": 0.164,
+    "z": 0.8,
+    "yaw": -0.1725,
+    "scale": 0.62222
+   },
+   {
+    "id": "mri_scanner",
+    "x": -0.2454,
+    "y": 0.2098,
+    "z": 0.8,
+    "yaw": -2.18,
+    "scale": 0.07284
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.24892,
+   0.54419,
+   1.44058
+  ],
+  "quat": [
+   0.19107,
+   0.09033,
+   0.41775,
+   0.88364
+  ],
+  "fovy": 46.15,
+  "azimuth": 1.1449,
+  "elevation": 0.4137,
+  "distance": 0.684
+ },
+ "obj_src": [
+  0.0497,
+  -0.0305,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0468,
+  -0.0281,
+  0.835
+ ],
+ "obj_travel": 0.09651,
+ "obj_final": [
+  -0.0468,
+  -0.02816,
+  0.83494
+ ],
+ "obj_start": [
+  0.04968,
+  -0.0305,
+  0.83494
+ ],
+ "obj_lift": 0.06389,
+ "max_obj_step": 0.02075,
+ "max_track": 0.02065,
+ "finite": true,
+ "state_min": -2.33578,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 6e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 1576,
+ "asset_id": "tonometer",
+ "name_en": "tonometer",
+ "name_zh": "眼压计",
+ "archetype": "handheld",
+ "robot_kind": "arm_scara",
+ "path": "v3_001576",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9263a41075fc5f9c670b3c97ff890e3f846737916eabcc597d42c5fe193b2547",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3234,
+   0.1988,
+   0.7883
+  ],
+  "main_yaw": -0.2559,
+  "main_scale": 1.17089,
+  "bg": [
+   {
+    "id": "balance_function_analyzer",
+    "x": -0.3229,
+    "y": -0.0275,
+    "z": 0.8,
+    "yaw": 0.1214,
+    "scale": 0.06054
+   },
+   {
+    "id": "analytical_balance",
+    "x": -0.1926,
+    "y": -0.2193,
+    "z": 0.8,
+    "yaw": 1.1753,
+    "scale": 0.49346
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.04494,
+   -0.71721,
+   1.66264
+  ],
+  "quat": [
+   0.91871,
+   0.39459,
+   -0.00646,
+   -0.01504
+  ],
+  "fovy": 43.639,
+  "azimuth": -1.6035,
+  "elevation": 0.5028,
+  "distance": 0.8887
+ },
+ "obj_src": [
+  0.0641,
+  0.0003,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0335,
+  0.0453,
+  0.835
+ ],
+ "obj_travel": 0.11484,
+ "obj_final": [
+  -0.03514,
+  0.05804,
+  0.83493
+ ],
+ "obj_start": [
+  0.06411,
+  0.00027,
+  0.83494
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.03142,
+ "max_track": 0.14862,
+ "finite": true,
+ "state_min": -2.09523,
+ "state_max": 2.54102,
+ "eef_max_step": 0.02823,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.01284,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 1467,
+ "asset_id": "colony_counter",
+ "name_en": "colony_counter",
+ "name_zh": "菌落计数仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001467",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6210477f1b47b8e51c6996d17e5d47de7b86e8204a9727448cdce58574eb811f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3319,
+   0.1991,
+   0.8
+  ],
+  "main_yaw": 2.598,
+  "main_scale": 0.30028,
+  "bg": [
+   {
+    "id": "thromboelastograph",
+    "x": -0.168,
+    "y": -0.1772,
+    "z": 0.8,
+    "yaw": -2.5721,
+    "scale": 0.18165
+   },
+   {
+    "id": "impact_test_table",
+    "x": -0.3646,
+    "y": -0.0315,
+    "z": 0.8,
+    "yaw": 1.8805,
+    "scale": 0.10479
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72404,
+   0.4478,
+   1.43328
+  ],
+  "quat": [
+   -0.43272,
+   -0.23005,
+   0.40918,
+   0.76967
+  ],
+  "fovy": 50.137,
+  "azimuth": 2.5951,
+  "elevation": 0.2992,
+  "distance": 0.8852
+ },
+ "obj_src": [
+  0.0677,
+  -0.0657,
+  0.835
+ ],
+ "obj_dst": [
+  -0.041,
+  -0.0957,
+  0.835
+ ],
+ "obj_travel": 0.11559,
+ "obj_final": [
+  -0.0431,
+  -0.09865,
+  0.83496
+ ],
+ "obj_start": [
+  0.06769,
+  -0.0657,
+  0.83493
+ ],
+ "obj_lift": 0.13928,
+ "max_obj_step": 0.03103,
+ "max_track": 0.04462,
+ "finite": true,
+ "state_min": -3.10008,
+ "state_max": 0.26075,
+ "eef_max_step": 0.03594,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00362,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00532,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

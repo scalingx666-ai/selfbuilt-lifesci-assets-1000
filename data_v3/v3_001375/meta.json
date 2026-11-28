@@ -1,0 +1,115 @@
+{
+ "seed": 1375,
+ "asset_id": "balance_function_analyzer",
+ "name_en": "balance_function_analyzer",
+ "name_zh": "平衡功能检测仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001375",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "49d0e868b2cd6f0f823319278da9faeffc316df2ff12cc1014445b9592bb99ba",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1963,
+   -0.2012,
+   0.8
+  ],
+  "main_yaw": 0.5601,
+  "main_scale": 0.09082,
+  "bg": [
+   {
+    "id": "multichannel_pipette",
+    "x": -0.3167,
+    "y": 0.0566,
+    "z": 0.7933,
+    "yaw": -3.0271,
+    "scale": 0.67149
+   },
+   {
+    "id": "temperature_rise_test_chamber",
+    "x": -0.3852,
+    "y": 0.2388,
+    "z": 0.8,
+    "yaw": 0.3635,
+    "scale": 0.28318
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.28187,
+   0.49735,
+   1.55702
+  ],
+  "quat": [
+   0.20381,
+   0.07438,
+   0.33466,
+   0.91702
+  ],
+  "fovy": 55.314,
+  "azimuth": 1.1334,
+  "elevation": 0.6436,
+  "distance": 0.6968
+ },
+ "obj_src": [
+  0.0866,
+  0.0781,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0073,
+  0.0623,
+  0.835
+ ],
+ "obj_travel": 0.094,
+ "obj_final": [
+  -0.00608,
+  0.06245,
+  0.83517
+ ],
+ "obj_start": [
+  0.08661,
+  0.07811,
+  0.83493
+ ],
+ "obj_lift": 0.09718,
+ "max_obj_step": 0.02164,
+ "max_track": 0.03343,
+ "finite": true,
+ "state_min": -2.33451,
+ "state_max": 3.10015,
+ "eef_max_step": 0.02477,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00123,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00325,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

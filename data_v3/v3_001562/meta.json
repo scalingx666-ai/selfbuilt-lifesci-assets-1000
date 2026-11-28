@@ -1,0 +1,114 @@
+{
+ "seed": 1562,
+ "asset_id": "cell_counting_viability_analyzer",
+ "name_en": "cell_counting_viability_analyzer",
+ "name_zh": "细胞计数与活率检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001562",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "05512462b0bb505edf356368cdbc639d746a2bb79956f702b7f4f88d3f8c68ab",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3276,
+   0.0361,
+   0.8
+  ],
+  "main_yaw": 0.4457,
+  "main_scale": 0.25802,
+  "bg": [
+   {
+    "id": "deflection_measuring_device",
+    "x": -0.1375,
+    "y": -0.2008,
+    "z": 0.8,
+    "yaw": 1.9183,
+    "scale": 0.14721
+   },
+   {
+    "id": "uv_weathering_chamber",
+    "x": -0.3508,
+    "y": -0.2006,
+    "z": 0.8,
+    "yaw": -0.0691,
+    "scale": 0.16587
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74649,
+   0.17481,
+   1.68234
+  ],
+  "quat": [
+   0.57668,
+   0.23455,
+   -0.29484,
+   -0.72491
+  ],
+  "fovy": 48.669,
+  "azimuth": 2.9148,
+  "elevation": 0.5514,
+  "distance": 0.9335
+ },
+ "obj_src": [
+  0.1166,
+  -0.0218,
+  0.835
+ ],
+ "obj_dst": [
+  0.0241,
+  -0.0354,
+  0.835
+ ],
+ "obj_travel": 0.09354,
+ "obj_final": [
+  0.02373,
+  -0.03312,
+  0.83493
+ ],
+ "obj_start": [
+  0.11659,
+  -0.0218,
+  0.83493
+ ],
+ "obj_lift": 0.1198,
+ "max_obj_step": 0.02658,
+ "max_track": 0.03099,
+ "finite": true,
+ "state_min": -3.09964,
+ "state_max": 2.06748,
+ "eef_max_step": 0.02902,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00231,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00524,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

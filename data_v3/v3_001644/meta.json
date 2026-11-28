@@ -1,0 +1,116 @@
+{
+ "seed": 1644,
+ "asset_id": "crack_observator",
+ "name_en": "crack_observator",
+ "name_zh": "裂缝观测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001644",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4e868405da146355abe4b0a4a8518f73fd2c46d9cd81837e094458750582b3cd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1936,
+   0.1125,
+   0.8
+  ],
+  "main_yaw": 1.911,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "protein_chromatography_workstation",
+    "x": -0.3339,
+    "y": -0.0912,
+    "z": 0.8,
+    "yaw": -0.4397,
+    "scale": 0.06984
+   },
+   {
+    "id": "fluorometer",
+    "x": -0.3091,
+    "y": 0.2056,
+    "z": 0.8,
+    "yaw": -2.519,
+    "scale": 0.07577
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.44427,
+   -0.75599,
+   1.50219
+  ],
+  "quat": [
+   0.86216,
+   0.4584,
+   0.10128,
+   0.19049
+  ],
+  "fovy": 40.335,
+  "azimuth": -1.1359,
+  "elevation": 0.299,
+  "distance": 0.942
+ },
+ "obj_src": [
+  0.1388,
+  0.038,
+  0.835
+ ],
+ "obj_dst": [
+  0.0149,
+  0.0712,
+  0.835
+ ],
+ "obj_travel": 0.12402,
+ "obj_final": [
+  0.01899,
+  0.0701,
+  0.83494
+ ],
+ "obj_start": [
+  0.13879,
+  0.038,
+  0.83493
+ ],
+ "obj_lift": 0.10009,
+ "max_obj_step": 0.02142,
+ "max_track": 0.03044,
+ "finite": true,
+ "state_min": -2.30502,
+ "state_max": 1.78289,
+ "eef_max_step": 0.0252,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00424,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00412,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

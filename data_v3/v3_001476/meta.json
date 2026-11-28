@@ -1,0 +1,113 @@
+{
+ "seed": 1476,
+ "asset_id": "cold_chain_validation_system",
+ "name_en": "cold_chain_validation_system",
+ "name_zh": "冷链验证设备",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001476",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f00a54a85dd318711667b26775c5acdd13aaf38a2af5386602cc395f24381e15",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2892,
+   0.0033,
+   0.8
+  ],
+  "main_yaw": 1.3642,
+  "main_scale": 0.11971,
+  "bg": [
+   {
+    "id": "implant_device_tester",
+    "x": -0.3663,
+    "y": -0.2123,
+    "z": 0.8,
+    "yaw": -2.473,
+    "scale": 0.08464
+   },
+   {
+    "id": "sterility_testing_system",
+    "x": -0.1984,
+    "y": -0.1374,
+    "z": 0.8,
+    "yaw": 2.1084,
+    "scale": 0.0702
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.29315,
+   0.88217,
+   1.78469
+  ],
+  "quat": [
+   0.1286,
+   0.0576,
+   0.40468,
+   0.90354
+  ],
+  "fovy": 38.135,
+  "azimuth": 1.288,
+  "elevation": 0.4644,
+  "distance": 1.0759
+ },
+ "obj_src": [
+  0.1476,
+  -0.121,
+  0.835
+ ],
+ "obj_dst": [
+  0.0257,
+  -0.0485,
+  0.835
+ ],
+ "obj_travel": 0.14204,
+ "obj_final": [
+  0.02556,
+  -0.04832,
+  0.83493
+ ],
+ "obj_start": [
+  0.14759,
+  -0.12101,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02073,
+ "max_track": 0.03674,
+ "finite": true,
+ "state_min": -2.3914,
+ "state_max": 0.40921,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00023,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

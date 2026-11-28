@@ -1,0 +1,116 @@
+{
+ "seed": 1384,
+ "asset_id": "water_sampler",
+ "name_en": "water_sampler",
+ "name_zh": "水质采样器",
+ "archetype": "probe",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001384",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "56882be8d4761f71ef53a44d488766e6c39356ba08319a4884ee4447432c98c0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3346,
+   0.1345,
+   0.8
+  ],
+  "main_yaw": 1.4357,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "inverted_biological_microscope",
+    "x": -0.2667,
+    "y": -0.0061,
+    "z": 0.8,
+    "yaw": 2.7676,
+    "scale": 0.31261
+   },
+   {
+    "id": "viscometer",
+    "x": -0.3544,
+    "y": -0.2283,
+    "z": 0.8,
+    "yaw": -1.8723,
+    "scale": 0.23071
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.88585,
+   -0.3455,
+   1.9232
+  ],
+  "quat": [
+   0.76903,
+   0.29222,
+   0.20193,
+   0.53143
+  ],
+  "fovy": 43.499,
+  "azimuth": -0.3614,
+  "elevation": 0.61,
+  "distance": 1.1142
+ },
+ "obj_src": [
+  0.1469,
+  -0.081,
+  0.835
+ ],
+ "obj_dst": [
+  0.0141,
+  -0.1147,
+  0.835
+ ],
+ "obj_travel": 0.13817,
+ "obj_final": [
+  0.01382,
+  -0.11816,
+  0.83494
+ ],
+ "obj_start": [
+  0.14691,
+  -0.081,
+  0.83493
+ ],
+ "obj_lift": 0.1021,
+ "max_obj_step": 0.02285,
+ "max_track": 0.02634,
+ "finite": true,
+ "state_min": -2.39953,
+ "state_max": 0.47485,
+ "eef_max_step": 0.02502,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00347,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00523,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

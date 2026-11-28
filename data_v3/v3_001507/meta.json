@@ -1,0 +1,114 @@
+{
+ "seed": 1507,
+ "asset_id": "dexa_bone_densitometer",
+ "name_en": "dexa_bone_densitometer",
+ "name_zh": "骨密度仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001507",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "49bc1352d4313005e2b6aaa6912b2e3346506524d013c012b35fad13b3cef835",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2403,
+   0.0849,
+   0.8
+  ],
+  "main_yaw": -0.7589,
+  "main_scale": 0.09152,
+  "bg": [
+   {
+    "id": "automated_biobank_access_system",
+    "x": -0.1714,
+    "y": -0.0419,
+    "z": 0.8,
+    "yaw": -2.2921,
+    "scale": 0.06814
+   },
+   {
+    "id": "feeler_gauge",
+    "x": -0.2868,
+    "y": -0.1904,
+    "z": 0.792,
+    "yaw": -1.0184,
+    "scale": 0.79828
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.51052,
+   -0.72708,
+   1.68971
+  ],
+  "quat": [
+   0.86594,
+   0.39714,
+   -0.12674,
+   -0.27635
+  ],
+  "fovy": 38.146,
+  "azimuth": -2.1886,
+  "elevation": 0.4423,
+  "distance": 1.0214
+ },
+ "obj_src": [
+  0.0645,
+  0.053,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0274,
+  -0.0207,
+  0.835
+ ],
+ "obj_travel": 0.12344,
+ "obj_final": [
+  -0.03274,
+  -0.02306,
+  0.83493
+ ],
+ "obj_start": [
+  0.06448,
+  0.053,
+  0.83493
+ ],
+ "obj_lift": 0.14111,
+ "max_obj_step": 0.03244,
+ "max_track": 0.04532,
+ "finite": true,
+ "state_min": -3.09967,
+ "state_max": 0.02865,
+ "eef_max_step": 0.03472,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00584,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0053,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

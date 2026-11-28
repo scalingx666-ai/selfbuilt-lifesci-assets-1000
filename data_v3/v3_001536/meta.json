@@ -1,0 +1,113 @@
+{
+ "seed": 1536,
+ "asset_id": "aliquoting_system",
+ "name_en": "aliquoting_system",
+ "name_zh": "样本分杯机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001536",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "18bb32b63809233d896e80ccbc0fbf2cd4db3dacfc3ab06973b033617ee58857",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3168,
+   0.1994,
+   0.8
+  ],
+  "main_yaw": 0.443,
+  "main_scale": 0.28045,
+  "bg": [
+   {
+    "id": "atp_bioluminescence_detector",
+    "x": -0.2194,
+    "y": -0.197,
+    "z": 0.8,
+    "yaw": 1.9711,
+    "scale": 0.24337
+   },
+   {
+    "id": "tissue_processor",
+    "x": -0.3312,
+    "y": -0.0145,
+    "z": 0.8,
+    "yaw": 0.8957,
+    "scale": 0.07916
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67206,
+   0.04006,
+   1.31236
+  ],
+  "quat": [
+   0.65059,
+   0.3578,
+   -0.3228,
+   -0.58695
+  ],
+  "fovy": 54.459,
+  "azimuth": -3.0388,
+  "elevation": 0.2651,
+  "distance": 0.6777
+ },
+ "obj_src": [
+  0.0598,
+  0.0824,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0439,
+  0.1468,
+  0.835
+ ],
+ "obj_travel": 0.12204,
+ "obj_final": [
+  -0.04377,
+  0.14697,
+  0.83493
+ ],
+ "obj_start": [
+  0.0598,
+  0.08242,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02072,
+ "max_track": 0.0965,
+ "finite": true,
+ "state_min": -0.19737,
+ "state_max": 2.34364,
+ "eef_max_step": 0.0207,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00022,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

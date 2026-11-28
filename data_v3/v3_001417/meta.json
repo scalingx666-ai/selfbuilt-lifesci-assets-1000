@@ -1,0 +1,114 @@
+{
+ "seed": 1417,
+ "asset_id": "digital_radiography_system",
+ "name_en": "digital_radiography_system",
+ "name_zh": "DR 系统",
+ "archetype": "imager",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001417",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "86d2df728bb3cd96976ff8fa353907db5b4f138057cbf7e3eed0ca0d17e30a71",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3565,
+   -0.1636,
+   0.8
+  ],
+  "main_yaw": 2.4993,
+  "main_scale": 0.18056,
+  "bg": [
+   {
+    "id": "gas_chromatograph",
+    "x": -0.1991,
+    "y": 0.0258,
+    "z": 0.8,
+    "yaw": 1.0737,
+    "scale": 0.08696
+   },
+   {
+    "id": "window_thermal_performance_tester",
+    "x": -0.1458,
+    "y": 0.1642,
+    "z": 0.8,
+    "yaw": -2.079,
+    "scale": 0.27787
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.29097,
+   -0.71067,
+   1.37795
+  ],
+  "quat": [
+   0.86586,
+   0.45906,
+   -0.09316,
+   -0.17571
+  ],
+  "fovy": 55.87,
+  "azimuth": -1.9712,
+  "elevation": 0.3019,
+  "distance": 0.7461
+ },
+ "obj_src": [
+  0.0524,
+  -0.0455,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0491,
+  -0.0123,
+  0.835
+ ],
+ "obj_travel": 0.10939,
+ "obj_final": [
+  -0.05112,
+  -0.01006,
+  0.83493
+ ],
+ "obj_start": [
+  0.05238,
+  -0.04549,
+  0.83494
+ ],
+ "obj_lift": 0.09782,
+ "max_obj_step": 0.0225,
+ "max_track": 0.02941,
+ "finite": true,
+ "state_min": -2.28097,
+ "state_max": 3.09979,
+ "eef_max_step": 0.02527,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00302,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

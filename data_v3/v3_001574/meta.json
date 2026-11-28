@@ -1,0 +1,116 @@
+{
+ "seed": 1574,
+ "asset_id": "animal_room_environment_monitor",
+ "name_en": "animal_room_environment_monitor",
+ "name_zh": "动物房环境监控系统",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001574",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "853565689663ca2a5c9934c50174ecd7f45c77c0b7e9251eba5d91d6a59d11ba",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3275,
+   -0.2014,
+   0.8
+  ],
+  "main_yaw": -0.3035,
+  "main_scale": 0.13643,
+  "bg": [
+   {
+    "id": "liquid_based_cytology_system",
+    "x": -0.184,
+    "y": 0.1771,
+    "z": 0.8,
+    "yaw": -0.3347,
+    "scale": 0.07896
+   },
+   {
+    "id": "fire_extinguisher",
+    "x": -0.1526,
+    "y": -0.0389,
+    "z": 0.8,
+    "yaw": -1.8256,
+    "scale": 0.10448
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.39313,
+   0.75121,
+   1.99923
+  ],
+  "quat": [
+   -0.22711,
+   -0.08273,
+   0.33213,
+   0.91174
+  ],
+  "fovy": 42.458,
+  "azimuth": 2.0591,
+  "elevation": 0.645,
+  "distance": 1.1608
+ },
+ "obj_src": [
+  0.1468,
+  -0.0052,
+  0.835
+ ],
+ "obj_dst": [
+  0.0487,
+  -0.0678,
+  0.835
+ ],
+ "obj_travel": 0.11215,
+ "obj_final": [
+  0.05267,
+  -0.06614,
+  0.83493
+ ],
+ "obj_start": [
+  0.14681,
+  -0.00519,
+  0.83493
+ ],
+ "obj_lift": 0.09829,
+ "max_obj_step": 0.02073,
+ "max_track": 0.03083,
+ "finite": true,
+ "state_min": -2.50171,
+ "state_max": 2.38003,
+ "eef_max_step": 0.02437,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0043,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00305,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

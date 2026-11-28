@@ -1,0 +1,115 @@
+{
+ "seed": 1400,
+ "asset_id": "digestion_unit",
+ "name_en": "digestion_unit",
+ "name_zh": "消解仪",
+ "archetype": "dryer",
+ "robot_kind": "arm_6dof",
+ "path": "v3_001400",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d94fe59ed9fe792b7bb0c1af9f7d93f219e457c98b8fc5b39be7830827fd6189",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3786,
+   0.2096,
+   0.8
+  ],
+  "main_yaw": 3.1266,
+  "main_scale": 0.33887,
+  "bg": [
+   {
+    "id": "asphalt_ductility_apparatus",
+    "x": -0.1425,
+    "y": 0.2121,
+    "z": 0.8,
+    "yaw": -0.9923,
+    "scale": 0.21932
+   },
+   {
+    "id": "elisa_plate_washer",
+    "x": -0.3411,
+    "y": -0.1896,
+    "z": 0.8,
+    "yaw": 2.8605,
+    "scale": 0.12513
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   1.14887,
+   0.42318,
+   1.75857
+  ],
+  "quat": [
+   0.51399,
+   0.2628,
+   0.37172,
+   0.72703
+  ],
+  "fovy": 39.806,
+  "azimuth": 0.34,
+  "elevation": 0.3378,
+  "distance": 1.2921
+ },
+ "obj_src": [
+  0.0838,
+  -0.0335,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0068,
+  -0.082,
+  0.835
+ ],
+ "obj_travel": 0.10191,
+ "obj_final": [
+  -0.00608,
+  -0.08154,
+  0.835
+ ],
+ "obj_start": [
+  0.0838,
+  -0.0335,
+  0.83493
+ ],
+ "obj_lift": 0.09559,
+ "max_obj_step": 0.02108,
+ "max_track": 0.03209,
+ "finite": true,
+ "state_min": -2.3872,
+ "state_max": 3.10064,
+ "eef_max_step": 0.02491,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00085,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00405,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

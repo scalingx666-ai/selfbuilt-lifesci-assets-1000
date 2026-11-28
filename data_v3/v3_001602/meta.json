@@ -1,0 +1,114 @@
+{
+ "seed": 1602,
+ "asset_id": "sediment_thickness_profiler",
+ "name_en": "sediment_thickness_profiler",
+ "name_zh": "沉积物厚度检测设备",
+ "archetype": "probe",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001602",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c59cc37760f4e10f4c5f32acc6af5f47e05f1a849639aeacf04407906b718088",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.21,
+   -0.1615,
+   0.8
+  ],
+  "main_yaw": -2.2401,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "electronic_balance",
+    "x": -0.2024,
+    "y": 0.0768,
+    "z": 0.8,
+    "yaw": 0.8108,
+    "scale": 0.57218
+   },
+   {
+    "id": "pcr_product_sequencer",
+    "x": -0.3385,
+    "y": 0.1632,
+    "z": 0.8,
+    "yaw": -2.4286,
+    "scale": 0.07459
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.06703,
+   0.79764,
+   1.59204
+  ],
+  "quat": [
+   0.01181,
+   0.0053,
+   0.40939,
+   0.91227
+  ],
+  "fovy": 43.895,
+  "azimuth": 1.5449,
+  "elevation": 0.4626,
+  "distance": 0.8754
+ },
+ "obj_src": [
+  0.1149,
+  0.1027,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0179,
+  0.1105,
+  0.835
+ ],
+ "obj_travel": 0.13431,
+ "obj_final": [
+  -0.0193,
+  0.10864,
+  0.83496
+ ],
+ "obj_start": [
+  0.11488,
+  0.1027,
+  0.83493
+ ],
+ "obj_lift": 0.12229,
+ "max_obj_step": 0.02772,
+ "max_track": 0.02982,
+ "finite": true,
+ "state_min": 0.00817,
+ "state_max": 3.09961,
+ "eef_max_step": 0.03014,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00232,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

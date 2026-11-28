@@ -1,0 +1,114 @@
+{
+ "seed": 1547,
+ "asset_id": "liquid_based_cytology_system",
+ "name_en": "liquid_based_cytology_system",
+ "name_zh": "液基薄层细胞学制片系统",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001547",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0bcd51df7a59bb0a73693674730b30f961b86d423148e6f359554574aebd53ce",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2285,
+   -0.0146,
+   0.8
+  ],
+  "main_yaw": 2.9361,
+  "main_scale": 0.11844,
+  "bg": [
+   {
+    "id": "elisa_analyzer",
+    "x": -0.1779,
+    "y": -0.2375,
+    "z": 0.8,
+    "yaw": 0.9602,
+    "scale": 0.10255
+   },
+   {
+    "id": "flue_gas_analyzer",
+    "x": -0.2688,
+    "y": 0.1171,
+    "z": 0.8,
+    "yaw": -2.4644,
+    "scale": 0.06714
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.03678,
+   0.66127,
+   1.71666
+  ],
+  "quat": [
+   0.00394,
+   0.00139,
+   0.33247,
+   0.9431
+  ],
+  "fovy": 39.807,
+  "azimuth": 1.5624,
+  "elevation": 0.6716,
+  "distance": 0.8451
+ },
+ "obj_src": [
+  0.0866,
+  0.0104,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0331,
+  -0.0217,
+  0.835
+ ],
+ "obj_travel": 0.12461,
+ "obj_final": [
+  -0.03316,
+  -0.02401,
+  0.83497
+ ],
+ "obj_start": [
+  0.08661,
+  0.0104,
+  0.83493
+ ],
+ "obj_lift": 0.1221,
+ "max_obj_step": 0.02792,
+ "max_track": 0.0298,
+ "finite": true,
+ "state_min": -3.0751,
+ "state_max": 3.0996,
+ "eef_max_step": 0.03016,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00231,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

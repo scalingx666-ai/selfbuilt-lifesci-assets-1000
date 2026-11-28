@@ -1,0 +1,114 @@
+{
+ "seed": 1632,
+ "asset_id": "fluorometer",
+ "name_en": "fluorometer",
+ "name_zh": "荧光分光光度计",
+ "archetype": "optical",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001632",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c545715e015d2ffc8bd3e0d9c209e2376bb604d226f4bb8f6a01fd27ea609ab7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2252,
+   -0.1922,
+   0.8
+  ],
+  "main_yaw": -1.9819,
+  "main_scale": 0.11365,
+  "bg": [
+   {
+    "id": "blood_storage_refrigerator",
+    "x": -0.355,
+    "y": 0.1963,
+    "z": 0.8,
+    "yaw": -2.6274,
+    "scale": 0.17294
+   },
+   {
+    "id": "rf_therapy_controller",
+    "x": -0.3745,
+    "y": -0.0318,
+    "z": 0.8,
+    "yaw": -2.6233,
+    "scale": 0.21819
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.84046,
+   -0.11819,
+   1.59128
+  ],
+  "quat": [
+   0.65888,
+   0.30437,
+   0.28849,
+   0.62451
+  ],
+  "fovy": 43.642,
+  "azimuth": -0.0536,
+  "elevation": 0.4356,
+  "distance": 0.902
+ },
+ "obj_src": [
+  0.0587,
+  0.0092,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0382,
+  -0.071,
+  0.835
+ ],
+ "obj_travel": 0.12955,
+ "obj_final": [
+  -0.04099,
+  -0.07349,
+  0.83498
+ ],
+ "obj_start": [
+  0.05871,
+  0.00923,
+  0.83494
+ ],
+ "obj_lift": 0.13933,
+ "max_obj_step": 0.03148,
+ "max_track": 0.04323,
+ "finite": true,
+ "state_min": -3.10003,
+ "state_max": 0.08285,
+ "eef_max_step": 0.0354,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00374,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00532,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

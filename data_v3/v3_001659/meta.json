@@ -1,0 +1,116 @@
+{
+ "seed": 1659,
+ "asset_id": "extraction_shaker",
+ "name_en": "extraction_shaker",
+ "name_zh": "萃取震荡器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001659",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3be65d8ad0e788c724461bbb1daac96d672e04ec0ced264bf0f86fd88b8eb6f0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2113,
+   -0.1897,
+   0.8
+  ],
+  "main_yaw": 1.7375,
+  "main_scale": 0.3364,
+  "bg": [
+   {
+    "id": "grout_penetration_apparatus",
+    "x": -0.3976,
+    "y": -0.0952,
+    "z": 0.8,
+    "yaw": 0.0351,
+    "scale": 0.22497
+   },
+   {
+    "id": "static_detector",
+    "x": -0.3968,
+    "y": 0.2317,
+    "z": 0.7891,
+    "yaw": 0.887,
+    "scale": 1.09433
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.29989,
+   0.78382,
+   1.38615
+  ],
+  "quat": [
+   -0.18081,
+   -0.10103,
+   0.47719,
+   0.85404
+  ],
+  "fovy": 44.569,
+  "azimuth": 1.9881,
+  "elevation": 0.2491,
+  "distance": 0.8692
+ },
+ "obj_src": [
+  0.0999,
+  0.1178,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0226,
+  0.1132,
+  0.835
+ ],
+ "obj_travel": 0.11934,
+ "obj_final": [
+  -0.01937,
+  0.11359,
+  0.83493
+ ],
+ "obj_start": [
+  0.0999,
+  0.11782,
+  0.83494
+ ],
+ "obj_lift": 0.10183,
+ "max_obj_step": 0.02299,
+ "max_track": 0.02994,
+ "finite": true,
+ "state_min": -2.2026,
+ "state_max": 0.02863,
+ "eef_max_step": 0.02628,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00326,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00336,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

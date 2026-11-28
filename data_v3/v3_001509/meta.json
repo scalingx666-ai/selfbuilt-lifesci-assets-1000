@@ -1,0 +1,116 @@
+{
+ "seed": 1509,
+ "asset_id": "inverted_biological_microscope",
+ "name_en": "inverted_biological_microscope",
+ "name_zh": "倒置生物显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001509",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "13778dbba305491df356fff0fa95c33f4fbc33efee1c9397f00b3accca171eb7",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2336,
+   -0.1317,
+   0.8
+  ],
+  "main_yaw": 1.0086,
+  "main_scale": 0.46892,
+  "bg": [
+   {
+    "id": "spiral_plating_inoculator",
+    "x": -0.2218,
+    "y": 0.0599,
+    "z": 0.8,
+    "yaw": -1.49,
+    "scale": 0.22254
+   },
+   {
+    "id": "centrifuge",
+    "x": -0.3699,
+    "y": 0.1805,
+    "z": 0.8,
+    "yaw": 2.1863,
+    "scale": 0.32065
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.36426,
+   -0.4482,
+   1.62813
+  ],
+  "quat": [
+   0.86703,
+   0.29497,
+   -0.12933,
+   -0.38016
+  ],
+  "fovy": 54.158,
+  "azimuth": -2.3972,
+  "elevation": 0.6998,
+  "distance": 0.7375
+ },
+ "obj_src": [
+  0.1169,
+  -0.0825,
+  0.835
+ ],
+ "obj_dst": [
+  0.0194,
+  -0.0907,
+  0.835
+ ],
+ "obj_travel": 0.0942,
+ "obj_final": [
+  0.02288,
+  -0.0884,
+  0.83493
+ ],
+ "obj_start": [
+  0.1169,
+  -0.08251,
+  0.83493
+ ],
+ "obj_lift": 0.10019,
+ "max_obj_step": 0.02201,
+ "max_track": 0.02915,
+ "finite": true,
+ "state_min": -2.38624,
+ "state_max": 2.38868,
+ "eef_max_step": 0.02523,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00417,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00342,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

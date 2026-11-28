@@ -1,0 +1,114 @@
+{
+ "seed": 1442,
+ "asset_id": "ultrafiltration_unit",
+ "name_en": "ultrafiltration_unit",
+ "name_zh": "超滤装置",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001442",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "757ca40bf60d4a000e48e1809fe62969184ae931fae0c0585d9746faaad6c526",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3778,
+   -0.1477,
+   0.8
+  ],
+  "main_yaw": -1.9838,
+  "main_scale": 0.34124,
+  "bg": [
+   {
+    "id": "automated_nucleic_acid_extraction_workstation",
+    "x": -0.2061,
+    "y": 0.1714,
+    "z": 0.8,
+    "yaw": -0.8751,
+    "scale": 0.08052
+   },
+   {
+    "id": "labeler",
+    "x": -0.3731,
+    "y": 0.0958,
+    "z": 0.8,
+    "yaw": 0.0157,
+    "scale": 0.21367
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81084,
+   0.55433,
+   1.87992
+  ],
+  "quat": [
+   0.42898,
+   0.17792,
+   0.33928,
+   0.81805
+  ],
+  "fovy": 38.886,
+  "azimuth": 0.6049,
+  "elevation": 0.5342,
+  "distance": 1.1687
+ },
+ "obj_src": [
+  0.0604,
+  0.0174,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0489,
+  0.0604,
+  0.835
+ ],
+ "obj_travel": 0.12069,
+ "obj_final": [
+  -0.05129,
+  0.0631,
+  0.83497
+ ],
+ "obj_start": [
+  0.0604,
+  0.01738,
+  0.83494
+ ],
+ "obj_lift": 0.13959,
+ "max_obj_step": 0.03109,
+ "max_track": 0.04466,
+ "finite": true,
+ "state_min": -2.33513,
+ "state_max": 3.10015,
+ "eef_max_step": 0.03599,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00361,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00532,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

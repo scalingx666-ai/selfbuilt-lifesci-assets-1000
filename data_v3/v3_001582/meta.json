@@ -1,0 +1,114 @@
+{
+ "seed": 1582,
+ "asset_id": "mobile_laboratory_vehicle",
+ "name_en": "mobile_laboratory_vehicle",
+ "name_zh": "车载移动检验车",
+ "archetype": "vehicle",
+ "robot_kind": "arm_5dof",
+ "path": "v3_001582",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2ec2ec2fb1d6cd8633ffea761650764295d2afe6e8d41db7abc91fe0d0dacb27",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3418,
+   0.0785,
+   0.8
+  ],
+  "main_yaw": 1.1332,
+  "main_scale": 0.08591,
+  "bg": [
+   {
+    "id": "stereotaxic_instrument",
+    "x": -0.2882,
+    "y": -0.2383,
+    "z": 0.8,
+    "yaw": 1.5815,
+    "scale": 0.20405
+   },
+   {
+    "id": "medical_low_temperature_freezer",
+    "x": -0.1498,
+    "y": -0.1736,
+    "z": 0.8,
+    "yaw": 2.8802,
+    "scale": 0.10504
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.27836,
+   -1.0054,
+   1.62665
+  ],
+  "quat": [
+   0.88112,
+   0.45432,
+   -0.06013,
+   -0.11662
+  ],
+  "fovy": 40.994,
+  "azimuth": -1.834,
+  "elevation": 0.3295,
+  "distance": 1.1012
+ },
+ "obj_src": [
+  0.0607,
+  -0.0228,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0481,
+  -0.0719,
+  0.835
+ ],
+ "obj_travel": 0.11874,
+ "obj_final": [
+  -0.04841,
+  -0.06963,
+  0.83493
+ ],
+ "obj_start": [
+  0.06069,
+  -0.02279,
+  0.83493
+ ],
+ "obj_lift": 0.09901,
+ "max_obj_step": 0.02222,
+ "max_track": 0.03097,
+ "finite": true,
+ "state_min": -2.3253,
+ "state_max": 3.09986,
+ "eef_max_step": 0.0257,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00229,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

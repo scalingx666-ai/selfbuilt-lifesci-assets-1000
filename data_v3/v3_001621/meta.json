@@ -1,0 +1,113 @@
+{
+ "seed": 1621,
+ "asset_id": "hpv_genotyping_system",
+ "name_en": "hpv_genotyping_system",
+ "name_zh": "HPV 分型检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_001621",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e987aaa67894c9e92b56fb3c1edab8128297cb4c2ea18af107e21e328fc637cf",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3003,
+   -0.1469,
+   0.8
+  ],
+  "main_yaw": 1.9183,
+  "main_scale": 0.25958,
+  "bg": [
+   {
+    "id": "blood_culture_incubator",
+    "x": -0.1417,
+    "y": -0.2394,
+    "z": 0.8,
+    "yaw": -1.4364,
+    "scale": 0.0663
+   },
+   {
+    "id": "surgical_lamp",
+    "x": -0.3613,
+    "y": 0.2002,
+    "z": 0.8,
+    "yaw": 2.032,
+    "scale": 0.08951
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.77196,
+   0.03552,
+   1.73348
+  ],
+  "quat": [
+   0.64948,
+   0.25041,
+   -0.25828,
+   -0.6699
+  ],
+  "fovy": 43.887,
+  "azimuth": 3.1106,
+  "elevation": 0.5976,
+  "distance": 0.9223
+ },
+ "obj_src": [
+  0.0906,
+  0.1206,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0449,
+  0.074,
+  0.835
+ ],
+ "obj_travel": 0.13846,
+ "obj_final": [
+  -0.04014,
+  0.07501,
+  0.83493
+ ],
+ "obj_start": [
+  0.0906,
+  0.12061,
+  0.83493
+ ],
+ "obj_lift": 0.06414,
+ "max_obj_step": 0.0509,
+ "max_track": 0.20015,
+ "finite": true,
+ "state_min": -2.02586,
+ "state_max": 3.06637,
+ "eef_max_step": 0.04889,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00487,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

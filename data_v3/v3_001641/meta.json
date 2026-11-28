@@ -1,0 +1,113 @@
+{
+ "seed": 1641,
+ "asset_id": "instrument_drying_cabinet",
+ "name_en": "instrument_drying_cabinet",
+ "name_zh": "清洗器皿烘干机",
+ "archetype": "dryer",
+ "robot_kind": "arm_scara",
+ "path": "v3_001641",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1cf0366558358789133b1562e46a05f575ad5d43157be5c30e2015538dba86df",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3233,
+   0.1092,
+   0.8
+  ],
+  "main_yaw": 0.9264,
+  "main_scale": 0.38765,
+  "bg": [
+   {
+    "id": "paraffin_embedding_station",
+    "x": -0.201,
+    "y": -0.1259,
+    "z": 0.8,
+    "yaw": -1.4078,
+    "scale": 0.06714
+   },
+   {
+    "id": "smear_centrifuge",
+    "x": -0.3597,
+    "y": -0.1715,
+    "z": 0.8,
+    "yaw": 1.858,
+    "scale": 0.24845
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60452,
+   0.37708,
+   1.52337
+  ],
+  "quat": [
+   -0.49269,
+   -0.22001,
+   0.34329,
+   0.76877
+  ],
+  "fovy": 52.649,
+  "azimuth": 2.7107,
+  "elevation": 0.4672,
+  "distance": 0.7649
+ },
+ "obj_src": [
+  0.1344,
+  0.1185,
+  0.835
+ ],
+ "obj_dst": [
+  0.0377,
+  0.1396,
+  0.835
+ ],
+ "obj_travel": 0.0986,
+ "obj_final": [
+  0.03811,
+  0.13973,
+  0.83493
+ ],
+ "obj_start": [
+  0.13439,
+  0.11849,
+  0.83493
+ ],
+ "obj_lift": 0.06407,
+ "max_obj_step": 0.02073,
+ "max_track": 0.02082,
+ "finite": true,
+ "state_min": -0.02084,
+ "state_max": 2.09296,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00043,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

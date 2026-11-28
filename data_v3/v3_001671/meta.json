@@ -1,0 +1,113 @@
+{
+ "seed": 1671,
+ "asset_id": "eeg_monitor",
+ "name_en": "eeg_monitor",
+ "name_zh": "连续脑电监测仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_001671",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b488aed523e2a205cc3a4023f8176268db638fbb40f66963be0b78e0fd5bbd83",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.338,
+   0.1758,
+   0.8
+  ],
+  "main_yaw": -2.9631,
+  "main_scale": 0.09179,
+  "bg": [
+   {
+    "id": "karl_fischer_titration_analyzer",
+    "x": -0.2743,
+    "y": -0.0917,
+    "z": 0.8,
+    "yaw": 0.2036,
+    "scale": 0.19339
+   },
+   {
+    "id": "cation_exchange_capacity_titration_unit",
+    "x": -0.1996,
+    "y": 0.063,
+    "z": 0.8,
+    "yaw": -1.7819,
+    "scale": 0.19885
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.5392,
+   0.54919,
+   1.74804
+  ],
+  "quat": [
+   -0.34361,
+   -0.13412,
+   0.33798,
+   0.86586
+  ],
+  "fovy": 48.625,
+  "azimuth": 2.3264,
+  "elevation": 0.5871,
+  "distance": 0.9091
+ },
+ "obj_src": [
+  0.0724,
+  -0.076,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0303,
+  -0.1067,
+  0.835
+ ],
+ "obj_travel": 0.1073,
+ "obj_final": [
+  -0.03043,
+  -0.10671,
+  0.83493
+ ],
+ "obj_start": [
+  0.07238,
+  -0.076,
+  0.83493
+ ],
+ "obj_lift": 0.06389,
+ "max_obj_step": 0.02077,
+ "max_track": 0.02528,
+ "finite": true,
+ "state_min": -2.06568,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02075,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00013,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

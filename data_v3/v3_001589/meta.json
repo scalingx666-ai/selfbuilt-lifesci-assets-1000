@@ -1,0 +1,116 @@
+{
+ "seed": 1589,
+ "asset_id": "liver_function_module",
+ "name_en": "liver_function_module",
+ "name_zh": "肝功能检测模块",
+ "archetype": "analyzer",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001589",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "452778894c24a6a382538690533b1cc85fc976de41a2a07b3d991a9097ff2b61",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2224,
+   -0.1595,
+   0.8
+  ],
+  "main_yaw": -1.5798,
+  "main_scale": 0.13398,
+  "bg": [
+   {
+    "id": "microbial_limit_test_system",
+    "x": -0.316,
+    "y": 0.1485,
+    "z": 0.8,
+    "yaw": 0.6916,
+    "scale": 0.05903
+   },
+   {
+    "id": "coating_thickness_gauge",
+    "x": -0.1664,
+    "y": -0.0142,
+    "z": 0.8,
+    "yaw": -2.7315,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.52359,
+   0.27745,
+   1.67754
+  ],
+  "quat": [
+   0.51156,
+   0.17544,
+   -0.27287,
+   -0.79566
+  ],
+  "fovy": 50.425,
+  "azimuth": 2.7136,
+  "elevation": 0.6936,
+  "distance": 0.791
+ },
+ "obj_src": [
+  0.0837,
+  0.1046,
+  0.835
+ ],
+ "obj_dst": [
+  -0.042,
+  0.137,
+  0.835
+ ],
+ "obj_travel": 0.12684,
+ "obj_final": [
+  -0.03922,
+  0.13588,
+  0.83493
+ ],
+ "obj_start": [
+  0.0837,
+  0.10458,
+  0.83494
+ ],
+ "obj_lift": 0.10228,
+ "max_obj_step": 0.02328,
+ "max_track": 0.02925,
+ "finite": true,
+ "state_min": -1.74197,
+ "state_max": 2.53104,
+ "eef_max_step": 0.0268,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.003,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00321,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

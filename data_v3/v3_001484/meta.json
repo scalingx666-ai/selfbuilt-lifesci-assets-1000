@@ -1,0 +1,116 @@
+{
+ "seed": 1484,
+ "asset_id": "stereotaxic_instrument",
+ "name_en": "stereotaxic_instrument",
+ "name_zh": "脑立体定位仪",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_7dof",
+ "path": "v3_001484",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b0fcd07873e32db9e0a40b5b5493677536cc45bb89822c609667c54716921a67",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3685,
+   -0.1798,
+   0.8
+  ],
+  "main_yaw": -0.8553,
+  "main_scale": 0.41977,
+  "bg": [
+   {
+    "id": "pathology_slide_scanner",
+    "x": -0.1307,
+    "y": -0.2381,
+    "z": 0.8,
+    "yaw": -2.1916,
+    "scale": 0.07727
+   },
+   {
+    "id": "side_scan_sounder",
+    "x": -0.3962,
+    "y": 0.0949,
+    "z": 0.8,
+    "yaw": 0.0033,
+    "scale": 0.06562
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.67102,
+   0.25145,
+   1.70706
+  ],
+  "quat": [
+   0.5274,
+   0.19933,
+   -0.29199,
+   -0.77257
+  ],
+  "fovy": 53.79,
+  "azimuth": 2.7688,
+  "elevation": 0.6145,
+  "distance": 0.8764
+ },
+ "obj_src": [
+  0.101,
+  0.055,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0489,
+  0.0868,
+  0.835
+ ],
+ "obj_travel": 0.14918,
+ "obj_final": [
+  -0.04473,
+  0.08692,
+  0.83493
+ ],
+ "obj_start": [
+  0.10099,
+  0.05499,
+  0.83493
+ ],
+ "obj_lift": 0.10152,
+ "max_obj_step": 0.02252,
+ "max_track": 0.03019,
+ "finite": true,
+ "state_min": -3.08923,
+ "state_max": 2.27731,
+ "eef_max_step": 0.0264,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00417,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00441,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
