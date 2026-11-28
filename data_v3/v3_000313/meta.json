@@ -1,0 +1,113 @@
+{
+ "seed": 313,
+ "asset_id": "phase_contrast_microscope",
+ "name_en": "phase_contrast_microscope",
+ "name_zh": "相差显微镜",
+ "archetype": "microscope",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000313",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c65ab5517bada9e1efc5fd121d279d20f0754ec9523a34e94eebfe720f82c4b8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2164,
+   -0.0409,
+   0.8
+  ],
+  "main_yaw": -0.2245,
+  "main_scale": 0.32782,
+  "bg": [
+   {
+    "id": "enteral_nutrition_pump",
+    "x": -0.2146,
+    "y": -0.2314,
+    "z": 0.8,
+    "yaw": -2.4776,
+    "scale": 0.20768
+   },
+   {
+    "id": "universal_material_testing_machine",
+    "x": -0.3372,
+    "y": 0.032,
+    "z": 0.8,
+    "yaw": 1.7168,
+    "scale": 0.12316
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.75224,
+   0.18839,
+   1.74831
+  ],
+  "quat": [
+   0.58947,
+   0.21288,
+   0.26468,
+   0.73291
+  ],
+  "fovy": 45.608,
+  "azimuth": 0.2161,
+  "elevation": 0.6521,
+  "distance": 0.8918
+ },
+ "obj_src": [
+  0.1446,
+  0.1119,
+  0.835
+ ],
+ "obj_dst": [
+  0.0117,
+  0.0747,
+  0.835
+ ],
+ "obj_travel": 0.13728,
+ "obj_final": [
+  0.01243,
+  0.07472,
+  0.83493
+ ],
+ "obj_start": [
+  0.14459,
+  0.11189,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03068,
+ "max_track": 0.01062,
+ "finite": true,
+ "state_min": -0.32836,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00073,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

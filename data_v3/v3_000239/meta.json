@@ -1,0 +1,116 @@
+{
+ "seed": 239,
+ "asset_id": "cell_passaging_workstation",
+ "name_en": "cell_passaging_workstation",
+ "name_zh": "细胞传代工作台",
+ "archetype": "fume_hood",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000239",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fa479bece7647ce0cfa36acfa82a4df140db03744cff09e7660bfbd1d3271710",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2301,
+   -0.0375,
+   0.8
+  ],
+  "main_yaw": -1.6144,
+  "main_scale": 0.1881,
+  "bg": [
+   {
+    "id": "medicine_refrigerator",
+    "x": -0.3827,
+    "y": 0.2111,
+    "z": 0.8,
+    "yaw": -0.9422,
+    "scale": 0.12229
+   },
+   {
+    "id": "blender",
+    "x": -0.3841,
+    "y": -0.1943,
+    "z": 0.8,
+    "yaw": 2.1137,
+    "scale": 0.07846
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.44482,
+   0.652,
+   1.42531
+  ],
+  "quat": [
+   0.24083,
+   0.12985,
+   0.45648,
+   0.84662
+  ],
+  "fovy": 41.412,
+  "azimuth": 1.0165,
+  "elevation": 0.2851,
+  "distance": 0.8401
+ },
+ "obj_src": [
+  0.0608,
+  -0.0995,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0488,
+  -0.0194,
+  0.835
+ ],
+ "obj_travel": 0.13514,
+ "obj_final": [
+  -0.04726,
+  -0.01834,
+  0.83493
+ ],
+ "obj_start": [
+  0.0608,
+  -0.09949,
+  0.83493
+ ],
+ "obj_lift": 0.10382,
+ "max_obj_step": 0.02548,
+ "max_track": 0.02856,
+ "finite": true,
+ "state_min": -2.06254,
+ "state_max": 0.97787,
+ "eef_max_step": 0.02616,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00187,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00415,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

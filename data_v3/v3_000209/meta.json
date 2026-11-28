@@ -1,0 +1,116 @@
+{
+ "seed": 209,
+ "asset_id": "extraction_shaker",
+ "name_en": "extraction_shaker",
+ "name_zh": "萃取震荡器",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000209",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e58f63a4ed60d2a7756b17ceba0b7b9d291839aa8b5ecb039e54dd465bec2ca8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2358,
+   -0.2054,
+   0.8
+  ],
+  "main_yaw": 0.5267,
+  "main_scale": 0.29249,
+  "bg": [
+   {
+    "id": "point_of_care_ultrasound",
+    "x": -0.172,
+    "y": 0.2131,
+    "z": 0.8,
+    "yaw": -0.9674,
+    "scale": 0.06088
+   },
+   {
+    "id": "vacuum_concentrator",
+    "x": -0.3661,
+    "y": 0.0112,
+    "z": 0.8,
+    "yaw": 0.1428,
+    "scale": 0.13641
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.492,
+   0.21913,
+   1.44494
+  ],
+  "quat": [
+   -0.4566,
+   -0.1957,
+   0.3419,
+   0.7977
+  ],
+  "fovy": 48.426,
+  "azimuth": 2.6105,
+  "elevation": 0.5047,
+  "distance": 0.6965
+ },
+ "obj_src": [
+  0.0872,
+  -0.0659,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0167,
+  -0.057,
+  0.835
+ ],
+ "obj_travel": 0.10127,
+ "obj_final": [
+  -0.01369,
+  -0.05699,
+  0.83493
+ ],
+ "obj_start": [
+  0.08719,
+  -0.06588,
+  0.83494
+ ],
+ "obj_lift": 0.10133,
+ "max_obj_step": 0.02225,
+ "max_track": 0.02901,
+ "finite": true,
+ "state_min": -2.30371,
+ "state_max": 0.61,
+ "eef_max_step": 0.02558,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00301,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0041,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

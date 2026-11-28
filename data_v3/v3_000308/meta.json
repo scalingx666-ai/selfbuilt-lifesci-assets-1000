@@ -1,0 +1,113 @@
+{
+ "seed": 308,
+ "asset_id": "cryostat",
+ "name_en": "cryostat",
+ "name_zh": "冷冻切片机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000308",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1555078c77c0b6fe1b9903edf5c34193ebf50d6c8ea51c2466d136b553ee11cd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2017,
+   0.0012,
+   0.8
+  ],
+  "main_yaw": 0.3053,
+  "main_scale": 0.09097,
+  "bg": [
+   {
+    "id": "dialysis_unit",
+    "x": -0.1911,
+    "y": 0.1314,
+    "z": 0.8,
+    "yaw": 2.4277,
+    "scale": 0.15091
+   },
+   {
+    "id": "auto_sampler",
+    "x": -0.2863,
+    "y": -0.219,
+    "z": 0.8,
+    "yaw": -1.1885,
+    "scale": 0.22745
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.27666,
+   -0.45407,
+   1.67047
+  ],
+  "quat": [
+   0.9045,
+   0.28975,
+   -0.09547,
+   -0.29802
+  ],
+  "fovy": 43.841,
+  "azimuth": -2.2074,
+  "elevation": 0.746,
+  "distance": 0.7539
+ },
+ "obj_src": [
+  0.1047,
+  0.0197,
+  0.835
+ ],
+ "obj_dst": [
+  0.0068,
+  -0.0563,
+  0.835
+ ],
+ "obj_travel": 0.12364,
+ "obj_final": [
+  0.00711,
+  -0.05618,
+  0.83494
+ ],
+ "obj_start": [
+  0.10472,
+  0.01972,
+  0.83494
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00776,
+ "finite": true,
+ "state_min": -0.33056,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00034,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

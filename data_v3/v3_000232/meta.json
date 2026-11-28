@@ -1,0 +1,114 @@
+{
+ "seed": 232,
+ "asset_id": "enteral_nutrition_pump",
+ "name_en": "enteral_nutrition_pump",
+ "name_zh": "肠内营养泵",
+ "archetype": "benchtop",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000232",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "fbbfaa23894f0effa6d8f33ed3d330daa20bfeb692c6f38dea6b2c24f501174e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2642,
+   -0.0967,
+   0.8
+  ],
+  "main_yaw": 1.0554,
+  "main_scale": 0.37649,
+  "bg": [
+   {
+    "id": "multi_parameter_water_analyzer",
+    "x": -0.3273,
+    "y": 0.1395,
+    "z": 0.8,
+    "yaw": -1.8899,
+    "scale": 0.62222
+   },
+   {
+    "id": "differential_refractive_index_detector",
+    "x": -0.2228,
+    "y": 0.1755,
+    "z": 0.8,
+    "yaw": 0.744,
+    "scale": 0.07407
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.16521,
+   -0.68442,
+   1.66898
+  ],
+  "quat": [
+   0.93238,
+   0.34817,
+   0.03402,
+   0.09109
+  ],
+  "fovy": 46.845,
+  "azimuth": -1.376,
+  "elevation": 0.6246,
+  "distance": 0.8511
+ },
+ "obj_src": [
+  0.0919,
+  0.0828,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0014,
+  0.019,
+  0.835
+ ],
+ "obj_travel": 0.11544,
+ "obj_final": [
+  -0.00297,
+  0.01703,
+  0.83495
+ ],
+ "obj_start": [
+  0.09189,
+  0.08282,
+  0.83493
+ ],
+ "obj_lift": 0.12376,
+ "max_obj_step": 0.02906,
+ "max_track": 0.03013,
+ "finite": true,
+ "state_min": 0.00817,
+ "state_max": 3.09959,
+ "eef_max_step": 0.02966,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00252,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

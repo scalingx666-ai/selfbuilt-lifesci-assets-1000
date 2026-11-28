@@ -1,0 +1,115 @@
+{
+ "seed": 185,
+ "asset_id": "thickness_gauge",
+ "name_en": "thickness_gauge",
+ "name_zh": "测厚仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000185",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ab1790a05116b2debb3c1c57daad1976910159bcf82ab7bcbb95254dac2d314d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3042,
+   -0.0485,
+   0.7904
+  ],
+  "main_yaw": 0.2306,
+  "main_scale": 0.95589,
+  "bg": [
+   {
+    "id": "drop_test_machine",
+    "x": -0.3498,
+    "y": 0.199,
+    "z": 0.8,
+    "yaw": 2.5045,
+    "scale": 0.09845
+   },
+   {
+    "id": "tissue_embedding_station",
+    "x": -0.224,
+    "y": -0.2164,
+    "z": 0.8,
+    "yaw": 0.2344,
+    "scale": 0.06818
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.4336,
+   0.52645,
+   1.45752
+  ],
+  "quat": [
+   0.30352,
+   0.14313,
+   0.4018,
+   0.85203
+  ],
+  "fovy": 52.778,
+  "azimuth": 0.8864,
+  "elevation": 0.416,
+  "distance": 0.7491
+ },
+ "obj_src": [
+  0.054,
+  0.0453,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0482,
+  0.0256,
+  0.835
+ ],
+ "obj_travel": 0.10347,
+ "obj_final": [
+  -0.04788,
+  0.02715,
+  0.83499
+ ],
+ "obj_start": [
+  0.05398,
+  0.0453,
+  0.83493
+ ],
+ "obj_lift": 0.10179,
+ "max_obj_step": 0.02471,
+ "max_track": 0.02817,
+ "finite": true,
+ "state_min": -1.13794,
+ "state_max": 3.09965,
+ "eef_max_step": 0.02603,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00158,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00361,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

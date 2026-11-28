@@ -1,0 +1,116 @@
+{
+ "seed": 189,
+ "asset_id": "metallograph",
+ "name_en": "metallograph",
+ "name_zh": "金相显微仪",
+ "archetype": "microscope",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000189",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "42a7560391eb1ad3ed1d928905d1e862cc65cd15c802ffa537eb3a06a2e39efa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2833,
+   0.1375,
+   0.8
+  ],
+  "main_yaw": -2.2579,
+  "main_scale": 0.37732,
+  "bg": [
+   {
+    "id": "tissue_embedding_station",
+    "x": -0.3847,
+    "y": -0.122,
+    "z": 0.8,
+    "yaw": -1.9436,
+    "scale": 0.06314
+   },
+   {
+    "id": "constant_temperature_incubator",
+    "x": -0.1389,
+    "y": 0.2194,
+    "z": 0.8,
+    "yaw": 0.6271,
+    "scale": 0.15101
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.30173,
+   -0.74896,
+   1.83585
+  ],
+  "quat": [
+   0.9142,
+   0.34659,
+   -0.07446,
+   -0.1964
+  ],
+  "fovy": 43.295,
+  "azimuth": -1.994,
+  "elevation": 0.6119,
+  "distance": 1.0178
+ },
+ "obj_src": [
+  0.1222,
+  0.0172,
+  0.835
+ ],
+ "obj_dst": [
+  0.0229,
+  -0.064,
+  0.835
+ ],
+ "obj_travel": 0.12693,
+ "obj_final": [
+  0.02194,
+  -0.06066,
+  0.83493
+ ],
+ "obj_start": [
+  0.12221,
+  0.01718,
+  0.83494
+ ],
+ "obj_lift": 0.10288,
+ "max_obj_step": 0.02365,
+ "max_track": 0.02693,
+ "finite": true,
+ "state_min": -2.20085,
+ "state_max": 0.58982,
+ "eef_max_step": 0.02504,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00347,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00497,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

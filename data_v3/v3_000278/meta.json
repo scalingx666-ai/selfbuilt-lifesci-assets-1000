@@ -1,0 +1,113 @@
+{
+ "seed": 278,
+ "asset_id": "dust_monitor",
+ "name_en": "dust_monitor",
+ "name_zh": "粉尘测定仪",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000278",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f316e4f04beccf4e8126e14da9f47b6e47a8e45f3a2bd969107d7230c9934c53",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3211,
+   0.0376,
+   0.8
+  ],
+  "main_yaw": -2.3202,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "millimeter_wave_therapy_unit",
+    "x": -0.1422,
+    "y": 0.1945,
+    "z": 0.8,
+    "yaw": 1.514,
+    "scale": 0.20466
+   },
+   {
+    "id": "vitamin_d_analyzer",
+    "x": -0.1834,
+    "y": -0.2103,
+    "z": 0.8,
+    "yaw": 0.1544,
+    "scale": 0.1932
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.8181,
+   -0.22942,
+   1.7626
+  ],
+  "quat": [
+   0.7471,
+   0.30807,
+   -0.22454,
+   -0.54453
+  ],
+  "fovy": 41.672,
+  "azimuth": -2.8305,
+  "elevation": 0.5393,
+  "distance": 1.0047
+ },
+ "obj_src": [
+  0.0813,
+  0.0596,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0497,
+  0.0408,
+  0.835
+ ],
+ "obj_travel": 0.12888,
+ "obj_final": [
+  -0.04631,
+  0.04154,
+  0.83493
+ ],
+ "obj_start": [
+  0.0813,
+  0.05962,
+  0.83493
+ ],
+ "obj_lift": 0.14017,
+ "max_obj_step": 0.03067,
+ "max_track": 0.04661,
+ "finite": true,
+ "state_min": -0.35057,
+ "state_max": 1.47127,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00347,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

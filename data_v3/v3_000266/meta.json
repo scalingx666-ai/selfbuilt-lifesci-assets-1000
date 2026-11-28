@@ -1,0 +1,113 @@
+{
+ "seed": 266,
+ "asset_id": "free_fatty_acid_analyzer",
+ "name_en": "free_fatty_acid_analyzer",
+ "name_zh": "游离脂肪酸分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000266",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "11514eb2aca0d6a57d4d55ae96a084bb22c006a4ea493252d1fbb2705d3c2bf0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3084,
+   -0.0702,
+   0.8
+  ],
+  "main_yaw": -1.0368,
+  "main_scale": 0.26326,
+  "bg": [
+   {
+    "id": "standard_light_source_box",
+    "x": -0.2598,
+    "y": 0.1746,
+    "z": 0.8,
+    "yaw": 2.617,
+    "scale": 0.06822
+   },
+   {
+    "id": "body_composition_analyzer",
+    "x": -0.3854,
+    "y": 0.1351,
+    "z": 0.8,
+    "yaw": 1.221,
+    "scale": 0.18699
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.42963,
+   0.72451,
+   1.40622
+  ],
+  "quat": [
+   0.22635,
+   0.12899,
+   0.47803,
+   0.83882
+  ],
+  "fovy": 44.677,
+  "azimuth": 1.0437,
+  "elevation": 0.229,
+  "distance": 0.8966
+ },
+ "obj_src": [
+  0.0798,
+  -0.0536,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0249,
+  0.0032,
+  0.835
+ ],
+ "obj_travel": 0.11972,
+ "obj_final": [
+  -0.02548,
+  0.00336,
+  0.83495
+ ],
+ "obj_start": [
+  0.07981,
+  -0.05361,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02063,
+ "max_track": 0.02515,
+ "finite": true,
+ "state_min": -2.43538,
+ "state_max": 1.39713,
+ "eef_max_step": 0.02061,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00061,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

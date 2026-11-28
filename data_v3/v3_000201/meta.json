@@ -1,0 +1,113 @@
+{
+ "seed": 201,
+ "asset_id": "standard_light_source_box",
+ "name_en": "standard_light_source_box",
+ "name_zh": "标准光源箱",
+ "archetype": "optical",
+ "robot_kind": "arm_scara",
+ "path": "v3_000201",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "02e776f325e5616eefa7e79a99db3522b253ffa3a7dcce149129fdc7d67cd4f1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2774,
+   0.0386,
+   0.8
+  ],
+  "main_yaw": 0.2302,
+  "main_scale": 0.10233,
+  "bg": [
+   {
+    "id": "stainer",
+    "x": -0.2534,
+    "y": 0.1867,
+    "z": 0.8,
+    "yaw": -2.1904,
+    "scale": 0.06744
+   },
+   {
+    "id": "sound_insulation_test_system",
+    "x": -0.2491,
+    "y": -0.1657,
+    "z": 0.8,
+    "yaw": 0.0397,
+    "scale": 0.11103
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67175,
+   -0.04458,
+   1.34288
+  ],
+  "quat": [
+   0.653,
+   0.36911,
+   0.32543,
+   0.57571
+  ],
+  "fovy": 45.145,
+  "azimuth": -0.1256,
+  "elevation": 0.2373,
+  "distance": 0.7121
+ },
+ "obj_src": [
+  0.0485,
+  0.0741,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0459,
+  0.0559,
+  0.835
+ ],
+ "obj_travel": 0.098,
+ "obj_final": [
+  -0.04773,
+  0.05556,
+  0.83493
+ ],
+ "obj_start": [
+  0.0485,
+  0.07409,
+  0.83493
+ ],
+ "obj_lift": 0.06392,
+ "max_obj_step": 0.0209,
+ "max_track": 0.09662,
+ "finite": true,
+ "state_min": -0.28267,
+ "state_max": 2.22788,
+ "eef_max_step": 0.02089,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00186,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

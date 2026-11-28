@@ -1,0 +1,114 @@
+{
+ "seed": 177,
+ "asset_id": "blood_glucose_meter",
+ "name_en": "blood_glucose_meter",
+ "name_zh": "血糖仪",
+ "archetype": "handheld",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000177",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6319d7cf9a4bc0748548982fec84bb4a0f9ff99238608abd6f848b7008e4e4e6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3447,
+   0.1212,
+   0.7784
+  ],
+  "main_yaw": 2.0158,
+  "main_scale": 2.16478,
+  "bg": [
+   {
+    "id": "inverted_microscope",
+    "x": -0.2711,
+    "y": -0.1856,
+    "z": 0.8,
+    "yaw": 1.4412,
+    "scale": 0.23183
+   },
+   {
+    "id": "implant_device_tester",
+    "x": -0.3677,
+    "y": -0.2289,
+    "z": 0.8,
+    "yaw": 1.6352,
+    "scale": 0.08464
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.74228,
+   -0.94137,
+   1.69884
+  ],
+  "quat": [
+   0.83179,
+   0.44044,
+   -0.1581,
+   -0.29858
+  ],
+  "fovy": 40.001,
+  "azimuth": -2.2601,
+  "elevation": 0.3032,
+  "distance": 1.2698
+ },
+ "obj_src": [
+  0.13,
+  -0.0776,
+  0.835
+ ],
+ "obj_dst": [
+  0.0285,
+  -0.1024,
+  0.835
+ ],
+ "obj_travel": 0.10716,
+ "obj_final": [
+  0.02663,
+  -0.10586,
+  0.83498
+ ],
+ "obj_start": [
+  0.13,
+  -0.07762,
+  0.83493
+ ],
+ "obj_lift": 0.09858,
+ "max_obj_step": 0.02228,
+ "max_track": 0.02556,
+ "finite": true,
+ "state_min": -2.67734,
+ "state_max": 3.10004,
+ "eef_max_step": 0.02467,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00393,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00527,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

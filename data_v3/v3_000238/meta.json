@@ -1,0 +1,113 @@
+{
+ "seed": 238,
+ "asset_id": "engler_viscometer",
+ "name_en": "engler_viscometer",
+ "name_zh": "恩氏粘度计",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000238",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "4af0fd1eaa1b0aef098f8d6813fa584b862bed8e14a78fdd2b31bd707842233e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2414,
+   0.0629,
+   0.8
+  ],
+  "main_yaw": 2.1734,
+  "main_scale": 0.29471,
+  "bg": [
+   {
+    "id": "blood_gas_analyzer",
+    "x": -0.3294,
+    "y": -0.2293,
+    "z": 0.8,
+    "yaw": 1.7808,
+    "scale": 0.19214
+   },
+   {
+    "id": "gel_documentation_system",
+    "x": -0.146,
+    "y": -0.235,
+    "z": 0.8,
+    "yaw": -0.4014,
+    "scale": 0.09036
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.63539,
+   0.06435,
+   1.42894
+  ],
+  "quat": [
+   0.6227,
+   0.2647,
+   0.28806,
+   0.67765
+  ],
+  "fovy": 52.042,
+  "azimuth": 0.0845,
+  "elevation": 0.5122,
+  "distance": 0.673
+ },
+ "obj_src": [
+  0.1373,
+  -0.0424,
+  0.835
+ ],
+ "obj_dst": [
+  0.0074,
+  0.0389,
+  0.835
+ ],
+ "obj_travel": 0.15282,
+ "obj_final": [
+  0.0079,
+  0.0389,
+  0.83493
+ ],
+ "obj_start": [
+  0.1373,
+  -0.0424,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.01038,
+ "finite": true,
+ "state_min": -0.33244,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0005,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

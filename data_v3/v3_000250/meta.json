@@ -1,0 +1,115 @@
+{
+ "seed": 250,
+ "asset_id": "automated_microbiology_detection_system",
+ "name_en": "automated_microbiology_detection_system",
+ "name_zh": "全自动微生物检测系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000250",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "56bd5fb939df47820da1dff08f8007ade516310a0b6a607e7db5ebb0b05cbc38",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3641,
+   -0.1148,
+   0.8
+  ],
+  "main_yaw": 0.9762,
+  "main_scale": 0.10648,
+  "bg": [
+   {
+    "id": "frozen_section_microtome",
+    "x": -0.2558,
+    "y": 0.1544,
+    "z": 0.8,
+    "yaw": -2.1688,
+    "scale": 0.07675
+   },
+   {
+    "id": "lead_apron",
+    "x": -0.2504,
+    "y": 0.0141,
+    "z": 0.8,
+    "yaw": 0.6687,
+    "scale": 0.27249
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -1.03232,
+   0.34012,
+   2.02751
+  ],
+  "quat": [
+   0.51611,
+   0.21482,
+   -0.31862,
+   -0.76548
+  ],
+  "fovy": 38.551,
+  "azimuth": 2.7572,
+  "elevation": 0.531,
+  "distance": 1.3224
+ },
+ "obj_src": [
+  0.1389,
+  -0.1175,
+  0.835
+ ],
+ "obj_dst": [
+  0.0245,
+  -0.0907,
+  0.835
+ ],
+ "obj_travel": 0.11721,
+ "obj_final": [
+  0.02456,
+  -0.09167,
+  0.83494
+ ],
+ "obj_start": [
+  0.13889,
+  -0.1175,
+  0.83493
+ ],
+ "obj_lift": 0.12039,
+ "max_obj_step": 0.02694,
+ "max_track": 0.03217,
+ "finite": true,
+ "state_min": -3.09931,
+ "state_max": 2.94891,
+ "eef_max_step": 0.02954,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00097,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00448,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

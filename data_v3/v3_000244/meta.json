@@ -1,0 +1,116 @@
+{
+ "seed": 244,
+ "asset_id": "agarose_gel_electrophoresis_tank",
+ "name_en": "agarose_gel_electrophoresis_tank",
+ "name_zh": "琼脂糖凝胶电泳槽",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000244",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "68f2427ec33ea9553105f27ad9eb084888a7dd8a5a416c9f3927346a5a8366d4",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3088,
+   0.065,
+   0.8
+  ],
+  "main_yaw": -0.3373,
+  "main_scale": 0.27152,
+  "bg": [
+   {
+    "id": "fluorescence_tomography_system",
+    "x": -0.1967,
+    "y": -0.0586,
+    "z": 0.8,
+    "yaw": 0.7491,
+    "scale": 0.06769
+   },
+   {
+    "id": "microplate_shaker",
+    "x": -0.3389,
+    "y": -0.231,
+    "z": 0.8,
+    "yaw": 2.3919,
+    "scale": 0.20115
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.30136,
+   -0.81984,
+   1.58749
+  ],
+  "quat": [
+   0.89054,
+   0.41563,
+   -0.07821,
+   -0.16757
+  ],
+  "fovy": 40.728,
+  "azimuth": -1.9428,
+  "elevation": 0.4259,
+  "distance": 0.9561
+ },
+ "obj_src": [
+  0.0926,
+  -0.0337,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0234,
+  -0.0535,
+  0.835
+ ],
+ "obj_travel": 0.11558,
+ "obj_final": [
+  -0.02196,
+  -0.04903,
+  0.83493
+ ],
+ "obj_start": [
+  0.0926,
+  -0.03371,
+  0.83493
+ ],
+ "obj_lift": 0.12369,
+ "max_obj_step": 0.02888,
+ "max_track": 0.0318,
+ "finite": true,
+ "state_min": -2.40007,
+ "state_max": 1.08458,
+ "eef_max_step": 0.03111,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00469,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00218,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

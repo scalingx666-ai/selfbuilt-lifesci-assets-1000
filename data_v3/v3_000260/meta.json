@@ -1,0 +1,115 @@
+{
+ "seed": 260,
+ "asset_id": "sanger_sequencer",
+ "name_en": "sanger_sequencer",
+ "name_zh": "Sanger 测序仪",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000260",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bc0b3c3ae02dd7538a38708542b6a4e3805696cd4c2cda877024551f8f10a441",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2327,
+   -0.1727,
+   0.8
+  ],
+  "main_yaw": 1.2075,
+  "main_scale": 0.12296,
+  "bg": [
+   {
+    "id": "anemometer",
+    "x": -0.2669,
+    "y": 0.0726,
+    "z": 0.7909,
+    "yaw": -0.6622,
+    "scale": 0.90573
+   },
+   {
+    "id": "dust_monitor",
+    "x": -0.1763,
+    "y": 0.1547,
+    "z": 0.8,
+    "yaw": 0.0283,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.60264,
+   -0.22374,
+   1.67613
+  ],
+  "quat": [
+   0.7348,
+   0.24617,
+   0.20078,
+   0.5993
+  ],
+  "fovy": 47.998,
+  "azimuth": -0.2024,
+  "elevation": 0.7118,
+  "distance": 0.7786
+ },
+ "obj_src": [
+  0.0698,
+  -0.0928,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0366,
+  -0.1268,
+  0.835
+ ],
+ "obj_travel": 0.11274,
+ "obj_final": [
+  -0.03723,
+  -0.12822,
+  0.83501
+ ],
+ "obj_start": [
+  0.0698,
+  -0.09279,
+  0.83493
+ ],
+ "obj_lift": 0.10117,
+ "max_obj_step": 0.02409,
+ "max_track": 0.02778,
+ "finite": true,
+ "state_min": -3.09942,
+ "state_max": 1.8448,
+ "eef_max_step": 0.02592,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00155,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00376,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

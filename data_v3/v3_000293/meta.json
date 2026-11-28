@@ -1,0 +1,113 @@
+{
+ "seed": 293,
+ "asset_id": "column_oven",
+ "name_en": "column_oven",
+ "name_zh": "恒温柱箱",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000293",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "a7b3cb7118ea792ede4a1edb2cae5274312fd7a71f44f90f567719edb2d03e20",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3174,
+   -0.1108,
+   0.8
+  ],
+  "main_yaw": 2.1549,
+  "main_scale": 0.2724,
+  "bg": [
+   {
+    "id": "spiral_plating_inoculator",
+    "x": -0.2174,
+    "y": 0.1434,
+    "z": 0.8,
+    "yaw": -0.3705,
+    "scale": 0.22155
+   },
+   {
+    "id": "noise_meter",
+    "x": -0.3906,
+    "y": 0.106,
+    "z": 0.7933,
+    "yaw": -1.5897,
+    "scale": 0.66603
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.1565,
+   0.70358,
+   1.65265
+  ],
+  "quat": [
+   -0.11829,
+   -0.04514,
+   0.35366,
+   0.92677
+  ],
+  "fovy": 52.96,
+  "azimuth": 1.8247,
+  "elevation": 0.6064,
+  "distance": 0.8565
+ },
+ "obj_src": [
+  0.1004,
+  0.1124,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0018,
+  0.0876,
+  0.835
+ ],
+ "obj_travel": 0.10507,
+ "obj_final": [
+  -0.00172,
+  0.08767,
+  0.83494
+ ],
+ "obj_start": [
+  0.1004,
+  0.11241,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00816,
+ "finite": true,
+ "state_min": -0.33953,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0001,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

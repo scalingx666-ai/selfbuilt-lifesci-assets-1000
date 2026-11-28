@@ -1,0 +1,114 @@
+{
+ "seed": 297,
+ "asset_id": "fragment_size_analyzer",
+ "name_en": "fragment_size_analyzer",
+ "name_zh": "片段大小分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000297",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "deac93b6978f10f1b8ec42008f4f3f03e0c68d2f7df2546e5fb05c3145332156",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3169,
+   -0.0822,
+   0.8
+  ],
+  "main_yaw": -1.4112,
+  "main_scale": 0.09862,
+  "bg": [
+   {
+    "id": "biacore_spr_analyzer",
+    "x": -0.2644,
+    "y": 0.1967,
+    "z": 0.8,
+    "yaw": 2.4892,
+    "scale": 0.07516
+   },
+   {
+    "id": "laminar_flow_hood",
+    "x": -0.1328,
+    "y": -0.23,
+    "z": 0.8,
+    "yaw": -2.5424,
+    "scale": 0.08865
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.36492,
+   -0.8698,
+   1.72316
+  ],
+  "quat": [
+   0.89432,
+   0.39807,
+   0.08307,
+   0.18664
+  ],
+  "fovy": 40.771,
+  "azimuth": -1.1593,
+  "elevation": 0.4702,
+  "distance": 1.0313
+ },
+ "obj_src": [
+  0.0517,
+  -0.0372,
+  0.835
+ ],
+ "obj_dst": [
+  -0.046,
+  0.0064,
+  0.835
+ ],
+ "obj_travel": 0.10993,
+ "obj_final": [
+  -0.05014,
+  0.00418,
+  0.83497
+ ],
+ "obj_start": [
+  0.05171,
+  -0.03719,
+  0.83493
+ ],
+ "obj_lift": 0.11702,
+ "max_obj_step": 0.02676,
+ "max_track": 0.03514,
+ "finite": true,
+ "state_min": -3.10013,
+ "state_max": 0.16662,
+ "eef_max_step": 0.03103,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0047,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00529,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

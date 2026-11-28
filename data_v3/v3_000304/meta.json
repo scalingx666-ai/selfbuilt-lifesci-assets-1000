@@ -1,0 +1,116 @@
+{
+ "seed": 304,
+ "asset_id": "small_animal_blood_pressure_meter",
+ "name_en": "small_animal_blood_pressure_meter",
+ "name_zh": "小动物血压测定仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000304",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3964a653dbcdd7b8f8dd81c5649b610553755dd485ac96dd7ad0a9a291de8a54",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2995,
+   0.0531,
+   0.8
+  ],
+  "main_yaw": 2.5061,
+  "main_scale": 0.39478,
+  "bg": [
+   {
+    "id": "reagent_dispenser",
+    "x": -0.3278,
+    "y": -0.2369,
+    "z": 0.8,
+    "yaw": -2.9111,
+    "scale": 0.23311
+   },
+   {
+    "id": "microaerophilic_incubator",
+    "x": -0.2178,
+    "y": -0.1247,
+    "z": 0.8,
+    "yaw": -1.7155,
+    "scale": 0.13606
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85482,
+   -0.24436,
+   1.67928
+  ],
+  "quat": [
+   0.72963,
+   0.31706,
+   0.24147,
+   0.5557
+  ],
+  "fovy": 41.28,
+  "azimuth": -0.269,
+  "elevation": 0.4922,
+  "distance": 0.9768
+ },
+ "obj_src": [
+  0.095,
+  -0.0978,
+  0.835
+ ],
+ "obj_dst": [
+  0.0043,
+  -0.035,
+  0.835
+ ],
+ "obj_travel": 0.1074,
+ "obj_final": [
+  0.00841,
+  -0.03428,
+  0.83493
+ ],
+ "obj_start": [
+  0.09502,
+  -0.09779,
+  0.83493
+ ],
+ "obj_lift": 0.10284,
+ "max_obj_step": 0.02373,
+ "max_track": 0.02988,
+ "finite": true,
+ "state_min": -2.94996,
+ "state_max": 2.34792,
+ "eef_max_step": 0.02525,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00417,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00449,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 286,
+ "asset_id": "rotary_vane_pump",
+ "name_en": "rotary_vane_pump",
+ "name_zh": "旋片式真空泵",
+ "archetype": "pump",
+ "robot_kind": "arm_scara",
+ "path": "v3_000286",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6d6f5f139e7dc393d02789b4fdf3ca7991d4bdef48804bde38926e62bb94d94b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.363,
+   -0.0873,
+   0.8
+  ],
+  "main_yaw": 1.7112,
+  "main_scale": 0.54014,
+  "bg": [
+   {
+    "id": "sampling_sponge",
+    "x": -0.236,
+    "y": 0.1251,
+    "z": 0.8,
+    "yaw": -2.2489,
+    "scale": 0.6841
+   },
+   {
+    "id": "asphalt_penetration_apparatus",
+    "x": -0.1463,
+    "y": -0.161,
+    "z": 0.8,
+    "yaw": -1.7826,
+    "scale": 0.18361
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.27518,
+   -0.49172,
+   1.54491
+  ],
+  "quat": [
+   0.89576,
+   0.36116,
+   0.09692,
+   0.24038
+  ],
+  "fovy": 54.324,
+  "azimuth": -1.0464,
+  "elevation": 0.5591,
+  "distance": 0.7232
+ },
+ "obj_src": [
+  0.0708,
+  0.1159,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0498,
+  0.1273,
+  0.835
+ ],
+ "obj_travel": 0.12179,
+ "obj_final": [
+  -0.0504,
+  0.12793,
+  0.83493
+ ],
+ "obj_start": [
+  0.07079,
+  0.1159,
+  0.83493
+ ],
+ "obj_lift": 0.06408,
+ "max_obj_step": 0.02074,
+ "max_track": 0.03259,
+ "finite": true,
+ "state_min": -1.0946,
+ "state_max": 2.26857,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00087,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

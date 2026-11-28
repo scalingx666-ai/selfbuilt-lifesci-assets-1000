@@ -1,0 +1,113 @@
+{
+ "seed": 223,
+ "asset_id": "co2_incubator",
+ "name_en": "co2_incubator",
+ "name_zh": "二氧化碳培养箱",
+ "archetype": "incubator",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000223",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0d1c7da59ae78cc625ea97f44fa8f439769ed28ee56660872e86906a42fe34d1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2382,
+   -0.079,
+   0.8
+  ],
+  "main_yaw": -0.5666,
+  "main_scale": 0.19861,
+  "bg": [
+   {
+    "id": "micromanipulator",
+    "x": -0.3957,
+    "y": 0.2006,
+    "z": 0.8,
+    "yaw": 1.747,
+    "scale": 0.34962
+   },
+   {
+    "id": "lever_compaction_device",
+    "x": -0.1701,
+    "y": 0.1337,
+    "z": 0.8,
+    "yaw": -2.7259,
+    "scale": 0.13161
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6588,
+   0.17636,
+   1.33323
+  ],
+  "quat": [
+   0.50292,
+   0.26969,
+   0.38808,
+   0.7237
+  ],
+  "fovy": 51.736,
+  "azimuth": 0.3562,
+  "elevation": 0.2905,
+  "distance": 0.6886
+ },
+ "obj_src": [
+  0.1112,
+  -0.0951,
+  0.835
+ ],
+ "obj_dst": [
+  -0.011,
+  -0.0406,
+  0.835
+ ],
+ "obj_travel": 0.13353,
+ "obj_final": [
+  -0.01076,
+  -0.04068,
+  0.83494
+ ],
+ "obj_start": [
+  0.11119,
+  -0.09509,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00978,
+ "finite": true,
+ "state_min": -0.34995,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00025,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

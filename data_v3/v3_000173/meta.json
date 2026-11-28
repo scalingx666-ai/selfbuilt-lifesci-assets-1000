@@ -1,0 +1,113 @@
+{
+ "seed": 173,
+ "asset_id": "electromagnetic_field_meter",
+ "name_en": "electromagnetic_field_meter",
+ "name_zh": "电磁场检测仪",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000173",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "590366283bb684260bc8e0d4c14ecf597f89425981bc8cdf8cca329970f01333",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3212,
+   -0.0035,
+   0.8
+  ],
+  "main_yaw": 0.0389,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "mortar_segregation_measuring_device",
+    "x": -0.3396,
+    "y": 0.1869,
+    "z": 0.8,
+    "yaw": 1.848,
+    "scale": 0.2482
+   },
+   {
+    "id": "specimen_weighing_station",
+    "x": -0.1576,
+    "y": 0.1855,
+    "z": 0.8,
+    "yaw": 2.6834,
+    "scale": 0.12877
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.01725,
+   0.74747,
+   1.53782
+  ],
+  "quat": [
+   -0.00367,
+   -0.00167,
+   0.41393,
+   0.9103
+  ],
+  "fovy": 51.629,
+  "azimuth": 1.5789,
+  "elevation": 0.4503,
+  "distance": 0.8186
+ },
+ "obj_src": [
+  0.1088,
+  0.0407,
+  0.835
+ ],
+ "obj_dst": [
+  0.0052,
+  0.0048,
+  0.835
+ ],
+ "obj_travel": 0.10954,
+ "obj_final": [
+  0.00532,
+  0.00477,
+  0.83494
+ ],
+ "obj_start": [
+  0.10879,
+  0.04071,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00832,
+ "finite": true,
+ "state_min": -0.33268,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00013,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

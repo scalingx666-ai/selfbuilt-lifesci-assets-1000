@@ -1,0 +1,115 @@
+{
+ "seed": 295,
+ "asset_id": "mobile_xray_system",
+ "name_en": "mobile_xray_system",
+ "name_zh": "移动式 X 光机",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000295",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "747d87d2ff969bee1b5e59291fe00c6af70510f9ad6f25a6b1939d1beb53490a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1781,
+   0.1699,
+   0.8
+  ],
+  "main_yaw": -2.7373,
+  "main_scale": 0.11965,
+  "bg": [
+   {
+    "id": "falling_weight_deflectometer",
+    "x": -0.1877,
+    "y": -0.1328,
+    "z": 0.8,
+    "yaw": -0.4184,
+    "scale": 0.03
+   },
+   {
+    "id": "tissue_processor",
+    "x": -0.3979,
+    "y": -0.2305,
+    "z": 0.8,
+    "yaw": -1.6108,
+    "scale": 0.07916
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.1592,
+   -0.72954,
+   1.65061
+  ],
+  "quat": [
+   0.91982,
+   0.38561,
+   0.02799,
+   0.06676
+  ],
+  "fovy": 41.148,
+  "azimuth": -1.4259,
+  "elevation": 0.5246,
+  "distance": 0.8881
+ },
+ "obj_src": [
+  0.0886,
+  -0.0124,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0177,
+  -0.0457,
+  0.835
+ ],
+ "obj_travel": 0.11096,
+ "obj_final": [
+  -0.0174,
+  -0.0452,
+  0.83497
+ ],
+ "obj_start": [
+  0.0886,
+  -0.01241,
+  0.83493
+ ],
+ "obj_lift": 0.10285,
+ "max_obj_step": 0.02374,
+ "max_track": 0.02773,
+ "finite": true,
+ "state_min": -2.7451,
+ "state_max": 3.09927,
+ "eef_max_step": 0.02553,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00058,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00463,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

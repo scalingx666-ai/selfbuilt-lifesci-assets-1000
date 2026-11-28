@@ -1,0 +1,113 @@
+{
+ "seed": 193,
+ "asset_id": "dissection_table",
+ "name_en": "dissection_table",
+ "name_zh": "解剖台",
+ "archetype": "bed",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000193",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3e589f2c516bf552288d4489d1f9d539227ad927657568320032ef58d8a38585",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3759,
+   0.1007,
+   0.8
+  ],
+  "main_yaw": 2.5535,
+  "main_scale": 0.21918,
+  "bg": [
+   {
+    "id": "optical_microscope",
+    "x": -0.1495,
+    "y": -0.227,
+    "z": 0.8,
+    "yaw": 2.6879,
+    "scale": 0.26604
+   },
+   {
+    "id": "microaerophilic_incubator",
+    "x": -0.3674,
+    "y": -0.2122,
+    "z": 0.8,
+    "yaw": -3.0785,
+    "scale": 0.13606
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.65246,
+   0.08949,
+   1.67486
+  ],
+  "quat": [
+   0.66247,
+   0.23501,
+   -0.2378,
+   -0.67033
+  ],
+  "fovy": 55.765,
+  "azimuth": 3.1298,
+  "elevation": 0.6666,
+  "distance": 0.8054
+ },
+ "obj_src": [
+  0.0458,
+  0.0929,
+  0.835
+ ],
+ "obj_dst": [
+  -0.048,
+  0.1345,
+  0.835
+ ],
+ "obj_travel": 0.09977,
+ "obj_final": [
+  -0.04522,
+  0.13375,
+  0.83493
+ ],
+ "obj_start": [
+  0.0458,
+  0.09289,
+  0.83493
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02203,
+ "max_track": 0.04607,
+ "finite": true,
+ "state_min": -1.44887,
+ "state_max": 0.16462,
+ "eef_max_step": 0.02237,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00288,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,115 @@
+{
+ "seed": 200,
+ "asset_id": "radiotherapy_ct",
+ "name_en": "radiotherapy_ct",
+ "name_zh": "放射治疗专用 CT",
+ "archetype": "imager",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000200",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "282a596222c4f635605ff91de1fb6423dc0939cdcc8a3aec76e71608673f56be",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3737,
+   -0.1353,
+   0.8
+  ],
+  "main_yaw": 1.0299,
+  "main_scale": 0.19688,
+  "bg": [
+   {
+    "id": "sieve",
+    "x": -0.188,
+    "y": -0.2202,
+    "z": 0.8,
+    "yaw": 0.0094,
+    "scale": 0.24128
+   },
+   {
+    "id": "food_additive_detector",
+    "x": -0.1648,
+    "y": 0.1267,
+    "z": 0.8,
+    "yaw": 1.1058,
+    "scale": 0.22549
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.85464,
+   0.63284,
+   1.99854
+  ],
+  "quat": [
+   0.41446,
+   0.16705,
+   0.33443,
+   0.82974
+  ],
+  "fovy": 42.33,
+  "azimuth": 0.6443,
+  "elevation": 0.5594,
+  "distance": 1.2531
+ },
+ "obj_src": [
+  0.1061,
+  0.0598,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0105,
+  0.0203,
+  0.835
+ ],
+ "obj_travel": 0.12194,
+ "obj_final": [
+  -0.00942,
+  0.02073,
+  0.83497
+ ],
+ "obj_start": [
+  0.1061,
+  0.05979,
+  0.83493
+ ],
+ "obj_lift": 0.09709,
+ "max_obj_step": 0.02106,
+ "max_track": 0.03283,
+ "finite": true,
+ "state_min": -3.10076,
+ "state_max": 0.19584,
+ "eef_max_step": 0.02503,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00116,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00304,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

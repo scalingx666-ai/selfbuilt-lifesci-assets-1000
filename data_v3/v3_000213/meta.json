@@ -1,0 +1,113 @@
+{
+ "seed": 213,
+ "asset_id": "auto_sampler",
+ "name_en": "auto_sampler",
+ "name_zh": "自动加样器",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000213",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "52937a747cd5e325143b07f7386609e7943b5ba23420901b9d372edcf5563de0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2951,
+   -0.0435,
+   0.8
+  ],
+  "main_yaw": 1.2914,
+  "main_scale": 0.403,
+  "bg": [
+   {
+    "id": "traffic_sign_inspection_system",
+    "x": -0.1348,
+    "y": 0.1451,
+    "z": 0.8,
+    "yaw": -2.8289,
+    "scale": 0.13831
+   },
+   {
+    "id": "nmr_spectrometer",
+    "x": -0.3203,
+    "y": 0.2366,
+    "z": 0.8,
+    "yaw": -0.7614,
+    "scale": 0.05798
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.03619,
+   0.72904,
+   1.45118
+  ],
+  "quat": [
+   -0.03404,
+   -0.01717,
+   0.44988,
+   0.89227
+  ],
+  "fovy": 46.51,
+  "azimuth": 1.6471,
+  "elevation": 0.3515,
+  "distance": 0.8413
+ },
+ "obj_src": [
+  0.1119,
+  -0.1037,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0208,
+  -0.0869,
+  0.835
+ ],
+ "obj_travel": 0.13257,
+ "obj_final": [
+  -0.0196,
+  -0.08689,
+  0.83493
+ ],
+ "obj_start": [
+  0.11189,
+  -0.10372,
+  0.83493
+ ],
+ "obj_lift": 0.14014,
+ "max_obj_step": 0.0307,
+ "max_track": 0.01052,
+ "finite": true,
+ "state_min": -0.35078,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0012,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

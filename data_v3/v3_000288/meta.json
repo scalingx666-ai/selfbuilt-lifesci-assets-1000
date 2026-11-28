@@ -1,0 +1,113 @@
+{
+ "seed": 288,
+ "asset_id": "bioluminescence_tomography_system",
+ "name_en": "bioluminescence_tomography_system",
+ "name_zh": "生物发光断层成像系统",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000288",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2394a2bd17d0ed12bb5e6025332a7e87fe5992ce79b78f66d2b60def0717f01a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1874,
+   0.158,
+   0.8
+  ],
+  "main_yaw": -0.852,
+  "main_scale": 0.11174,
+  "bg": [
+   {
+    "id": "laser_plummet",
+    "x": -0.2495,
+    "y": -0.2224,
+    "z": 0.8,
+    "yaw": -2.6671,
+    "scale": 0.12273
+   },
+   {
+    "id": "chemiluminescence_imager",
+    "x": -0.3809,
+    "y": 0.2208,
+    "z": 0.8,
+    "yaw": 2.4619,
+    "scale": 0.07594
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.35739,
+   -0.37072,
+   1.52053
+  ],
+  "quat": [
+   0.89312,
+   0.32301,
+   0.10647,
+   0.29439
+  ],
+  "fovy": 55.538,
+  "azimuth": -0.934,
+  "elevation": 0.6509,
+  "distance": 0.6544
+ },
+ "obj_src": [
+  0.1045,
+  0.0085,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0257,
+  0.0247,
+  0.835
+ ],
+ "obj_travel": 0.12587,
+ "obj_final": [
+  -0.02033,
+  0.0247,
+  0.83493
+ ],
+ "obj_start": [
+  0.1045,
+  0.00849,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.0099,
+ "finite": true,
+ "state_min": -0.35072,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00537,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

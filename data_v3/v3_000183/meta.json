@@ -1,0 +1,113 @@
+{
+ "seed": 183,
+ "asset_id": "multi_parameter_water_analyzer",
+ "name_en": "multi_parameter_water_analyzer",
+ "name_zh": "水质多参数测定仪",
+ "archetype": "probe",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000183",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e7a5894a022b90139a6c7d7ff3b2a345edfba29bc74488bed2146977abb86aa8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2354,
+   -0.1765,
+   0.8
+  ],
+  "main_yaw": 2.5298,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "auto_pathology_slide_stainer",
+    "x": -0.3021,
+    "y": -0.0713,
+    "z": 0.8,
+    "yaw": 2.2548,
+    "scale": 0.0725
+   },
+   {
+    "id": "dexa_bone_densitometer",
+    "x": -0.3068,
+    "y": 0.209,
+    "z": 0.8,
+    "yaw": 2.6444,
+    "scale": 0.06101
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72896,
+   0.36176,
+   1.73447
+  ],
+  "quat": [
+   0.47794,
+   0.18382,
+   0.30834,
+   0.80169
+  ],
+  "fovy": 49.248,
+  "azimuth": 0.4956,
+  "elevation": 0.5997,
+  "distance": 0.918
+ },
+ "obj_src": [
+  0.1385,
+  0.1018,
+  0.835
+ ],
+ "obj_dst": [
+  0.0461,
+  0.0801,
+  0.835
+ ],
+ "obj_travel": 0.09457,
+ "obj_final": [
+  0.04646,
+  0.08005,
+  0.83494
+ ],
+ "obj_start": [
+  0.1385,
+  0.10178,
+  0.83494
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.00734,
+ "finite": true,
+ "state_min": -0.29086,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00036,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

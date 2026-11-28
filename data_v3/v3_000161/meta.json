@@ -1,0 +1,113 @@
+{
+ "seed": 161,
+ "asset_id": "fluorescence_tomography_system",
+ "name_en": "fluorescence_tomography_system",
+ "name_zh": "荧光断层成像系统",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000161",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "93e05799ca8a1b8d33b0ed48b05958759ab330b044ce5fef2b9dc34c633ca242",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3301,
+   -0.1003,
+   0.8
+  ],
+  "main_yaw": 1.4029,
+  "main_scale": 0.10153,
+  "bg": [
+   {
+    "id": "membrane_filtration_unit",
+    "x": -0.1997,
+    "y": -0.2163,
+    "z": 0.8,
+    "yaw": -0.3569,
+    "scale": 0.15661
+   },
+   {
+    "id": "aerosol_monitor",
+    "x": -0.2831,
+    "y": 0.0592,
+    "z": 0.8,
+    "yaw": -0.3655,
+    "scale": 0.07463
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.73575,
+   0.30188,
+   1.46296
+  ],
+  "quat": [
+   0.50626,
+   0.27071,
+   0.3861,
+   0.72204
+  ],
+  "fovy": 48.96,
+  "azimuth": 0.3478,
+  "elevation": 0.2933,
+  "distance": 0.8397
+ },
+ "obj_src": [
+  0.0812,
+  0.1163,
+  0.835
+ ],
+ "obj_dst": [
+  -0.046,
+  0.0956,
+  0.835
+ ],
+ "obj_travel": 0.12946,
+ "obj_final": [
+  -0.04671,
+  0.09632,
+  0.83493
+ ],
+ "obj_start": [
+  0.08119,
+  0.11631,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02074,
+ "max_track": 0.02933,
+ "finite": true,
+ "state_min": -1.61306,
+ "state_max": 2.26893,
+ "eef_max_step": 0.02072,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00101,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

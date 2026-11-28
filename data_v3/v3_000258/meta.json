@@ -1,0 +1,113 @@
+{
+ "seed": 258,
+ "asset_id": "invasive_ventilator",
+ "name_en": "invasive_ventilator",
+ "name_zh": "有创通气机",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000258",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1c701f7ef0e6eec0d083d54015c3fc3bc00bc6a847a8faad69680b4f0500172f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2213,
+   -0.1616,
+   0.8
+  ],
+  "main_yaw": 2.3735,
+  "main_scale": 0.11316,
+  "bg": [
+   {
+    "id": "metrology_calibration_system",
+    "x": -0.2023,
+    "y": 0.0301,
+    "z": 0.8,
+    "yaw": -0.7544,
+    "scale": 0.17392
+   },
+   {
+    "id": "digestion_unit",
+    "x": -0.3822,
+    "y": 0.1234,
+    "z": 0.8,
+    "yaw": -0.5937,
+    "scale": 0.17751
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.3961,
+   0.68485,
+   1.60537
+  ],
+  "quat": [
+   0.21663,
+   0.09441,
+   0.38822,
+   0.89075
+  ],
+  "fovy": 45.016,
+  "azimuth": 1.0937,
+  "elevation": 0.4895,
+  "distance": 0.8661
+ },
+ "obj_src": [
+  0.1183,
+  0.1037,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0168,
+  0.0811,
+  0.835
+ ],
+ "obj_travel": 0.13707,
+ "obj_final": [
+  -0.01689,
+  0.08108,
+  0.83493
+ ],
+ "obj_start": [
+  0.1183,
+  0.10371,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03066,
+ "max_track": 0.01081,
+ "finite": true,
+ "state_min": -0.35101,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 9e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

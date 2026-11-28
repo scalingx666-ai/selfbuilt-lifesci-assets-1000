@@ -1,0 +1,114 @@
+{
+ "seed": 187,
+ "asset_id": "specimen_weighing_station",
+ "name_en": "specimen_weighing_station",
+ "name_zh": "标本称重工作站",
+ "archetype": "cart",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000187",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e467e48febbaab68cca8791b2c14f3d4d591711a1e18372644fb85992afca5f8",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.274,
+   -0.0824,
+   0.8
+  ],
+  "main_yaw": -0.9418,
+  "main_scale": 0.17306,
+  "bg": [
+   {
+    "id": "electrophoresis_power_supply",
+    "x": -0.2959,
+    "y": 0.1107,
+    "z": 0.8,
+    "yaw": -1.4703,
+    "scale": 0.17922
+   },
+   {
+    "id": "grossing_station",
+    "x": -0.1829,
+    "y": 0.2243,
+    "z": 0.8,
+    "yaw": -0.1955,
+    "scale": 0.08015
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.7045,
+   -0.41375,
+   1.47917
+  ],
+  "quat": [
+   0.78461,
+   0.3983,
+   0.21507,
+   0.42366
+  ],
+  "fovy": 43.863,
+  "azimuth": -0.5806,
+  "elevation": 0.3449,
+  "distance": 0.8758
+ },
+ "obj_src": [
+  0.0746,
+  0.0875,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0392,
+  0.1276,
+  0.835
+ ],
+ "obj_travel": 0.12528,
+ "obj_final": [
+  -0.04284,
+  0.13108,
+  0.83496
+ ],
+ "obj_start": [
+  0.07461,
+  0.08749,
+  0.83493
+ ],
+ "obj_lift": 0.14109,
+ "max_obj_step": 0.03168,
+ "max_track": 0.04698,
+ "finite": true,
+ "state_min": -2.36993,
+ "state_max": 3.09973,
+ "eef_max_step": 0.03607,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00504,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00532,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

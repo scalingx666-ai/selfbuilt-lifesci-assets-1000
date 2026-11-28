@@ -1,0 +1,113 @@
+{
+ "seed": 198,
+ "asset_id": "image_processing_workstation",
+ "name_en": "image_processing_workstation",
+ "name_zh": "图像处理工作站",
+ "archetype": "monitor",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000198",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ba9a4508962321f72018a116c9d38141dc59b4813d4ebe122c9a0519a8243f6e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3617,
+   0.0292,
+   0.8
+  ],
+  "main_yaw": 2.0205,
+  "main_scale": 0.40985,
+  "bg": [
+   {
+    "id": "mortar_mixer",
+    "x": -0.2911,
+    "y": -0.2147,
+    "z": 0.8,
+    "yaw": -1.934,
+    "scale": 0.33551
+   },
+   {
+    "id": "stereotactic_radiotherapy_system",
+    "x": -0.1576,
+    "y": 0.2088,
+    "z": 0.8,
+    "yaw": 0.434,
+    "scale": 0.06012
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6862,
+   0.87779,
+   1.64817
+  ],
+  "quat": [
+   0.29777,
+   0.15479,
+   0.43449,
+   0.83582
+  ],
+  "fovy": 39.043,
+  "azimuth": 0.8863,
+  "elevation": 0.3215,
+  "distance": 1.1407
+ },
+ "obj_src": [
+  0.1078,
+  0.0601,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0383,
+  0.0681,
+  0.835
+ ],
+ "obj_travel": 0.14361,
+ "obj_final": [
+  -0.03562,
+  0.06769,
+  0.83493
+ ],
+ "obj_start": [
+  0.10779,
+  0.06011,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.0307,
+ "max_track": 0.03473,
+ "finite": true,
+ "state_min": -1.09345,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00272,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

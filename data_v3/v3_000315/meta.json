@@ -1,0 +1,115 @@
+{
+ "seed": 315,
+ "asset_id": "remote_monitoring_alarm_system",
+ "name_en": "remote_monitoring_alarm_system",
+ "name_zh": "远程监控报警系统",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000315",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "93ca0984056343ff68a4aaa83cc69c4f3b49af0b445eb12db0b986f8219802da",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3127,
+   0.1003,
+   0.8
+  ],
+  "main_yaw": 2.3965,
+  "main_scale": 0.10113,
+  "bg": [
+   {
+    "id": "uv_disinfection_unit",
+    "x": -0.1978,
+    "y": -0.0517,
+    "z": 0.8,
+    "yaw": -2.6024,
+    "scale": 0.18572
+   },
+   {
+    "id": "salt_spray_chamber",
+    "x": -0.1362,
+    "y": 0.2374,
+    "z": 0.8,
+    "yaw": 1.5842,
+    "scale": 0.15464
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.64179,
+   0.25161,
+   1.81408
+  ],
+  "quat": [
+   0.56286,
+   0.1888,
+   -0.25591,
+   -0.76293
+  ],
+  "fovy": 45.086,
+  "azimuth": 2.842,
+  "elevation": 0.7109,
+  "distance": 0.9168
+ },
+ "obj_src": [
+  0.1213,
+  0.0149,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0205,
+  0.0361,
+  0.835
+ ],
+ "obj_travel": 0.14165,
+ "obj_final": [
+  -0.01873,
+  0.03626,
+  0.83493
+ ],
+ "obj_start": [
+  0.1213,
+  0.0149,
+  0.83493
+ ],
+ "obj_lift": 0.09866,
+ "max_obj_step": 0.02126,
+ "max_track": 0.0304,
+ "finite": true,
+ "state_min": -1.70054,
+ "state_max": 3.09996,
+ "eef_max_step": 0.02528,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00178,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00302,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 246,
+ "asset_id": "ion_exchange_resin",
+ "name_en": "ion_exchange_resin",
+ "name_zh": "离子交换树脂",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_scara",
+ "path": "v3_000246",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d0052333cf57a83d2e7ae952ec5c2499026dad20ad5bb1d1833640582e8b9e72",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3352,
+   0.1432,
+   0.8
+  ],
+  "main_yaw": 1.6882,
+  "main_scale": 0.80173,
+  "bg": [
+   {
+    "id": "tcid50_micromanipulator",
+    "x": -0.1323,
+    "y": -0.1259,
+    "z": 0.8,
+    "yaw": -2.0599,
+    "scale": 0.25353
+   },
+   {
+    "id": "bending_testing_machine",
+    "x": -0.2451,
+    "y": -0.0969,
+    "z": 0.8,
+    "yaw": -2.7252,
+    "scale": 0.07842
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.2707,
+   -0.73572,
+   1.92794
+  ],
+  "quat": [
+   0.92894,
+   0.31444,
+   0.06266,
+   0.18512
+  ],
+  "fovy": 38.043,
+  "azimuth": -1.1774,
+  "elevation": 0.7038,
+  "distance": 1.0359
+ },
+ "obj_src": [
+  0.0416,
+  -0.1208,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0495,
+  -0.0477,
+  0.835
+ ],
+ "obj_travel": 0.11717,
+ "obj_final": [
+  -0.04992,
+  -0.04767,
+  0.83493
+ ],
+ "obj_start": [
+  0.04161,
+  -0.1208,
+  0.83493
+ ],
+ "obj_lift": 0.06407,
+ "max_obj_step": 0.0206,
+ "max_track": 0.08676,
+ "finite": true,
+ "state_min": -2.60343,
+ "state_max": 1.8983,
+ "eef_max_step": 0.02057,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00043,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

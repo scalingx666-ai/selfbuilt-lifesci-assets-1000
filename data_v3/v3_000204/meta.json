@@ -1,0 +1,116 @@
+{
+ "seed": 204,
+ "asset_id": "protein_extract_aliquoter",
+ "name_en": "protein_extract_aliquoter",
+ "name_zh": "蛋白提取液分装设备",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000204",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "90baa543c44f5532d7445909088ba052d9639a6806649a44306d6f6621db2c28",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2501,
+   -0.1156,
+   0.8
+  ],
+  "main_yaw": 1.9602,
+  "main_scale": 0.37489,
+  "bg": [
+   {
+    "id": "dissection_table",
+    "x": -0.3265,
+    "y": 0.2261,
+    "z": 0.8,
+    "yaw": -2.7719,
+    "scale": 0.05398
+   },
+   {
+    "id": "hazardous_cabinet",
+    "x": -0.3525,
+    "y": 0.0218,
+    "z": 0.8,
+    "yaw": 0.2199,
+    "scale": 0.08155
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.56161,
+   -0.09097,
+   1.58719
+  ],
+  "quat": [
+   0.67842,
+   0.22134,
+   0.21728,
+   0.66599
+  ],
+  "fovy": 50.662,
+  "azimuth": -0.0185,
+  "elevation": 0.7322,
+  "distance": 0.7018
+ },
+ "obj_src": [
+  0.1103,
+  -0.129,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0013,
+  -0.128,
+  0.835
+ ],
+ "obj_travel": 0.107,
+ "obj_final": [
+  0.00332,
+  -0.12686,
+  0.83493
+ ],
+ "obj_start": [
+  0.1103,
+  -0.12901,
+  0.83493
+ ],
+ "obj_lift": 0.1244,
+ "max_obj_step": 0.02911,
+ "max_track": 0.03303,
+ "finite": true,
+ "state_min": -2.90457,
+ "state_max": 2.08396,
+ "eef_max_step": 0.03165,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00476,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0028,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

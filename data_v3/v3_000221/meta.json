@@ -1,0 +1,113 @@
+{
+ "seed": 221,
+ "asset_id": "eeg_monitor",
+ "name_en": "eeg_monitor",
+ "name_zh": "连续脑电监测仪",
+ "archetype": "console",
+ "robot_kind": "arm_scara",
+ "path": "v3_000221",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "20e4a3d5bf5cca85964ac9937c648d57f597bcfb962079bb389b8a5b671eadc3",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1905,
+   0.0717,
+   0.8
+  ],
+  "main_yaw": -1.4917,
+  "main_scale": 0.09179,
+  "bg": [
+   {
+    "id": "vacuum_oven",
+    "x": -0.346,
+    "y": -0.1917,
+    "z": 0.8,
+    "yaw": -1.2589,
+    "scale": 0.19091
+   },
+   {
+    "id": "poct_molecular_diagnostic_analyzer",
+    "x": -0.2922,
+    "y": 0.2381,
+    "z": 0.7919,
+    "yaw": -1.2262,
+    "scale": 0.81085
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.18262,
+   0.4825,
+   1.59085
+  ],
+  "quat": [
+   0.16617,
+   0.05598,
+   0.31432,
+   0.93298
+  ],
+  "fovy": 43.576,
+  "azimuth": 1.2183,
+  "elevation": 0.7075,
+  "distance": 0.6647
+ },
+ "obj_src": [
+  0.054,
+  -0.0394,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0456,
+  0.0014,
+  0.835
+ ],
+ "obj_travel": 0.10738,
+ "obj_final": [
+  -0.04551,
+  0.00099,
+  0.83493
+ ],
+ "obj_start": [
+  0.05398,
+  -0.03939,
+  0.83493
+ ],
+ "obj_lift": 0.06388,
+ "max_obj_step": 0.02075,
+ "max_track": 0.02035,
+ "finite": true,
+ "state_min": -2.46137,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00042,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

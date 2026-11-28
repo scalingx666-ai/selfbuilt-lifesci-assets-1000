@@ -1,0 +1,116 @@
+{
+ "seed": 174,
+ "asset_id": "water_storage_tank",
+ "name_en": "water_storage_tank",
+ "name_zh": "水储罐",
+ "archetype": "gas_cylinder",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000174",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "89920db15cd0be19cf2648ab3e51713ca91c4dc5358b99523f80c6218f3a4ec0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1862,
+   -0.037,
+   0.8
+  ],
+  "main_yaw": 2.0888,
+  "main_scale": 0.16943,
+  "bg": [
+   {
+    "id": "enteral_nutrition_pump",
+    "x": -0.1581,
+    "y": 0.1663,
+    "z": 0.8,
+    "yaw": 2.9472,
+    "scale": 0.22355
+   },
+   {
+    "id": "real_time_pcr_system",
+    "x": -0.1512,
+    "y": -0.2119,
+    "z": 0.8,
+    "yaw": -3.0569,
+    "scale": 0.19832
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.19311,
+   0.71108,
+   1.74674
+  ],
+  "quat": [
+   0.09508,
+   0.03635,
+   0.35526,
+   0.92921
+  ],
+  "fovy": 38.625,
+  "azimuth": 1.3669,
+  "elevation": 0.6048,
+  "distance": 0.9272
+ },
+ "obj_src": [
+  0.0698,
+  -0.0205,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0291,
+  -0.0999,
+  0.835
+ ],
+ "obj_travel": 0.1265,
+ "obj_final": [
+  -0.02749,
+  -0.10136,
+  0.83493
+ ],
+ "obj_start": [
+  0.06979,
+  -0.0205,
+  0.83493
+ ],
+ "obj_lift": 0.10252,
+ "max_obj_step": 0.0245,
+ "max_track": 0.02735,
+ "finite": true,
+ "state_min": -2.39967,
+ "state_max": 0.55416,
+ "eef_max_step": 0.02595,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00217,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00453,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

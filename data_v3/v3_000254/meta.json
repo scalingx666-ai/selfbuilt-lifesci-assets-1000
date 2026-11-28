@@ -1,0 +1,116 @@
+{
+ "seed": 254,
+ "asset_id": "reference_glassware_set",
+ "name_en": "reference_glassware_set",
+ "name_zh": "标准量器",
+ "archetype": "consumable_box",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000254",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "726406f969c8395c610341d1fc41665554c711ac2eec7eb03b10743b3fb8636b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.28,
+   0.1647,
+   0.8
+  ],
+  "main_yaw": 0.4966,
+  "main_scale": 1.03553,
+  "bg": [
+   {
+    "id": "straight_edge",
+    "x": -0.3382,
+    "y": -0.1904,
+    "z": 0.7907,
+    "yaw": -2.7695,
+    "scale": 0.93186
+   },
+   {
+    "id": "non_invasive_ventilator",
+    "x": -0.2581,
+    "y": -0.0585,
+    "z": 0.8,
+    "yaw": -1.3193,
+    "scale": 0.06025
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.33964,
+   -0.55324,
+   1.68374
+  ],
+  "quat": [
+   0.89797,
+   0.31488,
+   -0.10173,
+   -0.2901
+  ],
+  "fovy": 51.27,
+  "azimuth": -2.1958,
+  "elevation": 0.6759,
+  "distance": 0.8409
+ },
+ "obj_src": [
+  0.1342,
+  -0.1127,
+  0.835
+ ],
+ "obj_dst": [
+  0.0225,
+  -0.1475,
+  0.835
+ ],
+ "obj_travel": 0.11809,
+ "obj_final": [
+  0.02077,
+  -0.14551,
+  0.83494
+ ],
+ "obj_start": [
+  0.13421,
+  -0.11269,
+  0.83493
+ ],
+ "obj_lift": 0.10134,
+ "max_obj_step": 0.02368,
+ "max_track": 0.02658,
+ "finite": true,
+ "state_min": -2.39959,
+ "state_max": 0.61728,
+ "eef_max_step": 0.02516,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00264,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0052,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

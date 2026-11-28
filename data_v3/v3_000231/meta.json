@@ -1,0 +1,113 @@
+{
+ "seed": 231,
+ "asset_id": "profilometer",
+ "name_en": "profilometer",
+ "name_zh": "轮廓仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000231",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "7e9ef197297c95e2d48b190db5edc861e73e7c20ee1bf40006ff2b68170f66ea",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3476,
+   -0.0384,
+   0.8
+  ],
+  "main_yaw": 2.3279,
+  "main_scale": 0.3429,
+  "bg": [
+   {
+    "id": "liquid_nitrogen_dewar",
+    "x": -0.3634,
+    "y": 0.2036,
+    "z": 0.8,
+    "yaw": 0.8214,
+    "scale": 0.1957
+   },
+   {
+    "id": "nitrogen_blowdown_evaporator",
+    "x": -0.1697,
+    "y": -0.14,
+    "z": 0.8,
+    "yaw": -0.5251,
+    "scale": 0.15128
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6475,
+   0.08536,
+   1.38634
+  ],
+  "quat": [
+   0.58517,
+   0.30088,
+   0.34434,
+   0.66969
+  ],
+  "fovy": 55.57,
+  "azimuth": 0.1345,
+  "elevation": 0.3323,
+  "distance": 0.7182
+ },
+ "obj_src": [
+  0.0682,
+  -0.0037,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0366,
+  0.0194,
+  0.835
+ ],
+ "obj_travel": 0.10763,
+ "obj_final": [
+  -0.03695,
+  0.01927,
+  0.83494
+ ],
+ "obj_start": [
+  0.06821,
+  -0.00369,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.02071,
+ "max_track": 0.07892,
+ "finite": true,
+ "state_min": -0.33963,
+ "state_max": 2.36598,
+ "eef_max_step": 0.02069,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00037,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

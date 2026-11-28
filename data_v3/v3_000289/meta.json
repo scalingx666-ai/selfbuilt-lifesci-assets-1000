@@ -1,0 +1,116 @@
+{
+ "seed": 289,
+ "asset_id": "universal_material_testing_machine",
+ "name_en": "universal_material_testing_machine",
+ "name_zh": "万能材料试验机",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000289",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "8004e6256767a797cfb2dd21ab6d5e7e87d77c17ad2dae57899b396bbca63782",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.318,
+   -0.1255,
+   0.8
+  ],
+  "main_yaw": -2.5367,
+  "main_scale": 0.18474,
+  "bg": [
+   {
+    "id": "multichannel_pipette",
+    "x": -0.3773,
+    "y": 0.0842,
+    "z": 0.794,
+    "yaw": 2.0703,
+    "scale": 0.59703
+   },
+   {
+    "id": "fluidized_bed_dryer_2",
+    "x": -0.2052,
+    "y": -0.0124,
+    "z": 0.8,
+    "yaw": -0.2059,
+    "scale": 0.14657
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.93333,
+   0.43482,
+   1.78221
+  ],
+  "quat": [
+   -0.48222,
+   -0.2245,
+   0.3574,
+   0.76768
+  ],
+  "fovy": 39.024,
+  "azimuth": 2.6925,
+  "elevation": 0.4282,
+  "distance": 1.1594
+ },
+ "obj_src": [
+  0.0906,
+  -0.0048,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0054,
+  0.0672,
+  0.835
+ ],
+ "obj_travel": 0.11558,
+ "obj_final": [
+  -0.00131,
+  0.06526,
+  0.83494
+ ],
+ "obj_start": [
+  0.09061,
+  -0.00479,
+  0.83493
+ ],
+ "obj_lift": 0.12268,
+ "max_obj_step": 0.02777,
+ "max_track": 0.03326,
+ "finite": true,
+ "state_min": -2.03837,
+ "state_max": 1.46329,
+ "eef_max_step": 0.03112,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00452,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00272,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

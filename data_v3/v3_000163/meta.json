@@ -1,0 +1,113 @@
+{
+ "seed": 163,
+ "asset_id": "dental_cadcam_furnace",
+ "name_en": "dental_cadcam_furnace",
+ "name_zh": "CAD/CAM 烤瓷炉",
+ "archetype": "dryer",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000163",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "2a707652e17beb112028bfbbdc7197cd78b532e6dbf1d1a513d97a922db0fbd2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2607,
+   0.1253,
+   0.8
+  ],
+  "main_yaw": -2.9701,
+  "main_scale": 0.31139,
+  "bg": [
+   {
+    "id": "blood_glucose_meter",
+    "x": -0.3141,
+    "y": -0.1989,
+    "z": 0.7907,
+    "yaw": -0.6896,
+    "scale": 0.92587
+   },
+   {
+    "id": "clinical_chemistry_analyzer",
+    "x": -0.1834,
+    "y": -0.1195,
+    "z": 0.8,
+    "yaw": 2.0047,
+    "scale": 0.10134
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.67998,
+   -0.16421,
+   1.66173
+  ],
+  "quat": [
+   0.76666,
+   0.28114,
+   0.19874,
+   0.54194
+  ],
+  "fovy": 48.67,
+  "azimuth": -0.3401,
+  "elevation": 0.6396,
+  "distance": 0.836
+ },
+ "obj_src": [
+  0.1321,
+  0.0359,
+  0.835
+ ],
+ "obj_dst": [
+  0.0193,
+  0.077,
+  0.835
+ ],
+ "obj_travel": 0.12008,
+ "obj_final": [
+  0.01927,
+  0.07705,
+  0.83493
+ ],
+ "obj_start": [
+  0.13208,
+  0.03592,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03067,
+ "max_track": 0.00903,
+ "finite": true,
+ "state_min": -0.31926,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03113,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 6e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

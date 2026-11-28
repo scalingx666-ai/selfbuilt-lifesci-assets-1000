@@ -1,0 +1,115 @@
+{
+ "seed": 160,
+ "asset_id": "mycoplasma_luminescence_detector",
+ "name_en": "mycoplasma_luminescence_detector",
+ "name_zh": "支原体发光检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000160",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "58c3a15d9cbd9a4589d715b7f11a5e7277a50a315981771c4ece9446403545ad",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3052,
+   0.06,
+   0.8
+  ],
+  "main_yaw": 0.5651,
+  "main_scale": 0.30506,
+  "bg": [
+   {
+    "id": "sterile_operating_table",
+    "x": -0.2848,
+    "y": -0.1638,
+    "z": 0.8,
+    "yaw": -0.2375,
+    "scale": 0.05288
+   },
+   {
+    "id": "asphalt_penetration_apparatus",
+    "x": -0.1897,
+    "y": 0.2236,
+    "z": 0.8,
+    "yaw": -2.9563,
+    "scale": 0.15577
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.2587,
+   -0.75781,
+   1.80206
+  ],
+  "quat": [
+   0.91838,
+   0.34961,
+   -0.06594,
+   -0.17322
+  ],
+  "fovy": 41.537,
+  "azimuth": -1.9437,
+  "elevation": 0.6084,
+  "distance": 1.0088
+ },
+ "obj_src": [
+  0.1445,
+  0.0148,
+  0.835
+ ],
+ "obj_dst": [
+  0.0321,
+  -0.0096,
+  0.835
+ ],
+ "obj_travel": 0.11374,
+ "obj_final": [
+  0.03319,
+  -0.00849,
+  0.83497
+ ],
+ "obj_start": [
+  0.14451,
+  0.0148,
+  0.83493
+ ],
+ "obj_lift": 0.09868,
+ "max_obj_step": 0.02105,
+ "max_track": 0.02984,
+ "finite": true,
+ "state_min": -1.18461,
+ "state_max": 3.09972,
+ "eef_max_step": 0.02388,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00155,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00409,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

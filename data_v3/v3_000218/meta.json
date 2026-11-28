@@ -1,0 +1,113 @@
+{
+ "seed": 218,
+ "asset_id": "bioreactor",
+ "name_en": "bioreactor",
+ "name_zh": "发酵罐",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000218",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "3d36906c0985bd61e38984ad1d4cda9c3bcadcb343dbadb9ef491ff057717a0d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2122,
+   0.0577,
+   0.8
+  ],
+  "main_yaw": 0.6167,
+  "main_scale": 0.10001,
+  "bg": [
+   {
+    "id": "rotational_viscometer",
+    "x": -0.3917,
+    "y": -0.016,
+    "z": 0.8,
+    "yaw": -1.7933,
+    "scale": 0.2223
+   },
+   {
+    "id": "microscopy_image_analysis_system",
+    "x": -0.1424,
+    "y": -0.156,
+    "z": 0.8,
+    "yaw": -2.05,
+    "scale": 0.22596
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.2641,
+   0.74571,
+   1.63579
+  ],
+  "quat": [
+   0.1478,
+   0.06104,
+   0.3768,
+   0.91239
+  ],
+  "fovy": 41.123,
+  "azimuth": 1.2496,
+  "elevation": 0.5379,
+  "distance": 0.859
+ },
+ "obj_src": [
+  0.0852,
+  0.0759,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0482,
+  0.0494,
+  0.835
+ ],
+ "obj_travel": 0.13606,
+ "obj_final": [
+  -0.04844,
+  0.05022,
+  0.83494
+ ],
+ "obj_start": [
+  0.08519,
+  0.07589,
+  0.83493
+ ],
+ "obj_lift": 0.14015,
+ "max_obj_step": 0.0307,
+ "max_track": 0.04944,
+ "finite": true,
+ "state_min": -0.35074,
+ "state_max": 1.56091,
+ "eef_max_step": 0.03116,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00085,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

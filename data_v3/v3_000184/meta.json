@@ -1,0 +1,116 @@
+{
+ "seed": 184,
+ "asset_id": "mammography_system",
+ "name_en": "mammography_system",
+ "name_zh": "乳腺钼靶机",
+ "archetype": "imager",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000184",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d70e9e08dedfa2f8586e878f5d74a8b4b9ffd61eeb2453249eace99a82c0b58b",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3302,
+   -0.0456,
+   0.8
+  ],
+  "main_yaw": 1.8998,
+  "main_scale": 0.15207,
+  "bg": [
+   {
+    "id": "sterilization_validation_thermo",
+    "x": -0.3801,
+    "y": 0.2267,
+    "z": 0.8,
+    "yaw": 1.3741,
+    "scale": 0.20407
+   },
+   {
+    "id": "fluorometer",
+    "x": -0.138,
+    "y": 0.1551,
+    "z": 0.8,
+    "yaw": 0.3393,
+    "scale": 0.07577
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.09918,
+   -0.53661,
+   1.70795
+  ],
+  "quat": [
+   0.94623,
+   0.30715,
+   -0.03135,
+   -0.09659
+  ],
+  "fovy": 51.853,
+  "azimuth": -1.7742,
+  "elevation": 0.736,
+  "distance": 0.7986
+ },
+ "obj_src": [
+  0.1046,
+  0.0947,
+  0.835
+ ],
+ "obj_dst": [
+  0.0072,
+  0.082,
+  0.835
+ ],
+ "obj_travel": 0.09277,
+ "obj_final": [
+  0.0128,
+  0.08131,
+  0.83493
+ ],
+ "obj_start": [
+  0.1046,
+  0.09471,
+  0.83493
+ ],
+ "obj_lift": 0.10084,
+ "max_obj_step": 0.02208,
+ "max_track": 0.03008,
+ "finite": true,
+ "state_min": -2.1716,
+ "state_max": 2.67781,
+ "eef_max_step": 0.02455,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00564,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00287,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

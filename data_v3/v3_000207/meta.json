@@ -1,0 +1,114 @@
+{
+ "seed": 207,
+ "asset_id": "primer_synthesis_system",
+ "name_en": "primer_synthesis_system",
+ "name_zh": "引物合成设备",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000207",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5ad9ea841c42ed329bc894f1d565fa4769a81286d1b09fcf76a04ea02bd090fa",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1944,
+   0.0317,
+   0.8
+  ],
+  "main_yaw": -0.0325,
+  "main_scale": 0.08471,
+  "bg": [
+   {
+    "id": "proctor_compaction_apparatus",
+    "x": -0.3228,
+    "y": 0.0781,
+    "z": 0.8,
+    "yaw": 2.1478,
+    "scale": 0.08351
+   },
+   {
+    "id": "refractometer_eye",
+    "x": -0.3829,
+    "y": -0.0773,
+    "z": 0.8,
+    "yaw": 0.2346,
+    "scale": 0.26698
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.72083,
+   0.07615,
+   1.55146
+  ],
+  "quat": [
+   0.62078,
+   0.26582,
+   0.29032,
+   0.678
+  ],
+  "fovy": 41.192,
+  "azimuth": 0.088,
+  "elevation": 0.5056,
+  "distance": 0.7869
+ },
+ "obj_src": [
+  0.0748,
+  -0.0162,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0401,
+  0.0629,
+  0.835
+ ],
+ "obj_travel": 0.13589,
+ "obj_final": [
+  -0.03782,
+  0.05983,
+  0.83498
+ ],
+ "obj_start": [
+  0.07481,
+  -0.0162,
+  0.83493
+ ],
+ "obj_lift": 0.09773,
+ "max_obj_step": 0.02082,
+ "max_track": 0.03319,
+ "finite": true,
+ "state_min": -3.10013,
+ "state_max": 0.02865,
+ "eef_max_step": 0.02539,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00382,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 212,
+ "asset_id": "vacuum_oven",
+ "name_en": "vacuum_oven",
+ "name_zh": "真空干燥箱",
+ "archetype": "dryer",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000212",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d104606193841f22b174c731ab584b76f2b9e8cf9d7d1de4c9f1142944f0c1a1",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2787,
+   0.1203,
+   0.8
+  ],
+  "main_yaw": -1.2881,
+  "main_scale": 0.39998,
+  "bg": [
+   {
+    "id": "vitamin_analyzer",
+    "x": -0.2286,
+    "y": -0.1257,
+    "z": 0.8,
+    "yaw": 3.1101,
+    "scale": 0.06635
+   },
+   {
+    "id": "microplate_reader",
+    "x": -0.3803,
+    "y": -0.2002,
+    "z": 0.8,
+    "yaw": -3.0913,
+    "scale": 0.19006
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.61119,
+   -0.24329,
+   1.81581
+  ],
+  "quat": [
+   0.77762,
+   0.25334,
+   -0.17825,
+   -0.54713
+  ],
+  "fovy": 47.762,
+  "azimuth": -2.7971,
+  "elevation": 0.7332,
+  "distance": 0.9118
+ },
+ "obj_src": [
+  0.0899,
+  -0.0993,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0054,
+  -0.0909,
+  0.835
+ ],
+ "obj_travel": 0.09724,
+ "obj_final": [
+  -0.00721,
+  -0.09406,
+  0.83497
+ ],
+ "obj_start": [
+  0.08989,
+  -0.0993,
+  0.83493
+ ],
+ "obj_lift": 0.13871,
+ "max_obj_step": 0.03096,
+ "max_track": 0.04522,
+ "finite": true,
+ "state_min": -3.09989,
+ "state_max": 0.48786,
+ "eef_max_step": 0.03462,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00364,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00531,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

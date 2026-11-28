@@ -1,0 +1,113 @@
+{
+ "seed": 283,
+ "asset_id": "embryo_transfer_device",
+ "name_en": "embryo_transfer_device",
+ "name_zh": "胚胎移植设备",
+ "archetype": "bench_rig",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000283",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f3819e9ac3c8fa6fd57c05337af98031def11f5d149afd5f575e808ee9873dcd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.284,
+   -0.2096,
+   0.8
+  ],
+  "main_yaw": -1.1303,
+  "main_scale": 0.19714,
+  "bg": [
+   {
+    "id": "eddy_current_flaw_detector",
+    "x": -0.2999,
+    "y": 0.1635,
+    "z": 0.8,
+    "yaw": 2.4925,
+    "scale": 0.22858
+   },
+   {
+    "id": "drop_test_machine",
+    "x": -0.2343,
+    "y": -0.0138,
+    "z": 0.8,
+    "yaw": 1.5976,
+    "scale": 0.09845
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.60919,
+   0.19128,
+   1.69132
+  ],
+  "quat": [
+   0.54723,
+   0.20398,
+   -0.28352,
+   -0.76063
+  ],
+  "fovy": 52.015,
+  "azimuth": 2.8181,
+  "elevation": 0.6261,
+  "distance": 0.8508
+ },
+ "obj_src": [
+  0.1362,
+  0.0313,
+  0.835
+ ],
+ "obj_dst": [
+  0.0258,
+  0.0668,
+  0.835
+ ],
+ "obj_travel": 0.11588,
+ "obj_final": [
+  0.02589,
+  0.0668,
+  0.83494
+ ],
+ "obj_start": [
+  0.1362,
+  0.03132,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03069,
+ "max_track": 0.00884,
+ "finite": true,
+ "state_min": -0.31258,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03115,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 9e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

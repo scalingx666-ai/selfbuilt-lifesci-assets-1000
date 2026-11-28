@@ -1,0 +1,115 @@
+{
+ "seed": 220,
+ "asset_id": "food_additive_detector",
+ "name_en": "food_additive_detector",
+ "name_zh": "食品添加剂检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000220",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "220c96234c6d949de24036d64175b59f64e2dd1360bc346cae6741282f2d149f",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3245,
+   0.1407,
+   0.8
+  ],
+  "main_yaw": -1.1837,
+  "main_scale": 0.4544,
+  "bg": [
+   {
+    "id": "decontamination_room",
+    "x": -0.3746,
+    "y": -0.1423,
+    "z": 0.8,
+    "yaw": 0.322,
+    "scale": 0.05075
+   },
+   {
+    "id": "mycoplasma_naat_system",
+    "x": -0.1397,
+    "y": -0.2291,
+    "z": 0.8,
+    "yaw": 1.5242,
+    "scale": 0.20871
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.15899,
+   1.0031,
+   1.88156
+  ],
+  "quat": [
+   -0.08195,
+   -0.03462,
+   0.38758,
+   0.91753
+  ],
+  "fovy": 39.75,
+  "azimuth": 1.749,
+  "elevation": 0.5178,
+  "distance": 1.178
+ },
+ "obj_src": [
+  0.1242,
+  -0.0679,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0101,
+  -0.108,
+  0.835
+ ],
+ "obj_travel": 0.13822,
+ "obj_final": [
+  -0.008,
+  -0.10825,
+  0.83494
+ ],
+ "obj_start": [
+  0.1242,
+  -0.06789,
+  0.83493
+ ],
+ "obj_lift": 0.1004,
+ "max_obj_step": 0.02241,
+ "max_track": 0.02903,
+ "finite": true,
+ "state_min": -2.59139,
+ "state_max": 3.09974,
+ "eef_max_step": 0.02569,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00212,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00259,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

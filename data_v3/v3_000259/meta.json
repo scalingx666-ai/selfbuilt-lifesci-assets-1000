@@ -1,0 +1,116 @@
+{
+ "seed": 259,
+ "asset_id": "portable_ecg",
+ "name_en": "portable_ecg",
+ "name_zh": "便携式心电图机",
+ "archetype": "handheld",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000259",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "e9ddafb4bfc6f711037543418816bd40bc9b0da2312397b43d2bdd552a974dda",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2674,
+   -0.1966,
+   0.7819
+  ],
+  "main_yaw": 1.0178,
+  "main_scale": 1.8118,
+  "bg": [
+   {
+    "id": "small_animal_live_imaging_system",
+    "x": -0.1736,
+    "y": 0.0608,
+    "z": 0.8,
+    "yaw": 0.4508,
+    "scale": 0.06136
+   },
+   {
+    "id": "amino_acid_analyzer",
+    "x": -0.3781,
+    "y": 0.1533,
+    "z": 0.8,
+    "yaw": -3.0754,
+    "scale": 0.08012
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81705,
+   0.0604,
+   1.61139
+  ],
+  "quat": [
+   0.60391,
+   0.26334,
+   0.3007,
+   0.68958
+  ],
+  "fovy": 42.16,
+  "azimuth": 0.1323,
+  "elevation": 0.489,
+  "distance": 0.9027
+ },
+ "obj_src": [
+  0.0831,
+  0.0019,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0071,
+  0.0543,
+  0.835
+ ],
+ "obj_travel": 0.10133,
+ "obj_final": [
+  -0.00407,
+  0.05359,
+  0.83494
+ ],
+ "obj_start": [
+  0.08309,
+  0.00191,
+  0.83493
+ ],
+ "obj_lift": 0.10213,
+ "max_obj_step": 0.02315,
+ "max_track": 0.02917,
+ "finite": true,
+ "state_min": -2.12658,
+ "state_max": 0.28627,
+ "eef_max_step": 0.02599,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00311,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00319,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

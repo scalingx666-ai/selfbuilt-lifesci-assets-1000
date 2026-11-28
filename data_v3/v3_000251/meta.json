@@ -1,0 +1,113 @@
+{
+ "seed": 251,
+ "asset_id": "animal_barrier_system",
+ "name_en": "animal_barrier_system",
+ "name_zh": "动物实验屏障系统",
+ "archetype": "room_shell",
+ "robot_kind": "arm_scara",
+ "path": "v3_000251",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "699734ba424cc99d76e7f46deead6750e068cef9a96e67f940ccc59e33dfa4fb",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.334,
+   -0.0537,
+   0.8
+  ],
+  "main_yaw": 2.4348,
+  "main_scale": 0.05852,
+  "bg": [
+   {
+    "id": "eyewash_station",
+    "x": -0.199,
+    "y": 0.1989,
+    "z": 0.8,
+    "yaw": -0.7087,
+    "scale": 0.10448
+   },
+   {
+    "id": "formaldehyde_detector",
+    "x": -0.36,
+    "y": -0.237,
+    "z": 0.8,
+    "yaw": -3.0559,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.48154,
+   0.65974,
+   1.68272
+  ],
+  "quat": [
+   -0.29415,
+   -0.12424,
+   0.36872,
+   0.87297
+  ],
+  "fovy": 46.775,
+  "azimuth": 2.2208,
+  "elevation": 0.5179,
+  "distance": 0.9132
+ },
+ "obj_src": [
+  0.1231,
+  0.1096,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0095,
+  0.0565,
+  0.835
+ ],
+ "obj_travel": 0.14258,
+ "obj_final": [
+  -0.00896,
+  0.05583,
+  0.83493
+ ],
+ "obj_start": [
+  0.12308,
+  0.1096,
+  0.83493
+ ],
+ "obj_lift": 0.06409,
+ "max_obj_step": 0.03037,
+ "max_track": 0.118,
+ "finite": true,
+ "state_min": -2.76666,
+ "state_max": 2.95929,
+ "eef_max_step": 0.02946,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00086,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

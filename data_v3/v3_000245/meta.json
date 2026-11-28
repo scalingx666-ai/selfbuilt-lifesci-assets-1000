@@ -1,0 +1,115 @@
+{
+ "seed": 245,
+ "asset_id": "pathology_image_analysis_workstation",
+ "name_en": "pathology_image_analysis_workstation",
+ "name_zh": "病理图像分析工作站",
+ "archetype": "monitor",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000245",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6f2803c8191cac5ba3f536bd2eb8d746fc11f1930d533b23dda1fb041d0d21b2",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.356,
+   -0.1621,
+   0.8
+  ],
+  "main_yaw": -0.1972,
+  "main_scale": 0.3118,
+  "bg": [
+   {
+    "id": "automated_pcr_prep_workstation",
+    "x": -0.3584,
+    "y": 0.0503,
+    "z": 0.8,
+    "yaw": 1.5749,
+    "scale": 0.17712
+   },
+   {
+    "id": "gel_filtration_column",
+    "x": -0.1367,
+    "y": -0.2114,
+    "z": 0.8,
+    "yaw": -1.6634,
+    "scale": 0.22142
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.6998,
+   -0.92677,
+   1.62483
+  ],
+  "quat": [
+   0.83259,
+   0.46094,
+   0.14875,
+   0.26869
+  ],
+  "fovy": 39.598,
+  "azimuth": -0.9465,
+  "elevation": 0.2584,
+  "distance": 1.225
+ },
+ "obj_src": [
+  0.1067,
+  0.1206,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0206,
+  0.1307,
+  0.835
+ ],
+ "obj_travel": 0.12795,
+ "obj_final": [
+  -0.02084,
+  0.13053,
+  0.83499
+ ],
+ "obj_start": [
+  0.10672,
+  0.1206,
+  0.83493
+ ],
+ "obj_lift": 0.12246,
+ "max_obj_step": 0.02806,
+ "max_track": 0.03206,
+ "finite": true,
+ "state_min": -0.42975,
+ "state_max": 3.0993,
+ "eef_max_step": 0.03063,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0003,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00449,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

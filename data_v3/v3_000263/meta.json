@@ -1,0 +1,113 @@
+{
+ "seed": 263,
+ "asset_id": "lever_compaction_device",
+ "name_en": "lever_compaction_device",
+ "name_zh": "杠杆压实仪",
+ "archetype": "testing_frame",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000263",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "64289ca1de71d1723a883065930318c679f794d1598f28f37a9094821e6bcae0",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3641,
+   0.0379,
+   0.8
+  ],
+  "main_yaw": -2.3983,
+  "main_scale": 0.19742,
+  "bg": [
+   {
+    "id": "single_cell_suspension_prep_system",
+    "x": -0.2874,
+    "y": 0.1962,
+    "z": 0.8,
+    "yaw": -0.5981,
+    "scale": 0.17675
+   },
+   {
+    "id": "tissue_embedding_station",
+    "x": -0.162,
+    "y": -0.1037,
+    "z": 0.8,
+    "yaw": 2.2987,
+    "scale": 0.07145
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.64621,
+   -0.04288,
+   1.51638
+  ],
+  "quat": [
+   0.64458,
+   0.27852,
+   0.28242,
+   0.6536
+  ],
+  "fovy": 54.952,
+  "azimuth": 0.0139,
+  "elevation": 0.4973,
+  "distance": 0.7513
+ },
+ "obj_src": [
+  0.0491,
+  -0.1183,
+  0.835
+ ],
+ "obj_dst": [
+  -0.041,
+  -0.1278,
+  0.835
+ ],
+ "obj_travel": 0.08967,
+ "obj_final": [
+  -0.03997,
+  -0.12868,
+  0.83493
+ ],
+ "obj_start": [
+  0.0491,
+  -0.11831,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03066,
+ "max_track": 0.04592,
+ "finite": true,
+ "state_min": -1.45089,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03112,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00135,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,113 @@
+{
+ "seed": 281,
+ "asset_id": "magnetic_bead_nucleic_acid_extractor",
+ "name_en": "magnetic_bead_nucleic_acid_extractor",
+ "name_zh": "磁珠法核酸提取仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000281",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "614301c34d865d1d595534639be4ec1010d53b7a9effea8842c3b4b1c378d746",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3319,
+   -0.0095,
+   0.8
+  ],
+  "main_yaw": 2.5553,
+  "main_scale": 0.41239,
+  "bg": [
+   {
+    "id": "paraffin_microtome",
+    "x": -0.1384,
+    "y": -0.2295,
+    "z": 0.8,
+    "yaw": -0.286,
+    "scale": 0.08334
+   },
+   {
+    "id": "hplc_system",
+    "x": -0.3479,
+    "y": -0.227,
+    "z": 0.8,
+    "yaw": -1.117,
+    "scale": 0.07651
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.09883,
+   -0.71565,
+   1.38632
+  ],
+  "quat": [
+   0.88479,
+   0.4632,
+   -0.02363,
+   -0.04513
+  ],
+  "fovy": 51.275,
+  "azimuth": -1.6727,
+  "elevation": 0.3145,
+  "distance": 0.7299
+ },
+ "obj_src": [
+  0.0485,
+  -0.08,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0444,
+  -0.0109,
+  0.835
+ ],
+ "obj_travel": 0.1153,
+ "obj_final": [
+  -0.0442,
+  -0.01144,
+  0.83493
+ ],
+ "obj_start": [
+  0.0485,
+  -0.08001,
+  0.83493
+ ],
+ "obj_lift": 0.0641,
+ "max_obj_step": 0.02073,
+ "max_track": 0.0228,
+ "finite": true,
+ "state_min": -2.41513,
+ "state_max": 0.0451,
+ "eef_max_step": 0.02071,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00058,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

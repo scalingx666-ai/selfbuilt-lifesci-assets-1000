@@ -1,0 +1,115 @@
+{
+ "seed": 180,
+ "asset_id": "eyewash_station",
+ "name_en": "eyewash_station",
+ "name_zh": "洗眼器",
+ "archetype": "safety_fixture",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000180",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ac20e2ef5540fd31fe6de0f6b48a3d3f49c6e125d92de7e004eecc80d7a9aace",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2638,
+   -0.1227,
+   0.8
+  ],
+  "main_yaw": 1.0562,
+  "main_scale": 0.15672,
+  "bg": [
+   {
+    "id": "infusion_pump",
+    "x": -0.1402,
+    "y": 0.1727,
+    "z": 0.8,
+    "yaw": -1.2737,
+    "scale": 0.17434
+   },
+   {
+    "id": "biacore_spr_analyzer",
+    "x": -0.3124,
+    "y": -0.0425,
+    "z": 0.8,
+    "yaw": 0.6096,
+    "scale": 0.07516
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.00669,
+   -0.86655,
+   1.49526
+  ],
+  "quat": [
+   0.88572,
+   0.46342,
+   -0.01263,
+   -0.02415
+  ],
+  "fovy": 47.848,
+  "azimuth": -1.6253,
+  "elevation": 0.3151,
+  "distance": 0.9096
+ },
+ "obj_src": [
+  0.1175,
+  0.0876,
+  0.835
+ ],
+ "obj_dst": [
+  0.008,
+  0.0281,
+  0.835
+ ],
+ "obj_travel": 0.12451,
+ "obj_final": [
+  0.00814,
+  0.02809,
+  0.83503
+ ],
+ "obj_start": [
+  0.11751,
+  0.08759,
+  0.83493
+ ],
+ "obj_lift": 0.12205,
+ "max_obj_step": 0.02787,
+ "max_track": 0.03208,
+ "finite": true,
+ "state_min": -3.09932,
+ "state_max": 2.82674,
+ "eef_max_step": 0.02988,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00014,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00461,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

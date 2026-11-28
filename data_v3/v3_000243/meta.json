@@ -1,0 +1,113 @@
+{
+ "seed": 243,
+ "asset_id": "cleanroom_validation_system",
+ "name_en": "cleanroom_validation_system",
+ "name_zh": "洁净室验证仪",
+ "archetype": "console",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000243",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "85fbc9615e69a3fc5b204e52cb48349497a5ab17255a1f6d34a8a94b82406e65",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2067,
+   0.1782,
+   0.8
+  ],
+  "main_yaw": 2.3778,
+  "main_scale": 0.1048,
+  "bg": [
+   {
+    "id": "enteral_nutrition_pump",
+    "x": -0.3886,
+    "y": 0.2066,
+    "z": 0.8,
+    "yaw": 1.3365,
+    "scale": 0.20797
+   },
+   {
+    "id": "immunofluorescence_analyzer",
+    "x": -0.2348,
+    "y": -0.1507,
+    "z": 0.8,
+    "yaw": 2.7997,
+    "scale": 0.07351
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.45207,
+   -0.62893,
+   1.56221
+  ],
+  "quat": [
+   0.85692,
+   0.40866,
+   -0.13522,
+   -0.28355
+  ],
+  "fovy": 42.285,
+  "azimuth": -2.2099,
+  "elevation": 0.4054,
+  "distance": 0.8963
+ },
+ "obj_src": [
+  0.098,
+  -0.009,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0343,
+  -0.0404,
+  0.835
+ ],
+ "obj_travel": 0.13203,
+ "obj_final": [
+  -0.03017,
+  -0.04065,
+  0.83493
+ ],
+ "obj_start": [
+  0.09801,
+  -0.009,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.02784,
+ "finite": true,
+ "state_min": -0.87844,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00414,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

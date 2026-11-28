@@ -1,0 +1,115 @@
+{
+ "seed": 285,
+ "asset_id": "stainer",
+ "name_en": "stainer",
+ "name_zh": "染色机",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000285",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "535288e3d12e2fdc571fdaa8d361a3e38a2aa0d010242cae6bb31aeeb81968ce",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1781,
+   -0.191,
+   0.8
+  ],
+  "main_yaw": -1.6257,
+  "main_scale": 0.10116,
+  "bg": [
+   {
+    "id": "stainless_steel_pump",
+    "x": -0.2514,
+    "y": 0.0468,
+    "z": 0.8019,
+    "yaw": 1.4413,
+    "scale": 0.25119
+   },
+   {
+    "id": "auto_pathology_slide_stainer",
+    "x": -0.3864,
+    "y": -0.2309,
+    "z": 0.8,
+    "yaw": 1.2083,
+    "scale": 0.06635
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.28461,
+   -0.56692,
+   1.49813
+  ],
+  "quat": [
+   0.88152,
+   0.35836,
+   -0.11577,
+   -0.28479
+  ],
+  "fovy": 52.72,
+  "azimuth": -2.1958,
+  "elevation": 0.5519,
+  "distance": 0.6899
+ },
+ "obj_src": [
+  0.1142,
+  -0.0438,
+  0.835
+ ],
+ "obj_dst": [
+  0.0003,
+  -0.1265,
+  0.835
+ ],
+ "obj_travel": 0.14472,
+ "obj_final": [
+  -0.00094,
+  -0.13147,
+  0.83504
+ ],
+ "obj_start": [
+  0.11421,
+  -0.0438,
+  0.83493
+ ],
+ "obj_lift": 0.09937,
+ "max_obj_step": 0.0224,
+ "max_track": 0.02686,
+ "finite": true,
+ "state_min": -2.83802,
+ "state_max": 3.1005,
+ "eef_max_step": 0.02536,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00512,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00501,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

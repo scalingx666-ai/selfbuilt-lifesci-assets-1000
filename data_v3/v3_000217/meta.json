@@ -1,0 +1,114 @@
+{
+ "seed": 217,
+ "asset_id": "airtight_door",
+ "name_en": "airtight_door",
+ "name_zh": "气密门",
+ "archetype": "door_panel",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000217",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "6deec6a5fe3cf3f438cfa4554464572ebf17cb65dc271220a102ddc4c6e5b721",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2265,
+   0.0657,
+   0.8
+  ],
+  "main_yaw": 1.4141,
+  "main_scale": 0.10122,
+  "bg": [
+   {
+    "id": "western_blot_electrophoresis_system",
+    "x": -0.1983,
+    "y": -0.2304,
+    "z": 0.8,
+    "yaw": 2.2713,
+    "scale": 0.24997
+   },
+   {
+    "id": "automated_nucleic_acid_extractor",
+    "x": -0.1952,
+    "y": 0.2317,
+    "z": 0.8,
+    "yaw": 1.2618,
+    "scale": 0.23713
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.30038,
+   -0.5786,
+   1.43729
+  ],
+  "quat": [
+   0.88349,
+   0.43622,
+   0.0756,
+   0.15312
+  ],
+  "fovy": 49.899,
+  "azimuth": -1.2276,
+  "elevation": 0.372,
+  "distance": 0.7601
+ },
+ "obj_src": [
+  0.1472,
+  0.1233,
+  0.835
+ ],
+ "obj_dst": [
+  0.0276,
+  0.1434,
+  0.835
+ ],
+ "obj_travel": 0.12152,
+ "obj_final": [
+  0.02778,
+  0.14578,
+  0.83493
+ ],
+ "obj_start": [
+  0.14721,
+  0.12332,
+  0.83493
+ ],
+ "obj_lift": 0.10157,
+ "max_obj_step": 0.02254,
+ "max_track": 0.02625,
+ "finite": true,
+ "state_min": -3.09963,
+ "state_max": 2.71938,
+ "eef_max_step": 0.02471,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00238,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

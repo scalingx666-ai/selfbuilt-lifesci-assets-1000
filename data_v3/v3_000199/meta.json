@@ -1,0 +1,116 @@
+{
+ "seed": 199,
+ "asset_id": "withstand_voltage_tester",
+ "name_en": "withstand_voltage_tester",
+ "name_zh": "耐压测试仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000199",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "c3423e1af493e6d75f8c8d9b22fe41e13fb50aa5253f1c4410ef6c0681e2d233",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3641,
+   -0.1538,
+   0.8
+  ],
+  "main_yaw": 0.672,
+  "main_scale": 0.3625,
+  "bg": [
+   {
+    "id": "simulation_localizer",
+    "x": -0.1404,
+    "y": 0.2025,
+    "z": 0.8,
+    "yaw": -1.2484,
+    "scale": 0.08651
+   },
+   {
+    "id": "tissue_homogenizer",
+    "x": -0.3,
+    "y": 0.2172,
+    "z": 0.8,
+    "yaw": 3.0285,
+    "scale": 0.16404
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.43177,
+   -0.83746,
+   1.45819
+  ],
+  "quat": [
+   0.85195,
+   0.45375,
+   0.12285,
+   0.23066
+  ],
+  "fovy": 45.246,
+  "azimuth": -1.042,
+  "elevation": 0.2973,
+  "distance": 0.9129
+ },
+ "obj_src": [
+  0.0761,
+  -0.0551,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0464,
+  -0.112,
+  0.835
+ ],
+ "obj_travel": 0.13212,
+ "obj_final": [
+  -0.04335,
+  -0.11159,
+  0.83493
+ ],
+ "obj_start": [
+  0.07609,
+  -0.0551,
+  0.83493
+ ],
+ "obj_lift": 0.10191,
+ "max_obj_step": 0.0229,
+ "max_track": 0.03016,
+ "finite": true,
+ "state_min": -2.33515,
+ "state_max": 2.28894,
+ "eef_max_step": 0.02685,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00308,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00406,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

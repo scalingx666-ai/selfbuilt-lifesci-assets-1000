@@ -1,0 +1,115 @@
+{
+ "seed": 255,
+ "asset_id": "slide_printer",
+ "name_en": "slide_printer",
+ "name_zh": "玻片打印机",
+ "archetype": "benchtop",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000255",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f4840c4c78e376ceb6e0f8e33a8231c856d3faf6000ee333d1a8e5ed5c18b97d",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2413,
+   -0.1527,
+   0.8
+  ],
+  "main_yaw": 0.611,
+  "main_scale": 0.35735,
+  "bg": [
+   {
+    "id": "adhesion_pull_off_tester",
+    "x": -0.2314,
+    "y": 0.0927,
+    "z": 0.8,
+    "yaw": 0.628,
+    "scale": 0.09339
+   },
+   {
+    "id": "portable_ecg",
+    "x": -0.3529,
+    "y": 0.2232,
+    "z": 0.7914,
+    "yaw": -3.0705,
+    "scale": 0.86342
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.52138,
+   -0.36964,
+   1.58501
+  ],
+  "quat": [
+   0.84541,
+   0.30742,
+   0.14927,
+   0.41049
+  ],
+  "fovy": 53.022,
+  "azimuth": -0.6668,
+  "elevation": 0.6465,
+  "distance": 0.7509
+ },
+ "obj_src": [
+  0.1242,
+  0.0454,
+  0.835
+ ],
+ "obj_dst": [
+  0.0187,
+  0.1327,
+  0.835
+ ],
+ "obj_travel": 0.1345,
+ "obj_final": [
+  0.02122,
+  0.13195,
+  0.83496
+ ],
+ "obj_start": [
+  0.12419,
+  0.04541,
+  0.83493
+ ],
+ "obj_lift": 0.10146,
+ "max_obj_step": 0.0223,
+ "max_track": 0.02908,
+ "finite": true,
+ "state_min": -3.09989,
+ "state_max": 2.54398,
+ "eef_max_step": 0.02537,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00263,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00376,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

@@ -1,0 +1,114 @@
+{
+ "seed": 267,
+ "asset_id": "open_field_behavior_system",
+ "name_en": "open_field_behavior_system",
+ "name_zh": "旷场行为分析系统",
+ "archetype": "bench_rig",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000267",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "20819d27a7051d389921bc7261f36da4257b7b4629f806ef23dc9e5fe2906fb5",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2078,
+   -0.2004,
+   0.8
+  ],
+  "main_yaw": -0.7132,
+  "main_scale": 0.24505,
+  "bg": [
+   {
+    "id": "high_speed_refrigerated_centrifuge",
+    "x": -0.311,
+    "y": -0.0134,
+    "z": 0.8,
+    "yaw": -2.6309,
+    "scale": 0.28922
+   },
+   {
+    "id": "weather_station",
+    "x": -0.2041,
+    "y": 0.0779,
+    "z": 0.8,
+    "yaw": 2.0325,
+    "scale": 0.07059
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.11211,
+   0.8711,
+   1.51025
+  ],
+  "quat": [
+   -0.08976,
+   -0.0472,
+   0.46305,
+   0.88051
+  ],
+  "fovy": 45.814,
+  "azimuth": 1.774,
+  "elevation": 0.31,
+  "distance": 0.9392
+ },
+ "obj_src": [
+  0.1469,
+  0.1103,
+  0.835
+ ],
+ "obj_dst": [
+  0.0344,
+  0.1124,
+  0.835
+ ],
+ "obj_travel": 0.11426,
+ "obj_final": [
+  0.03263,
+  0.11094,
+  0.83497
+ ],
+ "obj_start": [
+  0.14688,
+  0.11031,
+  0.83494
+ ],
+ "obj_lift": 0.12247,
+ "max_obj_step": 0.02807,
+ "max_track": 0.02985,
+ "finite": true,
+ "state_min": 0.00817,
+ "state_max": 3.0996,
+ "eef_max_step": 0.02969,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.0023,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00528,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

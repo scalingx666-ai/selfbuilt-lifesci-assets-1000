@@ -1,0 +1,115 @@
+{
+ "seed": 300,
+ "asset_id": "radon_detector",
+ "name_en": "radon_detector",
+ "name_zh": "氡检测仪",
+ "archetype": "probe",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000300",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "9c08680726095646aefe16e2da708e12f4d3ffeac4ce66d26139b61fa9c378ea",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3002,
+   -0.1043,
+   0.8
+  ],
+  "main_yaw": 0.3765,
+  "main_scale": 0.93333,
+  "bg": [
+   {
+    "id": "vernier_caliper",
+    "x": -0.2123,
+    "y": 0.0074,
+    "z": 0.794,
+    "yaw": -0.1394,
+    "scale": 0.602
+   },
+   {
+    "id": "invasive_ventilator",
+    "x": -0.2766,
+    "y": 0.195,
+    "z": 0.8,
+    "yaw": -1.2596,
+    "scale": 0.07544
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.71508,
+   -0.07932,
+   1.54165
+  ],
+  "quat": [
+   0.65321,
+   0.3007,
+   -0.29059,
+   -0.63123
+  ],
+  "fovy": 52.328,
+  "azimuth": -3.1074,
+  "elevation": 0.4388,
+  "distance": 0.8345
+ },
+ "obj_src": [
+  0.1375,
+  -0.0366,
+  0.835
+ ],
+ "obj_dst": [
+  0.0225,
+  -0.0334,
+  0.835
+ ],
+ "obj_travel": 0.11453,
+ "obj_final": [
+  0.02302,
+  -0.03321,
+  0.835
+ ],
+ "obj_start": [
+  0.1375,
+  -0.03658,
+  0.83494
+ ],
+ "obj_lift": 0.10007,
+ "max_obj_step": 0.02159,
+ "max_track": 0.02906,
+ "finite": true,
+ "state_min": -3.09954,
+ "state_max": 2.54291,
+ "eef_max_step": 0.02439,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00055,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.0043,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

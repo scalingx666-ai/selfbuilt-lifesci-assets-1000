@@ -1,0 +1,113 @@
+{
+ "seed": 208,
+ "asset_id": "urine_culture_quantitative_analyzer",
+ "name_en": "urine_culture_quantitative_analyzer",
+ "name_zh": "尿培养定量分析仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000208",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "f765038830e8d8358edc250e23dd409af4c2688129618354db080111e45fe63e",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3364,
+   0.02,
+   0.8
+  ],
+  "main_yaw": 1.1431,
+  "main_scale": 0.38913,
+  "bg": [
+   {
+    "id": "fluid_warmer",
+    "x": -0.2327,
+    "y": -0.2206,
+    "z": 0.8,
+    "yaw": -2.5585,
+    "scale": 0.24346
+   },
+   {
+    "id": "uv_irradiance_meter_2",
+    "x": -0.1415,
+    "y": 0.1778,
+    "z": 0.7909,
+    "yaw": 0.8732,
+    "scale": 0.90521
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.46371,
+   0.55871,
+   1.7932
+  ],
+  "quat": [
+   0.32616,
+   0.10617,
+   0.29075,
+   0.8932
+  ],
+  "fovy": 50.473,
+  "azimuth": 0.8706,
+  "elevation": 0.7339,
+  "distance": 0.9076
+ },
+ "obj_src": [
+  0.1246,
+  0.0646,
+  0.835
+ ],
+ "obj_dst": [
+  0.0295,
+  0.0888,
+  0.835
+ ],
+ "obj_travel": 0.09798,
+ "obj_final": [
+  0.02968,
+  0.08882,
+  0.83494
+ ],
+ "obj_start": [
+  0.12461,
+  0.06459,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.00762,
+ "finite": true,
+ "state_min": -0.30771,
+ "state_max": 0.13899,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00018,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

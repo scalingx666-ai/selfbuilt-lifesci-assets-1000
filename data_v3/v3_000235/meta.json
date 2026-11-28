@@ -1,0 +1,115 @@
+{
+ "seed": 235,
+ "asset_id": "confocal_laser_scanning_microscope",
+ "name_en": "confocal_laser_scanning_microscope",
+ "name_zh": "共聚焦激光扫描显微镜",
+ "archetype": "microscope",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000235",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "bd496ab3300cd6ac2190c9ed7fed2ad924761a224c856e03cdcac08723e88f86",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3661,
+   -0.168,
+   0.8
+  ],
+  "main_yaw": -2.701,
+  "main_scale": 0.46971,
+  "bg": [
+   {
+    "id": "pathology_image_analysis_software",
+    "x": -0.3032,
+    "y": 0.0575,
+    "z": 0.8,
+    "yaw": 2.1154,
+    "scale": 0.22686
+   },
+   {
+    "id": "fluidized_bed_dryer_2",
+    "x": -0.2516,
+    "y": 0.2339,
+    "z": 0.8,
+    "yaw": 1.2546,
+    "scale": 0.18596
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72401,
+   0.03696,
+   1.67266
+  ],
+  "quat": [
+   0.60286,
+   0.23993,
+   -0.28137,
+   -0.70698
+  ],
+  "fovy": 55.29,
+  "azimuth": 2.983,
+  "elevation": 0.5704,
+  "distance": 0.8738
+ },
+ "obj_src": [
+  0.1064,
+  -0.0788,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0313,
+  -0.0418,
+  0.835
+ ],
+ "obj_travel": 0.14171,
+ "obj_final": [
+  -0.03074,
+  -0.04302,
+  0.83494
+ ],
+ "obj_start": [
+  0.10639,
+  -0.07879,
+  0.83493
+ ],
+ "obj_lift": 0.10217,
+ "max_obj_step": 0.02302,
+ "max_track": 0.02818,
+ "finite": true,
+ "state_min": -3.09971,
+ "state_max": 2.08985,
+ "eef_max_step": 0.02574,
+ "contact_frames": 59,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00134,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.5566,
+ "grasp_success": true,
+ "min_clearance": 0.00416,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

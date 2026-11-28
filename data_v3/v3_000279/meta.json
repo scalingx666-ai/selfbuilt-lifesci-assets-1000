@@ -1,0 +1,116 @@
+{
+ "seed": 279,
+ "asset_id": "side_scan_sounder",
+ "name_en": "side_scan_sounder",
+ "name_zh": "扫测仪",
+ "archetype": "console",
+ "robot_kind": "arm_7dof",
+ "path": "v3_000279",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "aa30d170a3463ba5fa2e1e01921ec7a7c2e04fa9a1b078ab39cafb8a03fe9754",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 9,
+ "n_arm": 7,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6",
+  "j7"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3587,
+   -0.1356,
+   0.8
+  ],
+  "main_yaw": 2.2238,
+  "main_scale": 0.09842,
+  "bg": [
+   {
+    "id": "stereotaxic_instrument",
+    "x": -0.2421,
+    "y": -0.0048,
+    "z": 0.8,
+    "yaw": -3.0468,
+    "scale": 0.16596
+   },
+   {
+    "id": "slide_sealer",
+    "x": -0.1745,
+    "y": -0.2347,
+    "z": 0.8,
+    "yaw": -1.3156,
+    "scale": 0.24739
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.72114,
+   -0.42302,
+   1.49027
+  ],
+  "quat": [
+   0.77223,
+   0.39406,
+   -0.22652,
+   -0.44391
+  ],
+  "fovy": 52.047,
+  "azimuth": -2.6142,
+  "elevation": 0.3398,
+  "distance": 0.8712
+ },
+ "obj_src": [
+  0.0531,
+  0.0439,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0397,
+  0.0338,
+  0.835
+ ],
+ "obj_travel": 0.08778,
+ "obj_final": [
+  -0.03425,
+  0.03521,
+  0.83494
+ ],
+ "obj_start": [
+  0.0531,
+  0.04388,
+  0.83493
+ ],
+ "obj_lift": 0.12268,
+ "max_obj_step": 0.02785,
+ "max_track": 0.03293,
+ "finite": true,
+ "state_min": -2.89196,
+ "state_max": 2.32197,
+ "eef_max_step": 0.03109,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00563,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00359,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

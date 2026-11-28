@@ -1,0 +1,113 @@
+{
+ "seed": 268,
+ "asset_id": "mortar_mixer",
+ "name_en": "mortar_mixer",
+ "name_zh": "砂浆搅拌机",
+ "archetype": "pump",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000268",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "d609aa2f9dce2d3a5b52b1386a1d53802375cde45d030070508a37e12b9526dd",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3311,
+   -0.0595,
+   0.8
+  ],
+  "main_yaw": -2.059,
+  "main_scale": 0.51831,
+  "bg": [
+   {
+    "id": "cellular_immunity_analyzer",
+    "x": -0.1315,
+    "y": -0.1793,
+    "z": 0.8,
+    "yaw": 1.3645,
+    "scale": 0.07552
+   },
+   {
+    "id": "data_analysis_server",
+    "x": -0.34,
+    "y": 0.2055,
+    "z": 0.8,
+    "yaw": 1.3684,
+    "scale": 0.08692
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.92685,
+   0.30399,
+   1.62978
+  ],
+  "quat": [
+   0.5184,
+   0.25789,
+   -0.36315,
+   -0.72998
+  ],
+  "fovy": 39.828,
+  "azimuth": 2.8058,
+  "elevation": 0.3646,
+  "distance": 1.0399
+ },
+ "obj_src": [
+  0.0417,
+  -0.0199,
+  0.835
+ ],
+ "obj_dst": [
+  -0.049,
+  0.0149,
+  0.835
+ ],
+ "obj_travel": 0.09225,
+ "obj_final": [
+  -0.04345,
+  0.01554,
+  0.83494
+ ],
+ "obj_start": [
+  0.04173,
+  -0.0199,
+  0.83494
+ ],
+ "obj_lift": 0.1,
+ "max_obj_step": 0.02201,
+ "max_track": 0.04428,
+ "finite": true,
+ "state_min": -0.35041,
+ "state_max": 1.3952,
+ "eef_max_step": 0.02234,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00559,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

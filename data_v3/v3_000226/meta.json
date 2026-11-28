@@ -1,0 +1,113 @@
+{
+ "seed": 226,
+ "asset_id": "impact_echo_device",
+ "name_en": "impact_echo_device",
+ "name_zh": "冲击回波仪",
+ "archetype": "benchtop",
+ "robot_kind": "arm_scara",
+ "path": "v3_000226",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "1b38f0eea2b6e968488f146b6fb1ff1372bc6d4d7054300349c37f8925d135e6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3574,
+   -0.0177,
+   0.8
+  ],
+  "main_yaw": 0.6902,
+  "main_scale": 0.36605,
+  "bg": [
+   {
+    "id": "thermostatic_water_circulator",
+    "x": -0.1966,
+    "y": 0.1907,
+    "z": 0.8,
+    "yaw": 0.0034,
+    "scale": 0.25785
+   },
+   {
+    "id": "purified_water_system",
+    "x": -0.3877,
+    "y": 0.1709,
+    "z": 0.8,
+    "yaw": -2.8254,
+    "scale": 0.09188
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.81009,
+   -0.02422,
+   1.50539
+  ],
+  "quat": [
+   0.63817,
+   0.32818,
+   0.3185,
+   0.61935
+  ],
+  "fovy": 43.37,
+  "azimuth": -0.0299,
+  "elevation": 0.3321,
+  "distance": 0.8912
+ },
+ "obj_src": [
+  0.0528,
+  0.0266,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0386,
+  -0.0049,
+  0.835
+ ],
+ "obj_travel": 0.09655,
+ "obj_final": [
+  -0.03848,
+  -0.00486,
+  0.83493
+ ],
+ "obj_start": [
+  0.05279,
+  0.02661,
+  0.83493
+ ],
+ "obj_lift": 0.06406,
+ "max_obj_step": 0.02054,
+ "max_track": 0.02522,
+ "finite": true,
+ "state_min": -0.02081,
+ "state_max": 2.39501,
+ "eef_max_step": 0.02051,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00012,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

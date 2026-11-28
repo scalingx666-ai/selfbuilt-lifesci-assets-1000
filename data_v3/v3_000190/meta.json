@@ -1,0 +1,115 @@
+{
+ "seed": 190,
+ "asset_id": "microbial_limit_test_system",
+ "name_en": "microbial_limit_test_system",
+ "name_zh": "微生物限度检测设备",
+ "archetype": "console",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000190",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "03c5b5bfafb3bad5565310b2b22b66cc5a724da6d1447c7cc43ff8ec87755468",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.1932,
+   0.0481,
+   0.8
+  ],
+  "main_yaw": 0.5575,
+  "main_scale": 0.08854,
+  "bg": [
+   {
+    "id": "indoor_formaldehyde_detector",
+    "x": -0.3405,
+    "y": 0.1955,
+    "z": 0.8,
+    "yaw": 3.1035,
+    "scale": 0.62222
+   },
+   {
+    "id": "sequencing_reagent_kit",
+    "x": -0.2019,
+    "y": -0.2058,
+    "z": 0.8,
+    "yaw": -2.7862,
+    "scale": 0.20159
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.4986,
+   0.56822,
+   1.68687
+  ],
+  "quat": [
+   -0.34225,
+   -0.14153,
+   0.35498,
+   0.85838
+  ],
+  "fovy": 39.029,
+  "azimuth": 2.3296,
+  "elevation": 0.5368,
+  "distance": 0.9193
+ },
+ "obj_src": [
+  0.0965,
+  -0.0369,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0233,
+  -0.0308,
+  0.835
+ ],
+ "obj_travel": 0.12053,
+ "obj_final": [
+  -0.02393,
+  -0.03193,
+  0.83496
+ ],
+ "obj_start": [
+  0.0965,
+  -0.03691,
+  0.83493
+ ],
+ "obj_lift": 0.0965,
+ "max_obj_step": 0.02066,
+ "max_track": 0.03112,
+ "finite": true,
+ "state_min": -2.39132,
+ "state_max": 3.10042,
+ "eef_max_step": 0.02539,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00129,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.0031,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

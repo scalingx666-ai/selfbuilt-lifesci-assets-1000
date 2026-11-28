@@ -1,0 +1,115 @@
+{
+ "seed": 210,
+ "asset_id": "sound_insulation_test_system",
+ "name_en": "sound_insulation_test_system",
+ "name_zh": "隔声性能测试系统",
+ "archetype": "testing_frame",
+ "robot_kind": "arm_6dof",
+ "path": "v3_000210",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "b61500ce6cce66f3133e879072a98b1214fc1d0beb5e9e14a2f1924f95eb4826",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 8,
+ "n_arm": 6,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5",
+  "j6"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2929,
+   0.049,
+   0.8
+  ],
+  "main_yaw": 1.1545,
+  "main_scale": 0.16655,
+  "bg": [
+   {
+    "id": "hazardous_cabinet",
+    "x": -0.318,
+    "y": 0.2102,
+    "z": 0.8,
+    "yaw": 0.7792,
+    "scale": 0.08155
+   },
+   {
+    "id": "emergency_shower",
+    "x": -0.2095,
+    "y": -0.2173,
+    "z": 0.8,
+    "yaw": 2.331,
+    "scale": 0.10448
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.69786,
+   -0.09959,
+   1.36727
+  ],
+  "quat": [
+   0.66554,
+   0.35003,
+   0.30684,
+   0.58342
+  ],
+  "fovy": 53.106,
+  "azimuth": -0.1313,
+  "elevation": 0.3099,
+  "distance": 0.7211
+ },
+ "obj_src": [
+  0.105,
+  -0.0298,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0439,
+  -0.1033,
+  0.835
+ ],
+ "obj_travel": 0.1689,
+ "obj_final": [
+  -0.04615,
+  -0.10516,
+  0.83498
+ ],
+ "obj_start": [
+  0.10501,
+  -0.02979,
+  0.83493
+ ],
+ "obj_lift": 0.10115,
+ "max_obj_step": 0.02333,
+ "max_track": 0.03543,
+ "finite": true,
+ "state_min": -3.09933,
+ "state_max": 1.95819,
+ "eef_max_step": 0.02613,
+ "contact_frames": 61,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00292,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.57547,
+ "grasp_success": true,
+ "min_clearance": 0.00409,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

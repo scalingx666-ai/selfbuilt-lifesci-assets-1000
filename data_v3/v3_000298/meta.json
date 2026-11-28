@@ -1,0 +1,113 @@
+{
+ "seed": 298,
+ "asset_id": "chlamydia_naat_system",
+ "name_en": "chlamydia_naat_system",
+ "name_zh": "衣原体核酸检测仪",
+ "archetype": "benchtop",
+ "robot_kind": "gantry_xy",
+ "path": "v3_000298",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "0d442adc1b04624310b0af16ab6d7b01418e5680a139f1bc3ccdb255310efc10",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.2843,
+   0.1811,
+   0.8
+  ],
+  "main_yaw": 0.7798,
+  "main_scale": 0.33152,
+  "bg": [
+   {
+    "id": "shock_wave_therapy_unit",
+    "x": -0.3466,
+    "y": -0.2164,
+    "z": 0.8,
+    "yaw": -2.7281,
+    "scale": 0.0587
+   },
+   {
+    "id": "impactor_sampler",
+    "x": -0.2542,
+    "y": -0.1091,
+    "z": 0.8,
+    "yaw": -0.8081,
+    "scale": 0.62222
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.00431,
+   -0.6518,
+   1.42379
+  ],
+  "quat": [
+   0.89797,
+   0.43996,
+   -0.00427,
+   -0.00871
+  ],
+  "fovy": 50.629,
+  "azimuth": -1.5902,
+  "elevation": 0.3794,
+  "distance": 0.7698
+ },
+ "obj_src": [
+  0.0647,
+  0.0539,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0422,
+  0.0173,
+  0.835
+ ],
+ "obj_travel": 0.10925,
+ "obj_final": [
+  -0.0384,
+  0.01773,
+  0.83494
+ ],
+ "obj_start": [
+  0.06469,
+  0.0539,
+  0.83493
+ ],
+ "obj_lift": 0.14016,
+ "max_obj_step": 0.03068,
+ "max_track": 0.03824,
+ "finite": true,
+ "state_min": -0.35053,
+ "state_max": 1.20682,
+ "eef_max_step": 0.03114,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00383,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

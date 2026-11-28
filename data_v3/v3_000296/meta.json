@@ -1,0 +1,113 @@
+{
+ "seed": 296,
+ "asset_id": "data_integrity_system",
+ "name_en": "data_integrity_system",
+ "name_zh": "数据完整性系统",
+ "archetype": "monitor",
+ "robot_kind": "arm_scara",
+ "path": "v3_000296",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "ff1fe451aec47313f89784d8263d297b864890c27507dae4b3407e458e50efa6",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 6,
+ "n_arm": 4,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3221,
+   -0.1532,
+   0.8
+  ],
+  "main_yaw": -0.0185,
+  "main_scale": 0.4663,
+  "bg": [
+   {
+    "id": "protein_ultrasonic_homogenizer",
+    "x": -0.3552,
+    "y": 0.1082,
+    "z": 0.8,
+    "yaw": -1.4386,
+    "scale": 0.18489
+   },
+   {
+    "id": "fluorescence_tomography_system",
+    "x": -0.208,
+    "y": 0.2298,
+    "z": 0.8,
+    "yaw": 1.1852,
+    "scale": 0.06769
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   -0.57675,
+   0.24127,
+   1.58722
+  ],
+  "quat": [
+   0.51542,
+   0.19877,
+   -0.29994,
+   -0.77773
+  ],
+  "fovy": 54.939,
+  "azimuth": 2.7413,
+  "elevation": 0.5974,
+  "distance": 0.738
+ },
+ "obj_src": [
+  0.0697,
+  0.0756,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0218,
+  0.0916,
+  0.835
+ ],
+ "obj_travel": 0.09282,
+ "obj_final": [
+  -0.02173,
+  0.09161,
+  0.83493
+ ],
+ "obj_start": [
+  0.0697,
+  0.07561,
+  0.83493
+ ],
+ "obj_lift": 0.06388,
+ "max_obj_step": 0.02075,
+ "max_track": 0.01819,
+ "finite": true,
+ "state_min": -0.02065,
+ "state_max": 2.0048,
+ "eef_max_step": 0.02073,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 7e-05,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.006,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}

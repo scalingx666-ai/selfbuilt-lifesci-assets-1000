@@ -1,0 +1,114 @@
+{
+ "seed": 192,
+ "asset_id": "hematology_flow_cytometer",
+ "name_en": "hematology_flow_cytometer",
+ "name_zh": "血液流式分析仪",
+ "archetype": "console",
+ "robot_kind": "arm_5dof",
+ "path": "v3_000192",
+ "fps": 20,
+ "resolution": [
+  224,
+  224
+ ],
+ "video_frames": 106,
+ "physics_frames": 106,
+ "state_sha256": "5f9a8ce4231db00ab36ffffc2f11979f0f1d13e66056157c64ac5775f5236b7a",
+ "action_dim": 9,
+ "state_dim": 9,
+ "true_dim": 7,
+ "n_arm": 5,
+ "arm_joints": [
+  "j1",
+  "j2",
+  "j3",
+  "j4",
+  "j5"
+ ],
+ "grip_joints": [
+  "fl",
+  "fr"
+ ],
+ "scene": {
+  "main_pos": [
+   -0.3781,
+   -0.1702,
+   0.8
+  ],
+  "main_yaw": 0.6643,
+  "main_scale": 0.11212,
+  "bg": [
+   {
+    "id": "impactor_sampler",
+    "x": -0.2278,
+    "y": -0.1792,
+    "z": 0.8,
+    "yaw": -1.4626,
+    "scale": 0.62222
+   },
+   {
+    "id": "dial_indicator",
+    "x": -0.3384,
+    "y": 0.0273,
+    "z": 0.7932,
+    "yaw": 1.6508,
+    "scale": 0.67978
+   }
+  ]
+ },
+ "camera": {
+  "pos": [
+   0.92354,
+   -0.01465,
+   1.79624
+  ],
+  "quat": [
+   0.65435,
+   0.27379,
+   0.27208,
+   0.65026
+  ],
+  "fovy": 45.577,
+  "azimuth": -0.0063,
+  "elevation": 0.5263,
+  "distance": 1.0573
+ },
+ "obj_src": [
+  0.1197,
+  0.0484,
+  0.835
+ ],
+ "obj_dst": [
+  -0.0043,
+  0.0561,
+  0.835
+ ],
+ "obj_travel": 0.12406,
+ "obj_final": [
+  -0.00395,
+  0.05855,
+  0.83498
+ ],
+ "obj_start": [
+  0.11969,
+  0.04839,
+  0.83493
+ ],
+ "obj_lift": 0.13837,
+ "max_obj_step": 0.03008,
+ "max_track": 0.03502,
+ "finite": true,
+ "state_min": -3.09962,
+ "state_max": 3.05613,
+ "eef_max_step": 0.03392,
+ "contact_frames": 60,
+ "max_link_penetration": 0.0,
+ "max_tube_penetration": 0.0,
+ "dst_error": 0.00247,
+ "bench_contact_frames": 0,
+ "contact_ratio": 0.56604,
+ "grasp_success": true,
+ "min_clearance": 0.00517,
+ "max_penetration": 0.0,
+ "max_solid_overlap": 0.0
+}
