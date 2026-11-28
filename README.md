@@ -1,99 +1,77 @@
-# 自建生命科学实验室仿真数据集 v2（多仪器 × 多机器人 × 多场景）
+# 自建生命科学实验室仿真数据集 v3（物理可信的抓放操作）
 
-这是完全自建的生命科学实验室机器人仿真数据集，场景、机器人、轨迹、视频全部由本地代码生成。
+这是完全自建的生命科学实验室机器人仿真数据集。场景、机器人、轨迹、视频全部由本地代码生成，
+并且 **v3 全部经过物理仿真与逐帧视觉抽检**：机器人不会穿过仪器，夹爪是真实接触夹持，
+每个动作都对应真实的物理积分。
 
-本数据集的核心特点是**真实多样性**：
+> v2 / v2-hybrid 的轨迹是"运动学拼接"（IK 参考轨迹）或早期物理版本，存在机械臂穿过仪器、
+> 夹爪穿过试管等问题，**已弃用**，仅作为历史版本保留在仓库中。请使用 v3。
 
-- **727 个不同的程序化仪器资产**：来自 `lab_instruments_dataset`，覆盖 40 种 archetype（离心机、PCR 仪、显微镜、质谱、通风柜、analyzer、console、handheld 等），每条 episode 用不同的主仪器。
-- **5 种不同机器人形态**：6-DOF、5-DOF、7-DOF 关节臂、SCARA（4-DOF）、龙门 XY（gantry），具有不同运动学、颜色、基座位置。
-- **每条 episode 独立随机组合**：主仪器 + 2 个背景仪器 + 机器人形态 + 配色 + 摆放位姿 + 随机外部相机 + 固定近景相机。
+## v3 解决了什么
 
-仓库含两套轨迹：**`data/`（IK 参考轨迹，v2）** 与 **`data_hybrid/`（物理 rollout，hybrid）**，二者共享同一套场景生成与资产库。
+| 问题 | v3 的做法 |
+|---|---|
+| 机械臂穿过仪器 | 腕部加真实横向偏置；IK 姿态打分偏好"前臂抬起"；规划路径对每个仪器做真实距离校验，并加解析式 AABB 相交门禁 |
+| 夹爪穿过试管 | 手指几何留 26mm 张口（管径 36mm），靠接触求解器产生夹持力；接触深度 ≤0.5mm |
+| 试管被撞飞 | 张爪状态下手指必须与试管保持 12mm 距离；下降路径不允许任何连杆进入试管邻域 |
+| 仪器互相穿插 / 下沉 / 悬空 | 布局用圆打包求解器保证互不重叠；资产真实包围盒缓存保证精确落地 |
+| 仪器悬空或沉入台面 | 用 725 个资产的真实几何缓存（`geom_cache.json`）计算最低点，精确坐在台面上 |
+| 画面里动作像"假动画" | 目标物放大到可辨识（36mm 直径）、相机构图收紧到作业区、开启阴影 |
+| 抓取"假成功" | 成功判据 = 手指真实接触 + 抬起 >6mm + 位移 >4cm；未成功的 episode 直接拒收 |
 
 ## 数据规模
 
 | 项目 | 数值 |
 |---|---|
-| Episodes | 1000（每套各 1000） |
-| 唯一仪器资产 | 725（本次实际覆盖，资产库共 727） |
-| 唯一 archetype | 40 |
-| 机器人形态 | 5（arm_6dof / gantry_xy / arm_5dof / arm_7dof / arm_scara） |
-| 每 episode 帧数 | v2: 116；hybrid: 65（物理步 200Hz，记录 20Hz） |
+| Episodes | 1000（全部为成功抓放） |
+| 唯一仪器资产 | 725（40 种 archetype） |
+| 机器人形态 | 5（arm_6dof / arm_5dof / arm_7dof / arm_scara / gantry_xy） |
+| 每 episode 帧数 | 65（物理 200Hz，记录 20Hz） |
 | 分辨率 | 224×224 |
-| 相机 | 双目（world_cam + wrist_cam） |
-| FPS | 20 |
+| 相机 | 双目（world_cam 全景 + wrist_cam 近景） |
 | Action 维度 | 9（最多 7 关节 + 2 夹爪，不足补零） |
+| 目标物 | 36mm 直径 × 70mm 高的样品管（自由刚体） |
 
-说明：资产库只有 727 个资产，本次实际覆盖 725 个唯一主仪器（前 725 条各不相同），后 275 条复用部分资产，但机器人形态、背景仪器、场景布局、相机、动作轨迹均不同，1000 条轨迹哈希全部唯一，零重复。
+## 数据语义
 
-## 轨迹生成方法
-
-### v2：IK 参考轨迹（`data/`）
-
-轨迹来自**运动规划**，不是物理 rollout：
-
-1. 对每条 episode 的随机场景，用阻尼最小二乘逆运动学（damped-LS IK + 多起点随机重启）求解末端执行器到达操作点的关节角。
-2. 生成 6 个关键帧：接近源点 → 抓取 → 抬起 → 接近目标点 → 放置 → 退避。
-3. 用 5 阶 smoothstep 在关节空间平滑插值，得到 116 帧关节轨迹，末端速度和加速度在关键点为零。
-4. 夹爪用两个 slide 关节控制开合。
-
-数值 IK 支持 hinge 和 slide 关节，适配 4～7 自由度的不同机器人。
-
-### hybrid：物理 rollout（`data_hybrid/`）
-
-`data_hybrid/` 是在同一套随机场景上做的**真实物理仿真**版本，因果链完整：
-
-- `action` = 发送给位置伺服控制器的指令（策略的输出）。
+- `action` = 发送给位置伺服控制器的指令（策略输出）。
 - `state` = 物理积分之后的关节构型（受重力、接触、摩擦影响）。
-- 试管是**自由刚体**，从不被瞬移，只有被夹爪真正夹住时才会移动；因此**打滑与抓取失败是真实存在且可见的**。
-- 每条 episode 记录 `obj_travel`（试管位移）、`obj_lift`（抬起高度）、`grasp_success`（lift>6mm 且 travel>4cm）。1000 条中 162 条满足该严格判据，51% 的 episode 试管位移超过 4cm——这是真实物理的分布，不是脚本轨迹。
-- 物理步长 2ms，伺服 200Hz，记录帧 20Hz；视频由记录到的物理状态渲染（world.mp4 / wrist.mp4）。
+- `obj_qpos` = 试管自由刚体的 7 维位姿（位置 + 四元数）。
+- 试管**从不被瞬移**：只有被夹爪真正夹住才会移动，打滑与失败是真实可见的（失败样本已被质检拒收）。
 
 ## 数据结构
 
 ```
-data/                      # v2：IK 参考轨迹
-  episodes.jsonl           # 每条 episode 的元数据
-  ep_000001/
-    meta.json              # 资产、机器人、场景、相机、IK 误差等
-    traj.npy               # (116, 9) float32 关节轨迹
-    world.mp4              # 外部相机视频
-    wrist.mp4              # 近景相机视频
+data_v3/
+  episodes.jsonl            # 每条 episode 的元数据
+  v3_000001/
+    meta.json               # 资产/机器人/场景/相机/物理诊断/净空
+    action.npy              # (65, 9) float32 伺服指令
+    state.npy               # (65, 9) float32 物理状态
+    obj_qpos.npy            # (65, 7) float32 试管位姿
+    world.mp4               # 全景相机
+    wrist.mp4               # 近景相机
   ...
-lerobot_v2_1000/           # LeRobot v3 格式（可直接训练）
-
-data_hybrid/               # hybrid：物理 rollout
-  episodes.jsonl
-  hy_000001/
-    meta.json              # 资产/机器人/场景/相机/物理诊断/grasp_success
-    action.npy             # (T, 9) 伺服指令
-    state.npy              # (T, 9) 物理积分后的关节状态
-    obj_qpos.npy           # (T, 7) 试管自由刚体位姿
-    world.mp4
-    wrist.mp4
-  ...
-lerobot_hybrid_1000/       # LeRobot v3 格式（action=指令, state=物理状态）
+lerobot_v3_1000/            # LeRobot v3 格式（可直接训练）
 ```
 
 ## 复现
 
 ```bash
 PY=/Users/max/codebase/rsi/_mujoco_lab/bin/python
-# hybrid：物理 rollout（当前 generate.py / export_lerobot.py 默认路径）
-$PY generate.py --num 1000 --output data_hybrid
-$PY export_lerobot.py --raw-dir data_hybrid --output-dir lerobot_hybrid_1000
-$PY verify_dataset.py data_hybrid
-# v2：IK 参考轨迹（用 git 历史中的早期版本生成器）
-git show dd6246c:generate.py > generate_v2.py
-git show dd6246c:export_lerobot.py > export_lerobot_v2.py
-$PY generate_v2.py --num 1000 --output data
-$PY export_lerobot_v2.py --raw-dir data --output-dir lerobot_v2_1000
+$PY build_geom_cache.py                 # 资产几何缓存（已内置于 lab_instruments_dataset）
+$PY generate.py --num 1000 --output data_v3
+$PY verify_dataset.py data_v3
+$PY export_lerobot.py --raw-dir data_v3 --output-dir lerobot_v3_1000
+# 视觉抽检拼图
+$PY qa_montage.py data_v3 qa_world.png --n 12 --cols 4
 ```
 
-依赖：mujoco、numpy、imageio、av、lerobot、scipy。
+依赖：mujoco、numpy、imageio、av、lerobot、scipy、Pillow。
 
 ## 来源与许可
 
-仪器资产来自用户提供的 `lab_instruments_dataset`（727 个程序化生成的 MuJoCo 资产）。机器人、场景组装、运动规划、物理仿真、导出代码均为自建。
+仪器资产来自用户提供的 `lab_instruments_dataset`（725 个程序化生成的 MuJoCo 资产）。
+机器人、场景组装、运动规划、物理仿真、质检与导出代码均为自建。
 
 合成刚体仿真数据：不建模湿实验化学、液体、污染或检测读数。

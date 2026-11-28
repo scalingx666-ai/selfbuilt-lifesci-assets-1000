@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export hybrid episodes to LeRobot v3. action=servo command, state=physics qpos."""
+"""Export v3 episodes to LeRobot v3. action=servo command, state=physics qpos."""
 from __future__ import annotations
 import argparse, json, os
 from pathlib import Path
@@ -35,8 +35,8 @@ def video_frames(path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--raw-dir", default="/Users/max/codebase/rsi/_selfbuilt_v2/data_hybrid")
-    ap.add_argument("--output-dir", default="/Users/max/codebase/rsi/_selfbuilt_v2/lerobot_hybrid_1000")
+    ap.add_argument("--raw-dir", default="/Users/max/codebase/rsi/_selfbuilt_v2/data_v3")
+    ap.add_argument("--output-dir", default="/Users/max/codebase/rsi/_selfbuilt_v2/lerobot_v3_1000")
     ap.add_argument("--limit", type=int, default=1000)
     ap.add_argument("--checkpoint-every", type=int, default=200)
     a = ap.parse_args()
@@ -47,7 +47,7 @@ def main():
         ds = LeRobotDataset(out.name, root=out, video_backend="pyav")
     else:
         ds = LeRobotDataset.create(repo_id=out.name, root=out, fps=20,
-            features=FEATURES, robot_type="hybrid_lab_multirobot",
+            features=FEATURES, robot_type="selfbuilt_v3_lab",
             use_videos=True, vcodec="h264", video_backend="pyav",
             encoder_threads=1, streaming_encoding=True)
     done = int(getattr(ds.meta, "total_episodes", 0) or 0)

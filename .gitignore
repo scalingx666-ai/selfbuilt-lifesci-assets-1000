@@ -5,3 +5,7 @@ test_data_v3/
 _viz/
 *.log
 MUJOCO_LOG.TXT
+lerobot_v2_1000/
+lerobot_hybrid_1000/
+data/
+data_hybrid/

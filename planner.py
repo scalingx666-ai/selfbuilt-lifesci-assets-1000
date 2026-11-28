@@ -139,9 +139,22 @@ def _quat_err(q_a, q_b):
     return axis / s * angle
 
 
+def _skew(v):
+    return np.array([[0.0, -v[2], v[1]],
+                     [v[2], 0.0, -v[0]],
+                     [-v[1], v[0], 0.0]])
+
+
 def _pose_ik_once(model, data, qadr, lo, hi, target_p, target_q, q,
-                  n_iter, lam, pos_tol, rot_tol):
-    best_q, best_score = q.copy(), 1e9
+                  n_iter, lam, pos_tol, rot_tol, extra=None, up_axis=False):
+    """Iterate the damped-LS solve. `extra` is not used inside the loop.
+
+    With `up_axis=True` only the TOOL AXIS orientation is constrained (the tool
+    must point up); the yaw around it stays free. SCARA and gantry robots
+    cannot realise an arbitrary quaternion, but they can always keep the tool
+    vertical, which is all the grasp needs.
+    """
+    best_q, best_score, best_geom = q.copy(), 1e9, 1e9
     sid = eef_id(model)
     for it in range(n_iter):
         for a, v in zip(qadr, q):
@@ -152,45 +165,73 @@ def _pose_ik_once(model, data, qadr, lo, hi, target_p, target_q, q,
         mujoco.mju_mat2Quat(qcur, R.ravel())
         perr = target_p - p
         rerr = _quat_err(qcur, target_q)
-        score = float(np.linalg.norm(perr) + 0.05 * np.linalg.norm(rerr))
-        if score < best_score:
-            best_score, best_q = score, q.copy()
-        if np.linalg.norm(perr) < pos_tol and np.linalg.norm(rerr) < rot_tol:
-            return q, score, True
+        if up_axis:
+            axis = R[:, 2]
+            aerr = axis - np.array([0.0, 0.0, 1.0])
+            geom = float(np.linalg.norm(perr) + 0.05 * np.linalg.norm(aerr))
+        else:
+            geom = float(np.linalg.norm(perr) + 0.05 * np.linalg.norm(rerr))
+        if geom < best_geom:
+            best_score, best_q, best_geom = geom, q.copy(), geom
+        if up_axis:
+            ok_pose = (np.linalg.norm(perr) < pos_tol and
+                       np.linalg.norm(axis - np.array([0.0, 0.0, 1.0])) < rot_tol)
+        else:
+            ok_pose = np.linalg.norm(perr) < pos_tol and np.linalg.norm(rerr) < rot_tol
+        if ok_pose:
+            return q, geom, True, geom
         jacp = np.zeros((3, model.nv))
         jacr = np.zeros((3, model.nv))
         mujoco.mj_jacSite(model, data, jacp, jacr, sid)
-        J = np.vstack([jacp[:, qadr], jacr[:, qadr]])  # 6 x nq
-        err = np.concatenate([perr, rerr])
+        if up_axis:
+            axis = R[:, 2]
+            J = np.vstack([jacp[:, qadr], -_skew(axis) @ jacr[:, qadr]])  # 6 x nq
+            err = np.concatenate([perr, np.array([0.0, 0.0, 1.0]) - axis])
+        else:
+            J = np.vstack([jacp[:, qadr], jacr[:, qadr]])  # 6 x nq
+            err = np.concatenate([perr, rerr])
         A = J @ J.T + (lam ** 2) * np.eye(6)
         try:
             dq = J.T @ np.linalg.solve(A, err)
         except np.linalg.LinAlgError:
-            return best_q, best_score, False
+            return best_q, best_geom, False, best_geom
         dq = np.clip(dq, -0.20, 0.20)
         q = np.clip(q + dq, lo + 1e-3, hi - 1e-3)
-    return best_q, best_score, best_score < pos_tol
+    return best_q, best_geom, best_geom < pos_tol, best_geom
 
 
 def pose_ik(model, data, arm_joints, target_p, target_q, q_init=None,
-            n_iter=200, lam=0.05, pos_tol=6e-3, rot_tol=0.12,
-            seed=0, restarts=8):
-    """Damped-LS IK on 3D position + quaternion orientation of the eef site."""
+            n_iter=60, lam=0.05, pos_tol=6e-3, rot_tol=0.12,
+            seed=0, restarts=8, extra=None, up_axis=True):
+    """Damped-LS IK on 3D position + quaternion orientation of the eef site.
+
+    All restarts are evaluated and the solution with the LOWEST total score
+    (geometric error + optional `extra(q)` penalty) wins, so posture preferences
+    such as "keep the forearm above the object" are actually honoured.
+    """
     ids = joint_ids(model, arm_joints)
     qadr = [qadr_of(model, j) for j in ids]
     lo = np.array([model.jnt_range[j, 0] for j in ids], float)
     hi = np.array([model.jnt_range[j, 1] for j in ids], float)
     rng = np.random.default_rng(seed)
     n = len(ids)
-    best_q, best_score, ok = None, 1e18, False
+    best_q, best_total, best_geom, any_ok = None, 1e18, 1e18, False
     for k in range(restarts):
         q = (np.array(q_init, float).copy() if k == 0 and q_init is not None
              else lo + (hi - lo) * rng.uniform(0.2, 0.8, n))
-        qk, score, flag = _pose_ik_once(model, data, qadr, lo, hi,
-                                        target_p, target_q, q,
-                                        n_iter, lam, pos_tol, rot_tol)
-        if score < best_score:
-            best_score, best_q = score, qk.copy()
+        qk, geom, flag, total = _pose_ik_once(model, data, qadr, lo, hi,
+                                               target_p, target_q, q,
+                                               n_iter, lam, pos_tol, rot_tol, extra,
+                                               up_axis=up_axis)
         if flag:
-            return qk, score, True
-    return best_q, best_score, False
+            any_ok = True
+            # the posture penalty is evaluated once per converged candidate
+            total = geom + (float(extra(qk)) if extra is not None else 0.0)
+            if total < best_total:
+                best_total, best_q, best_geom = total, qk.copy(), geom
+        elif geom < best_geom:
+            best_geom = geom
+            best_q = qk.copy()
+    if best_q is None:
+        return None, best_geom, False
+    return best_q, best_geom, any_ok
